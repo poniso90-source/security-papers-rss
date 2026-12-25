@@ -1,0 +1,632 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>NDSS Workshop on Binary Analysis Research (BAR) — Research Papers</title>
+    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <description>Individual research papers from NDSS Workshop on Binary Analysis Research (a security/systems/software research workshop), aggregated by the Security Research Papers aggregator.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/ndss-bar.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Towards LLM-Resistant Software Protection: Agent Failure Patterns in CTF Reverse Engineering</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-657/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-657/</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Ryutaro Nishizaka</dc:creator>
+      <dc:creator>Yudai Fujiwara</dc:creator>
+      <dc:creator>Takuya Shimizu</dc:creator>
+      <dc:creator>Kazushi Kato</dc:creator>
+      <dc:creator>Yuichi Sugiyama</dc:creator>
+      <category>NDSS Workshop on Binary Analysis Research</category>
+      <description>LLM agents that autonomously operate tools such as disassemblers and debuggers are increasingly used for reverse engineering. Designing LLM-resistant protections requires understanding their capability characteristics, yet prior work has not studied this systematically. We propose an analytical model linking a three-stage loop (Observe–Comprehend–Plan) to three categories of software protection (Concealment–Complication– Misdirection) and evaluate three LLM agents on 24 CTF reverse engineering tasks. By analyzing failure logs, we identify four weaknesses (Training bias, Over-trust in observations, Context limitation, Plan persistence) and show that different software protections disrupt different stages and expose different weaknesses. We also find that LLM agents often analyze assembly effectively without a decompiler, and that their strengths differ from human solvers depending on challenge characteristics.</description>
+      <content:encoded><![CDATA[<p>LLM agents that autonomously operate tools such as disassemblers and debuggers are increasingly used for reverse engineering. Designing LLM-resistant protections requires understanding their capability characteristics, yet prior work has not studied this systematically. We propose an analytical model linking a three-stage loop (Observe–Comprehend–Plan) to three categories of software protection (Concealment–Complication– Misdirection) and evaluate three LLM agents on 24 CTF reverse engineering tasks. By analyzing failure logs, we identify four weaknesses (Training bias, Over-trust in observations, Context limitation, Plan persistence) and show that different software protections disrupt different stages and expose different weaknesses. We also find that LLM agents often analyze assembly effectively without a decompiler, and that their strengths differ from human solvers depending on challenge characteristics.</p>
+<p><strong>Authors:</strong> Ryutaro Nishizaka, Yudai Fujiwara, Takuya Shimizu, Kazushi Kato, Yuichi Sugiyama<br/><strong>Venue:</strong> NDSS Workshop on Binary Analysis Research (BAR), 2026, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-657/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/bar2026-58.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Binary Analysis Research</sec:venue>
+      <sec:acronym>BAR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/bar2026-58.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>RT-Fuzzer: Task Driven Fuzzing of Real Time Operating System Firmware</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-656/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-656/</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Abraham Clements</dc:creator>
+      <dc:creator>Abel Gomez Rivera</dc:creator>
+      <dc:creator>Richard Jiayang Liu</dc:creator>
+      <dc:creator>Kirill Levchenko</dc:creator>
+      <dc:creator>Rick Kennell</dc:creator>
+      <dc:creator>Gabriela Ciocarlie</dc:creator>
+      <category>NDSS Workshop on Binary Analysis Research</category>
+      <description>Embedded systems are integral to modern society and are increasingly being attacked, necessitating improved techniques to identifying and mitigating vulnerabilities. Fuzzing has proven to be a useful technique for identifying vulnerabilities. Nevertheless, the complexity of embedded systems using realtime operating systems (RTOSes) has limited the ability to even observe their execution, much less effectively fuzz them. Rehosting these systems’ firmware in an emulator has emerged as a technique to solve challenges with inspectability and parallelizing fuzzing, but challenges remain for complex RTOS-based systems. We present RT-Fuzzer, a technique that leverages the modularization of RTOS-based embedded systems into tasks to simplify re-hosting and enable effective feedback-directed fuzzing of complex embedded systems. RT-Fuzzer creates a custom initialization for the RTOS and core services in the emulator and then starts only the target task(s) for fuzzing. This simplifies rehosting and enables the fuzzing effort to be focused on a selected task. We illustrate this technique on an open source RTOS and a commercial PLC discovering and reporting vulnerabilities in both.</description>
+      <content:encoded><![CDATA[<p>Embedded systems are integral to modern society and are increasingly being attacked, necessitating improved techniques to identifying and mitigating vulnerabilities. Fuzzing has proven to be a useful technique for identifying vulnerabilities. Nevertheless, the complexity of embedded systems using realtime operating systems (RTOSes) has limited the ability to even observe their execution, much less effectively fuzz them. Rehosting these systems’ firmware in an emulator has emerged as a technique to solve challenges with inspectability and parallelizing fuzzing, but challenges remain for complex RTOS-based systems. We present RT-Fuzzer, a technique that leverages the modularization of RTOS-based embedded systems into tasks to simplify re-hosting and enable effective feedback-directed fuzzing of complex embedded systems. RT-Fuzzer creates a custom initialization for the RTOS and core services in the emulator and then starts only the target task(s) for fuzzing. This simplifies rehosting and enables the fuzzing effort to be focused on a selected task. We illustrate this technique on an open source RTOS and a commercial PLC discovering and reporting vulnerabilities in both.</p>
+<p><strong>Authors:</strong> Abraham Clements, Abel Gomez Rivera, Richard Jiayang Liu, Kirill Levchenko, Rick Kennell, Gabriela Ciocarlie<br/><strong>Venue:</strong> NDSS Workshop on Binary Analysis Research (BAR), 2026, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-656/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/bar2026-50.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Binary Analysis Research</sec:venue>
+      <sec:acronym>BAR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/bar2026-50.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>NVLift: Lifting NVIDIA GPU Assembly to LLVM IR for Downstream Security Applications</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-650/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-650/</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Junpeng Wan</dc:creator>
+      <dc:creator>Louis Zheng-Hua Tan</dc:creator>
+      <dc:creator>Dave Tian</dc:creator>
+      <category>NDSS Workshop on Binary Analysis Research</category>
+      <description>NVIDIA GPUs underpin the vast majority of modern AI workloads. These workloads are ultimately executed in the form of Streaming Assembly (SASS), the lowest-level assembly for NVIDIA hardware. However, SASS remains largely undocumented, let alone well studied, posing a significant barrier to downstream security applications, such as security auditing, vulnerability discovery, binary hardening, etc. In this paper, we address this challenge with NVLift, a systematic framework that lifts NVIDIA GPU SASS into LLVM IR to enable downstream GPU binary analysis. To lift SASS instructions, NVLift reconstructs instruction semantics by consolidating prior reverse-engineering efforts and validating execution behaviors at runtime using cuda-gdb. To verify the semantic correctness of the lifted IR, we design and implement a differential testing pipeline by compiling the lifted IR into SASS and comparing the GPU execution results against the SASS generated from the reference CUDA kernel compilation. In total, NVLift supports 47 commonly used SASS instructions on the Turing architecture (SM75), covering 88.39% of instruction occurrence count in popular CUDA libraries. Using NVLift, we lifted 11 CUDA kernels, including representative DNN operators, and verified the semantic correctness of 5 kernels. We further provide a PoC implementation of GPU binary decompilation by translating the lifted LLVM IR into pseudo C code using RetDec. In sum, NVLift is a critical step towards enabling GPU binary analysis and downstream security applications.</description>
+      <content:encoded><![CDATA[<p>NVIDIA GPUs underpin the vast majority of modern AI workloads. These workloads are ultimately executed in the form of Streaming Assembly (SASS), the lowest-level assembly for NVIDIA hardware. However, SASS remains largely undocumented, let alone well studied, posing a significant barrier to downstream security applications, such as security auditing, vulnerability discovery, binary hardening, etc. In this paper, we address this challenge with NVLift, a systematic framework that lifts NVIDIA GPU SASS into LLVM IR to enable downstream GPU binary analysis. To lift SASS instructions, NVLift reconstructs instruction semantics by consolidating prior reverse-engineering efforts and validating execution behaviors at runtime using cuda-gdb. To verify the semantic correctness of the lifted IR, we design and implement a differential testing pipeline by compiling the lifted IR into SASS and comparing the GPU execution results against the SASS generated from the reference CUDA kernel compilation. In total, NVLift supports 47 commonly used SASS instructions on the Turing architecture (SM75), covering 88.39% of instruction occurrence count in popular CUDA libraries. Using NVLift, we lifted 11 CUDA kernels, including representative DNN operators, and verified the semantic correctness of 5 kernels. We further provide a PoC implementation of GPU binary decompilation by translating the lifted LLVM IR into pseudo C code using RetDec. In sum, NVLift is a critical step towards enabling GPU binary analysis and downstream security applications.</p>
+<p><strong>Authors:</strong> Junpeng Wan, Louis Zheng-Hua Tan, Dave Tian<br/><strong>Venue:</strong> NDSS Workshop on Binary Analysis Research (BAR), 2026, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-650/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/bar2026-28.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Binary Analysis Research</sec:venue>
+      <sec:acronym>BAR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/bar2026-28.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>LAPSE: Automatic, Formal Fault-Tolerant Correctness Proofs for Native Code</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-651/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-651/</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Charles Averill</dc:creator>
+      <dc:creator>Ilan Buzzetti</dc:creator>
+      <dc:creator>Alex Bellon</dc:creator>
+      <dc:creator>Kevin Hamlen</dc:creator>
+      <category>NDSS Workshop on Binary Analysis Research</category>
+      <description>LAPSE is a new framework for developing faulttolerant correctness proofs for near-arbitrary native code. It lifts binary code into an intermediate representation (IR) whose operational semantics admit hardware faults. LAPSE implements a machine-verified symbolic execution engine for the resulting IR within the Rocq automated theorem proving framework, creating a proof environment in which the space of possible executions includes all potential fault possibilities. To cope with the increase in proof space, automation tools succinctly describe and reason about the desired fault model. An implementation for 32-bit RISC-V semantics and evaluation on security-critical cryptographic subroutines from OpenSSL and BearSSL demonstrates that fault-aware proofs can be constructed from standard correctness proofs with little additional work, often requiring no novel proof techniques. The results show that developing fault-tolerant correctness proofs is not only feasible, but rote for certain kinds of fault-tolerant programs.</description>
+      <content:encoded><![CDATA[<p>LAPSE is a new framework for developing faulttolerant correctness proofs for near-arbitrary native code. It lifts binary code into an intermediate representation (IR) whose operational semantics admit hardware faults. LAPSE implements a machine-verified symbolic execution engine for the resulting IR within the Rocq automated theorem proving framework, creating a proof environment in which the space of possible executions includes all potential fault possibilities. To cope with the increase in proof space, automation tools succinctly describe and reason about the desired fault model. An implementation for 32-bit RISC-V semantics and evaluation on security-critical cryptographic subroutines from OpenSSL and BearSSL demonstrates that fault-aware proofs can be constructed from standard correctness proofs with little additional work, often requiring no novel proof techniques. The results show that developing fault-tolerant correctness proofs is not only feasible, but rote for certain kinds of fault-tolerant programs.</p>
+<p><strong>Authors:</strong> Charles Averill, Ilan Buzzetti, Alex Bellon, Kevin Hamlen<br/><strong>Venue:</strong> NDSS Workshop on Binary Analysis Research (BAR), 2026, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-651/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/bar2026-46.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Binary Analysis Research</sec:venue>
+      <sec:acronym>BAR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/bar2026-46.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Does Representation Matter? Evaluating IRs for LLM-based Binary Decompilation</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-654/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-654/</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Tomás Pelayo-Benedet</dc:creator>
+      <dc:creator>Kevin Borgolte</dc:creator>
+      <dc:creator>Ricardo J. Rodríguez</dc:creator>
+      <category>NDSS Workshop on Binary Analysis Research</category>
+      <description>Binary decompilation remains an open challenge in reverse engineering. While recent approaches have begun to leverage the capabilities of large language models (LLMs), most continue to focus exclusively on disassembly as input, ignoring the intermediate representations (IRs) employed by static binary analysis tools and traditional decompilers. In this paper, we present the first systematic evaluation of LLM-based decompilation using hierarchical IRs. In particular, we investigate how different levels of abstraction in IRs affect binary decompilation quality in five commercial LLMs. Our findings show that the choice of IR significantly influences performance: Smaller models benefit markedly from high-level structured IRs, while larger models show stable performance across IR levels. Our evaluation also reveals a significant trade-off between recompilation success and functional correctness. Code decompiled from disassembly tends to recompile more reliably, but it is less often functionally correct. In contrast, code decompiled from high-level IRs more often retains the original functionality, albeit with slightly lower recompilation success rates. Furthermore, we find that cognitive complexity metrics, such as Halstead measures, are strong predictors of decompilation difficulty, while traditional structural metrics, such as cyclomatic complexity, offer limited insight. We also highlight the main lines of research to improve binary decompilation by combining the advantages of static binary analysis techniques with the capabilities of modern LLMs.</description>
+      <content:encoded><![CDATA[<p>Binary decompilation remains an open challenge in reverse engineering. While recent approaches have begun to leverage the capabilities of large language models (LLMs), most continue to focus exclusively on disassembly as input, ignoring the intermediate representations (IRs) employed by static binary analysis tools and traditional decompilers. In this paper, we present the first systematic evaluation of LLM-based decompilation using hierarchical IRs. In particular, we investigate how different levels of abstraction in IRs affect binary decompilation quality in five commercial LLMs. Our findings show that the choice of IR significantly influences performance: Smaller models benefit markedly from high-level structured IRs, while larger models show stable performance across IR levels. Our evaluation also reveals a significant trade-off between recompilation success and functional correctness. Code decompiled from disassembly tends to recompile more reliably, but it is less often functionally correct. In contrast, code decompiled from high-level IRs more often retains the original functionality, albeit with slightly lower recompilation success rates. Furthermore, we find that cognitive complexity metrics, such as Halstead measures, are strong predictors of decompilation difficulty, while traditional structural metrics, such as cyclomatic complexity, offer limited insight. We also highlight the main lines of research to improve binary decompilation by combining the advantages of static binary analysis techniques with the capabilities of modern LLMs.</p>
+<p><strong>Authors:</strong> Tomás Pelayo-Benedet, Kevin Borgolte, Ricardo J. Rodríguez<br/><strong>Venue:</strong> NDSS Workshop on Binary Analysis Research (BAR), 2026, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-654/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/bar2026-77.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Binary Analysis Research</sec:venue>
+      <sec:acronym>BAR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/bar2026-77.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Dilipa: Making Micropatches from Edits to Lifted C</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-652/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-652/</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Henny Sipma</dc:creator>
+      <dc:creator>Ricardo Baratto</dc:creator>
+      <dc:creator>Ben Karel</dc:creator>
+      <dc:creator>Michael Gordon</dc:creator>
+      <category>NDSS Workshop on Binary Analysis Research</category>
+      <description>When source code is unavailable, patching security vulnerabilities in binaries requires scarce reverse engineering expertise and specialized tooling. We present Dilipa, a binary micropatching system that enables users to specify patches as edits to lifted C code. Dilipa operates on an AST-based intermediate representation enriched with provenance metadata linking high-level constructs to underlying binary instructions, registers, and memory locations. A frontend compares the original and edited ASTs to extract minimal patch descriptions, and a backend applies them to the binary via direct instruction replacement or trampolines. By focusing on micropatches, small and localized modifications, our approach keeps binary changes minimal and enables post-patch validation through relational binary analysis, providing evidence that no unintended semantic changes have been introduced. We demonstrate Dilipa on three case studies involving real embedded systems, including input validation, buffer overflow, and race condition bugs.</description>
+      <content:encoded><![CDATA[<p>When source code is unavailable, patching security vulnerabilities in binaries requires scarce reverse engineering expertise and specialized tooling. We present Dilipa, a binary micropatching system that enables users to specify patches as edits to lifted C code. Dilipa operates on an AST-based intermediate representation enriched with provenance metadata linking high-level constructs to underlying binary instructions, registers, and memory locations. A frontend compares the original and edited ASTs to extract minimal patch descriptions, and a backend applies them to the binary via direct instruction replacement or trampolines. By focusing on micropatches, small and localized modifications, our approach keeps binary changes minimal and enables post-patch validation through relational binary analysis, providing evidence that no unintended semantic changes have been introduced. We demonstrate Dilipa on three case studies involving real embedded systems, including input validation, buffer overflow, and race condition bugs.</p>
+<p><strong>Authors:</strong> Henny Sipma, Ricardo Baratto, Ben Karel, Michael Gordon<br/><strong>Venue:</strong> NDSS Workshop on Binary Analysis Research (BAR), 2026, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-652/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/bar2026-62.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Binary Analysis Research</sec:venue>
+      <sec:acronym>BAR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/bar2026-62.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>BPA-X: An Architecture-Agnostic Block-Based Points-to Analysis for Stripped Binaries</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-653/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-653/</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Bokai Zhang</dc:creator>
+      <dc:creator>Monika Santra</dc:creator>
+      <dc:creator>Syed Rafiul Hussain</dc:creator>
+      <dc:creator>Gang Tan</dc:creator>
+      <category>NDSS Workshop on Binary Analysis Research</category>
+      <description>Sound indirect-call resolution for stripped binaries is critical for security applications such as CFI enforcement, debloating, and large-scale vulnerability discovery, yet it remains challenging in the absence of symbol and type information. A recent work, Block-Based Points-to Analysis (BPA) addresses this problem with a scalable block memory model, but its implementation is tightly coupled to 32-bit x86 through an ISA-specific disassembly pipeline. To overcome this limitation, we present BPA-X, an architecture-agnostic block-based points-to analysis framework for stripped binaries across multiple ISAs. BPA-X preserves the core soundness assumptions of BPA’s block memory model while replacing x86-specific components with an architecture-agnostic VEX IR via binary analysis platform angr. It generalizes local and global memory-block partitioning using VEX semantics instead of x86-specific patterns, lifts VEX IR into SSA form, and performs fixpoint computation on interprocedural value tracking and reachability analysis. Our evaluation on SPEC CPU 2006 and real-world server binaries shows that BPA-X improves memory-block partitioning, reduces AICT on many x86 programs compared to BPA, and extends the analysis to x64 without degrading much precision. BPA-X also reduces memory consumption by 25% and improves runtime on large benchmarks.</description>
+      <content:encoded><![CDATA[<p>Sound indirect-call resolution for stripped binaries is critical for security applications such as CFI enforcement, debloating, and large-scale vulnerability discovery, yet it remains challenging in the absence of symbol and type information. A recent work, Block-Based Points-to Analysis (BPA) addresses this problem with a scalable block memory model, but its implementation is tightly coupled to 32-bit x86 through an ISA-specific disassembly pipeline. To overcome this limitation, we present BPA-X, an architecture-agnostic block-based points-to analysis framework for stripped binaries across multiple ISAs. BPA-X preserves the core soundness assumptions of BPA’s block memory model while replacing x86-specific components with an architecture-agnostic VEX IR via binary analysis platform angr. It generalizes local and global memory-block partitioning using VEX semantics instead of x86-specific patterns, lifts VEX IR into SSA form, and performs fixpoint computation on interprocedural value tracking and reachability analysis. Our evaluation on SPEC CPU 2006 and real-world server binaries shows that BPA-X improves memory-block partitioning, reduces AICT on many x86 programs compared to BPA, and extends the analysis to x64 without degrading much precision. BPA-X also reduces memory consumption by 25% and improves runtime on large benchmarks.</p>
+<p><strong>Authors:</strong> Bokai Zhang, Monika Santra, Syed Rafiul Hussain, Gang Tan<br/><strong>Venue:</strong> NDSS Workshop on Binary Analysis Research (BAR), 2026, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-653/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/bar2026-64.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Binary Analysis Research</sec:venue>
+      <sec:acronym>BAR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/bar2026-64.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Bangr: Binary Ninja + angr</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/bangr-binary-ninja-angr/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/bangr-binary-ninja-angr/</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Kevan Baker</dc:creator>
+      <dc:creator>Daniel R. Tauritz</dc:creator>
+      <dc:creator>Samuel Mulder</dc:creator>
+      <category>NDSS Workshop on Binary Analysis Research</category>
+      <description>Binary analysis tools work better together. In the case of static analysis, symbolic execution tools are used to explore possible execution paths in a binary and decompilers are used to view binary code. In this paper, we discuss the bridging of these two types of tools, using state-of-the-art tools Binary Ninja and angr. We present a work-in-progress plugin for Binary Ninja named Bangr which integrates features of angr. With our plugin, we demonstrate how coupling angr and Binary Ninja enables answering questions that Binary Ninja cannot answer on its own. We further demonstrate the utility of having a graphical interface for angr, and conclude with a discussion on the Bangr plugin.</description>
+      <content:encoded><![CDATA[<p>Binary analysis tools work better together. In the case of static analysis, symbolic execution tools are used to explore possible execution paths in a binary and decompilers are used to view binary code. In this paper, we discuss the bridging of these two types of tools, using state-of-the-art tools Binary Ninja and angr. We present a work-in-progress plugin for Binary Ninja named Bangr which integrates features of angr. With our plugin, we demonstrate how coupling angr and Binary Ninja enables answering questions that Binary Ninja cannot answer on its own. We further demonstrate the utility of having a graphical interface for angr, and conclude with a discussion on the Bangr plugin.</p>
+<p><strong>Authors:</strong> Kevan Baker, Daniel R. Tauritz, Samuel Mulder<br/><strong>Venue:</strong> NDSS Workshop on Binary Analysis Research (BAR), 2026, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/bangr-binary-ninja-angr/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/bar2026-15.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Binary Analysis Research</sec:venue>
+      <sec:acronym>BAR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/bar2026-15.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Automating Firmware Vulnerability Triage via High-Level Representations and Similarity Digests</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-655/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-655/</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Daniel Huici</dc:creator>
+      <dc:creator>Ricardo J. Rodríguez</dc:creator>
+      <dc:creator>Andrei Costin</dc:creator>
+      <dc:creator>Narges Yousefnezhad</dc:creator>
+      <category>NDSS Workshop on Binary Analysis Research</category>
+      <description>Tracking N-day vulnerabilities in fragmented firmware ecosystems is an open challenge, often hampered by the disconnect between abstract CVE descriptions and the binary code actually distributed in production and connected devices. In this paper, we present a generic CVE-based framework for correlating vulnerable files in heterogeneous firmware images using similarity digests. Our approach leverages APOTHEOSIS, an open-source approximate nearest neighbor search system, to scale similarity queries across massive collections of artifacts. To bridge the semantic gap between vulnerability reports and binary reality, we introduce an automated process that lifts confirmed vulnerable implementations to high-level intermediate representations and generates function-level search signatures. We demonstrate the effectiveness of this system as a rapid triage tool using the OPENWRT ecosystem as a case study. In the event of a new CVE disclosure, our approach allows analysts to consult the pre-created APOTHEOSIS index to immediately generate a prioritized list of affected firmware versions, significantly accelerating impact assessment without being dependent on reliable nor accurate vendor/CVE metadata or source code.</description>
+      <content:encoded><![CDATA[<p>Tracking N-day vulnerabilities in fragmented firmware ecosystems is an open challenge, often hampered by the disconnect between abstract CVE descriptions and the binary code actually distributed in production and connected devices. In this paper, we present a generic CVE-based framework for correlating vulnerable files in heterogeneous firmware images using similarity digests. Our approach leverages APOTHEOSIS, an open-source approximate nearest neighbor search system, to scale similarity queries across massive collections of artifacts. To bridge the semantic gap between vulnerability reports and binary reality, we introduce an automated process that lifts confirmed vulnerable implementations to high-level intermediate representations and generates function-level search signatures. We demonstrate the effectiveness of this system as a rapid triage tool using the OPENWRT ecosystem as a case study. In the event of a new CVE disclosure, our approach allows analysts to consult the pre-created APOTHEOSIS index to immediately generate a prioritized list of affected firmware versions, significantly accelerating impact assessment without being dependent on reliable nor accurate vendor/CVE metadata or source code.</p>
+<p><strong>Authors:</strong> Daniel Huici, Ricardo J. Rodríguez, Andrei Costin, Narges Yousefnezhad<br/><strong>Venue:</strong> NDSS Workshop on Binary Analysis Research (BAR), 2026, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-655/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/bar2026-27.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Binary Analysis Research</sec:venue>
+      <sec:acronym>BAR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/bar2026-27.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>A Comparative Study of Program Graph Effectiveness for Binary Vulnerability Detection</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-658/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-658/</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Michael Kadoshnikov</dc:creator>
+      <dc:creator>Clemente Izurieta</dc:creator>
+      <dc:creator>Matthew Revelle</dc:creator>
+      <category>NDSS Workshop on Binary Analysis Research</category>
+      <description>Program graphs have become essential for vulnerability detection on program binaries, particularly for approaches based on machine learning. However, many researchers focus on comparing the performance of their technique with others, often neglecting the rationale behind the chosen graph structure used in their approach. This paper explores the comparative performance of various program graphs, such as abstract syntax trees (ASTs), control flow graphs (CFGs), data dependence graphs (DDGs), and their combinations. Each graph variation is evaluated by measuring the classification performance of representation-specific graph neural networks in detecting vulnerabilities at the program level in compiled programs from the NIST SARD Juliet dataset. By evaluating each combination’s strengths and weaknesses, we identify the most effective graph structure for binary vulnerability detection. Performance is evaluated across all variations through a statistical analysis of the experimental results.</description>
+      <content:encoded><![CDATA[<p>Program graphs have become essential for vulnerability detection on program binaries, particularly for approaches based on machine learning. However, many researchers focus on comparing the performance of their technique with others, often neglecting the rationale behind the chosen graph structure used in their approach. This paper explores the comparative performance of various program graphs, such as abstract syntax trees (ASTs), control flow graphs (CFGs), data dependence graphs (DDGs), and their combinations. Each graph variation is evaluated by measuring the classification performance of representation-specific graph neural networks in detecting vulnerabilities at the program level in compiled programs from the NIST SARD Juliet dataset. By evaluating each combination’s strengths and weaknesses, we identify the most effective graph structure for binary vulnerability detection. Performance is evaluated across all variations through a statistical analysis of the experimental results.</p>
+<p><strong>Authors:</strong> Michael Kadoshnikov, Clemente Izurieta, Matthew Revelle<br/><strong>Venue:</strong> NDSS Workshop on Binary Analysis Research (BAR), 2026, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-658/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/bar2026-91.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Binary Analysis Research</sec:venue>
+      <sec:acronym>BAR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/bar2026-91.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Trim My View: An LLM-Based Code Query System for Constraint-Based Module Retrieval in Robotic Firmware</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-635/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-635/</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Sima Arasteh</dc:creator>
+      <dc:creator>Pegah Jandaghi</dc:creator>
+      <dc:creator>Nicolaas Weideman</dc:creator>
+      <dc:creator>Dennis Perepech</dc:creator>
+      <dc:creator>Mukund Raghothaman</dc:creator>
+      <dc:creator>Christophe Hauser</dc:creator>
+      <dc:creator>Luis Garcia</dc:creator>
+      <category>NDSS Workshop on Binary Analysis Research</category>
+      <description>The software compilation process has a tendency to obscure the original design of the system and makes it difficult both to identify individual components and discern their purpose simply by examining the resulting binary code. Although decompilation techniques attempt to recover higherlevel source code from the machine code in question, they are not fully able to restore the semantics of the original functions. Furthermore, binaries are often stripped of metadata, and this makes it challenging to reverse engineer complex binary software. In this paper we show how a combination of binary decomposition techniques, decompilation passes, and LLM-powered function summarization can be used to build an economical engine to identify modules in stripped binaries and associate them with high-level natural language descriptions. We instantiated this technique with three underlying open-source LLMs—CodeQwen, DeepSeek-Coder and CodeStral—and measured its effectiveness in identifying modules in robotics firmware. This experimental evaluation involved 467 modules from four devices from the ArduPilot software suite, and showed that CodeStral, the bestperforming backend LLM, achieves an average F1-score of 0.68 with an online running time of just a handful of seconds.</description>
+      <content:encoded><![CDATA[<p>The software compilation process has a tendency to obscure the original design of the system and makes it difficult both to identify individual components and discern their purpose simply by examining the resulting binary code. Although decompilation techniques attempt to recover higherlevel source code from the machine code in question, they are not fully able to restore the semantics of the original functions. Furthermore, binaries are often stripped of metadata, and this makes it challenging to reverse engineer complex binary software. In this paper we show how a combination of binary decomposition techniques, decompilation passes, and LLM-powered function summarization can be used to build an economical engine to identify modules in stripped binaries and associate them with high-level natural language descriptions. We instantiated this technique with three underlying open-source LLMs—CodeQwen, DeepSeek-Coder and CodeStral—and measured its effectiveness in identifying modules in robotics firmware. This experimental evaluation involved 467 modules from four devices from the ArduPilot software suite, and showed that CodeStral, the bestperforming backend LLM, achieves an average F1-score of 0.68 with an online running time of just a handful of seconds.</p>
+<p><strong>Authors:</strong> Sima Arasteh, Pegah Jandaghi, Nicolaas Weideman, Dennis Perepech, Mukund Raghothaman, Christophe Hauser, Luis Garcia<br/><strong>Venue:</strong> NDSS Workshop on Binary Analysis Research (BAR), 2025, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-635/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/bar2025-final21.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Binary Analysis Research</sec:venue>
+      <sec:acronym>BAR</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/bar2025-final21.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Towards Better CFG Layouts</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-626/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-626/</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Jack Royer</dc:creator>
+      <dc:creator>Frédéric TRONEL</dc:creator>
+      <dc:creator>Yaëlle Vinçont</dc:creator>
+      <category>NDSS Workshop on Binary Analysis Research</category>
+      <description>Reverse engineering of software is used to analyze the behavior of malicious programs, find vulnerabilities in software, or design interoperability solutions. Although this activity largely relies on dedicated software toolbox, it is still largely manual. In order to facilitate these tasks, many tools provide analysts with an interface to visualize Control Flow Graph (CFG) of a function. Properly laying out the CFG is therefore extremely important to facilitate manual reverse engineering. However, CFGs are often laid out with general algorithms rather than domain-specific ones. This leads to subpar graph layouts. In this paper, we provide a comprehensive state-of-the-art for CFG layout techniques. We propose a modified layout algorithm that showcases the patterns analysts are looking for. Finally, we compare layouts offered by popular binary analysis frameworks with our own.</description>
+      <content:encoded><![CDATA[<p>Reverse engineering of software is used to analyze the behavior of malicious programs, find vulnerabilities in software, or design interoperability solutions. Although this activity largely relies on dedicated software toolbox, it is still largely manual. In order to facilitate these tasks, many tools provide analysts with an interface to visualize Control Flow Graph (CFG) of a function. Properly laying out the CFG is therefore extremely important to facilitate manual reverse engineering. However, CFGs are often laid out with general algorithms rather than domain-specific ones. This leads to subpar graph layouts. In this paper, we provide a comprehensive state-of-the-art for CFG layout techniques. We propose a modified layout algorithm that showcases the patterns analysts are looking for. Finally, we compare layouts offered by popular binary analysis frameworks with our own.</p>
+<p><strong>Authors:</strong> Jack Royer, Frédéric TRONEL, Yaëlle Vinçont<br/><strong>Venue:</strong> NDSS Workshop on Binary Analysis Research (BAR), 2025, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-626/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/bar2025-final11.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Binary Analysis Research</sec:venue>
+      <sec:acronym>BAR</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/bar2025-final11.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Target-Centric Firmware Rehosting with Penguin</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-634/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-634/</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Andrew Fasano</dc:creator>
+      <dc:creator>Zachary Estrada</dc:creator>
+      <dc:creator>Luke Craig</dc:creator>
+      <dc:creator>Ben Levy</dc:creator>
+      <dc:creator>Jordan McLeod</dc:creator>
+      <dc:creator>Jacques Becker</dc:creator>
+      <dc:creator>Elysia Witham</dc:creator>
+      <dc:creator>Cole DiLorenzo</dc:creator>
+      <dc:creator>Caden Kline</dc:creator>
+      <dc:creator>Ali Bobi</dc:creator>
+      <dc:creator>Dinko Dermendzhiev</dc:creator>
+      <dc:creator>Tim Leek</dc:creator>
+      <dc:creator>William Robertson</dc:creator>
+      <category>NDSS Workshop on Binary Analysis Research</category>
+      <description>Firmware rehosting enables firmware execution and dynamic analysis. Prior rehosting work has taken a “one-size-fitsall” approach, where expert knowledge is baked into a tool and then applied to all input firmware. Penguin takes a new, targetcentric approach, building a whole-system rehosting environment tailored to the specific firmware being analyzed. A rehosting environment is specified by a configuration file that represents a series of transformations applied to the emulation environment. The initial rehosting configuration is derived automatically from analyzing the filesystem of an extracted firmware image, providing target-specific values such as directories, pseudofiles, and NVRAM keys. This approach allows Penguin to rehost systems from a wide variety of vendors. In tests on 13,649 embedded Linux firmware images from 69 different vendors and 8 architectures, Penguin was able to build rehosting environments that work for 75% more firmware than the prior state of the art. We implement a configuration minimizer that finds required transformations and show that most firmware require only a small number of transformations, with variation across vendors.</description>
+      <content:encoded><![CDATA[<p>Firmware rehosting enables firmware execution and dynamic analysis. Prior rehosting work has taken a “one-size-fitsall” approach, where expert knowledge is baked into a tool and then applied to all input firmware. Penguin takes a new, targetcentric approach, building a whole-system rehosting environment tailored to the specific firmware being analyzed. A rehosting environment is specified by a configuration file that represents a series of transformations applied to the emulation environment. The initial rehosting configuration is derived automatically from analyzing the filesystem of an extracted firmware image, providing target-specific values such as directories, pseudofiles, and NVRAM keys. This approach allows Penguin to rehost systems from a wide variety of vendors. In tests on 13,649 embedded Linux firmware images from 69 different vendors and 8 architectures, Penguin was able to build rehosting environments that work for 75% more firmware than the prior state of the art. We implement a configuration minimizer that finds required transformations and show that most firmware require only a small number of transformations, with variation across vendors.</p>
+<p><strong>Authors:</strong> Andrew Fasano, Zachary Estrada, Luke Craig, Ben Levy, Jordan McLeod, Jacques Becker, Elysia Witham, Cole DiLorenzo, Caden Kline, Ali Bobi, Dinko Dermendzhiev, Tim Leek, William Robertson<br/><strong>Venue:</strong> NDSS Workshop on Binary Analysis Research (BAR), 2025, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-634/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/bar2025-final10.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Binary Analysis Research</sec:venue>
+      <sec:acronym>BAR</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/bar2025-final10.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Mnemocrypt</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-631/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-631/</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>André Pacteau</dc:creator>
+      <dc:creator>Antonino Vitale</dc:creator>
+      <dc:creator>Davide Balzarotti</dc:creator>
+      <dc:creator>Simone Aonzo</dc:creator>
+      <category>NDSS Workshop on Binary Analysis Research</category>
+      <description>Cryptographic function detection in binaries is a crucial task in software reverse engineering (SRE), with significant implications for secure communications, regulatory compliance, and malware analysis. While traditional approaches based on cryptographic signatures are common, they are challenging to maintain and often prone to false negatives in the case of custom implementations or false positives when short signatures are used. Alternatively, techniques based on statistical analysis of mnemonics in disassembled code have emerged, positing that cryptographic functions tend to involve a high frequency of arithmetic and logic operations. However, these methods have predominantly been formulated as heuristics, with thresholds that may not always be optimal or universally applicable. In this paper, we present Mnemocrypt, a machine learningbased tool for detecting cryptographic functions in x86 executables, which we release as an IDA Pro plugin. Using a random forest classifier, Mnemocrypt leverages both structural and content-related metrics of functions at varying levels of granularity to make its predictions. The primary design goal of Mnemocrypt is to minimize false positives, as misleading results could lead analysts down incorrect investigative paths, undermining the efficacy of reverse engineering efforts. Trained on a diverse dataset of cryptographic libraries compiled with different optimization levels, Mnemocrypt achieves robust detection capabilities without relying on predefined signatures or computationally expensive data flow graph analysis, ensuring high efficiency. Our evaluation, conducted on 231 Portable Executable x86 Windows malware samples from different families, demonstrates that Mnemocrypt, when configured with a high confidence threshold, significantly outperforms existing solutions in terms of false positives. The few false positives detected by Mnemocrypt were only related to compression functions or complex data processing routines, further emphasizing the tool’s precision in distinguishing algorithms that use instructions similar to cryptographic processes. Finally, with a median execution time of six seconds, Mnemocrypt provides the reverse engineering community with a practical and efficient solution for identifying cryptographic functions, paving the way for further studies to improve this type of model.</description>
+      <content:encoded><![CDATA[<p>Cryptographic function detection in binaries is a crucial task in software reverse engineering (SRE), with significant implications for secure communications, regulatory compliance, and malware analysis. While traditional approaches based on cryptographic signatures are common, they are challenging to maintain and often prone to false negatives in the case of custom implementations or false positives when short signatures are used. Alternatively, techniques based on statistical analysis of mnemonics in disassembled code have emerged, positing that cryptographic functions tend to involve a high frequency of arithmetic and logic operations. However, these methods have predominantly been formulated as heuristics, with thresholds that may not always be optimal or universally applicable. In this paper, we present Mnemocrypt, a machine learningbased tool for detecting cryptographic functions in x86 executables, which we release as an IDA Pro plugin. Using a random forest classifier, Mnemocrypt leverages both structural and content-related metrics of functions at varying levels of granularity to make its predictions. The primary design goal of Mnemocrypt is to minimize false positives, as misleading results could lead analysts down incorrect investigative paths, undermining the efficacy of reverse engineering efforts. Trained on a diverse dataset of cryptographic libraries compiled with different optimization levels, Mnemocrypt achieves robust detection capabilities without relying on predefined signatures or computationally expensive data flow graph analysis, ensuring high efficiency. Our evaluation, conducted on 231 Portable Executable x86 Windows malware samples from different families, demonstrates that Mnemocrypt, when configured with a high confidence threshold, significantly outperforms existing solutions in terms of false positives. The few false positives detected by Mnemocrypt were only related to compression functions or complex data processing routines, further emphasizing the tool’s precision in distinguishing algorithms that use instructions similar to cryptographic processes. Finally, with a median execution time of six seconds, Mnemocrypt provides the reverse engineering community with a practical and efficient solution for identifying cryptographic functions, paving the way for further studies to improve this type of model.</p>
+<p><strong>Authors:</strong> André Pacteau, Antonino Vitale, Davide Balzarotti, Simone Aonzo<br/><strong>Venue:</strong> NDSS Workshop on Binary Analysis Research (BAR), 2025, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-631/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/bar2025-final2.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Binary Analysis Research</sec:venue>
+      <sec:acronym>BAR</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/bar2025-final2.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Inspecting Compiler Optimizations on Mixed Boolean Arithmetic Obfuscation</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-632/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-632/</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Rachael Little</dc:creator>
+      <dc:creator>Dongpeng Xu</dc:creator>
+      <category>NDSS Workshop on Binary Analysis Research</category>
+      <description>Software obfuscation is a form of code protection designed to hide the inner workings of a program from reverse engineering and analysis. Mixed Boolean Arithmetic (MBA) is one popular form that obscures simple arithmetic expressions via transformation to more complex equations involving both boolean and arithmetic operations. Most prior works focused on developing strong MBA at the source code or expression level; however, how many of them are resilient against compiler optimizations still remain unknown. In this work, we carefully inspect the strength of MBA obfuscation after various compiler optimizations. We embed MBA expressions from several popular datasets into C programs and examine how they appear post-compilation using the compilers GCC, Clang, and MSVC. Surprisingly, we discover a notable trend of reduction in MBA size and complexity after compiler optimization. We report our findings and discuss how MBA expressions are impacted by compiler optimizations.</description>
+      <content:encoded><![CDATA[<p>Software obfuscation is a form of code protection designed to hide the inner workings of a program from reverse engineering and analysis. Mixed Boolean Arithmetic (MBA) is one popular form that obscures simple arithmetic expressions via transformation to more complex equations involving both boolean and arithmetic operations. Most prior works focused on developing strong MBA at the source code or expression level; however, how many of them are resilient against compiler optimizations still remain unknown. In this work, we carefully inspect the strength of MBA obfuscation after various compiler optimizations. We embed MBA expressions from several popular datasets into C programs and examine how they appear post-compilation using the compilers GCC, Clang, and MSVC. Surprisingly, we discover a notable trend of reduction in MBA size and complexity after compiler optimization. We report our findings and discuss how MBA expressions are impacted by compiler optimizations.</p>
+<p><strong>Authors:</strong> Rachael Little, Dongpeng Xu<br/><strong>Venue:</strong> NDSS Workshop on Binary Analysis Research (BAR), 2025, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-632/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/bar2025-final7.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Binary Analysis Research</sec:venue>
+      <sec:acronym>BAR</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/bar2025-final7.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>How Different Tokenization Algorithms Impact LLMs and Transformer Models for Binary Code Analysis</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-627/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-627/</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Ahmed Mostafa</dc:creator>
+      <dc:creator>Raisul Arefin Nahid</dc:creator>
+      <dc:creator>Samuel Mulder</dc:creator>
+      <category>NDSS Workshop on Binary Analysis Research</category>
+      <description>Tokenization is fundamental in assembly code analysis, impacting intrinsic characteristics like vocabulary size, semantic coverage, and extrinsic performance in downstream tasks. Despite its significance, tokenization in the context of assembly code remains an underexplored area. This study aims to address this gap by evaluating the intrinsic properties of Natural Language Processing (NLP) tokenization models and parameter choices, such as vocabulary size. We explore preprocessing customization options and pre-tokenization rules tailored to the unique characteristics of assembly code. Additionally, we assess their impact on downstream tasks like function signature prediction—a critical problem in binary code analysis. To this end, we conduct a thorough study on various tokenization models, systematically analyzing their efficiency in encoding assembly instructions and capturing semantic nuances. Through intrinsic evaluations, we compare tokenizers based on tokenization efficiency, vocabulary compression, and representational fidelity for assembly code. Using state-of-the-art pre-trained models such as the decoder-only Large Language Model (LLM) Llama 3.2, the encoder-only transformer BERT, and the encoderdecoder model BART, we evaluate the effectiveness of these tokenizers across multiple performance metrics. Preliminary findings indicate that tokenizer choice significantly influences downstream performance, with intrinsic metrics providing partial but incomplete predictability of extrinsic evaluation outcomes. These results reveal complex trade-offs between intrinsic tokenizer properties and their utility in practical assembly code tasks. Ultimately, this study provides valuable insights into optimizing tokenization models for low-level code analysis, contributing to the robustness and scalability of Natural Language Model (NLM)-based binary analysis workflows.</description>
+      <content:encoded><![CDATA[<p>Tokenization is fundamental in assembly code analysis, impacting intrinsic characteristics like vocabulary size, semantic coverage, and extrinsic performance in downstream tasks. Despite its significance, tokenization in the context of assembly code remains an underexplored area. This study aims to address this gap by evaluating the intrinsic properties of Natural Language Processing (NLP) tokenization models and parameter choices, such as vocabulary size. We explore preprocessing customization options and pre-tokenization rules tailored to the unique characteristics of assembly code. Additionally, we assess their impact on downstream tasks like function signature prediction—a critical problem in binary code analysis. To this end, we conduct a thorough study on various tokenization models, systematically analyzing their efficiency in encoding assembly instructions and capturing semantic nuances. Through intrinsic evaluations, we compare tokenizers based on tokenization efficiency, vocabulary compression, and representational fidelity for assembly code. Using state-of-the-art pre-trained models such as the decoder-only Large Language Model (LLM) Llama 3.2, the encoder-only transformer BERT, and the encoderdecoder model BART, we evaluate the effectiveness of these tokenizers across multiple performance metrics. Preliminary findings indicate that tokenizer choice significantly influences downstream performance, with intrinsic metrics providing partial but incomplete predictability of extrinsic evaluation outcomes. These results reveal complex trade-offs between intrinsic tokenizer properties and their utility in practical assembly code tasks. Ultimately, this study provides valuable insights into optimizing tokenization models for low-level code analysis, contributing to the robustness and scalability of Natural Language Model (NLM)-based binary analysis workflows.</p>
+<p><strong>Authors:</strong> Ahmed Mostafa, Raisul Arefin Nahid, Samuel Mulder<br/><strong>Venue:</strong> NDSS Workshop on Binary Analysis Research (BAR), 2025, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-627/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/bar2025-final13.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Binary Analysis Research</sec:venue>
+      <sec:acronym>BAR</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/bar2025-final13.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Ghidra: Is Newer Always Better?</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-625/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-625/</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Jonathan Crussell</dc:creator>
+      <category>NDSS Workshop on Binary Analysis Research</category>
+      <description>Malware analysis relies on evolving tools that undergo continuous improvement and refinement. One such tool is Ghidra, released as open-source in 2019, which has seen 39 public releases and 13,000 commits as of October 2024. In this paper, we examine the impact of these updates on code similarity analysis for the same set of input files. Additionally, we measure how the underlying version of Ghidra affects simple metrics such as analysis time, error counts, and the number of functions identified. Our case studies reveal that Ghidra’s effectiveness varies depending on the specific file analyzed, highlighting the importance of context in evaluating tool performance. We do not yet have an answer to the question posed in the title of this paper. In general, Ghidra has certainly improved in the years since it was released. Developers have fixed countless bugs, added substantial new features, and supported several new program formats. However, we observe that better is highly nuanced. We encourage the community to approach version upgrades with caution, as the latest release may not always provide superior results for every use case. By fostering a nuanced understanding of Ghidra’s advancements, we aim to contribute to more informed decision-making regarding tool adoption and usage in malware analysis and other binary analysis domains.</description>
+      <content:encoded><![CDATA[<p>Malware analysis relies on evolving tools that undergo continuous improvement and refinement. One such tool is Ghidra, released as open-source in 2019, which has seen 39 public releases and 13,000 commits as of October 2024. In this paper, we examine the impact of these updates on code similarity analysis for the same set of input files. Additionally, we measure how the underlying version of Ghidra affects simple metrics such as analysis time, error counts, and the number of functions identified. Our case studies reveal that Ghidra’s effectiveness varies depending on the specific file analyzed, highlighting the importance of context in evaluating tool performance. We do not yet have an answer to the question posed in the title of this paper. In general, Ghidra has certainly improved in the years since it was released. Developers have fixed countless bugs, added substantial new features, and supported several new program formats. However, we observe that better is highly nuanced. We encourage the community to approach version upgrades with caution, as the latest release may not always provide superior results for every use case. By fostering a nuanced understanding of Ghidra’s advancements, we aim to contribute to more informed decision-making regarding tool adoption and usage in malware analysis and other binary analysis domains.</p>
+<p><strong>Authors:</strong> Jonathan Crussell<br/><strong>Venue:</strong> NDSS Workshop on Binary Analysis Research (BAR), 2025, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-625/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/bar2025-final3.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Binary Analysis Research</sec:venue>
+      <sec:acronym>BAR</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/bar2025-final3.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>DRAGON: Predicting Decompiled Variable Data Types with Learned Confidence Estimates</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-629/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-629/</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Caleb Stewart</dc:creator>
+      <dc:creator>Rhonda Gaede</dc:creator>
+      <dc:creator>Jeffrey Kulick</dc:creator>
+      <category>NDSS Workshop on Binary Analysis Research</category>
+      <description>We present DRAGON, a graph neural network (GNN) that predicts data types for decompiled variables along with a confidence estimate for each prediction. While we only train DRAGON on x64 binaries compiled without optimization, we show that DRAGON generalizes well to all combinations of the x64, x86, ARM64, and ARM architectures compiled across optimization levels O0-O3. We compare DRAGON with two state-of-the-art approaches for binary type inference and demonstrate that DRAGON exhibits a competitive or superior level of accuracy for simple type prediction while also providing useful confidence estimates. We show that the learned confidence estimates produced by DRAGON strongly correlate with accuracy, such that higher confidence predictions generally correspond with a higher level of accuracy than lower confidence predictions.</description>
+      <content:encoded><![CDATA[<p>We present DRAGON, a graph neural network (GNN) that predicts data types for decompiled variables along with a confidence estimate for each prediction. While we only train DRAGON on x64 binaries compiled without optimization, we show that DRAGON generalizes well to all combinations of the x64, x86, ARM64, and ARM architectures compiled across optimization levels O0-O3. We compare DRAGON with two state-of-the-art approaches for binary type inference and demonstrate that DRAGON exhibits a competitive or superior level of accuracy for simple type prediction while also providing useful confidence estimates. We show that the learned confidence estimates produced by DRAGON strongly correlate with accuracy, such that higher confidence predictions generally correspond with a higher level of accuracy than lower confidence predictions.</p>
+<p><strong>Authors:</strong> Caleb Stewart, Rhonda Gaede, Jeffrey Kulick<br/><strong>Venue:</strong> NDSS Workshop on Binary Analysis Research (BAR), 2025, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-629/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/bar2025-final25.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Binary Analysis Research</sec:venue>
+      <sec:acronym>BAR</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/bar2025-final25.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>dAngr: Lifting Software Debugging to a Symbolic Level</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-628/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-628/</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Dairo de Ruck</dc:creator>
+      <dc:creator>Jef Jacobs</dc:creator>
+      <dc:creator>Jorn Lapon</dc:creator>
+      <dc:creator>Vincent Naessens</dc:creator>
+      <category>NDSS Workshop on Binary Analysis Research</category>
+      <description>Debugging is a fundamental testing technique that directly interacts with the functionality and current state of a running program. It enables the debugger to step through a program and meanwhile inspect registers and memory as part of the program state. When debugging, variables and parameters are assigned concrete values resulting in a specific program path to be explored. This makes software testing time-consuming and at the same time requiring substantial expertise. On the other hand, symbolic debugging can explore multiple paths by replacing concrete input values by symbolic ones and choose the paths to be explored. angr is a dynamic symbolic execution (DSE) platform that can be programmed to symbolically execute a binary program with selected, possibly symbolic inputs. The binary is lifted to an intermediate, architecture independent representation, preparatory to the symbolic execution. This paper presents dAngr a tool that builds upon angr, a symbolic execution platform, enabling the user to debug binaries by means of GDB-like commands, and enhances this experience by means of symbolic execution and binary analysis capabilities. We also abstract the angr framework and symbolic execution by utilizing these commands. The power of dAngr is demonstrated on multiple examples including capture-the-flag challenges with different levels of complexity.</description>
+      <content:encoded><![CDATA[<p>Debugging is a fundamental testing technique that directly interacts with the functionality and current state of a running program. It enables the debugger to step through a program and meanwhile inspect registers and memory as part of the program state. When debugging, variables and parameters are assigned concrete values resulting in a specific program path to be explored. This makes software testing time-consuming and at the same time requiring substantial expertise. On the other hand, symbolic debugging can explore multiple paths by replacing concrete input values by symbolic ones and choose the paths to be explored. angr is a dynamic symbolic execution (DSE) platform that can be programmed to symbolically execute a binary program with selected, possibly symbolic inputs. The binary is lifted to an intermediate, architecture independent representation, preparatory to the symbolic execution. This paper presents dAngr a tool that builds upon angr, a symbolic execution platform, enabling the user to debug binaries by means of GDB-like commands, and enhances this experience by means of symbolic execution and binary analysis capabilities. We also abstract the angr framework and symbolic execution by utilizing these commands. The power of dAngr is demonstrated on multiple examples including capture-the-flag challenges with different levels of complexity.</p>
+<p><strong>Authors:</strong> Dairo de Ruck, Jef Jacobs, Jorn Lapon, Vincent Naessens<br/><strong>Venue:</strong> NDSS Workshop on Binary Analysis Research (BAR), 2025, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-628/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/bar2025-final14.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Binary Analysis Research</sec:venue>
+      <sec:acronym>BAR</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/bar2025-final14.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>cozy: Comparative Symbolic Execution for Binary Programs</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-633/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-633/</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Caleb Helbling</dc:creator>
+      <dc:creator>Graham Leach-Krouse</dc:creator>
+      <dc:creator>Sam Lasser</dc:creator>
+      <dc:creator>Greg Sullivan</dc:creator>
+      <category>NDSS Workshop on Binary Analysis Research</category>
+      <description>This paper introduces cozy, a tool for analyzing and visualizing differences between two versions of a software binary. The primary use case for cozy is validating “micropatches”: small binary or assembly-level patches inserted into existing compiled binaries. To perform this task, cozy leverages the Python-based angr symbolic execution framework. Our tool analyzes the output of symbolic execution to find end states for the pre- and post-patched binaries that are compatible (reachable from the same input). The tool then compares compatible states for observable differences in registers, memory, and side effects. To aid in usability, cozy comes with a web-based visual interface for viewing comparison results. This interface provides a rich set of operations for pruning, filtering, and exploring different types of program data.</description>
+      <content:encoded><![CDATA[<p>This paper introduces cozy, a tool for analyzing and visualizing differences between two versions of a software binary. The primary use case for cozy is validating “micropatches”: small binary or assembly-level patches inserted into existing compiled binaries. To perform this task, cozy leverages the Python-based angr symbolic execution framework. Our tool analyzes the output of symbolic execution to find end states for the pre- and post-patched binaries that are compatible (reachable from the same input). The tool then compares compatible states for observable differences in registers, memory, and side effects. To aid in usability, cozy comes with a web-based visual interface for viewing comparison results. This interface provides a rich set of operations for pruning, filtering, and exploring different types of program data.</p>
+<p><strong>Authors:</strong> Caleb Helbling, Graham Leach-Krouse, Sam Lasser, Greg Sullivan<br/><strong>Venue:</strong> NDSS Workshop on Binary Analysis Research (BAR), 2025, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-633/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/bar2025-final4.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Binary Analysis Research</sec:venue>
+      <sec:acronym>BAR</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/bar2025-final4.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>SURGEON: Performant, Flexible and Accurate Re-Hosting via Transplantation</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-430/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-430/</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Florian Hofhammer</dc:creator>
+      <dc:creator>Marcel Busch</dc:creator>
+      <dc:creator>Qinying Wang</dc:creator>
+      <dc:creator>Manuel Egele</dc:creator>
+      <dc:creator>Mathias Payer</dc:creator>
+      <category>NDSS Workshop on Binary Analysis Research</category>
+      <description>Dynamic analysis of microcontroller-based embedded firmware remains challenging. The general lack of source code availability for Commercial-off-the-shelf (COTS) firmware prevents powerful source-based instrumentation and prohibits compiling the firmware into an executable directly runnable by an analyst. Analyzing firmware binaries requires either acquisition and configuration of custom hardware, or configuration of extensive software stacks built around emulators. In both cases, dynamic analysis is limited in functionality by complex debugging and instrumentation interfaces and in performance by low execution speeds on Microcontroller Units (MCUs) and Instruction Set Architecture (ISA) translation overheads in emulators. SURGEON provides a performant, flexible, and accurate rehosting approach for dynamic analysis of embedded firmware. We introduce transplantation to transform binary, embedded firmware into a Linux user space process executing natively on compatible high-performance systems through static binary rewriting. In addition to the achieved performance improvements, SURGEON scales horizontally through process instantiation and provides the flexibility to apply existing dynamic analysis tooling for user space processes without requiring adaptations to firmware-specific use cases. SURGEON’s key use cases include debugging binary firmware with off-the-shelf tooling for user space processes and fuzz testing.</description>
+      <content:encoded><![CDATA[<p>Dynamic analysis of microcontroller-based embedded firmware remains challenging. The general lack of source code availability for Commercial-off-the-shelf (COTS) firmware prevents powerful source-based instrumentation and prohibits compiling the firmware into an executable directly runnable by an analyst. Analyzing firmware binaries requires either acquisition and configuration of custom hardware, or configuration of extensive software stacks built around emulators. In both cases, dynamic analysis is limited in functionality by complex debugging and instrumentation interfaces and in performance by low execution speeds on Microcontroller Units (MCUs) and Instruction Set Architecture (ISA) translation overheads in emulators. SURGEON provides a performant, flexible, and accurate rehosting approach for dynamic analysis of embedded firmware. We introduce transplantation to transform binary, embedded firmware into a Linux user space process executing natively on compatible high-performance systems through static binary rewriting. In addition to the achieved performance improvements, SURGEON scales horizontally through process instantiation and provides the flexibility to apply existing dynamic analysis tooling for user space processes without requiring adaptations to firmware-specific use cases. SURGEON’s key use cases include debugging binary firmware with off-the-shelf tooling for user space processes and fuzz testing.</p>
+<p><strong>Authors:</strong> Florian Hofhammer, Marcel Busch, Qinying Wang, Manuel Egele, Mathias Payer<br/><strong>Venue:</strong> NDSS Workshop on Binary Analysis Research (BAR), 2024, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-430/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/bar2024-11-paper.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Binary Analysis Research</sec:venue>
+      <sec:acronym>BAR</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/bar2024-11-paper.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>LibAFL QEMU: A Library for Fuzzing-oriented Emulation</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-432/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-432/</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Romain Malmain</dc:creator>
+      <dc:creator>Andrea Fioraldi</dc:creator>
+      <dc:creator>Aurelien Francillon</dc:creator>
+      <category>NDSS Workshop on Binary Analysis Research</category>
+      <description>Despite QEMU’s popularity for binary-only fuzzing, the fuzzing community faces challenges like the proliferation of hard-to-maintain QEMU forks and the lack of an up-to-date, flexible framework well-integrated with advanced fuzzing engines. This leads to a gap in emulation-based fuzzing tools that are both maintainable and fuzzing-oriented. To cope with that, we present LIBAFL QEMU, a library written in Rust that provides an interface for fuzzing-based emulation by wrapping around QEMU, in both system and user mode. We focus on addressing the limitations of existing QEMU forks used in fuzzing by offering a well-integrated, maintainable and up-to-date solution. In this paper, we detail the design, implementation, and practical challenges of LIBAFL QEMU, including its APIs and fuzzing capabilities and we showcase the library’s use in two case studies: fuzzing an Android library and a Windows kernel driver. We compare the fuzzers written for these 2 targets with the state-of-the-art, AFL++ qemu mode for the Android library, and KAFL for the Windows driver. For the former, we show that LIBAFL QEMU outperforms AFL++ qemu mode both in terms of speed and coverage. For the latter, despite KAFL being built above hardware-based virtualization instead of emulation, we show we can run complex targets such as Windows and still reach comparable performance, with an overhead expected by a software emulator.</description>
+      <content:encoded><![CDATA[<p>Despite QEMU’s popularity for binary-only fuzzing, the fuzzing community faces challenges like the proliferation of hard-to-maintain QEMU forks and the lack of an up-to-date, flexible framework well-integrated with advanced fuzzing engines. This leads to a gap in emulation-based fuzzing tools that are both maintainable and fuzzing-oriented. To cope with that, we present LIBAFL QEMU, a library written in Rust that provides an interface for fuzzing-based emulation by wrapping around QEMU, in both system and user mode. We focus on addressing the limitations of existing QEMU forks used in fuzzing by offering a well-integrated, maintainable and up-to-date solution. In this paper, we detail the design, implementation, and practical challenges of LIBAFL QEMU, including its APIs and fuzzing capabilities and we showcase the library’s use in two case studies: fuzzing an Android library and a Windows kernel driver. We compare the fuzzers written for these 2 targets with the state-of-the-art, AFL++ qemu mode for the Android library, and KAFL for the Windows driver. For the former, we show that LIBAFL QEMU outperforms AFL++ qemu mode both in terms of speed and coverage. For the latter, despite KAFL being built above hardware-based virtualization instead of emulation, we show we can run complex targets such as Windows and still reach comparable performance, with an overhead expected by a software emulator.</p>
+<p><strong>Authors:</strong> Romain Malmain, Andrea Fioraldi, Aurelien Francillon<br/><strong>Venue:</strong> NDSS Workshop on Binary Analysis Research (BAR), 2024, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-432/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/bar2024-7-paper.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Binary Analysis Research</sec:venue>
+      <sec:acronym>BAR</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/bar2024-7-paper.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>GTrans: Graph Transformer-Based Obfuscation-resilient Binary Code Similarity Detection</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-438/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-438/</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Yun Zhang</dc:creator>
+      <dc:creator>Yuling Liu</dc:creator>
+      <dc:creator>Ge Cheng</dc:creator>
+      <dc:creator>Bo Ou</dc:creator>
+      <category>NDSS Workshop on Binary Analysis Research</category>
+      <description>In the field of computer security, binary code similarity detection is a crucial for identifying malicious software, copyright infringement, and software vulnerabilities. However, obfuscation techniques not only changes the structure and features of the code but also effectively conceal its potential malicious behaviors or infringing nature, thereby increasing the complexity of detection. Although methods based on graph neural networks have become the forefront technology for solving code similarity detection due to their effective processing and representation of code structures, they have limitations in dealing with obfuscated function matching, especially in scenarios involving control flow obfuscation. This paper proposes a method based on Graph Transformers aimed at improving the accuracy and efficiency of obfuscation-resilient binary code similarity detection. Our method utilizes Transformers to extract global information and employs three different encodings to determine the relative importance or influence of nodes in the CFG, the relative position between nodes, and the hierarchical relationships within the CFG. This method demonstrates significant adaptability to various obfuscation techniques and exhibits enhanced robustness and scalability when processing large datasets.</description>
+      <content:encoded><![CDATA[<p>In the field of computer security, binary code similarity detection is a crucial for identifying malicious software, copyright infringement, and software vulnerabilities. However, obfuscation techniques not only changes the structure and features of the code but also effectively conceal its potential malicious behaviors or infringing nature, thereby increasing the complexity of detection. Although methods based on graph neural networks have become the forefront technology for solving code similarity detection due to their effective processing and representation of code structures, they have limitations in dealing with obfuscated function matching, especially in scenarios involving control flow obfuscation. This paper proposes a method based on Graph Transformers aimed at improving the accuracy and efficiency of obfuscation-resilient binary code similarity detection. Our method utilizes Transformers to extract global information and employs three different encodings to determine the relative importance or influence of nodes in the CFG, the relative position between nodes, and the hierarchical relationships within the CFG. This method demonstrates significant adaptability to various obfuscation techniques and exhibits enhanced robustness and scalability when processing large datasets.</p>
+<p><strong>Authors:</strong> Yun Zhang, Yuling Liu, Ge Cheng, Bo Ou<br/><strong>Venue:</strong> NDSS Workshop on Binary Analysis Research (BAR), 2024, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-438/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/bar2024-6-paper.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Binary Analysis Research</sec:venue>
+      <sec:acronym>BAR</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/bar2024-6-paper.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>FirmLine: a Generic Pipeline for Large-Scale Analysis of Non-Linux Firmware</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-433/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-433/</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Alexander Balgavy</dc:creator>
+      <dc:creator>Marius Muench</dc:creator>
+      <category>NDSS Workshop on Binary Analysis Research</category>
+      <description>Embedded devices are a pervasive and at times invisible part of our lives. Due to this pervasiveness, security vulnerabilities may have severe consequences, particularly because many embedded devices are deployed in sensitive applications, such as the industrial, automotive, and medical sectors. Linux-based firmware has already been the subject of extensive research; however, a considerable part of embedded devices do not run Linux. Since current literature mostly focuses on Linux-based firmware, the ecosystem of non-Linux firmware is not well-known. Therefore, in this paper, we aim to fill this gap in research with FIRMLINE, a pipeline suitable for a large-scale study of nonLinux-based firmware. Using this pipeline, we analyze 21,755 samples, obtained from previous studies and new sources. As part of a security assessment, we also investigate the presence of operating systems and memory protections for a subset of 756 non-Linux ARM samples and find that the majority do not make use of either. Our work will allow for further research of non-Linux firmware, such as refining generic analysis techniques or investigating the OS and deployed security facilities of such firmware in more detail.</description>
+      <content:encoded><![CDATA[<p>Embedded devices are a pervasive and at times invisible part of our lives. Due to this pervasiveness, security vulnerabilities may have severe consequences, particularly because many embedded devices are deployed in sensitive applications, such as the industrial, automotive, and medical sectors. Linux-based firmware has already been the subject of extensive research; however, a considerable part of embedded devices do not run Linux. Since current literature mostly focuses on Linux-based firmware, the ecosystem of non-Linux firmware is not well-known. Therefore, in this paper, we aim to fill this gap in research with FIRMLINE, a pipeline suitable for a large-scale study of nonLinux-based firmware. Using this pipeline, we analyze 21,755 samples, obtained from previous studies and new sources. As part of a security assessment, we also investigate the presence of operating systems and memory protections for a subset of 756 non-Linux ARM samples and find that the majority do not make use of either. Our work will allow for further research of non-Linux firmware, such as refining generic analysis techniques or investigating the OS and deployed security facilities of such firmware in more detail.</p>
+<p><strong>Authors:</strong> Alexander Balgavy, Marius Muench<br/><strong>Venue:</strong> NDSS Workshop on Binary Analysis Research (BAR), 2024, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-433/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/bar2024-8-paper.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Binary Analysis Research</sec:venue>
+      <sec:acronym>BAR</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/bar2024-8-paper.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>FirmDiff: Improving the Configuration of Linux Kernels Geared Towards Firmware Re-hosting</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-431/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-431/</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Ioannis Angelakopoulos</dc:creator>
+      <dc:creator>Gianluca Stringhini</dc:creator>
+      <dc:creator>Manuel Egele</dc:creator>
+      <category>NDSS Workshop on Binary Analysis Research</category>
+      <description>Re-hosting Internet of Things (IoT) firmware can oftentimes be a tedious process, especially when analysts have to intervene with the analysis to ensure further progress. When it comes to Linux-based firmware, one crucial problem that current re-hosting systems face, is that the configuration of the custom kernels used by these systems, significantly deviates from the configuration of the IoT kernel modules used in firmware images. As a consequence, kernel artifacts, such as the memory layout of data structures might differ between the custom kernels and the IoT kernel modules. To analyze the IoT kernel modules within these kernels, the analyst often has to invest significant amount of engineering effort and time to align the offending data structures within the custom kernels. In this paper, we present FirmDiff, an automated binary diffing framework that enables analysts to effectively detect and align the misaligned data structures between the custom kernels produced by the FirmSolo re-hosting framework and the Linux kernel modules in IoT firmware. The goal of FirmDiff is to improve the configuration of FirmSolo’s kernels to closely approximate the configuration of the IoT kernels in the firmware images, such that the IoT kernel modules can be analyzed without errors. We evaluate FirmDiff on a dataset of 10 firmware images with 148 IoT kernel modules that crash during re-hosting with FirmSolo. Using FirmDiff’s findings, we identify 37 misaligned data structures in FirmSolo’s kernels for these images. After aligning the layout of 35 of these data structures, FirmSolo’s refined kernels successfully load 28 previously crashing kernel modules.</description>
+      <content:encoded><![CDATA[<p>Re-hosting Internet of Things (IoT) firmware can oftentimes be a tedious process, especially when analysts have to intervene with the analysis to ensure further progress. When it comes to Linux-based firmware, one crucial problem that current re-hosting systems face, is that the configuration of the custom kernels used by these systems, significantly deviates from the configuration of the IoT kernel modules used in firmware images. As a consequence, kernel artifacts, such as the memory layout of data structures might differ between the custom kernels and the IoT kernel modules. To analyze the IoT kernel modules within these kernels, the analyst often has to invest significant amount of engineering effort and time to align the offending data structures within the custom kernels. In this paper, we present FirmDiff, an automated binary diffing framework that enables analysts to effectively detect and align the misaligned data structures between the custom kernels produced by the FirmSolo re-hosting framework and the Linux kernel modules in IoT firmware. The goal of FirmDiff is to improve the configuration of FirmSolo’s kernels to closely approximate the configuration of the IoT kernels in the firmware images, such that the IoT kernel modules can be analyzed without errors. We evaluate FirmDiff on a dataset of 10 firmware images with 148 IoT kernel modules that crash during re-hosting with FirmSolo. Using FirmDiff’s findings, we identify 37 misaligned data structures in FirmSolo’s kernels for these images. After aligning the layout of 35 of these data structures, FirmSolo’s refined kernels successfully load 28 previously crashing kernel modules.</p>
+<p><strong>Authors:</strong> Ioannis Angelakopoulos, Gianluca Stringhini, Manuel Egele<br/><strong>Venue:</strong> NDSS Workshop on Binary Analysis Research (BAR), 2024, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-431/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/bar2024-12-paper.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Binary Analysis Research</sec:venue>
+      <sec:acronym>BAR</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/bar2024-12-paper.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Evaluating Disassembly Ground Truth Through Dynamic Tracing (abstract)</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-435/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-435/</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Lambang Akbar</dc:creator>
+      <dc:creator>Yuancheng Jiang</dc:creator>
+      <dc:creator>Roland H.C. Yap</dc:creator>
+      <dc:creator>Zhenkai Liang</dc:creator>
+      <dc:creator>Zhuohao Liu</dc:creator>
+      <category>NDSS Workshop on Binary Analysis Research</category>
+      <description>Disassemblers play a crucial role in reverse engineering, malware analysis, binary analysis, malware detection, binary-level security mechanisms, etc. It is well known that in general, disassembly is an undecidable problem, so errors in a disassembler should be expected. In applications where disassembly of a binary is only the first step, any disassembly errors will impact the correctness or effectiveness of tasks such as static binary instrumentation, binary hardening, binary CFI, automated code repair, etc. As such, determining what errors may lie in the disassembly of a given binary would help in determining to what extent such applications are affected by disassembly errors. Existing works have highlighted limitations and errors in existing disassemblers but they largely rely on practical implementation without specific guarantees. In this initial work, we investigate an alternative and complementary approach, where the error evaluation has a soundness guarantees. There are intrinsic tradeoffs when trying to determine the ground truth of disassembly given its theoretical undecidability. Essentially one can choose between soundness or completeness. In this work, we focus on exploring the soundness direction. We propose TraceDis which uses dynamic execution to find disassembly errors and evaluate whether TraceDis is successful to answer the following questions: (i) can TraceDis find errors consistent with existing studies evaluating disassemblers using approaches which do not have guarantees; (ii) can (new) interesting errors be found; (iii) can errors in non-C/C++ binaries be found; and (iv) can errors in closed source binaries be found. The experiments show that TraceDis finds errors in all these cases. We believe that this preliminary evaluation taking a soundness based approach shows promise. It can also complement and be an alternative to existing evaluation techniques.</description>
+      <content:encoded><![CDATA[<p>Disassemblers play a crucial role in reverse engineering, malware analysis, binary analysis, malware detection, binary-level security mechanisms, etc. It is well known that in general, disassembly is an undecidable problem, so errors in a disassembler should be expected. In applications where disassembly of a binary is only the first step, any disassembly errors will impact the correctness or effectiveness of tasks such as static binary instrumentation, binary hardening, binary CFI, automated code repair, etc. As such, determining what errors may lie in the disassembly of a given binary would help in determining to what extent such applications are affected by disassembly errors. Existing works have highlighted limitations and errors in existing disassemblers but they largely rely on practical implementation without specific guarantees. In this initial work, we investigate an alternative and complementary approach, where the error evaluation has a soundness guarantees. There are intrinsic tradeoffs when trying to determine the ground truth of disassembly given its theoretical undecidability. Essentially one can choose between soundness or completeness. In this work, we focus on exploring the soundness direction. We propose TraceDis which uses dynamic execution to find disassembly errors and evaluate whether TraceDis is successful to answer the following questions: (i) can TraceDis find errors consistent with existing studies evaluating disassemblers using approaches which do not have guarantees; (ii) can (new) interesting errors be found; (iii) can errors in non-C/C++ binaries be found; and (iv) can errors in closed source binaries be found. The experiments show that TraceDis finds errors in all these cases. We believe that this preliminary evaluation taking a soundness based approach shows promise. It can also complement and be an alternative to existing evaluation techniques.</p>
+<p><strong>Authors:</strong> Lambang Akbar, Yuancheng Jiang, Roland H.C. Yap, Zhenkai Liang, Zhuohao Liu<br/><strong>Venue:</strong> NDSS Workshop on Binary Analysis Research (BAR), 2024, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-435/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/bar2024-13-paper.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Binary Analysis Research</sec:venue>
+      <sec:acronym>BAR</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/bar2024-13-paper.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Efficient Normalized Reduction and Generation of Equivalent Multivariate Binary Polynomials</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-436/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-436/</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Arnau Gàmez-Montolio</dc:creator>
+      <dc:creator>Enric Florit</dc:creator>
+      <dc:creator>Martin Brain</dc:creator>
+      <dc:creator>Jacob M. Howe</dc:creator>
+      <category>NDSS Workshop on Binary Analysis Research</category>
+      <description>Polynomials over fixed-width binary numbers (bytes, Z/2 wZ, bit-vectors, etc.) appear widely in computer science including obfuscation and reverse engineering, program analysis, automated theorem proving, verification, errorcorrecting codes and cryptography. As some fixed-width binary numbers do not have reciprocals, these polynomials behave differently to those normally studied in mathematics. In particular, polynomial equality is harder to determine; polynomials having different coefficients is not sufficient to show they always compute different values. Determining polynomial equality is a fundamental building block for most symbolic algorithms. For larger widths or multivariate polynomials, checking all inputs is computationally infeasible. This paper presents a study of the mathematical structure of null polynomials (those that evaluate to 0 for all inputs) and uses this to develop efficient algorithms to reduce polynomials to a normalized form. Polynomials in such normalized form are equal if and only if their coefficients are equal. This is a key building block for more mathematically sophisticated approaches to a wide range of fundamental problems.</description>
+      <content:encoded><![CDATA[<p>Polynomials over fixed-width binary numbers (bytes, Z/2 wZ, bit-vectors, etc.) appear widely in computer science including obfuscation and reverse engineering, program analysis, automated theorem proving, verification, errorcorrecting codes and cryptography. As some fixed-width binary numbers do not have reciprocals, these polynomials behave differently to those normally studied in mathematics. In particular, polynomial equality is harder to determine; polynomials having different coefficients is not sufficient to show they always compute different values. Determining polynomial equality is a fundamental building block for most symbolic algorithms. For larger widths or multivariate polynomials, checking all inputs is computationally infeasible. This paper presents a study of the mathematical structure of null polynomials (those that evaluate to 0 for all inputs) and uses this to develop efficient algorithms to reduce polynomials to a normalized form. Polynomials in such normalized form are equal if and only if their coefficients are equal. This is a key building block for more mathematically sophisticated approaches to a wide range of fundamental problems.</p>
+<p><strong>Authors:</strong> Arnau Gàmez-Montolio, Enric Florit, Martin Brain, Jacob M. Howe<br/><strong>Venue:</strong> NDSS Workshop on Binary Analysis Research (BAR), 2024, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-436/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/bar2024-14-paper.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Binary Analysis Research</sec:venue>
+      <sec:acronym>BAR</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/bar2024-14-paper.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>CBAT: A Comparative Binary Analysis Tool</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-437/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-437/</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Chloe Fortuna</dc:creator>
+      <dc:creator>JT Paasch</dc:creator>
+      <dc:creator>Sam Lasser</dc:creator>
+      <dc:creator>Philip Zucker</dc:creator>
+      <dc:creator>Chris Casinghino</dc:creator>
+      <dc:creator>Cody Roux</dc:creator>
+      <category>NDSS Workshop on Binary Analysis Research</category>
+      <description>Modifying a binary program without access to the original source code is an error-prone task. In many cases, the modified binary must be tested or otherwise validated to ensure that the change had its intended effect and no others—a process that can be labor-intensive. This paper presents CBAT, an automated tool for verifying the correctness of binary transformations. CBAT’s approach to this task is based on a differential program analysis that checks a relative correctness property over the original and modified versions of a function. CBAT applies this analysis to the binary domain by implementing it as an extension to the BAP binary analysis toolkit. We highlight several features of CBAT that contribute to the tool’s efficiency and to the interpretability of its output. We evaluate CBAT’s performance by using the tool to verify modifications to three collections of functions taken from real-world binaries.</description>
+      <content:encoded><![CDATA[<p>Modifying a binary program without access to the original source code is an error-prone task. In many cases, the modified binary must be tested or otherwise validated to ensure that the change had its intended effect and no others—a process that can be labor-intensive. This paper presents CBAT, an automated tool for verifying the correctness of binary transformations. CBAT’s approach to this task is based on a differential program analysis that checks a relative correctness property over the original and modified versions of a function. CBAT applies this analysis to the binary domain by implementing it as an extension to the BAP binary analysis toolkit. We highlight several features of CBAT that contribute to the tool’s efficiency and to the interpretability of its output. We evaluate CBAT’s performance by using the tool to verify modifications to three collections of functions taken from real-world binaries.</p>
+<p><strong>Authors:</strong> Chloe Fortuna, JT Paasch, Sam Lasser, Philip Zucker, Chris Casinghino, Cody Roux<br/><strong>Venue:</strong> NDSS Workshop on Binary Analysis Research (BAR), 2024, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-437/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/bar2024-9-paper.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Binary Analysis Research</sec:venue>
+      <sec:acronym>BAR</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/bar2024-9-paper.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+  </channel>
+</rss>

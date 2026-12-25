@@ -1,0 +1,816 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Workshop on Cyber Security Experimentation and Test (CSET) — Research Papers</title>
+    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <description>Individual research papers from Workshop on Cyber Security Experimentation and Test (a security/systems/software research workshop), aggregated by the Security Research Papers aggregator.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/cset.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Towards a High Fidelity Training Environment for Autonomous Cyber Defense Agents</title>
+      <link>https://doi.org/10.1145/3675741.3675752</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3675741.3675752</guid>
+      <pubDate>Tue, 13 Aug 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-08-13</dc:date>
+      <dc:creator>Sean Oesch</dc:creator>
+      <dc:creator>Amul Chaulagain</dc:creator>
+      <dc:creator>Brian Weber</dc:creator>
+      <dc:creator>Matthew Dixson</dc:creator>
+      <dc:creator>Amir Sadovnik</dc:creator>
+      <dc:creator>Benjamin Roberson</dc:creator>
+      <dc:creator>Cory Watson</dc:creator>
+      <dc:creator>Phillipe Austria</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Sean Oesch, Amul Chaulagain, Brian Weber, Matthew Dixson, Amir Sadovnik, Benjamin Roberson, Cory Watson, Phillipe Austria
+Workshop on Cyber Security Experimentation and Test — 2024 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sean Oesch, Amul Chaulagain, Brian Weber, Matthew Dixson, Amir Sadovnik, Benjamin Roberson, Cory Watson, Phillipe Austria<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2024, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3675741.3675752">DOI 10.1145/3675741.3675752</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3675741.3675752</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The attacks aren’t alright: Large-Scale Simulation of Fake Base Station Attacks and Detections</title>
+      <link>https://doi.org/10.1145/3675741.3675742</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3675741.3675742</guid>
+      <pubDate>Tue, 13 Aug 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-08-13</dc:date>
+      <dc:creator>Thijs Heijligenberg</dc:creator>
+      <dc:creator>David Rupprecht</dc:creator>
+      <dc:creator>Katharina Kohls</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Thijs Heijligenberg, David Rupprecht, Katharina Kohls
+Workshop on Cyber Security Experimentation and Test — 2024 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Thijs Heijligenberg, David Rupprecht, Katharina Kohls<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2024, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3675741.3675742">DOI 10.1145/3675741.3675742</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3675741.3675742</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>NERDS: A Non-invasive Environment for Remote Developer Studies</title>
+      <link>https://doi.org/10.1145/3675741.3675750</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3675741.3675750</guid>
+      <pubDate>Tue, 13 Aug 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-08-13</dc:date>
+      <dc:creator>Joseph Lewis</dc:creator>
+      <dc:creator>Kelsey R. Fulton</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Joseph Lewis, Kelsey R. Fulton
+Workshop on Cyber Security Experimentation and Test — 2024 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Joseph Lewis, Kelsey R. Fulton<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2024, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3675741.3675750">DOI 10.1145/3675741.3675750</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3675741.3675750</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Measuring Cyber Essentials Security Policies</title>
+      <link>https://doi.org/10.1145/3675741.3675747</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3675741.3675747</guid>
+      <pubDate>Tue, 13 Aug 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-08-13</dc:date>
+      <dc:creator>Sándor Bartha</dc:creator>
+      <dc:creator>Russell Ballantine</dc:creator>
+      <dc:creator>David Aspinall</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Sándor Bartha, Russell Ballantine, David Aspinall
+Workshop on Cyber Security Experimentation and Test — 2024 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sándor Bartha, Russell Ballantine, David Aspinall<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2024, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3675741.3675747">DOI 10.1145/3675741.3675747</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3675741.3675747</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Introducing a New Alert Data Set for Multi-Step Attack Analysis</title>
+      <link>https://doi.org/10.1145/3675741.3675748</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3675741.3675748</guid>
+      <pubDate>Tue, 13 Aug 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-08-13</dc:date>
+      <dc:creator>Max Landauer</dc:creator>
+      <dc:creator>Florian Skopik</dc:creator>
+      <dc:creator>Markus Wurzenberger</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Max Landauer, Florian Skopik, Markus Wurzenberger
+Workshop on Cyber Security Experimentation and Test — 2024 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Max Landauer, Florian Skopik, Markus Wurzenberger<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2024, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3675741.3675748">DOI 10.1145/3675741.3675748</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3675741.3675748</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Introducing a Comprehensive, Continuous, and Collaborative Survey of Intrusion Detection Datasets</title>
+      <link>https://doi.org/10.1145/3675741.3675754</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3675741.3675754</guid>
+      <pubDate>Tue, 13 Aug 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-08-13</dc:date>
+      <dc:creator>Philipp Bönninghausen</dc:creator>
+      <dc:creator>Rafael Uetz</dc:creator>
+      <dc:creator>Martin Henze</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Philipp Bönninghausen, Rafael Uetz, Martin Henze
+Workshop on Cyber Security Experimentation and Test — 2024 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Philipp Bönninghausen, Rafael Uetz, Martin Henze<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2024, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3675741.3675754">DOI 10.1145/3675741.3675754</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3675741.3675754</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Hardening the Internet of Things: Toward Designing Access Control For Resource Constrained IoT Devices</title>
+      <link>https://doi.org/10.1145/3675741.3675744</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3675741.3675744</guid>
+      <pubDate>Tue, 13 Aug 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-08-13</dc:date>
+      <dc:creator>Manuel Bessler</dc:creator>
+      <dc:creator>Paul Sangster</dc:creator>
+      <dc:creator>Radhika Upadrashta</dc:creator>
+      <dc:creator>TJ OConnor</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Manuel Bessler, Paul Sangster, Radhika Upadrashta, TJ OConnor
+Workshop on Cyber Security Experimentation and Test — 2024 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Manuel Bessler, Paul Sangster, Radhika Upadrashta, TJ OConnor<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2024, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3675741.3675744">DOI 10.1145/3675741.3675744</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3675741.3675744</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>GothX: a generator of customizable, legitimate and malicious IoT network traffic</title>
+      <link>https://doi.org/10.1145/3675741.3675753</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3675741.3675753</guid>
+      <pubDate>Tue, 13 Aug 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-08-13</dc:date>
+      <dc:creator>Manuel Poisson</dc:creator>
+      <dc:creator>Rodrigo Carnier</dc:creator>
+      <dc:creator>Kensuke Fukuda</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Manuel Poisson, Rodrigo Carnier, Kensuke Fukuda
+Workshop on Cyber Security Experimentation and Test — 2024 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Manuel Poisson, Rodrigo Carnier, Kensuke Fukuda<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2024, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3675741.3675753">DOI 10.1145/3675741.3675753</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3675741.3675753</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Design and Implementation of a Coverage-Guided Ruby Fuzzer</title>
+      <link>https://doi.org/10.1145/3675741.3675749</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3675741.3675749</guid>
+      <pubDate>Tue, 13 Aug 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-08-13</dc:date>
+      <dc:creator>Matt Schwager</dc:creator>
+      <dc:creator>Dominik Klemba</dc:creator>
+      <dc:creator>Josiah Dykstra</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Matt Schwager, Dominik Klemba, Josiah Dykstra
+Workshop on Cyber Security Experimentation and Test — 2024 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Matt Schwager, Dominik Klemba, Josiah Dykstra<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2024, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3675741.3675749">DOI 10.1145/3675741.3675749</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3675741.3675749</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>COMEX: Deeply Observing Application Behavior on Real Android Devices</title>
+      <link>https://doi.org/10.1145/3675741.3675745</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3675741.3675745</guid>
+      <pubDate>Tue, 13 Aug 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-08-13</dc:date>
+      <dc:creator>Zeya Umayya</dc:creator>
+      <dc:creator>Dhruv Malik</dc:creator>
+      <dc:creator>Arpit Nandi</dc:creator>
+      <dc:creator>Akshat Kumar</dc:creator>
+      <dc:creator>Sareena Karapoola</dc:creator>
+      <dc:creator>Sambuddho Chakravarty</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Zeya Umayya, Dhruv Malik, Arpit Nandi, Akshat Kumar, Sareena Karapoola, Sambuddho Chakravarty
+Workshop on Cyber Security Experimentation and Test — 2024 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zeya Umayya, Dhruv Malik, Arpit Nandi, Akshat Kumar, Sareena Karapoola, Sambuddho Chakravarty<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2024, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3675741.3675745">DOI 10.1145/3675741.3675745</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3675741.3675745</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Accelerating Ransomware Defenses with Computational Storage Drive-Based API Call Sequence Classification</title>
+      <link>https://doi.org/10.1145/3675741.3675743</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3675741.3675743</guid>
+      <pubDate>Tue, 13 Aug 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-08-13</dc:date>
+      <dc:creator>Kurt Friday</dc:creator>
+      <dc:creator>Elias Bou-Harb</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Kurt Friday, Elias Bou-Harb
+Workshop on Cyber Security Experimentation and Test — 2024 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kurt Friday, Elias Bou-Harb<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2024, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3675741.3675743">DOI 10.1145/3675741.3675743</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3675741.3675743</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A Testbed for Operations in the Information Environment</title>
+      <link>https://doi.org/10.1145/3675741.3675751</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3675741.3675751</guid>
+      <pubDate>Tue, 13 Aug 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-08-13</dc:date>
+      <dc:creator>Adam Tse</dc:creator>
+      <dc:creator>Swaroop Vattam</dc:creator>
+      <dc:creator>Vincent Ercolani</dc:creator>
+      <dc:creator>Douglas Stetson</dc:creator>
+      <dc:creator>Mary Ellen Zurko</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Adam Tse, Swaroop Vattam, Vincent Ercolani, Douglas Stetson, Mary Ellen Zurko
+Workshop on Cyber Security Experimentation and Test — 2024 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Adam Tse, Swaroop Vattam, Vincent Ercolani, Douglas Stetson, Mary Ellen Zurko<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2024, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3675741.3675751">DOI 10.1145/3675741.3675751</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3675741.3675751</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>User Profiling and Vulnerability Introduction Prediction in Social Coding Repositories: A Dynamic Graph Embedding Approach</title>
+      <link>https://doi.org/10.1145/3607505.3607512</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3607505.3607512</guid>
+      <pubDate>Mon, 07 Aug 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-08-07</dc:date>
+      <dc:creator>Agrim Sachdeva</dc:creator>
+      <dc:creator>Ben Lazarine</dc:creator>
+      <dc:creator>Hongyi Zhu</dc:creator>
+      <dc:creator>Sagar Samtani</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Agrim Sachdeva, Ben Lazarine, Hongyi Zhu, Sagar Samtani
+Workshop on Cyber Security Experimentation and Test — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Agrim Sachdeva, Ben Lazarine, Hongyi Zhu, Sagar Samtani<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3607505.3607512">DOI 10.1145/3607505.3607512</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3607505.3607512</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Reproducible Ransomware Analysis</title>
+      <link>https://doi.org/10.1145/3607505.3607510</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3607505.3607510</guid>
+      <pubDate>Mon, 07 Aug 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-08-07</dc:date>
+      <dc:creator>Shozab Hussain</dc:creator>
+      <dc:creator>Muhammad Musa</dc:creator>
+      <dc:creator>Turyal Neeshat</dc:creator>
+      <dc:creator>Rja Batool</dc:creator>
+      <dc:creator>Omer Ahmed</dc:creator>
+      <dc:creator>Fareed Zaffar</dc:creator>
+      <dc:creator>Ashish Gehani</dc:creator>
+      <dc:creator>Andy Poggio</dc:creator>
+      <dc:creator>Maneesh K. Yadav</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Shozab Hussain, Muhammad Musa, Turyal Neeshat, Rja Batool, Omer Ahmed, Fareed Zaffar, Ashish Gehani, Andy Poggio, Maneesh K. Yadav
+Workshop on Cyber Security Experimentation and Test — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shozab Hussain, Muhammad Musa, Turyal Neeshat, Rja Batool, Omer Ahmed, Fareed Zaffar, Ashish Gehani, Andy Poggio, Maneesh K. Yadav<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3607505.3607510">DOI 10.1145/3607505.3607510</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3607505.3607510</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>In the Line of Fire: Risks of DPI-triggered Data Collection</title>
+      <link>https://doi.org/10.1145/3607505.3607526</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3607505.3607526</guid>
+      <pubDate>Mon, 07 Aug 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-08-07</dc:date>
+      <dc:creator>Ariana Mirian</dc:creator>
+      <dc:creator>Alisha Ukani</dc:creator>
+      <dc:creator>Ian Foster</dc:creator>
+      <dc:creator>Gautam Akiwate</dc:creator>
+      <dc:creator>Taner Halicioglu</dc:creator>
+      <dc:creator>Cynthia T. Moore</dc:creator>
+      <dc:creator>Alex C. Snoeren</dc:creator>
+      <dc:creator>Geoffrey M. Voelker</dc:creator>
+      <dc:creator>Stefan Savage</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Ariana Mirian, Alisha Ukani, Ian Foster, Gautam Akiwate, Taner Halicioglu, Cynthia T. Moore, Alex C. Snoeren, Geoffrey M. Voelker, Stefan Savage
+Workshop on Cyber Security Experimentation and Test — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ariana Mirian, Alisha Ukani, Ian Foster, Gautam Akiwate, Taner Halicioglu, Cynthia T. Moore, Alex C. Snoeren, Geoffrey M. Voelker, Stefan Savage<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3607505.3607526">DOI 10.1145/3607505.3607526</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3607505.3607526</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Designing and Conducting Usability Research on Social Media Misinformation with Low Vision or Blind Users</title>
+      <link>https://doi.org/10.1145/3607505.3607525</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3607505.3607525</guid>
+      <pubDate>Mon, 07 Aug 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-08-07</dc:date>
+      <dc:creator>Filipo Sharevski</dc:creator>
+      <dc:creator>Aziz Zeidieh</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Filipo Sharevski, Aziz Zeidieh
+Workshop on Cyber Security Experimentation and Test — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Filipo Sharevski, Aziz Zeidieh<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3607505.3607525">DOI 10.1145/3607505.3607525</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3607505.3607525</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Cadence: A Simulator for Human Movement-based Communication Protocols</title>
+      <link>https://doi.org/10.1145/3607505.3607507</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3607505.3607507</guid>
+      <pubDate>Mon, 07 Aug 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-08-07</dc:date>
+      <dc:creator>Harel Berger</dc:creator>
+      <dc:creator>Micah Sherr</dc:creator>
+      <dc:creator>Adam Aviv</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Harel Berger, Micah Sherr, Adam Aviv
+Workshop on Cyber Security Experimentation and Test — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Harel Berger, Micah Sherr, Adam Aviv<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3607505.3607507">DOI 10.1145/3607505.3607507</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3607505.3607507</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>BGPy: The BGP Python Security Simulator</title>
+      <link>https://doi.org/10.1145/3607505.3607509</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3607505.3607509</guid>
+      <pubDate>Mon, 07 Aug 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-08-07</dc:date>
+      <dc:creator>Justin Furuness</dc:creator>
+      <dc:creator>Cameron Morris</dc:creator>
+      <dc:creator>Reynaldo Morillo</dc:creator>
+      <dc:creator>Amir Herzberg</dc:creator>
+      <dc:creator>Bing Wang</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Justin Furuness, Cameron Morris, Reynaldo Morillo, Amir Herzberg, Bing Wang
+Workshop on Cyber Security Experimentation and Test — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Justin Furuness, Cameron Morris, Reynaldo Morillo, Amir Herzberg, Bing Wang<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3607505.3607509">DOI 10.1145/3607505.3607509</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3607505.3607509</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Battle Ground: Data Collection and Labeling of CTF Games to Understand Human Cyber Operators</title>
+      <link>https://doi.org/10.1145/3607505.3607524</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3607505.3607524</guid>
+      <pubDate>Mon, 07 Aug 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-08-07</dc:date>
+      <dc:creator>Georgel M. Savin</dc:creator>
+      <dc:creator>Ammar Asseri</dc:creator>
+      <dc:creator>Josiah Dykstra</dc:creator>
+      <dc:creator>Jonathan Goohs</dc:creator>
+      <dc:creator>Anthony Melaragno</dc:creator>
+      <dc:creator>William Casey</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Georgel M. Savin, Ammar Asseri, Josiah Dykstra, Jonathan Goohs, Anthony Melaragno, William Casey
+Workshop on Cyber Security Experimentation and Test — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Georgel M. Savin, Ammar Asseri, Josiah Dykstra, Jonathan Goohs, Anthony Melaragno, William Casey<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3607505.3607524">DOI 10.1145/3607505.3607524</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3607505.3607524</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Analyzing Cyber Security Research Practices through a Meta-Research Framework</title>
+      <link>https://doi.org/10.1145/3607505.3607523</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3607505.3607523</guid>
+      <pubDate>Mon, 07 Aug 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-08-07</dc:date>
+      <dc:creator>Victor Le Pochat</dc:creator>
+      <dc:creator>Wouter Joosen</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Victor Le Pochat, Wouter Joosen
+Workshop on Cyber Security Experimentation and Test — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Victor Le Pochat, Wouter Joosen<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3607505.3607523">DOI 10.1145/3607505.3607523</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3607505.3607523</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>An Attacker’s Dream? Exploring the Capabilities of ChatGPT for Developing Malware</title>
+      <link>https://doi.org/10.1145/3607505.3607513</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3607505.3607513</guid>
+      <pubDate>Mon, 07 Aug 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-08-07</dc:date>
+      <dc:creator>Yin Minn Pa Pa</dc:creator>
+      <dc:creator>Shunsuke Tanizaki</dc:creator>
+      <dc:creator>Tetsui Kou</dc:creator>
+      <dc:creator>Michel van Eeten</dc:creator>
+      <dc:creator>Katsunari Yoshioka</dc:creator>
+      <dc:creator>Tsutomu Matsumoto</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Yin Minn Pa Pa, Shunsuke Tanizaki, Tetsui Kou, Michel van Eeten, Katsunari Yoshioka, Tsutomu Matsumoto
+Workshop on Cyber Security Experimentation and Test — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yin Minn Pa Pa, Shunsuke Tanizaki, Tetsui Kou, Michel van Eeten, Katsunari Yoshioka, Tsutomu Matsumoto<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3607505.3607513">DOI 10.1145/3607505.3607513</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3607505.3607513</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>User Experiences on Network Testbeds</title>
+      <link>https://doi.org/10.1145/3474718.3474728</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3474718.3474728</guid>
+      <pubDate>Mon, 09 Aug 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-08-09</dc:date>
+      <dc:creator>Jelena Mirkovic</dc:creator>
+      <dc:creator>Portia Pusey</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Jelena Mirkovic, Portia Pusey
+Workshop on Cyber Security Experimentation and Test — 2021 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jelena Mirkovic, Portia Pusey<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2021, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3474718.3474728">DOI 10.1145/3474718.3474728</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3474718.3474728</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Two ICS Security Datasets and Anomaly Detection Contest on the HIL-based Augmented ICS Testbed</title>
+      <link>https://doi.org/10.1145/3474718.3474719</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3474718.3474719</guid>
+      <pubDate>Mon, 09 Aug 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-08-09</dc:date>
+      <dc:creator>Hyeok-Ki Shin</dc:creator>
+      <dc:creator>Woomyo Lee</dc:creator>
+      <dc:creator>Jeong-Han Yun</dc:creator>
+      <dc:creator>Byung-Gil Min</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Hyeok-Ki Shin, Woomyo Lee, Jeong-Han Yun, Byung-Gil Min
+Workshop on Cyber Security Experimentation and Test — 2021 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hyeok-Ki Shin, Woomyo Lee, Jeong-Han Yun, Byung-Gil Min<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2021, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3474718.3474719">DOI 10.1145/3474718.3474719</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3474718.3474719</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Labeling On-Demand IoT Traffic</title>
+      <link>https://doi.org/10.1145/3474718.3474727</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3474718.3474727</guid>
+      <pubDate>Mon, 09 Aug 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-08-09</dc:date>
+      <dc:creator>Daniel Campos</dc:creator>
+      <dc:creator>TJ OConnor</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Daniel Campos, TJ OConnor
+Workshop on Cyber Security Experimentation and Test — 2021 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Daniel Campos, TJ OConnor<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2021, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3474718.3474727">DOI 10.1145/3474718.3474727</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3474718.3474727</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Through the Spyglass: Towards IoT Companion App Man-in-the-Middle Attacks</title>
+      <link>https://doi.org/10.1145/3474718.3474729</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3474718.3474729</guid>
+      <pubDate>Mon, 09 Aug 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-08-09</dc:date>
+      <dc:creator>TJ OConnor</dc:creator>
+      <dc:creator>Dylan Jessee</dc:creator>
+      <dc:creator>Daniel Campos</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: TJ OConnor, Dylan Jessee, Daniel Campos
+Workshop on Cyber Security Experimentation and Test — 2021 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> TJ OConnor, Dylan Jessee, Daniel Campos<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2021, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3474718.3474729">DOI 10.1145/3474718.3474729</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3474718.3474729</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Probabilistic Attack Sequence Generation and Execution Based on MITRE ATT&amp;CK for ICS Datasets</title>
+      <link>https://doi.org/10.1145/3474718.3474722</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3474718.3474722</guid>
+      <pubDate>Mon, 09 Aug 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-08-09</dc:date>
+      <dc:creator>Seungoh Choi</dc:creator>
+      <dc:creator>Jeong-Han Yun</dc:creator>
+      <dc:creator>Byung-Gil Min</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Seungoh Choi, Jeong-Han Yun, Byung-Gil Min
+Workshop on Cyber Security Experimentation and Test — 2021 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Seungoh Choi, Jeong-Han Yun, Byung-Gil Min<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2021, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3474718.3474722">DOI 10.1145/3474718.3474722</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3474718.3474722</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>On-premises Analysis of Advanced Threat Prevention Appliances</title>
+      <link>https://doi.org/10.1145/3474718.3474720</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3474718.3474720</guid>
+      <pubDate>Mon, 09 Aug 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-08-09</dc:date>
+      <dc:creator>Akira Fujita</dc:creator>
+      <dc:creator>Tao Ban</dc:creator>
+      <dc:creator>Takeshi Takahashi</dc:creator>
+      <dc:creator>Daisuke Inoue</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Akira Fujita, Tao Ban, Takeshi Takahashi, Daisuke Inoue
+Workshop on Cyber Security Experimentation and Test — 2021 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Akira Fujita, Tao Ban, Takeshi Takahashi, Daisuke Inoue<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2021, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3474718.3474720">DOI 10.1145/3474718.3474720</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3474718.3474720</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Getting to the HART of the Matter</title>
+      <link>https://doi.org/10.1145/3474718.3474726</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3474718.3474726</guid>
+      <pubDate>Mon, 09 Aug 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-08-09</dc:date>
+      <dc:creator>Laura Tinnel</dc:creator>
+      <dc:creator>Mike Cochrane</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Laura Tinnel, Mike Cochrane
+Workshop on Cyber Security Experimentation and Test — 2021 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Laura Tinnel, Mike Cochrane<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2021, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3474718.3474726">DOI 10.1145/3474718.3474726</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3474718.3474726</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>D2U: Data Driven User Emulation for the Enhancement of Cyber Testing, Training, and Data Set Generation</title>
+      <link>https://doi.org/10.1145/3474718.3475718</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3474718.3475718</guid>
+      <pubDate>Mon, 09 Aug 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-08-09</dc:date>
+      <dc:creator>Sean Oesch</dc:creator>
+      <dc:creator>Robert A. Bridges</dc:creator>
+      <dc:creator>Miki Verma</dc:creator>
+      <dc:creator>Brian Weber</dc:creator>
+      <dc:creator>Oumar Diallo</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Sean Oesch, Robert A. Bridges, Miki Verma, Brian Weber, Oumar Diallo
+Workshop on Cyber Security Experimentation and Test — 2021 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sean Oesch, Robert A. Bridges, Miki Verma, Brian Weber, Oumar Diallo<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2021, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3474718.3475718">DOI 10.1145/3474718.3475718</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3474718.3475718</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Comparing reproduced cyber experimentation studies across different emulation testbeds</title>
+      <link>https://doi.org/10.1145/3474718.3474725</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3474718.3474725</guid>
+      <pubDate>Mon, 09 Aug 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-08-09</dc:date>
+      <dc:creator>Thomas Tarman</dc:creator>
+      <dc:creator>Trevor Rollins</dc:creator>
+      <dc:creator>Laura Swiler</dc:creator>
+      <dc:creator>Jerry Cruz</dc:creator>
+      <dc:creator>Eric Vugrin</dc:creator>
+      <dc:creator>Hao Huang</dc:creator>
+      <dc:creator>Abhijeet Sahu</dc:creator>
+      <dc:creator>Patrick Wlazlo</dc:creator>
+      <dc:creator>Ana Goulart</dc:creator>
+      <dc:creator>Kate Davis</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Thomas Tarman, Trevor Rollins, Laura Swiler, Jerry Cruz, Eric Vugrin, Hao Huang, Abhijeet Sahu, Patrick Wlazlo, Ana Goulart, Kate Davis
+Workshop on Cyber Security Experimentation and Test — 2021 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Thomas Tarman, Trevor Rollins, Laura Swiler, Jerry Cruz, Eric Vugrin, Hao Huang, Abhijeet Sahu, Patrick Wlazlo, Ana Goulart, Kate Davis<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2021, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3474718.3474725">DOI 10.1145/3474718.3474725</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3474718.3474725</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Combat Security Alert Fatigue with AI-Assisted Techniques</title>
+      <link>https://doi.org/10.1145/3474718.3474723</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3474718.3474723</guid>
+      <pubDate>Mon, 09 Aug 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-08-09</dc:date>
+      <dc:creator>Tao Ban</dc:creator>
+      <dc:creator>Ndichu Samuel</dc:creator>
+      <dc:creator>Takeshi Takahashi</dc:creator>
+      <dc:creator>Daisuke Inoue</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Tao Ban, Ndichu Samuel, Takeshi Takahashi, Daisuke Inoue
+Workshop on Cyber Security Experimentation and Test — 2021 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tao Ban, Ndichu Samuel, Takeshi Takahashi, Daisuke Inoue<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2021, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3474718.3474723">DOI 10.1145/3474718.3474723</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3474718.3474723</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Case Studies in Experiment Design on a minimega Based Network Emulation Testbed</title>
+      <link>https://doi.org/10.1145/3474718.3474730</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3474718.3474730</guid>
+      <pubDate>Mon, 09 Aug 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-08-09</dc:date>
+      <dc:creator>Brian Kocoloski</dc:creator>
+      <dc:creator>Alefiya Hussain</dc:creator>
+      <dc:creator>Matthew Troglia</dc:creator>
+      <dc:creator>Calvin Ardi</dc:creator>
+      <dc:creator>Steven Cheng</dc:creator>
+      <dc:creator>Dave DeAngelis</dc:creator>
+      <dc:creator>Christopher Symonds</dc:creator>
+      <dc:creator>Michael Collins</dc:creator>
+      <dc:creator>Ryan Goodfellow</dc:creator>
+      <dc:creator>Stephen Schwab</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Brian Kocoloski, Alefiya Hussain, Matthew Troglia, Calvin Ardi, Steven Cheng, Dave DeAngelis, Christopher Symonds, Michael Collins, Ryan Goodfellow, Stephen Schwab
+Workshop on Cyber Security Experimentation and Test — 2021 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Brian Kocoloski, Alefiya Hussain, Matthew Troglia, Calvin Ardi, Steven Cheng, Dave DeAngelis, Christopher Symonds, Michael Collins, Ryan Goodfellow, Stephen Schwab<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2021, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3474718.3474730">DOI 10.1145/3474718.3474730</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3474718.3474730</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Building Reproducible Video Streaming Traffic Generators</title>
+      <link>https://doi.org/10.1145/3474718.3474721</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3474718.3474721</guid>
+      <pubDate>Mon, 09 Aug 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-08-09</dc:date>
+      <dc:creator>Calvin Ardi</dc:creator>
+      <dc:creator>Alefiya Hussain</dc:creator>
+      <dc:creator>Stephen Schwab</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Calvin Ardi, Alefiya Hussain, Stephen Schwab
+Workshop on Cyber Security Experimentation and Test — 2021 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Calvin Ardi, Alefiya Hussain, Stephen Schwab<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2021, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3474718.3474721">DOI 10.1145/3474718.3474721</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3474718.3474721</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+  </channel>
+</rss>

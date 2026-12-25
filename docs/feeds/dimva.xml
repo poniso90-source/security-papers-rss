@@ -1,0 +1,1399 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA) — Research Papers</title>
+    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <description>Individual research papers from Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/dimva.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Towards Explainable Drift Detection and Early Retrain in ML-Based Malware Detection Pipelines</title>
+      <link>https://doi.org/10.1007/978-3-031-97623-0_1</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97623-0_1</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Jayesh Tripathi</dc:creator>
+      <dc:creator>Heitor Gomes</dc:creator>
+      <dc:creator>Marcus Botacin</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Jayesh Tripathi, Heitor Gomes, Marcus Botacin
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jayesh Tripathi, Heitor Gomes, Marcus Botacin<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97623-0_1">DOI 10.1007/978-3-031-97623-0_1</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97623-0_1</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The HMB Timing Side Channel: Exploiting the SSD’s Host Memory Buffer</title>
+      <link>https://doi.org/10.1007/978-3-031-97620-9_10</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97620-9_10</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Jonas Juffinger</dc:creator>
+      <dc:creator>Hannes Weissteiner</dc:creator>
+      <dc:creator>Thomas Steinbauer</dc:creator>
+      <dc:creator>Daniel Gruss</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Jonas Juffinger, Hannes Weissteiner, Thomas Steinbauer, Daniel Gruss
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jonas Juffinger, Hannes Weissteiner, Thomas Steinbauer, Daniel Gruss<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97620-9_10">DOI 10.1007/978-3-031-97620-9_10</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97620-9_10</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Taming the Linux Memory Allocator for Rapid Prototyping</title>
+      <link>https://doi.org/10.1007/978-3-031-97623-0_11</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97623-0_11</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Ruiyi Zhang</dc:creator>
+      <dc:creator>Tristan Hornetz</dc:creator>
+      <dc:creator>Lukas Gerlach</dc:creator>
+      <dc:creator>Michael Schwarz</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Ruiyi Zhang, Tristan Hornetz, Lukas Gerlach, Michael Schwarz
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ruiyi Zhang, Tristan Hornetz, Lukas Gerlach, Michael Schwarz<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97623-0_11">DOI 10.1007/978-3-031-97623-0_11</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97623-0_11</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SyzForge: An Automated System Call Specification Generation Process for Efficient Kernel Fuzzing</title>
+      <link>https://doi.org/10.1007/978-3-031-97620-9_7</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97620-9_7</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>ZhiZhuo Tang</dc:creator>
+      <dc:creator>Jian Lin</dc:creator>
+      <dc:creator>Weiyu Dong</dc:creator>
+      <dc:creator>Hang Ma</dc:creator>
+      <dc:creator>Tieming Liu</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: ZhiZhuo Tang, Jian Lin, Weiyu Dong, Hang Ma, Tieming Liu
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> ZhiZhuo Tang, Jian Lin, Weiyu Dong, Hang Ma, Tieming Liu<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97620-9_7">DOI 10.1007/978-3-031-97620-9_7</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97620-9_7</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Sourcerer: Channeling the void</title>
+      <link>https://doi.org/10.1007/978-3-031-97620-9_5</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97620-9_5</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Nicolas Badoux</dc:creator>
+      <dc:creator>Flavio Toffalini</dc:creator>
+      <dc:creator>Mathias Payer</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Nicolas Badoux, Flavio Toffalini, Mathias Payer
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Nicolas Badoux, Flavio Toffalini, Mathias Payer<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97620-9_5">DOI 10.1007/978-3-031-97620-9_5</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97620-9_5</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ScamFerret: Detecting Scam Websites Autonomously with Large Language Models</title>
+      <link>https://doi.org/10.1007/978-3-031-97620-9_1</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97620-9_1</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Hiroki Nakano</dc:creator>
+      <dc:creator>Takashi Koide</dc:creator>
+      <dc:creator>Daiki Chiba</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Hiroki Nakano, Takashi Koide, Daiki Chiba
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hiroki Nakano, Takashi Koide, Daiki Chiba<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97620-9_1">DOI 10.1007/978-3-031-97620-9_1</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97620-9_1</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Reverse-Engineering the Address Translation Caches</title>
+      <link>https://doi.org/10.1007/978-3-031-97620-9_9</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97620-9_9</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Philipp Ertmer</dc:creator>
+      <dc:creator>Robert Dumitru</dc:creator>
+      <dc:creator>Yuval Yarom</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Philipp Ertmer, Robert Dumitru, Yuval Yarom
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Philipp Ertmer, Robert Dumitru, Yuval Yarom<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97620-9_9">DOI 10.1007/978-3-031-97620-9_9</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97620-9_9</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Red Light for Security: Uncovering Auto Feature Check and Access Control Gaps in AAOS</title>
+      <link>https://doi.org/10.1007/978-3-031-97623-0_9</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97623-0_9</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Jumana</dc:creator>
+      <dc:creator>Parjanya Vyas</dc:creator>
+      <dc:creator>Yousra Aafer</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Jumana, Parjanya Vyas, Yousra Aafer
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jumana, Parjanya Vyas, Yousra Aafer<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97623-0_9">DOI 10.1007/978-3-031-97623-0_9</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97623-0_9</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Quantifying and Mitigating the Impact of Obfuscations on Machine-Learning-Based Decompilation Improvement</title>
+      <link>https://doi.org/10.1007/978-3-031-97620-9_14</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97620-9_14</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Luke Dramko</dc:creator>
+      <dc:creator>Deniz Bölöni-Turgut</dc:creator>
+      <dc:creator>Claire Le Goues</dc:creator>
+      <dc:creator>Edward Schwartz</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Luke Dramko, Deniz Bölöni-Turgut, Claire Le Goues, Edward Schwartz
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Luke Dramko, Deniz Bölöni-Turgut, Claire Le Goues, Edward Schwartz<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97620-9_14">DOI 10.1007/978-3-031-97620-9_14</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97620-9_14</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Poster: Using Machine Learning to Infer Network Structure from Security Metadata</title>
+      <link>https://doi.org/10.1007/978-3-031-97623-0_6</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97623-0_6</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Asfa Khalid</dc:creator>
+      <dc:creator>Seán Óg Murphy</dc:creator>
+      <dc:creator>Cormac J. Sreenan</dc:creator>
+      <dc:creator>Utz Roedig</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Asfa Khalid, Seán Óg Murphy, Cormac J. Sreenan, Utz Roedig
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Asfa Khalid, Seán Óg Murphy, Cormac J. Sreenan, Utz Roedig<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97623-0_6">DOI 10.1007/978-3-031-97623-0_6</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97623-0_6</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Poster: SPECK: From Google Textual Guidelines to Automatic Detection of Android Apps Vulnerabilities</title>
+      <link>https://doi.org/10.1007/978-3-031-97623-0_10</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97623-0_10</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Roberto Rossini</dc:creator>
+      <dc:creator>Simeone Pizzi</dc:creator>
+      <dc:creator>Samuele Doria</dc:creator>
+      <dc:creator>Mauro Conti</dc:creator>
+      <dc:creator>Eleonora Losiouk</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Roberto Rossini, Simeone Pizzi, Samuele Doria, Mauro Conti, Eleonora Losiouk
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Roberto Rossini, Simeone Pizzi, Samuele Doria, Mauro Conti, Eleonora Losiouk<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97623-0_10">DOI 10.1007/978-3-031-97623-0_10</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97623-0_10</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Poster: Referencing Your Privileges – A Data-Only Exploit Technique for the Windows Kernel</title>
+      <link>https://doi.org/10.1007/978-3-031-97623-0_15</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97623-0_15</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Nicola Stauffer</dc:creator>
+      <dc:creator>Gürkan Gür</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Nicola Stauffer, Gürkan Gür
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Nicola Stauffer, Gürkan Gür<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97623-0_15">DOI 10.1007/978-3-031-97623-0_15</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97623-0_15</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Poster: On the Usage of Kernel Shadow Stacks for User-Level Programs</title>
+      <link>https://doi.org/10.1007/978-3-031-97623-0_14</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97623-0_14</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Marco Calavaro</dc:creator>
+      <dc:creator>Pasquale Caporaso</dc:creator>
+      <dc:creator>Luca Capotombolo</dc:creator>
+      <dc:creator>Giuseppe Bianchi</dc:creator>
+      <dc:creator>Francesco Quaglia</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Marco Calavaro, Pasquale Caporaso, Luca Capotombolo, Giuseppe Bianchi, Francesco Quaglia
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Marco Calavaro, Pasquale Caporaso, Luca Capotombolo, Giuseppe Bianchi, Francesco Quaglia<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97623-0_14">DOI 10.1007/978-3-031-97623-0_14</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97623-0_14</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Poster: Machine Learning for Vulnerability Detection as Target Oracle in Automated Fuzz Driver Generation</title>
+      <link>https://doi.org/10.1007/978-3-031-97620-9_8</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97620-9_8</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Gianpietro Castiglione</dc:creator>
+      <dc:creator>Marcello Maugeri</dc:creator>
+      <dc:creator>Giampaolo Bella</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Gianpietro Castiglione, Marcello Maugeri, Giampaolo Bella
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Gianpietro Castiglione, Marcello Maugeri, Giampaolo Bella<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97620-9_8">DOI 10.1007/978-3-031-97620-9_8</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97620-9_8</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Poster: Generating the WEB-IDS23 Dataset</title>
+      <link>https://doi.org/10.1007/978-3-031-97620-9_4</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97620-9_4</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Eric Lanfer</dc:creator>
+      <dc:creator>Dominik Brockmann</dc:creator>
+      <dc:creator>Nils Aschenbruck</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Eric Lanfer, Dominik Brockmann, Nils Aschenbruck
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Eric Lanfer, Dominik Brockmann, Nils Aschenbruck<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97620-9_4">DOI 10.1007/978-3-031-97620-9_4</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97620-9_4</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Poster: FedBlockParadox - A Framework for Simulating and Securing Decentralized Federated Learning</title>
+      <link>https://doi.org/10.1007/978-3-031-97623-0_20</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97623-0_20</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Gabriele Digregorio</dc:creator>
+      <dc:creator>Francesco Bleggi</dc:creator>
+      <dc:creator>Federico Caroli</dc:creator>
+      <dc:creator>Michele Carminati</dc:creator>
+      <dc:creator>Stefano Zanero</dc:creator>
+      <dc:creator>Stefano Longari</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Gabriele Digregorio, Francesco Bleggi, Federico Caroli, Michele Carminati, Stefano Zanero, Stefano Longari
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Gabriele Digregorio, Francesco Bleggi, Federico Caroli, Michele Carminati, Stefano Zanero, Stefano Longari<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97623-0_20">DOI 10.1007/978-3-031-97623-0_20</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97623-0_20</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Poster: Extracting Cryptographic Keys from Windows Live Processes</title>
+      <link>https://doi.org/10.1007/978-3-031-97620-9_12</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97620-9_12</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>León Abascal</dc:creator>
+      <dc:creator>Ricardo J. Rodríguez</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: León Abascal, Ricardo J. Rodríguez
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> León Abascal, Ricardo J. Rodríguez<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97620-9_12">DOI 10.1007/978-3-031-97620-9_12</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97620-9_12</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Poster: Exploring the Zero-Shot Potential of Large Language Models for Detecting Algorithmically Generated Domains</title>
+      <link>https://doi.org/10.1007/978-3-031-97623-0_5</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97623-0_5</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Tomás Pelayo-Benedet</dc:creator>
+      <dc:creator>Ricardo J. Rodríguez</dc:creator>
+      <dc:creator>Carlos H. Gañán</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Tomás Pelayo-Benedet, Ricardo J. Rodríguez, Carlos H. Gañán
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tomás Pelayo-Benedet, Ricardo J. Rodríguez, Carlos H. Gañán<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97623-0_5">DOI 10.1007/978-3-031-97623-0_5</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97623-0_5</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Poster: Building Confidence in Hardware-Based Ransomware Detection Through Hardware Performance Counter Event Correlation</title>
+      <link>https://doi.org/10.1007/978-3-031-97623-0_19</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97623-0_19</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Ryan Binder</dc:creator>
+      <dc:creator>Joshua Byun</dc:creator>
+      <dc:creator>Dane Brown</dc:creator>
+      <dc:creator>T. Owens Walker</dc:creator>
+      <dc:creator>Jennie E. Hill</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Ryan Binder, Joshua Byun, Dane Brown, T. Owens Walker, Jennie E. Hill
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ryan Binder, Joshua Byun, Dane Brown, T. Owens Walker, Jennie E. Hill<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97623-0_19">DOI 10.1007/978-3-031-97623-0_19</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97623-0_19</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Poster: All Right Then, (Don’t) Keep Your Secrets: Exposing API Hashing in Malware</title>
+      <link>https://doi.org/10.1007/978-3-031-97620-9_16</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97620-9_16</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Nicola Bottura</dc:creator>
+      <dc:creator>Giorgia Di Pietro</dc:creator>
+      <dc:creator>Yuya Yamada</dc:creator>
+      <dc:creator>Daniele Cono D’Elia</dc:creator>
+      <dc:creator>Leonardo Querzoni</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Nicola Bottura, Giorgia Di Pietro, Yuya Yamada, Daniele Cono D’Elia, Leonardo Querzoni
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Nicola Bottura, Giorgia Di Pietro, Yuya Yamada, Daniele Cono D’Elia, Leonardo Querzoni<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97620-9_16">DOI 10.1007/978-3-031-97620-9_16</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97620-9_16</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>PackHero: A Scalable Graph-Based Approach for Efficient Packer Identification</title>
+      <link>https://doi.org/10.1007/978-3-031-97623-0_16</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97623-0_16</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Marco Di Gennaro</dc:creator>
+      <dc:creator>Mario D’ Onghia</dc:creator>
+      <dc:creator>Mario Polino</dc:creator>
+      <dc:creator>Stefano Zanero</dc:creator>
+      <dc:creator>Michele Carminati</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Marco Di Gennaro, Mario D’ Onghia, Mario Polino, Stefano Zanero, Michele Carminati
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Marco Di Gennaro, Mario D’ Onghia, Mario Polino, Stefano Zanero, Michele Carminati<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97623-0_16">DOI 10.1007/978-3-031-97623-0_16</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97623-0_16</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Overlapping Data in Network Protocols: Bridging OS and NIDS Reassembly Gap</title>
+      <link>https://doi.org/10.1007/978-3-031-97623-0_13</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97623-0_13</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Lucas Aubard</dc:creator>
+      <dc:creator>Johan Mazel</dc:creator>
+      <dc:creator>Gilles Guette</dc:creator>
+      <dc:creator>Pierre Chifflier</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Lucas Aubard, Johan Mazel, Gilles Guette, Pierre Chifflier
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Lucas Aubard, Johan Mazel, Gilles Guette, Pierre Chifflier<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97623-0_13">DOI 10.1007/978-3-031-97623-0_13</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97623-0_13</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>More Than You Signed Up For: Exposing Gaps in the Validation of Android’s App Signing</title>
+      <link>https://doi.org/10.1007/978-3-031-97623-0_7</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97623-0_7</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Norah Ridley</dc:creator>
+      <dc:creator>Enrico Branca</dc:creator>
+      <dc:creator>Natalia Stakhanova</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Norah Ridley, Enrico Branca, Natalia Stakhanova
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Norah Ridley, Enrico Branca, Natalia Stakhanova<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97623-0_7">DOI 10.1007/978-3-031-97623-0_7</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97623-0_7</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Making (Only) the Right Calls: Preventing Remote Code Execution Attacks in PHP Applications with Contextual, State-Sensitive System Call Filtering</title>
+      <link>https://doi.org/10.1007/978-3-031-97620-9_3</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97620-9_3</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Yunsen Lei</dc:creator>
+      <dc:creator>Craig A. Shue</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Yunsen Lei, Craig A. Shue
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yunsen Lei, Craig A. Shue<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97620-9_3">DOI 10.1007/978-3-031-97620-9_3</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97620-9_3</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Linux Hurt Itself in Its Confusion! Exploiting Out-of-Memory Killer for Confusion Attacks via Heuristic Manipulation</title>
+      <link>https://doi.org/10.1007/978-3-031-97623-0_12</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97623-0_12</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Lorenzo Bossi</dc:creator>
+      <dc:creator>Daniele Mammone</dc:creator>
+      <dc:creator>Michele Carminati</dc:creator>
+      <dc:creator>Stefano Zanero</dc:creator>
+      <dc:creator>Stefano Longari</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Lorenzo Bossi, Daniele Mammone, Michele Carminati, Stefano Zanero, Stefano Longari
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Lorenzo Bossi, Daniele Mammone, Michele Carminati, Stefano Zanero, Stefano Longari<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97623-0_12">DOI 10.1007/978-3-031-97623-0_12</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97623-0_12</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>InferONNX: Practical and Privacy-Preserving Machine Learning Inference Using Trusted Execution Environments</title>
+      <link>https://doi.org/10.1007/978-3-031-97623-0_2</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97623-0_2</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Konstantina Papafragkaki</dc:creator>
+      <dc:creator>Giorgos Vasiliadis</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Konstantina Papafragkaki, Giorgos Vasiliadis
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Konstantina Papafragkaki, Giorgos Vasiliadis<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97623-0_2">DOI 10.1007/978-3-031-97623-0_2</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97623-0_2</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Hiding in Plain Sight: On the Robustness of AI-Generated Code Detection</title>
+      <link>https://doi.org/10.1007/978-3-031-97623-0_3</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97623-0_3</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Saman Pordanesh</dc:creator>
+      <dc:creator>Sufiyan Bukhari</dc:creator>
+      <dc:creator>Benjamin Tan</dc:creator>
+      <dc:creator>Lorenzo De Carli</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Saman Pordanesh, Sufiyan Bukhari, Benjamin Tan, Lorenzo De Carli
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Saman Pordanesh, Sufiyan Bukhari, Benjamin Tan, Lorenzo De Carli<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97623-0_3">DOI 10.1007/978-3-031-97623-0_3</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97623-0_3</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>FlexGE: Towards Secure and Flexible Model Partition for Deep Neural Networks</title>
+      <link>https://doi.org/10.1007/978-3-031-97623-0_4</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97623-0_4</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Xiaolong Wu</dc:creator>
+      <dc:creator>Aravind Kumar Machiry</dc:creator>
+      <dc:creator>Yung-Hsiang Lu</dc:creator>
+      <dc:creator>Dave Jing Tian</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Xiaolong Wu, Aravind Kumar Machiry, Yung-Hsiang Lu, Dave Jing Tian
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiaolong Wu, Aravind Kumar Machiry, Yung-Hsiang Lu, Dave Jing Tian<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97623-0_4">DOI 10.1007/978-3-031-97623-0_4</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97623-0_4</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>FAULTLESS: Flexible and Transparent Fault Protection for Superscalar RISC-V Processors</title>
+      <link>https://doi.org/10.1007/978-3-031-97623-0_18</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97623-0_18</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Moritz Waser</dc:creator>
+      <dc:creator>David Schrammel</dc:creator>
+      <dc:creator>Robert Schilling</dc:creator>
+      <dc:creator>Stefan Mangard</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Moritz Waser, David Schrammel, Robert Schilling, Stefan Mangard
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Moritz Waser, David Schrammel, Robert Schilling, Stefan Mangard<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97623-0_18">DOI 10.1007/978-3-031-97623-0_18</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97623-0_18</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Exploring the Potential of LLMs for Code Deobfuscation</title>
+      <link>https://doi.org/10.1007/978-3-031-97620-9_15</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97620-9_15</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>David Beste</dc:creator>
+      <dc:creator>Grégoire Menguy</dc:creator>
+      <dc:creator>Hossein Hajipour</dc:creator>
+      <dc:creator>Mario Fritz</dc:creator>
+      <dc:creator>Antonio Emanuele Cinà</dc:creator>
+      <dc:creator>Sébastien Bardin</dc:creator>
+      <dc:creator>Thorsten Holz</dc:creator>
+      <dc:creator>Thorsten Eisenhofer</dc:creator>
+      <dc:creator>Lea Schönherr</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: David Beste, Grégoire Menguy, Hossein Hajipour, Mario Fritz, Antonio Emanuele Cinà, Sébastien Bardin, Thorsten Holz, Thorsten Eisenhofer, Lea Schönherr
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> David Beste, Grégoire Menguy, Hossein Hajipour, Mario Fritz, Antonio Emanuele Cinà, Sébastien Bardin, Thorsten Holz, Thorsten Eisenhofer, Lea Schönherr<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97620-9_15">DOI 10.1007/978-3-031-97620-9_15</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97620-9_15</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Experimental Study of Binary Diffing Resilience on Obfuscated Programs</title>
+      <link>https://doi.org/10.1007/978-3-031-97620-9_13</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97620-9_13</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Roxane Cohen</dc:creator>
+      <dc:creator>Robin David</dc:creator>
+      <dc:creator>Riccardo Mori</dc:creator>
+      <dc:creator>Florian Yger</dc:creator>
+      <dc:creator>Fabrice Rossi</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Roxane Cohen, Robin David, Riccardo Mori, Florian Yger, Fabrice Rossi
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Roxane Cohen, Robin David, Riccardo Mori, Florian Yger, Fabrice Rossi<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97620-9_13">DOI 10.1007/978-3-031-97620-9_13</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97620-9_13</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Domain Name Encryption Does Not Ensure Privacy: Website Fingerprinting Attack With Only a Few Samples Using Siamese Network</title>
+      <link>https://doi.org/10.1007/978-3-031-97620-9_2</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97620-9_2</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Neriya Mazzuz</dc:creator>
+      <dc:creator>Asaf Shabtai</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Neriya Mazzuz, Asaf Shabtai
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Neriya Mazzuz, Asaf Shabtai<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97620-9_2">DOI 10.1007/978-3-031-97620-9_2</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97620-9_2</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Cohere+Reload: Re-enabling High-Resolution Cache Attacks on AMD SEV-SNP</title>
+      <link>https://doi.org/10.1007/978-3-031-97620-9_11</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97620-9_11</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Lukas Giner</dc:creator>
+      <dc:creator>Sudheendra Raghav Neela</dc:creator>
+      <dc:creator>Daniel Gruss</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Lukas Giner, Sudheendra Raghav Neela, Daniel Gruss
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Lukas Giner, Sudheendra Raghav Neela, Daniel Gruss<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97620-9_11">DOI 10.1007/978-3-031-97620-9_11</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97620-9_11</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>CodeGrafter: Unifying Source and Binary Graphs for Robust Vulnerability Detection</title>
+      <link>https://doi.org/10.1007/978-3-031-97620-9_6</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97620-9_6</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Saquib Irtiza</dc:creator>
+      <dc:creator>Mahmoud Zamani</dc:creator>
+      <dc:creator>Shamila Wickramasuriya</dc:creator>
+      <dc:creator>Kevin W. Hamlen</dc:creator>
+      <dc:creator>Latifur Khan</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Saquib Irtiza, Mahmoud Zamani, Shamila Wickramasuriya, Kevin W. Hamlen, Latifur Khan
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Saquib Irtiza, Mahmoud Zamani, Shamila Wickramasuriya, Kevin W. Hamlen, Latifur Khan<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97620-9_6">DOI 10.1007/978-3-031-97620-9_6</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97620-9_6</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>An Empirical Study of Multi-language Security Patches in Open Source Software</title>
+      <link>https://doi.org/10.1007/978-3-031-97623-0_8</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97623-0_8</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Shiyu Sun</dc:creator>
+      <dc:creator>Yunlong Xing</dc:creator>
+      <dc:creator>Grant Zou</dc:creator>
+      <dc:creator>Xinda Wang</dc:creator>
+      <dc:creator>Kun Sun</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Shiyu Sun, Yunlong Xing, Grant Zou, Xinda Wang, Kun Sun
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shiyu Sun, Yunlong Xing, Grant Zou, Xinda Wang, Kun Sun<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97623-0_8">DOI 10.1007/978-3-031-97623-0_8</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97623-0_8</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A History of Greed: Practical Symbolic Execution for Ethereum Smart Contracts</title>
+      <link>https://doi.org/10.1007/978-3-031-97623-0_17</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-97623-0_17</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Nicola Ruaro</dc:creator>
+      <dc:creator>Fabio Gritti</dc:creator>
+      <dc:creator>Robert McLaughlin</dc:creator>
+      <dc:creator>Dongyu Meng</dc:creator>
+      <dc:creator>Ilya Grishchenko</dc:creator>
+      <dc:creator>Christopher Kruegel</dc:creator>
+      <dc:creator>Giovanni Vigna</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Nicola Ruaro, Fabio Gritti, Robert McLaughlin, Dongyu Meng, Ilya Grishchenko, Christopher Kruegel, Giovanni Vigna
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Nicola Ruaro, Fabio Gritti, Robert McLaughlin, Dongyu Meng, Ilya Grishchenko, Christopher Kruegel, Giovanni Vigna<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-97623-0_17">DOI 10.1007/978-3-031-97623-0_17</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-97623-0_17</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Wireless Modulation Identification: Filling the Gap in IoT Networks Security Audit</title>
+      <link>https://doi.org/10.1007/978-3-031-64171-8_27</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-64171-8_27</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Florent Galtier</dc:creator>
+      <dc:creator>Guillaume Auriol</dc:creator>
+      <dc:creator>Vincent Nicomette</dc:creator>
+      <dc:creator>Paul L. R. Olivier</dc:creator>
+      <dc:creator>Romain Cayre</dc:creator>
+      <dc:creator>Mohamed Kaâniche</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Florent Galtier, Guillaume Auriol, Vincent Nicomette, Paul L. R. Olivier, Romain Cayre, Mohamed Kaâniche
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2024 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Florent Galtier, Guillaume Auriol, Vincent Nicomette, Paul L. R. Olivier, Romain Cayre, Mohamed Kaâniche<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2024, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-64171-8_27">DOI 10.1007/978-3-031-64171-8_27</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-64171-8_27</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Using Semgrep OSS to Find OWASP Top 10 Weaknesses in PHP Applications: A Case Study</title>
+      <link>https://doi.org/10.1007/978-3-031-64171-8_4</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-64171-8_4</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Lukas Kree</dc:creator>
+      <dc:creator>René Helmke</dc:creator>
+      <dc:creator>Eugen Winter</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Lukas Kree, René Helmke, Eugen Winter
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2024 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Lukas Kree, René Helmke, Eugen Winter<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2024, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-64171-8_4">DOI 10.1007/978-3-031-64171-8_4</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-64171-8_4</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Tarallo: Evading Behavioral Malware Detectors in the Problem Space</title>
+      <link>https://doi.org/10.1007/978-3-031-64171-8_7</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-64171-8_7</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Gabriele Digregorio</dc:creator>
+      <dc:creator>Salvatore Maccarrone</dc:creator>
+      <dc:creator>Mario D’Onghia</dc:creator>
+      <dc:creator>Luigi Gallo</dc:creator>
+      <dc:creator>Michele Carminati</dc:creator>
+      <dc:creator>Mario Polino</dc:creator>
+      <dc:creator>Stefano Zanero</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Gabriele Digregorio, Salvatore Maccarrone, Mario D’Onghia, Luigi Gallo, Michele Carminati, Mario Polino, Stefano Zanero
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2024 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Gabriele Digregorio, Salvatore Maccarrone, Mario D’Onghia, Luigi Gallo, Michele Carminati, Mario Polino, Stefano Zanero<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2024, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-64171-8_7">DOI 10.1007/978-3-031-64171-8_7</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-64171-8_7</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SmmPack: Obfuscation for SMM Modules with TPM Sealed Key</title>
+      <link>https://doi.org/10.1007/978-3-031-64171-8_23</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-64171-8_23</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Kazuki Matsuo</dc:creator>
+      <dc:creator>Satoshi Tanda</dc:creator>
+      <dc:creator>Kuniyasu Suzaki</dc:creator>
+      <dc:creator>Yuhei Kawakoya</dc:creator>
+      <dc:creator>Tatsuya Mori</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Kazuki Matsuo, Satoshi Tanda, Kuniyasu Suzaki, Yuhei Kawakoya, Tatsuya Mori
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2024 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kazuki Matsuo, Satoshi Tanda, Kuniyasu Suzaki, Yuhei Kawakoya, Tatsuya Mori<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2024, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-64171-8_23">DOI 10.1007/978-3-031-64171-8_23</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-64171-8_23</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Seum Spread: Discerning Security Flaws in IoT Firmware via Call Sequence Semantics</title>
+      <link>https://doi.org/10.1007/978-3-031-64171-8_21</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-64171-8_21</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Anis Lounis</dc:creator>
+      <dc:creator>Anthony Andreoli</dc:creator>
+      <dc:creator>Mourad Debbabi</dc:creator>
+      <dc:creator>Aiman Hanna</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Anis Lounis, Anthony Andreoli, Mourad Debbabi, Aiman Hanna
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2024 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Anis Lounis, Anthony Andreoli, Mourad Debbabi, Aiman Hanna<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2024, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-64171-8_21">DOI 10.1007/978-3-031-64171-8_21</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-64171-8_21</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SecMonS: A Security Monitoring Framework for IEC 61850 Substations Based on Configuration Files and Logs</title>
+      <link>https://doi.org/10.1007/978-3-031-64171-8_25</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-64171-8_25</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Onur Duman</dc:creator>
+      <dc:creator>Mengyuan Zhang</dc:creator>
+      <dc:creator>Lingyu Wang</dc:creator>
+      <dc:creator>Mourad Debbabi</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Onur Duman, Mengyuan Zhang, Lingyu Wang, Mourad Debbabi
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2024 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Onur Duman, Mengyuan Zhang, Lingyu Wang, Mourad Debbabi<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2024, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-64171-8_25">DOI 10.1007/978-3-031-64171-8_25</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-64171-8_25</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SandPuppy: Deep-State Fuzzing Guided by Automatic Detection of State-Representative Variables</title>
+      <link>https://doi.org/10.1007/978-3-031-64171-8_12</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-64171-8_12</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Vivin Paliath</dc:creator>
+      <dc:creator>Erik Trickel</dc:creator>
+      <dc:creator>Tiffany Bao</dc:creator>
+      <dc:creator>Ruoyu Wang</dc:creator>
+      <dc:creator>Adam Doupé</dc:creator>
+      <dc:creator>Yan Shoshitaishvili</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Vivin Paliath, Erik Trickel, Tiffany Bao, Ruoyu Wang, Adam Doupé, Yan Shoshitaishvili
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2024 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Vivin Paliath, Erik Trickel, Tiffany Bao, Ruoyu Wang, Adam Doupé, Yan Shoshitaishvili<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2024, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-64171-8_12">DOI 10.1007/978-3-031-64171-8_12</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-64171-8_12</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>S2malloc: Statistically Secure Allocator for Use-After-Free Protection and More</title>
+      <link>https://doi.org/10.1007/978-3-031-64171-8_2</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-64171-8_2</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Ruizhe Wang</dc:creator>
+      <dc:creator>Meng Xu</dc:creator>
+      <dc:creator>N. Asokan</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Ruizhe Wang, Meng Xu, N. Asokan
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2024 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ruizhe Wang, Meng Xu, N. Asokan<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2024, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-64171-8_2">DOI 10.1007/978-3-031-64171-8_2</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-64171-8_2</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Presshammer: Rowhammer and Rowpress Without Physical Address Information</title>
+      <link>https://doi.org/10.1007/978-3-031-64171-8_24</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-64171-8_24</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Jonas Juffinger</dc:creator>
+      <dc:creator>Sudheendra Raghav Neela</dc:creator>
+      <dc:creator>Martin Heckel</dc:creator>
+      <dc:creator>Lukas Schwarz</dc:creator>
+      <dc:creator>Florian Adamsky</dc:creator>
+      <dc:creator>Daniel Gruss</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Jonas Juffinger, Sudheendra Raghav Neela, Martin Heckel, Lukas Schwarz, Florian Adamsky, Daniel Gruss
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2024 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jonas Juffinger, Sudheendra Raghav Neela, Martin Heckel, Lukas Schwarz, Florian Adamsky, Daniel Gruss<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2024, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-64171-8_24">DOI 10.1007/978-3-031-64171-8_24</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-64171-8_24</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>PayRide: Secure Transport e-Ticketing with Untrusted Smartphone Location</title>
+      <link>https://doi.org/10.1007/978-3-031-64171-8_14</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-64171-8_14</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Marazzi Michele</dc:creator>
+      <dc:creator>Patrick Jattke</dc:creator>
+      <dc:creator>Jason Zibung</dc:creator>
+      <dc:creator>Kaveh Razavi</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Marazzi Michele, Patrick Jattke, Jason Zibung, Kaveh Razavi
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2024 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Marazzi Michele, Patrick Jattke, Jason Zibung, Kaveh Razavi<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2024, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-64171-8_14">DOI 10.1007/978-3-031-64171-8_14</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-64171-8_14</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Pairing Security Advisories with Vulnerable Functions Using Open-Source LLMs</title>
+      <link>https://doi.org/10.1007/978-3-031-64171-8_18</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-64171-8_18</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Trevor Dunlap</dc:creator>
+      <dc:creator>John Speed Meyers</dc:creator>
+      <dc:creator>Bradley Reaves</dc:creator>
+      <dc:creator>William Enck</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Trevor Dunlap, John Speed Meyers, Bradley Reaves, William Enck
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2024 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Trevor Dunlap, John Speed Meyers, Bradley Reaves, William Enck<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2024, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-64171-8_18">DOI 10.1007/978-3-031-64171-8_18</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-64171-8_18</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Modularizing Directed Greybox Fuzzing for Binaries over Multiple CPU Architectures</title>
+      <link>https://doi.org/10.1007/978-3-031-64171-8_5</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-64171-8_5</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Sofiane Benahmed</dc:creator>
+      <dc:creator>Abdullah Qasem</dc:creator>
+      <dc:creator>Anis Lounis</dc:creator>
+      <dc:creator>Mourad Debbabi</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Sofiane Benahmed, Abdullah Qasem, Anis Lounis, Mourad Debbabi
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2024 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sofiane Benahmed, Abdullah Qasem, Anis Lounis, Mourad Debbabi<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2024, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-64171-8_5">DOI 10.1007/978-3-031-64171-8_5</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-64171-8_5</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Listening Between the Bits: Privacy Leaks in Audio Fingerprints</title>
+      <link>https://doi.org/10.1007/978-3-031-64171-8_10</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-64171-8_10</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Moritz Pfister</dc:creator>
+      <dc:creator>Robert Michael</dc:creator>
+      <dc:creator>Max Boll</dc:creator>
+      <dc:creator>Cosima Körfer</dc:creator>
+      <dc:creator>Konrad Rieck</dc:creator>
+      <dc:creator>Daniel Arp</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Moritz Pfister, Robert Michael, Max Boll, Cosima Körfer, Konrad Rieck, Daniel Arp
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2024 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Moritz Pfister, Robert Michael, Max Boll, Cosima Körfer, Konrad Rieck, Daniel Arp<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2024, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-64171-8_10">DOI 10.1007/978-3-031-64171-8_10</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-64171-8_10</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Knocking on Admin’s Door: Protecting Critical Web Applications with Deception</title>
+      <link>https://doi.org/10.1007/978-3-031-64171-8_15</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-64171-8_15</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Billy Tsouvalas</dc:creator>
+      <dc:creator>Nick Nikiforakis</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Billy Tsouvalas, Nick Nikiforakis
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2024 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Billy Tsouvalas, Nick Nikiforakis<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2024, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-64171-8_15">DOI 10.1007/978-3-031-64171-8_15</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-64171-8_15</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Inferring Recovery Steps from Cyber Threat Intelligence Reports</title>
+      <link>https://doi.org/10.1007/978-3-031-64171-8_17</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-64171-8_17</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Zsolt Levente Kucsván</dc:creator>
+      <dc:creator>Marco Caselli</dc:creator>
+      <dc:creator>Andreas Peter</dc:creator>
+      <dc:creator>Andrea Continella</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Zsolt Levente Kucsván, Marco Caselli, Andreas Peter, Andrea Continella
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2024 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zsolt Levente Kucsván, Marco Caselli, Andreas Peter, Andrea Continella<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2024, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-64171-8_17">DOI 10.1007/978-3-031-64171-8_17</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-64171-8_17</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>GlueZilla: Efficient and Scalable Software to Hardware Binding using Rowhammer</title>
+      <link>https://doi.org/10.1007/978-3-031-64171-8_22</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-64171-8_22</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Ruben Mechelinck</dc:creator>
+      <dc:creator>Daniel Dorfmeister</dc:creator>
+      <dc:creator>Bernhard Fischer</dc:creator>
+      <dc:creator>Stijn Volckaert</dc:creator>
+      <dc:creator>Stefan Brunthaler</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Ruben Mechelinck, Daniel Dorfmeister, Bernhard Fischer, Stijn Volckaert, Stefan Brunthaler
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2024 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ruben Mechelinck, Daniel Dorfmeister, Bernhard Fischer, Stijn Volckaert, Stefan Brunthaler<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2024, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-64171-8_22">DOI 10.1007/978-3-031-64171-8_22</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-64171-8_22</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>FaultGuard: A Generative Approach to Resilient Fault Prediction in Smart Electrical Grids</title>
+      <link>https://doi.org/10.1007/978-3-031-64171-8_26</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-64171-8_26</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Emad Efatinasab</dc:creator>
+      <dc:creator>Francesco Marchiori</dc:creator>
+      <dc:creator>Alessandro Brighente</dc:creator>
+      <dc:creator>Mirco Rampazzo</dc:creator>
+      <dc:creator>Mauro Conti</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Emad Efatinasab, Francesco Marchiori, Alessandro Brighente, Mirco Rampazzo, Mauro Conti
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2024 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Emad Efatinasab, Francesco Marchiori, Alessandro Brighente, Mirco Rampazzo, Mauro Conti<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2024, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-64171-8_26">DOI 10.1007/978-3-031-64171-8_26</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-64171-8_26</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Extended Abstract - Tracking Manifests - Persistent Identifiers in Progressive Web Apps</title>
+      <link>https://doi.org/10.1007/978-3-031-64171-8_13</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-64171-8_13</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Dolière Francis Somé</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Dolière Francis Somé
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2024 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Dolière Francis Somé<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2024, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-64171-8_13">DOI 10.1007/978-3-031-64171-8_13</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-64171-8_13</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Extended Abstract: Evading Packing Detection: Breaking Heuristic-Based Static Detectors</title>
+      <link>https://doi.org/10.1007/978-3-031-64171-8_9</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-64171-8_9</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Alexandre D’Hondt</dc:creator>
+      <dc:creator>Charles Henry Bertrand Van Ouytsel</dc:creator>
+      <dc:creator>Axel Legay</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Alexandre D’Hondt, Charles Henry Bertrand Van Ouytsel, Axel Legay
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2024 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Alexandre D’Hondt, Charles Henry Bertrand Van Ouytsel, Axel Legay<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2024, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-64171-8_9">DOI 10.1007/978-3-031-64171-8_9</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-64171-8_9</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Extended Abstract: Assessing Language Models for Semantic Textual Similarity in Cybersecurity</title>
+      <link>https://doi.org/10.1007/978-3-031-64171-8_19</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-64171-8_19</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Arian Soltani</dc:creator>
+      <dc:creator>DJeff Kanda Nkashama</dc:creator>
+      <dc:creator>Jordan Felicien Masakuna</dc:creator>
+      <dc:creator>Marc Frappier</dc:creator>
+      <dc:creator>Pierre-Martin Tardif</dc:creator>
+      <dc:creator>Froduald Kabanza</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Arian Soltani, DJeff Kanda Nkashama, Jordan Felicien Masakuna, Marc Frappier, Pierre-Martin Tardif, Froduald Kabanza
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2024 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Arian Soltani, DJeff Kanda Nkashama, Jordan Felicien Masakuna, Marc Frappier, Pierre-Martin Tardif, Froduald Kabanza<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2024, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-64171-8_19">DOI 10.1007/978-3-031-64171-8_19</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-64171-8_19</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Extended Abstract: Assessing GNSS Vulnerabilities in Smart Grids</title>
+      <link>https://doi.org/10.1007/978-3-031-64171-8_28</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-64171-8_28</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Sine Canbolat</dc:creator>
+      <dc:creator>Clemens Fruböse</dc:creator>
+      <dc:creator>Ghada Elbez</dc:creator>
+      <dc:creator>Veit Hagenmeyer</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Sine Canbolat, Clemens Fruböse, Ghada Elbez, Veit Hagenmeyer
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2024 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sine Canbolat, Clemens Fruböse, Ghada Elbez, Veit Hagenmeyer<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2024, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-64171-8_28">DOI 10.1007/978-3-031-64171-8_28</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-64171-8_28</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Extended Abstract: A Transfer Learning-Based Training Approach for DGA Classification</title>
+      <link>https://doi.org/10.1007/978-3-031-64171-8_20</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-64171-8_20</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Arthur Drichel</dc:creator>
+      <dc:creator>Benedikt von Querfurth</dc:creator>
+      <dc:creator>Ulrike Meyer</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Arthur Drichel, Benedikt von Querfurth, Ulrike Meyer
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2024 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Arthur Drichel, Benedikt von Querfurth, Ulrike Meyer<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2024, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-64171-8_20">DOI 10.1007/978-3-031-64171-8_20</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-64171-8_20</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Exceptional Interprocedural Control Flow Graphs for x86-64 Binaries</title>
+      <link>https://doi.org/10.1007/978-3-031-64171-8_1</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-64171-8_1</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Joshua Bockenek</dc:creator>
+      <dc:creator>Freek Verbeek</dc:creator>
+      <dc:creator>Binoy Ravindran</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Joshua Bockenek, Freek Verbeek, Binoy Ravindran
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2024 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Joshua Bockenek, Freek Verbeek, Binoy Ravindran<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2024, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-64171-8_1">DOI 10.1007/978-3-031-64171-8_1</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-64171-8_1</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Evading Userland API Hooking, Again: Novel Attacks and a Principled Defense Method</title>
+      <link>https://doi.org/10.1007/978-3-031-64171-8_8</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-64171-8_8</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Cristian Assaiante</dc:creator>
+      <dc:creator>Simone Nicchi</dc:creator>
+      <dc:creator>Daniele Cono D’Elia</dc:creator>
+      <dc:creator>Leonardo Querzoni</dc:creator>
+      <category>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</category>
+      <description>Authors: Cristian Assaiante, Simone Nicchi, Daniele Cono D’Elia, Leonardo Querzoni
+Conference on Detection of Intrusions and Malware, and Vulnerability Assessment — 2024 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Cristian Assaiante, Simone Nicchi, Daniele Cono D’Elia, Leonardo Querzoni<br/><strong>Venue:</strong> Conference on Detection of Intrusions and Malware, and Vulnerability Assessment (DIMVA), 2024, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-64171-8_8">DOI 10.1007/978-3-031-64171-8_8</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-64171-8_8</prism:doi>
+      <sec:venue>Conference on Detection of Intrusions and Malware, and Vulnerability Assessment</sec:venue>
+      <sec:acronym>DIMVA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+  </channel>
+</rss>

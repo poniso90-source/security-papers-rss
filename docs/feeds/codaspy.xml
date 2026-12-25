@@ -1,0 +1,1416 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ACM Conference on Data and Application Security and Privacy (CODASPY) — Research Papers</title>
+    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <description>Individual research papers from ACM Conference on Data and Application Security and Privacy (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/codaspy.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>VSMEx: A Collection Tool and a Dataset of Malicious VS Code Extensions: Data/Toolset Paper</title>
+      <link>https://doi.org/10.1145/3800506.3803487</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803487</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Kotaiba Alachkar</dc:creator>
+      <dc:creator>Dirk Gaastra</dc:creator>
+      <dc:creator>Olga Gadyatskaya</dc:creator>
+      <dc:creator>Eduardo Barbaro</dc:creator>
+      <dc:creator>Michel van Eeten</dc:creator>
+      <dc:creator>Yury Zhauniarovich</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Kotaiba Alachkar, Dirk Gaastra, Olga Gadyatskaya, Eduardo Barbaro, Michel van Eeten, Yury Zhauniarovich
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kotaiba Alachkar, Dirk Gaastra, Olga Gadyatskaya, Eduardo Barbaro, Michel van Eeten, Yury Zhauniarovich<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803487">DOI 10.1145/3800506.3803487</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803487</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>VRSafe: A Secure Virtual Keyboard to Mitigate Keystroke Inference in Virtual Reality</title>
+      <link>https://doi.org/10.1145/3800506.3803489</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803489</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Yijun Yuan</dc:creator>
+      <dc:creator>Na Du</dc:creator>
+      <dc:creator>Adam J. Lee</dc:creator>
+      <dc:creator>Balaji Palanisamy</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Yijun Yuan, Na Du, Adam J. Lee, Balaji Palanisamy
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yijun Yuan, Na Du, Adam J. Lee, Balaji Palanisamy<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803489">DOI 10.1145/3800506.3803489</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803489</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Securing Access Control in 5G and Beyond with Zero Trust</title>
+      <link>https://doi.org/10.1145/3800506.3803516</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803516</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Sudip Maitra</dc:creator>
+      <dc:creator>Kenechukwu Nwodo</dc:creator>
+      <dc:creator>Tolga Atalay</dc:creator>
+      <dc:creator>Angelos Stavrou</dc:creator>
+      <dc:creator>Haining Wang</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Sudip Maitra, Kenechukwu Nwodo, Tolga Atalay, Angelos Stavrou, Haining Wang
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sudip Maitra, Kenechukwu Nwodo, Tolga Atalay, Angelos Stavrou, Haining Wang<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803516">DOI 10.1145/3800506.3803516</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803516</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Ethical Dimension of Privacy in the Digital Space</title>
+      <link>https://doi.org/10.1145/3800506.3803519</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803519</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Paola Inverardi</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Paola Inverardi
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Paola Inverardi<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803519">DOI 10.1145/3800506.3803519</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803519</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Security Barriers to Trustworthy AI-Driven Cyber Threat Intelligence in Finance: Evidence from Practitioners</title>
+      <link>https://doi.org/10.1145/3800506.3803505</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803505</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Emir Karaosman</dc:creator>
+      <dc:creator>Advije Rizvani</dc:creator>
+      <dc:creator>Irdin Pekaric</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Emir Karaosman, Advije Rizvani, Irdin Pekaric
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Emir Karaosman, Advije Rizvani, Irdin Pekaric<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803505">DOI 10.1145/3800506.3803505</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803505</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Secure Sparse Matrix Multiplications and their Applications to Privacy-Preserving Machine Learning</title>
+      <link>https://doi.org/10.1145/3800506.3803493</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803493</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Marc Damie</dc:creator>
+      <dc:creator>Florian Hahn</dc:creator>
+      <dc:creator>Andreas Peter</dc:creator>
+      <dc:creator>Jan Ramon</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Marc Damie, Florian Hahn, Andreas Peter, Jan Ramon
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Marc Damie, Florian Hahn, Andreas Peter, Jan Ramon<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803493">DOI 10.1145/3800506.3803493</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803493</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SecRL-Prune: Structured Reinforcement Learning–Based Pruning of CodeLLMs for Preserving Adversarial Code Mutation</title>
+      <link>https://doi.org/10.1145/3800506.3803508</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803508</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Parsa Memarzadehsaghezi</dc:creator>
+      <dc:creator>Pooria Madani</dc:creator>
+      <dc:creator>Khalil El-Khatib</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Parsa Memarzadehsaghezi, Pooria Madani, Khalil El-Khatib
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Parsa Memarzadehsaghezi, Pooria Madani, Khalil El-Khatib<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803508">DOI 10.1145/3800506.3803508</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803508</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Practical Type Inference: High-Throughput Recovery of Real-World Structures and Function Signatures</title>
+      <link>https://doi.org/10.1145/3800506.3803501</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803501</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Lukas Seidel</dc:creator>
+      <dc:creator>Sam L. Thomas</dc:creator>
+      <dc:creator>Konrad Rieck</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Lukas Seidel, Sam L. Thomas, Konrad Rieck
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Lukas Seidel, Sam L. Thomas, Konrad Rieck<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803501">DOI 10.1145/3800506.3803501</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803501</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Post-Processing for Utility Improvement under Personalized Local Differential Privacy</title>
+      <link>https://doi.org/10.1145/3800506.3803503</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803503</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Cagdas Parlak</dc:creator>
+      <dc:creator>Dicle Ceylan</dc:creator>
+      <dc:creator>Berkay Kemal Balioglu</dc:creator>
+      <dc:creator>Alireza Khodaie</dc:creator>
+      <dc:creator>M. Emre Gursoy</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Cagdas Parlak, Dicle Ceylan, Berkay Kemal Balioglu, Alireza Khodaie, M. Emre Gursoy
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Cagdas Parlak, Dicle Ceylan, Berkay Kemal Balioglu, Alireza Khodaie, M. Emre Gursoy<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803503">DOI 10.1145/3800506.3803503</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803503</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Optimus: A Robust Defense Framework for Mitigating Toxicity while Fine-Tuning Conversational AI</title>
+      <link>https://doi.org/10.1145/3800506.3803509</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803509</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Aravind Cheruvu</dc:creator>
+      <dc:creator>Shravya Kanchi</dc:creator>
+      <dc:creator>Sifat Muhammad Abdullah</dc:creator>
+      <dc:creator>Nicholas Ka-Shing Kong</dc:creator>
+      <dc:creator>Daphne Yao</dc:creator>
+      <dc:creator>Murtuza Jadliwala</dc:creator>
+      <dc:creator>Bimal Viswanath</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Aravind Cheruvu, Shravya Kanchi, Sifat Muhammad Abdullah, Nicholas Ka-Shing Kong, Daphne Yao, Murtuza Jadliwala, Bimal Viswanath
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Aravind Cheruvu, Shravya Kanchi, Sifat Muhammad Abdullah, Nicholas Ka-Shing Kong, Daphne Yao, Murtuza Jadliwala, Bimal Viswanath<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803509">DOI 10.1145/3800506.3803509</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803509</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MoE-T: Dependency Graph-Gated Mixture of Experts for Tabular Generation with Functional Dependency</title>
+      <link>https://doi.org/10.1145/3800506.3803499</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803499</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Mary Grace Dhooghe</dc:creator>
+      <dc:creator>Murat Kantarcioglu</dc:creator>
+      <dc:creator>Bhavani Thuraisingham</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Mary Grace Dhooghe, Murat Kantarcioglu, Bhavani Thuraisingham
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mary Grace Dhooghe, Murat Kantarcioglu, Bhavani Thuraisingham<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803499">DOI 10.1145/3800506.3803499</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803499</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Mining for the Minimum Number of Roles from Hard Inputs</title>
+      <link>https://doi.org/10.1145/3800506.3803506</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803506</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Puneet Gill</dc:creator>
+      <dc:creator>Mahesh Tripunitara</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Puneet Gill, Mahesh Tripunitara
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Puneet Gill, Mahesh Tripunitara<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803506">DOI 10.1145/3800506.3803506</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803506</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Measuring the Robustness of Audio Deepfake Detection under Real-World Corruption</title>
+      <link>https://doi.org/10.1145/3800506.3803494</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803494</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Xiang Li</dc:creator>
+      <dc:creator>Pin-Yu Chen</dc:creator>
+      <dc:creator>Wenqi Wei</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Xiang Li, Pin-Yu Chen, Wenqi Wei
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiang Li, Pin-Yu Chen, Wenqi Wei<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803494">DOI 10.1145/3800506.3803494</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803494</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Local Privacy Laws in a Globalized World</title>
+      <link>https://doi.org/10.1145/3800506.3803491</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803491</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Shantanu Sharma</dc:creator>
+      <dc:creator>Ethan Myers</dc:creator>
+      <dc:creator>Lorenzo De Carli</dc:creator>
+      <dc:creator>Ritwik Banerjee</dc:creator>
+      <dc:creator>Indrakshi Ray</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Shantanu Sharma, Ethan Myers, Lorenzo De Carli, Ritwik Banerjee, Indrakshi Ray
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shantanu Sharma, Ethan Myers, Lorenzo De Carli, Ritwik Banerjee, Indrakshi Ray<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803491">DOI 10.1145/3800506.3803491</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803491</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Leaky Apps: Targeted Deanonymization on Mobile Phones</title>
+      <link>https://doi.org/10.1145/3800506.3803502</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803502</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Robert Blacha</dc:creator>
+      <dc:creator>Yossi Oren</dc:creator>
+      <dc:creator>Reza Curtmola</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Robert Blacha, Yossi Oren, Reza Curtmola
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Robert Blacha, Yossi Oren, Reza Curtmola<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803502">DOI 10.1145/3800506.3803502</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803502</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>KnitFuzz: LLM-guided Kernel Fuzzing via Context-Sensitive Socket System Calls</title>
+      <link>https://doi.org/10.1145/3800506.3803511</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803511</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Siwei Zhang</dc:creator>
+      <dc:creator>Endadul Hoque</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Siwei Zhang, Endadul Hoque
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Siwei Zhang, Endadul Hoque<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803511">DOI 10.1145/3800506.3803511</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803511</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Infrastructure as Compromise: Abusing Residual Trust in Infrastructure as Code Tools</title>
+      <link>https://doi.org/10.1145/3800506.3803500</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803500</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Ruining Yang</dc:creator>
+      <dc:creator>Narong Chaiwut</dc:creator>
+      <dc:creator>Nick Nikiforakis</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Ruining Yang, Narong Chaiwut, Nick Nikiforakis
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ruining Yang, Narong Chaiwut, Nick Nikiforakis<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803500">DOI 10.1145/3800506.3803500</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803500</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>How Practitioners Assess Software System Security</title>
+      <link>https://doi.org/10.1145/3800506.3803504</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803504</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Arina Kudriavtseva</dc:creator>
+      <dc:creator>Olga Gadyatskaya</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Arina Kudriavtseva, Olga Gadyatskaya
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Arina Kudriavtseva, Olga Gadyatskaya<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803504">DOI 10.1145/3800506.3803504</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803504</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Hidden Elo: Private Matchmaking through Encrypted Rating Systems</title>
+      <link>https://doi.org/10.1145/3800506.3803498</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803498</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Mindaugas Budzys</dc:creator>
+      <dc:creator>Bin Liu</dc:creator>
+      <dc:creator>Antonis Michalas</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Mindaugas Budzys, Bin Liu, Antonis Michalas
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mindaugas Budzys, Bin Liu, Antonis Michalas<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803498">DOI 10.1145/3800506.3803498</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803498</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>From See to Shield: ML-Assisted Fine-Grained Access Control for Visual Data: Data/Toolset Paper</title>
+      <link>https://doi.org/10.1145/3800506.3803488</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803488</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Mete Harun Akcay</dc:creator>
+      <dc:creator>Buse Atli</dc:creator>
+      <dc:creator>Siddharth Prakash Rao</dc:creator>
+      <dc:creator>Alexandros Bakas</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Mete Harun Akcay, Buse Atli, Siddharth Prakash Rao, Alexandros Bakas
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mete Harun Akcay, Buse Atli, Siddharth Prakash Rao, Alexandros Bakas<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803488">DOI 10.1145/3800506.3803488</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803488</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Formal Verification of Peer-Assisted FIDO2 Passkey Recovery Protocol with Tamarin</title>
+      <link>https://doi.org/10.1145/3800506.3803497</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803497</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Murat Sekmen</dc:creator>
+      <dc:creator>Kemal Bicakci</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Murat Sekmen, Kemal Bicakci
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Murat Sekmen, Kemal Bicakci<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803497">DOI 10.1145/3800506.3803497</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803497</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Explainability-Driven Image Anonymization in Latent Space (EDIALS)</title>
+      <link>https://doi.org/10.1145/3800506.3803492</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803492</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Younas Khan</dc:creator>
+      <dc:creator>Anna Monreale</dc:creator>
+      <dc:creator>Carlo Metta</dc:creator>
+      <dc:creator>David Sánchez</dc:creator>
+      <dc:creator>Josep Domingo-Ferrer</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Younas Khan, Anna Monreale, Carlo Metta, David Sánchez, Josep Domingo-Ferrer
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Younas Khan, Anna Monreale, Carlo Metta, David Sánchez, Josep Domingo-Ferrer<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803492">DOI 10.1145/3800506.3803492</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803492</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Does Anonymity Love the Chat Groups?</title>
+      <link>https://doi.org/10.1145/3800506.3803513</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803513</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Marc Roßberger</dc:creator>
+      <dc:creator>Doğan Kesdoğan</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Marc Roßberger, Doğan Kesdoğan
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Marc Roßberger, Doğan Kesdoğan<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803513">DOI 10.1145/3800506.3803513</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803513</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Demystifying LLM API Misuses: A Lifecycle-Based Empirical Study on Real-World Android Apps</title>
+      <link>https://doi.org/10.1145/3800506.3803496</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803496</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Jinghang Wen</dc:creator>
+      <dc:creator>Qingchuan Zhao</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Jinghang Wen, Qingchuan Zhao
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jinghang Wen, Qingchuan Zhao<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803496">DOI 10.1145/3800506.3803496</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803496</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>DeCerts: Secure and Fine-grained CDN Delegation</title>
+      <link>https://doi.org/10.1145/3800506.3803507</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803507</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Ethan Thompson</dc:creator>
+      <dc:creator>Ali Sadeghi Jahromi</dc:creator>
+      <dc:creator>AbdelRahman Abdou</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Ethan Thompson, Ali Sadeghi Jahromi, AbdelRahman Abdou
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ethan Thompson, Ali Sadeghi Jahromi, AbdelRahman Abdou<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803507">DOI 10.1145/3800506.3803507</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803507</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>BinType: Type based Indirect Call Target Refinement on Binary Programs</title>
+      <link>https://doi.org/10.1145/3800506.3803514</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803514</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Sun Hyoung Kim</dc:creator>
+      <dc:creator>Dongrui Zeng</dc:creator>
+      <dc:creator>Monika Santra</dc:creator>
+      <dc:creator>Gang Tan</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Sun Hyoung Kim, Dongrui Zeng, Monika Santra, Gang Tan
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sun Hyoung Kim, Dongrui Zeng, Monika Santra, Gang Tan<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803514">DOI 10.1145/3800506.3803514</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803514</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>AUTOMal: An LLM-Based Automated Feature Engineering Framework for Efficient Malware Detection at the Edge</title>
+      <link>https://doi.org/10.1145/3800506.3803517</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803517</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Nguyen Khanh Son</dc:creator>
+      <dc:creator>Christian Rondanini</dc:creator>
+      <dc:creator>Barbara Carminati</dc:creator>
+      <dc:creator>Elena Ferrari</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Nguyen Khanh Son, Christian Rondanini, Barbara Carminati, Elena Ferrari
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Nguyen Khanh Son, Christian Rondanini, Barbara Carminati, Elena Ferrari<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803517">DOI 10.1145/3800506.3803517</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803517</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>An Evolutionary Black-Box Framework for Adversarial Prompt Generation in Large Language Models</title>
+      <link>https://doi.org/10.1145/3800506.3803495</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803495</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Qiyang Sun</dc:creator>
+      <dc:creator>Erisa Karafili</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Qiyang Sun, Erisa Karafili
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Qiyang Sun, Erisa Karafili<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803495">DOI 10.1145/3800506.3803495</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803495</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Active Learning of Negative Relationship-Based Authorizations</title>
+      <link>https://doi.org/10.1145/3800506.3803515</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803515</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Ferhat Demirkiran</dc:creator>
+      <dc:creator>Amir Masoumzadeh</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Ferhat Demirkiran, Amir Masoumzadeh
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ferhat Demirkiran, Amir Masoumzadeh<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803515">DOI 10.1145/3800506.3803515</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803515</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A Reality Check on SBOM-based Vulnerability Management: An Empirical Study and A Path Forward</title>
+      <link>https://doi.org/10.1145/3800506.3803490</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803490</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Li Zhou</dc:creator>
+      <dc:creator>Marc Dacier</dc:creator>
+      <dc:creator>Charalambos Konstantinou</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Li Zhou, Marc Dacier, Charalambos Konstantinou
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Li Zhou, Marc Dacier, Charalambos Konstantinou<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803490">DOI 10.1145/3800506.3803490</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803490</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A Modular HRL Agent for Automated Pentesting with Specialized Policies: A Maritime use case</title>
+      <link>https://doi.org/10.1145/3800506.3803510</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803510</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Marc-Antoine Faillon</dc:creator>
+      <dc:creator>Julien Francq</dc:creator>
+      <dc:creator>Nora Boulahia-Cuppens</dc:creator>
+      <dc:creator>Frédéric Cuppens</dc:creator>
+      <dc:creator>Reda Yaich</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Marc-Antoine Faillon, Julien Francq, Nora Boulahia-Cuppens, Frédéric Cuppens, Reda Yaich
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Marc-Antoine Faillon, Julien Francq, Nora Boulahia-Cuppens, Frédéric Cuppens, Reda Yaich<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803510">DOI 10.1145/3800506.3803510</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803510</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A Comparative Analysis of Third-Party Script Behaviour in Consent-Based and Implicit Web Tracking</title>
+      <link>https://doi.org/10.1145/3800506.3803512</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803512</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Chongwen Ma</dc:creator>
+      <dc:creator>Yuan Cheng</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Chongwen Ma, Yuan Cheng
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Chongwen Ma, Yuan Cheng<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803512">DOI 10.1145/3800506.3803512</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803512</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>30+ Years of Malicious Cryptography</title>
+      <link>https://doi.org/10.1145/3800506.3803518</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3800506.3803518</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Moti Yung</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Moti Yung
+ACM Conference on Data and Application Security and Privacy — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Moti Yung<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3800506.3803518">DOI 10.1145/3800506.3803518</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3800506.3803518</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>WikiPhish: A Diverse Wikipedia-Based Dataset for Phishing Website Detection: Data/Toolset Paper</title>
+      <link>https://doi.org/10.1145/3626232.3653283</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3626232.3653283</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Gabriel Loiseau</dc:creator>
+      <dc:creator>Valentin Lefils</dc:creator>
+      <dc:creator>Maxime Meyer</dc:creator>
+      <dc:creator>Damien Riquet</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Gabriel Loiseau, Valentin Lefils, Maxime Meyer, Damien Riquet
+ACM Conference on Data and Application Security and Privacy — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Gabriel Loiseau, Valentin Lefils, Maxime Meyer, Damien Riquet<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3626232.3653283">DOI 10.1145/3626232.3653283</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3626232.3653283</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Why You've Got Mail: Evaluating Inbox Privacy Implications of Email Marketing Practices in Online Apps and Services</title>
+      <link>https://doi.org/10.1145/3714393.3726516</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3714393.3726516</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Scott Seidenberger</dc:creator>
+      <dc:creator>Oluwasijibomi Ajisegiri</dc:creator>
+      <dc:creator>Noah Pursell</dc:creator>
+      <dc:creator>Fazil Raja</dc:creator>
+      <dc:creator>Anindya Maiti</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Scott Seidenberger, Oluwasijibomi Ajisegiri, Noah Pursell, Fazil Raja, Anindya Maiti
+ACM Conference on Data and Application Security and Privacy — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Scott Seidenberger, Oluwasijibomi Ajisegiri, Noah Pursell, Fazil Raja, Anindya Maiti<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3714393.3726516">DOI 10.1145/3714393.3726516</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3714393.3726516</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>VulPatrol: Interprocedural Vulnerability Detection and Localization through Semantic Graph Learning</title>
+      <link>https://doi.org/10.1145/3714393.3726509</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3714393.3726509</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Asmaa Hailane</dc:creator>
+      <dc:creator>Paria Shirani</dc:creator>
+      <dc:creator>Guy-Vincent Jourdan</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Asmaa Hailane, Paria Shirani, Guy-Vincent Jourdan
+ACM Conference on Data and Application Security and Privacy — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Asmaa Hailane, Paria Shirani, Guy-Vincent Jourdan<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3714393.3726509">DOI 10.1145/3714393.3726509</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3714393.3726509</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>VS-TEE: A Framework for Virtualizing TEEs in ARM Cloud Contexts</title>
+      <link>https://doi.org/10.1145/3714393.3726515</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3714393.3726515</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Matteo Zoia</dc:creator>
+      <dc:creator>Marco Cutecchia</dc:creator>
+      <dc:creator>Davide Rusconi</dc:creator>
+      <dc:creator>Andrea Monzani</dc:creator>
+      <dc:creator>Mirco Picca</dc:creator>
+      <dc:creator>Danilo Bruschi</dc:creator>
+      <dc:creator>Andrea Lanzi</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Matteo Zoia, Marco Cutecchia, Davide Rusconi, Andrea Monzani, Mirco Picca, Danilo Bruschi, Andrea Lanzi
+ACM Conference on Data and Application Security and Privacy — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Matteo Zoia, Marco Cutecchia, Davide Rusconi, Andrea Monzani, Mirco Picca, Danilo Bruschi, Andrea Lanzi<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3714393.3726515">DOI 10.1145/3714393.3726515</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3714393.3726515</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Using Venom to Flip the Coin and Peel the Onion: Measurement Tool and Dataset for Studying the Bitcoin - Dark Web Synergy: Data/Toolset Paper</title>
+      <link>https://doi.org/10.1145/3714393.3726488</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3714393.3726488</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Lukas Ingemarsson</dc:creator>
+      <dc:creator>Karl Duckert Karlsson</dc:creator>
+      <dc:creator>Niklas Carlsson</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Lukas Ingemarsson, Karl Duckert Karlsson, Niklas Carlsson
+ACM Conference on Data and Application Security and Privacy — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Lukas Ingemarsson, Karl Duckert Karlsson, Niklas Carlsson<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3714393.3726488">DOI 10.1145/3714393.3726488</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3714393.3726488</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Understanding Information Disclosure from Secure Computation Output: A Study of Average Salary Computation</title>
+      <link>https://doi.org/10.1145/3626232.3653280</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3626232.3653280</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Alessandro Baccarini</dc:creator>
+      <dc:creator>Marina Blanton</dc:creator>
+      <dc:creator>Shaofeng Zou</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Alessandro Baccarini, Marina Blanton, Shaofeng Zou
+ACM Conference on Data and Application Security and Privacy — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Alessandro Baccarini, Marina Blanton, Shaofeng Zou<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3626232.3653280">DOI 10.1145/3626232.3653280</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3626232.3653280</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Trilobyte: Plausibly Deniable Communications Through Single Player Games: Data/Toolset Paper</title>
+      <link>https://doi.org/10.1145/3714393.3726489</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3714393.3726489</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Yuzhou Feng</dc:creator>
+      <dc:creator>Sandeep Kiran Pinjala</dc:creator>
+      <dc:creator>Radu Sion</dc:creator>
+      <dc:creator>Bogdan Carbunar</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Yuzhou Feng, Sandeep Kiran Pinjala, Radu Sion, Bogdan Carbunar
+ACM Conference on Data and Application Security and Privacy — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yuzhou Feng, Sandeep Kiran Pinjala, Radu Sion, Bogdan Carbunar<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3714393.3726489">DOI 10.1145/3714393.3726489</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3714393.3726489</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Accurate and Stronger Local Differential Privacy for Federated Learning with Staircase Randomized Response</title>
+      <link>https://doi.org/10.1145/3626232.3653279</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3626232.3653279</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Matta Varun</dc:creator>
+      <dc:creator>Shuya Feng</dc:creator>
+      <dc:creator>Han Wang</dc:creator>
+      <dc:creator>Shamik Sural</dc:creator>
+      <dc:creator>Yuan Hong</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Matta Varun, Shuya Feng, Han Wang, Shamik Sural, Yuan Hong
+ACM Conference on Data and Application Security and Privacy — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Matta Varun, Shuya Feng, Han Wang, Shamik Sural, Yuan Hong<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3626232.3653279">DOI 10.1145/3626232.3653279</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3626232.3653279</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>To the Best of Knowledge and Belief: On Eventually Consistent Access Control</title>
+      <link>https://doi.org/10.1145/3714393.3726520</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3714393.3726520</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Florian Jacob</dc:creator>
+      <dc:creator>Hannes Hartenstein</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Florian Jacob, Hannes Hartenstein
+ACM Conference on Data and Application Security and Privacy — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Florian Jacob, Hannes Hartenstein<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3714393.3726520">DOI 10.1145/3714393.3726520</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3714393.3726520</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Ephemeral Threat: Assessing the Security of Algorithmic Trading Systems powered by Deep Learning</title>
+      <link>https://doi.org/10.1145/3714393.3726490</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3714393.3726490</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Advije Rizvani</dc:creator>
+      <dc:creator>Giovanni Apruzzese</dc:creator>
+      <dc:creator>Pavel Laskov</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Advije Rizvani, Giovanni Apruzzese, Pavel Laskov
+ACM Conference on Data and Application Security and Privacy — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Advije Rizvani, Giovanni Apruzzese, Pavel Laskov<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3714393.3726490">DOI 10.1145/3714393.3726490</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3714393.3726490</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Encryption Debate: An Enduring Struggle</title>
+      <link>https://doi.org/10.1145/3626232.3655998</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3626232.3655998</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Bart Preneel</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Bart Preneel
+ACM Conference on Data and Application Security and Privacy — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Bart Preneel<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3626232.3655998">DOI 10.1145/3626232.3655998</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3626232.3655998</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Avg-Act Swap and Plaintext Overflow Detection in Fully Homomorphic Operations Over Deep Circuits</title>
+      <link>https://doi.org/10.1145/3626232.3653277</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3626232.3653277</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Ihyun Nam</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Ihyun Nam
+ACM Conference on Data and Application Security and Privacy — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ihyun Nam<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3626232.3653277">DOI 10.1145/3626232.3653277</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3626232.3653277</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TerrARA: Automated Security Threat Modeling for Infrastructure as Code</title>
+      <link>https://doi.org/10.1145/3714393.3726494</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3714393.3726494</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Anh-Duy Tran</dc:creator>
+      <dc:creator>Laurens Sion</dc:creator>
+      <dc:creator>Koen Yskout</dc:creator>
+      <dc:creator>Wouter Joosen</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Anh-Duy Tran, Laurens Sion, Koen Yskout, Wouter Joosen
+ACM Conference on Data and Application Security and Privacy — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Anh-Duy Tran, Laurens Sion, Koen Yskout, Wouter Joosen<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3714393.3726494">DOI 10.1145/3714393.3726494</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3714393.3726494</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Stop Stealing My Data: Sanitizing Stego Channels in 3D Printing Design Files</title>
+      <link>https://doi.org/10.1145/3626232.3653276</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3626232.3653276</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Aleksandr Dolgavin</dc:creator>
+      <dc:creator>Mark Yampolskiy</dc:creator>
+      <dc:creator>Moti Yung</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Aleksandr Dolgavin, Mark Yampolskiy, Moti Yung
+ACM Conference on Data and Application Security and Privacy — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Aleksandr Dolgavin, Mark Yampolskiy, Moti Yung<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3626232.3653276">DOI 10.1145/3626232.3653276</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3626232.3653276</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Spend Your Budget Wisely: Towards an Intelligent Distribution of the Privacy Budget in Differentially Private Text Rewriting</title>
+      <link>https://doi.org/10.1145/3714393.3726504</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3714393.3726504</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Stephen Meisenbacher</dc:creator>
+      <dc:creator>Chaeeun Joy Lee</dc:creator>
+      <dc:creator>Florian Matthes</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Stephen Meisenbacher, Chaeeun Joy Lee, Florian Matthes
+ACM Conference on Data and Application Security and Privacy — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Stephen Meisenbacher, Chaeeun Joy Lee, Florian Matthes<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3714393.3726504">DOI 10.1145/3714393.3726504</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3714393.3726504</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SolRPDS: A Dataset for Analyzing Rug Pulls in Solana Decentralized Finance</title>
+      <link>https://doi.org/10.1145/3714393.3726487</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3714393.3726487</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Abdulrahman Alhaidari</dc:creator>
+      <dc:creator>Bhavani Kalal</dc:creator>
+      <dc:creator>Balaji Palanisamy</dc:creator>
+      <dc:creator>Shamik Sural</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Abdulrahman Alhaidari, Bhavani Kalal, Balaji Palanisamy, Shamik Sural
+ACM Conference on Data and Application Security and Privacy — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Abdulrahman Alhaidari, Bhavani Kalal, Balaji Palanisamy, Shamik Sural<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3714393.3726487">DOI 10.1145/3714393.3726487</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3714393.3726487</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SmishViz: Towards A Graph-based Visualization System for Monitoring and Characterizing Ongoing Smishing Threats</title>
+      <link>https://doi.org/10.1145/3714393.3726499</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3714393.3726499</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Seyed Mohammad Sanjari</dc:creator>
+      <dc:creator>Ashfak Md Shibli</dc:creator>
+      <dc:creator>Maraz Mia</dc:creator>
+      <dc:creator>Maanak Gupta</dc:creator>
+      <dc:creator>Mir Mehedi Ahsan Pritom</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Seyed Mohammad Sanjari, Ashfak Md Shibli, Maraz Mia, Maanak Gupta, Mir Mehedi Ahsan Pritom
+ACM Conference on Data and Application Security and Privacy — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Seyed Mohammad Sanjari, Ashfak Md Shibli, Maraz Mia, Maanak Gupta, Mir Mehedi Ahsan Pritom<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3714393.3726499">DOI 10.1145/3714393.3726499</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3714393.3726499</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Smishing Dataset I: Phishing SMS Dataset from Smishtank.com</title>
+      <link>https://doi.org/10.1145/3626232.3653282</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3626232.3653282</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Daniel Timko</dc:creator>
+      <dc:creator>Muhammad Lutfor Rahman</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Daniel Timko, Muhammad Lutfor Rahman
+ACM Conference on Data and Application Security and Privacy — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Daniel Timko, Muhammad Lutfor Rahman<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3626232.3653282">DOI 10.1145/3626232.3653282</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3626232.3653282</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SLIM-View: Sampling and Private Publishing of Multidimensional Databases</title>
+      <link>https://doi.org/10.1145/3626232.3653275</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3626232.3653275</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Ala Eddine Laouir</dc:creator>
+      <dc:creator>Abdessamad Imine</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Ala Eddine Laouir, Abdessamad Imine
+ACM Conference on Data and Application Security and Privacy — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ala Eddine Laouir, Abdessamad Imine<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3626232.3653275">DOI 10.1145/3626232.3653275</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3626232.3653275</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Sherlock: A Dataset for Process-aware Intrusion Detection Research on Power Grid Networks: Dataset Paper</title>
+      <link>https://doi.org/10.1145/3714393.3726006</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3714393.3726006</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Eric Wagner</dc:creator>
+      <dc:creator>Lennart Bader</dc:creator>
+      <dc:creator>Konrad Wolsing</dc:creator>
+      <dc:creator>Martin Serror</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Eric Wagner, Lennart Bader, Konrad Wolsing, Martin Serror
+ACM Conference on Data and Application Security and Privacy — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Eric Wagner, Lennart Bader, Konrad Wolsing, Martin Serror<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3714393.3726006">DOI 10.1145/3714393.3726006</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3714393.3726006</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SemFinder: A Semantics-Based Approach to Enhance Vulnerability Analysis in Web Applications</title>
+      <link>https://doi.org/10.1145/3714393.3726513</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3714393.3726513</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Neil P. Thimmaiah</dc:creator>
+      <dc:creator>Rigel Gjomemo</dc:creator>
+      <dc:creator>V.N. Venkatakrishnan</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Neil P. Thimmaiah, Rigel Gjomemo, V.N. Venkatakrishnan
+ACM Conference on Data and Application Security and Privacy — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Neil P. Thimmaiah, Rigel Gjomemo, V.N. Venkatakrishnan<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3714393.3726513">DOI 10.1145/3714393.3726513</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3714393.3726513</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Security Policy Generation and Verification through Large Language Models: A Proposal</title>
+      <link>https://doi.org/10.1145/3626232.3658635</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3626232.3658635</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Fabio Martinelli</dc:creator>
+      <dc:creator>Francesco Mercaldo</dc:creator>
+      <dc:creator>Luca Petrillo</dc:creator>
+      <dc:creator>Antonella Santone</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Fabio Martinelli, Francesco Mercaldo, Luca Petrillo, Antonella Santone
+ACM Conference on Data and Application Security and Privacy — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Fabio Martinelli, Francesco Mercaldo, Luca Petrillo, Antonella Santone<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3626232.3658635">DOI 10.1145/3626232.3658635</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3626232.3658635</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Secure and Efficient Video Inferences with Compressed 3-Dimensional Deep Neural Networks</title>
+      <link>https://doi.org/10.1145/3714393.3726505</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3714393.3726505</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Bingyu Liu</dc:creator>
+      <dc:creator>Ali Arastehfard</dc:creator>
+      <dc:creator>Rujia Wang</dc:creator>
+      <dc:creator>Weiran Liu</dc:creator>
+      <dc:creator>Zhongjie Ba</dc:creator>
+      <dc:creator>Shanglin Zhou</dc:creator>
+      <dc:creator>Yuan Hong</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Bingyu Liu, Ali Arastehfard, Rujia Wang, Weiran Liu, Zhongjie Ba, Shanglin Zhou, Yuan Hong
+ACM Conference on Data and Application Security and Privacy — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Bingyu Liu, Ali Arastehfard, Rujia Wang, Weiran Liu, Zhongjie Ba, Shanglin Zhou, Yuan Hong<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3714393.3726505">DOI 10.1145/3714393.3726505</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3714393.3726505</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Risky Cohabitation: Understanding and Addressing Over-privilege Risks of Commodity Application Virtualization Platforms in Android</title>
+      <link>https://doi.org/10.1145/3626232.3653274</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3626232.3653274</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Shou-Ching Hsiao</dc:creator>
+      <dc:creator>Shih-Wei Li</dc:creator>
+      <dc:creator>Hsu-Chun Hsiao</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Shou-Ching Hsiao, Shih-Wei Li, Hsu-Chun Hsiao
+ACM Conference on Data and Application Security and Privacy — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shou-Ching Hsiao, Shih-Wei Li, Hsu-Chun Hsiao<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3626232.3653274">DOI 10.1145/3626232.3653274</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3626232.3653274</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Remote Registration of Multiple Authenticators</title>
+      <link>https://doi.org/10.1145/3626232.3653273</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3626232.3653273</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Yongqi Wang</dc:creator>
+      <dc:creator>Thalia Laing</dc:creator>
+      <dc:creator>José Moreira</dc:creator>
+      <dc:creator>Mark D. Ryan</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Yongqi Wang, Thalia Laing, José Moreira, Mark D. Ryan
+ACM Conference on Data and Application Security and Privacy — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yongqi Wang, Thalia Laing, José Moreira, Mark D. Ryan<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3626232.3653273">DOI 10.1145/3626232.3653273</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3626232.3653273</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Re-pseudonymization Strategies for Smart Meter Data Are Not Robust to Deep Learning Profiling Attacks</title>
+      <link>https://doi.org/10.1145/3626232.3653272</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3626232.3653272</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Ana-Maria Cretu</dc:creator>
+      <dc:creator>Miruna Rusu</dc:creator>
+      <dc:creator>Yves-Alexandre de Montjoye</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Ana-Maria Cretu, Miruna Rusu, Yves-Alexandre de Montjoye
+ACM Conference on Data and Application Security and Privacy — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ana-Maria Cretu, Miruna Rusu, Yves-Alexandre de Montjoye<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3626232.3653272">DOI 10.1145/3626232.3653272</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3626232.3653272</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Protecting DeFi Platforms against Non-Price Flash Loan Attacks</title>
+      <link>https://doi.org/10.1145/3714393.3726503</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3714393.3726503</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Abdulrahman Alhaidari</dc:creator>
+      <dc:creator>Balaji Palanisamy</dc:creator>
+      <dc:creator>Prashant Krishnamurthy</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Abdulrahman Alhaidari, Balaji Palanisamy, Prashant Krishnamurthy
+ACM Conference on Data and Application Security and Privacy — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Abdulrahman Alhaidari, Balaji Palanisamy, Prashant Krishnamurthy<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3714393.3726503">DOI 10.1145/3714393.3726503</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3714393.3726503</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+  </channel>
+</rss>

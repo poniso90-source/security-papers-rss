@@ -1,0 +1,1497 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>International Symposium on Computer Architecture (ISCA) — Research Papers</title>
+    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <description>Individual research papers from International Symposium on Computer Architecture (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/isca.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Zero-Copy GEMM-Based Fast Convolution</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00032</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00032</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Caio Salvador Rohwedder</dc:creator>
+      <dc:creator>João P. L. De Carvalho</dc:creator>
+      <dc:creator>José Nelson Amaral</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Caio Salvador Rohwedder, João P. L. De Carvalho, José Nelson Amaral
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Caio Salvador Rohwedder, João P. L. De Carvalho, José Nelson Amaral<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00032">DOI 10.1109/sbac-pad70266.2026.00032</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00032</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>YABLT: Modeling Memory Bandwidth Effects by Limiting CPU Bandwidth Availability</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00024</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00024</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Francesco Sgherzi</dc:creator>
+      <dc:creator>Nicolas Bouton</dc:creator>
+      <dc:creator>Julie Gaspar</dc:creator>
+      <dc:creator>Clement Gavoille</dc:creator>
+      <dc:creator>Alexis Laplanche</dc:creator>
+      <dc:creator>Vijendra Singh</dc:creator>
+      <dc:creator>Etienne Renault</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Francesco Sgherzi, Nicolas Bouton, Julie Gaspar, Clement Gavoille, Alexis Laplanche, Vijendra Singh, Etienne Renault
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Francesco Sgherzi, Nicolas Bouton, Julie Gaspar, Clement Gavoille, Alexis Laplanche, Vijendra Singh, Etienne Renault<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00024">DOI 10.1109/sbac-pad70266.2026.00024</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00024</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Volatility Tax: Quantifying Token-Escrow Risk in Decentralised Compute Markets</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00016</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00016</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Zeba Mahmood</dc:creator>
+      <dc:creator>Stephan Recker</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Zeba Mahmood, Stephan Recker
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zeba Mahmood, Stephan Recker<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00016">DOI 10.1109/sbac-pad70266.2026.00016</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00016</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Fallacy of Independent Ceilings: Characterizing Coupled Load-Branch Stall Interaction</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00033</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00033</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Matthew Constant</dc:creator>
+      <dc:creator>Resit Sendag</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Matthew Constant, Resit Sendag
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Matthew Constant, Resit Sendag<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00033">DOI 10.1109/sbac-pad70266.2026.00033</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00033</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Speedup and Energy benchmarks of GPU and SIMD spectral finite-element method</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00035</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00035</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Tom Budon</dc:creator>
+      <dc:creator>Florent De Martin</dc:creator>
+      <dc:creator>Sylvain Jubertie</dc:creator>
+      <dc:creator>Sébastien Limet</dc:creator>
+      <dc:creator>Emmanuel Melin</dc:creator>
+      <dc:creator>Shuaitao Wang</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Tom Budon, Florent De Martin, Sylvain Jubertie, Sébastien Limet, Emmanuel Melin, Shuaitao Wang
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tom Budon, Florent De Martin, Sylvain Jubertie, Sébastien Limet, Emmanuel Melin, Shuaitao Wang<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00035">DOI 10.1109/sbac-pad70266.2026.00035</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00035</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Resource-Aware Model Selection for Scalable Indoor Localization on HPC Platforms</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00036</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00036</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Fukuharu Tanaka</dc:creator>
+      <dc:creator>Hamada Rizk</dc:creator>
+      <dc:creator>Moustafa Youssef</dc:creator>
+      <dc:creator>Hirozumi Yamaguchi</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Fukuharu Tanaka, Hamada Rizk, Moustafa Youssef, Hirozumi Yamaguchi
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Fukuharu Tanaka, Hamada Rizk, Moustafa Youssef, Hirozumi Yamaguchi<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00036">DOI 10.1109/sbac-pad70266.2026.00036</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00036</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Program Committee and Additional Reviewers</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00008</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00008</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <category>International Symposium on Computer Architecture</category>
+      <description>International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00008">DOI 10.1109/sbac-pad70266.2026.00008</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00008</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Predicting the Effectiveness of GPU Sharing for AI Inference on Aurora</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00023</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00023</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Matheus M. Costa</dc:creator>
+      <dc:creator>Sandro Rigo</dc:creator>
+      <dc:creator>Antigoni Georgiadou</dc:creator>
+      <dc:creator>Bronson Messer</dc:creator>
+      <dc:creator>Philippe O. A. Navaux</dc:creator>
+      <dc:creator>Silvio Rizzi</dc:creator>
+      <dc:creator>Arthur F. Lorenzon</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Matheus M. Costa, Sandro Rigo, Antigoni Georgiadou, Bronson Messer, Philippe O. A. Navaux, Silvio Rizzi, Arthur F. Lorenzon
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Matheus M. Costa, Sandro Rigo, Antigoni Georgiadou, Bronson Messer, Philippe O. A. Navaux, Silvio Rizzi, Arthur F. Lorenzon<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00023">DOI 10.1109/sbac-pad70266.2026.00023</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00023</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Phoning Home: Repatriating output from cloud jobs with a user-level, provider-agnostic data transfer tool</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00041</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00041</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Fabio Souza</dc:creator>
+      <dc:creator>Daniel M.B. Sodré</dc:creator>
+      <dc:creator>João Paulo</dc:creator>
+      <dc:creator>Ricardo Macedo</dc:creator>
+      <dc:creator>Cristina Boeres</dc:creator>
+      <dc:creator>Vinod E.F. Rebello</dc:creator>
+      <dc:creator>Felipe A. Portella</dc:creator>
+      <dc:creator>Paulo J.B. Estrela</dc:creator>
+      <dc:creator>Renzo Q. Malini</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Fabio Souza, Daniel M.B. Sodré, João Paulo, Ricardo Macedo, Cristina Boeres, Vinod E.F. Rebello, Felipe A. Portella, Paulo J.B. Estrela, Renzo Q. Malini
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Fabio Souza, Daniel M.B. Sodré, João Paulo, Ricardo Macedo, Cristina Boeres, Vinod E.F. Rebello, Felipe A. Portella, Paulo J.B. Estrela, Renzo Q. Malini<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00041">DOI 10.1109/sbac-pad70266.2026.00041</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00041</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Optimization of Resource Efficiency in HPC: Exploiting Single Precision in Geophysical Simulations</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00015</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00015</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Ana Clara Lannes</dc:creator>
+      <dc:creator>Bernardo Pereira</dc:creator>
+      <dc:creator>Alfredo Goldman</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Ana Clara Lannes, Bernardo Pereira, Alfredo Goldman
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ana Clara Lannes, Bernardo Pereira, Alfredo Goldman<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00015">DOI 10.1109/sbac-pad70266.2026.00015</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00015</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Offloading Floating-Point Based Collective Operations to Programmable Logic for Distributed Learning</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00009</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00009</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Chanaka Hettige</dc:creator>
+      <dc:creator>Martin Swany</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Chanaka Hettige, Martin Swany
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Chanaka Hettige, Martin Swany<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00009">DOI 10.1109/sbac-pad70266.2026.00009</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00009</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>New techniques to reduce cache interference in real-time mixed-criticality systems on multicore platforms</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00018</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00018</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Tamara Lugo</dc:creator>
+      <dc:creator>Javier Fernández</dc:creator>
+      <dc:creator>Jesus Carretero</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Tamara Lugo, Javier Fernández, Jesus Carretero
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tamara Lugo, Javier Fernández, Jesus Carretero<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00018">DOI 10.1109/sbac-pad70266.2026.00018</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00018</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MPI-Based 3D Anisotropic RTM with Fletcher’s Method and Ghost Cell Halo Exchange</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00034</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00034</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Vinícius Daniel Spadotto</dc:creator>
+      <dc:creator>Lucas Mello Schnorr</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Vinícius Daniel Spadotto, Lucas Mello Schnorr
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Vinícius Daniel Spadotto, Lucas Mello Schnorr<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00034">DOI 10.1109/sbac-pad70266.2026.00034</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00034</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>METRIC-AI: A semi-autonomous advisor for systems with dynamic resource management</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00027</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00027</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Alberto Cascajo</dc:creator>
+      <dc:creator>Javier Fernandez</dc:creator>
+      <dc:creator>David E. Singh</dc:creator>
+      <dc:creator>Jesus Carretero</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Alberto Cascajo, Javier Fernandez, David E. Singh, Jesus Carretero
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Alberto Cascajo, Javier Fernandez, David E. Singh, Jesus Carretero<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00027">DOI 10.1109/sbac-pad70266.2026.00027</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00027</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Message from the Program Chairs</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00006</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00006</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <category>International Symposium on Computer Architecture</category>
+      <description>International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00006">DOI 10.1109/sbac-pad70266.2026.00006</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00006</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>LUTstructions: Fast-Reconfigurable FPGA-Based Instructions</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00020</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00020</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Philippos Papaphilippou</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Philippos Papaphilippou
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Philippos Papaphilippou<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00020">DOI 10.1109/sbac-pad70266.2026.00020</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00020</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Leveraging Dynamic Resource Management for Energy Efficiency: To Speed-up or To Green-up</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00039</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00039</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Paula Sánchez-Checa</dc:creator>
+      <dc:creator>Jesus Carretero</dc:creator>
+      <dc:creator>David E. Singh</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Paula Sánchez-Checa, Jesus Carretero, David E. Singh
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Paula Sánchez-Checa, Jesus Carretero, David E. Singh<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00039">DOI 10.1109/sbac-pad70266.2026.00039</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00039</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Implementation and Acceleration of MLP-Based IDS for FPGA</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00019</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00019</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Yusuf Tekin</dc:creator>
+      <dc:creator>Berna Örs</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Yusuf Tekin, Berna Örs
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yusuf Tekin, Berna Örs<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00019">DOI 10.1109/sbac-pad70266.2026.00019</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00019</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>HOOP: Hint-based Out-of-Order Processing for GPGPUs via Per-Kernel Dependency Analysis</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00011</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00011</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Munawira Kotyad</dc:creator>
+      <dc:creator>Ayush Agrawal</dc:creator>
+      <dc:creator>Virendra Singh</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Munawira Kotyad, Ayush Agrawal, Virendra Singh
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Munawira Kotyad, Ayush Agrawal, Virendra Singh<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00011">DOI 10.1109/sbac-pad70266.2026.00011</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00011</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Hardware Design of a Low-Cost, DSP-Free, Spiking Neural Network for Edge Devices</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00012</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00012</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Marwan A. E. Fetteha</dc:creator>
+      <dc:creator>Ameer M. S. Abdelhadi</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Marwan A. E. Fetteha, Ameer M. S. Abdelhadi
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Marwan A. E. Fetteha, Ameer M. S. Abdelhadi<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00012">DOI 10.1109/sbac-pad70266.2026.00012</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00012</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>GPU-Efficient XAI Uncertainty Estimation for nnUNet</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00042</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00042</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Maximo Rodriguez-Herrero</dc:creator>
+      <dc:creator>Dante D. Sanchez-Gallegos</dc:creator>
+      <dc:creator>Jesus Carretero</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Maximo Rodriguez-Herrero, Dante D. Sanchez-Gallegos, Jesus Carretero
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Maximo Rodriguez-Herrero, Dante D. Sanchez-Gallegos, Jesus Carretero<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00042">DOI 10.1109/sbac-pad70266.2026.00042</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00042</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>FAME: An FPGA-Based Platform for Approximate Multipliers Evaluation with Pattern-Guided DNN Retraining</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00031</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00031</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Rappy Saha</dc:creator>
+      <dc:creator>Nima Amirafshar</dc:creator>
+      <dc:creator>Jude Haris</dc:creator>
+      <dc:creator>Nima Taherinejad</dc:creator>
+      <dc:creator>José Cano</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Rappy Saha, Nima Amirafshar, Jude Haris, Nima Taherinejad, José Cano
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Rappy Saha, Nima Amirafshar, Jude Haris, Nima Taherinejad, José Cano<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00031">DOI 10.1109/sbac-pad70266.2026.00031</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00031</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Exploiting Virtual Topology for Load- and Communication-Aware Neighborhood Collectives</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00040</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00040</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Hamed Sharifian</dc:creator>
+      <dc:creator>Amirhossein Sojoodi</dc:creator>
+      <dc:creator>Ahmad Afsahi</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Hamed Sharifian, Amirhossein Sojoodi, Ahmad Afsahi
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hamed Sharifian, Amirhossein Sojoodi, Ahmad Afsahi<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00040">DOI 10.1109/sbac-pad70266.2026.00040</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00040</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Evaluating Runtime Prediction and Conservative Walltime Policies in HPC Systems</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00044</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00044</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Hector Romero-Ugalde</dc:creator>
+      <dc:creator>Youssef Faqir-Rhazoui</dc:creator>
+      <dc:creator>Marlon Funk</dc:creator>
+      <dc:creator>Jesus Gorroñogoitia Cruz</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Hector Romero-Ugalde, Youssef Faqir-Rhazoui, Marlon Funk, Jesus Gorroñogoitia Cruz
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hector Romero-Ugalde, Youssef Faqir-Rhazoui, Marlon Funk, Jesus Gorroñogoitia Cruz<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00044">DOI 10.1109/sbac-pad70266.2026.00044</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00044</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Dissecting End-to-End SSD I/O Latency in Storage Systems: Cross-Layer Bottlenecks and Technology Trade-offs</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00028</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00028</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Saeideh Alinezhad Chamazcoti</dc:creator>
+      <dc:creator>Ramzi Baaguigui</dc:creator>
+      <dc:creator>Kalliopi Tzimi</dc:creator>
+      <dc:creator>Tommaso Marinelli</dc:creator>
+      <dc:creator>Konstantinos Tovletoglou</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Saeideh Alinezhad Chamazcoti, Ramzi Baaguigui, Kalliopi Tzimi, Tommaso Marinelli, Konstantinos Tovletoglou
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Saeideh Alinezhad Chamazcoti, Ramzi Baaguigui, Kalliopi Tzimi, Tommaso Marinelli, Konstantinos Tovletoglou<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00028">DOI 10.1109/sbac-pad70266.2026.00028</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00028</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Design and Evaluation of Continuous Synthetic Data Pipelines for Vision Pre-training</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00043</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00043</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Ferran Soler-Guiral</dc:creator>
+      <dc:creator>Jose I. Mestre</dc:creator>
+      <dc:creator>Manuel F. Dolz</dc:creator>
+      <dc:creator>José I. Aliaga</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Ferran Soler-Guiral, Jose I. Mestre, Manuel F. Dolz, José I. Aliaga
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ferran Soler-Guiral, Jose I. Mestre, Manuel F. Dolz, José I. Aliaga<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00043">DOI 10.1109/sbac-pad70266.2026.00043</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00043</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Customization and Constraint: Performance Profiling and Scalability of RISC-V for HPC Workloads</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00026</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00026</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Daniel Benedict</dc:creator>
+      <dc:creator>Alan Sill</dc:creator>
+      <dc:creator>Yu Zhuang</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Daniel Benedict, Alan Sill, Yu Zhuang
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Daniel Benedict, Alan Sill, Yu Zhuang<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00026">DOI 10.1109/sbac-pad70266.2026.00026</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00026</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Cross-Platform MLIR Based GEMM Micro-Kernel Generation</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00030</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00030</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Luc Joffily Ribas</dc:creator>
+      <dc:creator>Guido Araujo</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Luc Joffily Ribas, Guido Araujo
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Luc Joffily Ribas, Guido Araujo<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00030">DOI 10.1109/sbac-pad70266.2026.00030</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00030</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Cross-Application Interference Profiling in Consolidated Cloud Servers: Improving Portability, Overhead and Fidelity in IntP</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00014</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00014</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>A. Sacilotto</dc:creator>
+      <dc:creator>Miguel G. Xavier</dc:creator>
+      <dc:creator>Sören Becker</dc:creator>
+      <dc:creator>Cesar A. F. De Rose</dc:creator>
+      <dc:creator>Odej Kao</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: A. Sacilotto, Miguel G. Xavier, Sören Becker, Cesar A. F. De Rose, Odej Kao
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> A. Sacilotto, Miguel G. Xavier, Sören Becker, Cesar A. F. De Rose, Odej Kao<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00014">DOI 10.1109/sbac-pad70266.2026.00014</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00014</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Calibrated Multi-Step CPU Usage Forecasting via Fractional Brownian Motion–Driven FARIMA for Proactive VM Migration</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00017</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00017</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Fernando Guzman</dc:creator>
+      <dc:creator>Cesar A. Santivanez</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Fernando Guzman, Cesar A. Santivanez
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Fernando Guzman, Cesar A. Santivanez<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00017">DOI 10.1109/sbac-pad70266.2026.00017</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00017</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Beyond Throughput: Cross-Vendor Kernel-Level Characterization of DNN Training on modern GPUs</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00022</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00022</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Amritanshu Verma</dc:creator>
+      <dc:creator>Sarah Neuwirth</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Amritanshu Verma, Sarah Neuwirth
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Amritanshu Verma, Sarah Neuwirth<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00022">DOI 10.1109/sbac-pad70266.2026.00022</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00022</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Automatic Generation of Portable RVV Micro-Kernels through a Hybrid MLIR–xDSL Compilation Framework</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00038</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00038</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Jie Lei</dc:creator>
+      <dc:creator>Héctor Martínez</dc:creator>
+      <dc:creator>Adrián Castelló</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Jie Lei, Héctor Martínez, Adrián Castelló
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jie Lei, Héctor Martínez, Adrián Castelló<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00038">DOI 10.1109/sbac-pad70266.2026.00038</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00038</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Assessing Arm SPE for Automatic Data Placement in Heterogeneous Memory Systems</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00013</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00013</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Marc Jordà</dc:creator>
+      <dc:creator>Antonio J. Penã</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Marc Jordà, Antonio J. Penã
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Marc Jordà, Antonio J. Penã<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00013">DOI 10.1109/sbac-pad70266.2026.00013</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00013</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ARTA: Adaptive Reinforcement-Learning-Based Throttling Agent for RowHammer Vulnerabilities</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00021</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00021</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Marco Ho</dc:creator>
+      <dc:creator>Ebod Shojaei</dc:creator>
+      <dc:creator>Cory Davis</dc:creator>
+      <dc:creator>Patrick Stockton</dc:creator>
+      <dc:creator>Michael Hsiao</dc:creator>
+      <dc:creator>Eugene John</dc:creator>
+      <dc:creator>Jeeho Ryoo</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Marco Ho, Ebod Shojaei, Cory Davis, Patrick Stockton, Michael Hsiao, Eugene John, Jeeho Ryoo
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Marco Ho, Ebod Shojaei, Cory Davis, Patrick Stockton, Michael Hsiao, Eugene John, Jeeho Ryoo<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00021">DOI 10.1109/sbac-pad70266.2026.00021</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00021</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Architecture-Aware GPU Acceleration for Scalable Real-Time Industrial Hyperspectral Classification</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00037</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00037</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Héctor Migallón</dc:creator>
+      <dc:creator>Miguel Soria-Zaragoza</dc:creator>
+      <dc:creator>Adrián Sarrías</dc:creator>
+      <dc:creator>Miguel Martínez-Rach</dc:creator>
+      <dc:creator>Otoniel López-Granado</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Héctor Migallón, Miguel Soria-Zaragoza, Adrián Sarrías, Miguel Martínez-Rach, Otoniel López-Granado
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Héctor Migallón, Miguel Soria-Zaragoza, Adrián Sarrías, Miguel Martínez-Rach, Otoniel López-Granado<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00037">DOI 10.1109/sbac-pad70266.2026.00037</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00037</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Analysis and Implementation Alternatives of Multi-grain Coherence Directories</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00010</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00010</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Víctor Galindo-Garre</dc:creator>
+      <dc:creator>Rubén Titos-Gil</dc:creator>
+      <dc:creator>Ricardo Fernández-Pascual</dc:creator>
+      <dc:creator>Alberto Ros</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Víctor Galindo-Garre, Rubén Titos-Gil, Ricardo Fernández-Pascual, Alberto Ros
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Víctor Galindo-Garre, Rubén Titos-Gil, Ricardo Fernández-Pascual, Alberto Ros<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00010">DOI 10.1109/sbac-pad70266.2026.00010</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00010</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A Methodology for System-Scale I/O Pattern Taxonomy for HPC Workloads</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00029</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00029</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Théo Jolivel</dc:creator>
+      <dc:creator>François Tessier</dc:creator>
+      <dc:creator>Jakob Luettgau</dc:creator>
+      <dc:creator>Gabriel Antoniu</dc:creator>
+      <dc:creator>Philippe Deniel</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Théo Jolivel, François Tessier, Jakob Luettgau, Gabriel Antoniu, Philippe Deniel
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Théo Jolivel, François Tessier, Jakob Luettgau, Gabriel Antoniu, Philippe Deniel<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00029">DOI 10.1109/sbac-pad70266.2026.00029</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00029</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A Comparative Study of Parallel Implementations of Short-Time Fourier Transform</title>
+      <link>https://doi.org/10.1109/sbac-pad70266.2026.00025</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sbac-pad70266.2026.00025</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Minh Chau Nguyen</dc:creator>
+      <dc:creator>Marcelo Ponce</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Minh Chau Nguyen, Marcelo Ponce
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Minh Chau Nguyen, Marcelo Ponce<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sbac-pad70266.2026.00025">DOI 10.1109/sbac-pad70266.2026.00025</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sbac-pad70266.2026.00025</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>XtraMAC: An Efficient MAC Architecture for Mixed-Precision LLM Inference on FPGA</title>
+      <link>https://doi.org/10.1109/isca66397.2026.00177</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/isca66397.2026.00177</guid>
+      <pubDate>Mon, 01 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06</dc:date>
+      <dc:creator>Feng Yu</dc:creator>
+      <dc:creator>Hongshi Tan</dc:creator>
+      <dc:creator>Yao Chen</dc:creator>
+      <dc:creator>Weng-Fai Wong</dc:creator>
+      <dc:creator>Bingsheng He</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Feng Yu, Hongshi Tan, Yao Chen, Weng-Fai Wong, Bingsheng He
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Feng Yu, Hongshi Tan, Yao Chen, Weng-Fai Wong, Bingsheng He<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/isca66397.2026.00177">DOI 10.1109/isca66397.2026.00177</a></p>]]></content:encoded>
+      <prism:doi>10.1109/isca66397.2026.00177</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>WaferBRAIN: Whole-Brain Scale Neuromorphic Architecture Based on Wafer-Scale Integration</title>
+      <link>https://doi.org/10.1109/isca66397.2026.00122</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/isca66397.2026.00122</guid>
+      <pubDate>Mon, 01 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06</dc:date>
+      <dc:creator>Yukun Feng</dc:creator>
+      <dc:creator>Hao Jia</dc:creator>
+      <dc:creator>Liangyu Gan</dc:creator>
+      <dc:creator>Haoming Chu</dc:creator>
+      <dc:creator>Yufan He</dc:creator>
+      <dc:creator>Jiaxin Yin</dc:creator>
+      <dc:creator>Lirong Zheng</dc:creator>
+      <dc:creator>Ning Ma</dc:creator>
+      <dc:creator>Yuxiang Huan</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Yukun Feng, Hao Jia, Liangyu Gan, Haoming Chu, Yufan He, Jiaxin Yin, Lirong Zheng, Ning Ma, Yuxiang Huan
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yukun Feng, Hao Jia, Liangyu Gan, Haoming Chu, Yufan He, Jiaxin Yin, Lirong Zheng, Ning Ma, Yuxiang Huan<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/isca66397.2026.00122">DOI 10.1109/isca66397.2026.00122</a></p>]]></content:encoded>
+      <prism:doi>10.1109/isca66397.2026.00122</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Vistara: Making CXL Real-Full Path From ASIC Design and OS Support to Hyperscale Deployment</title>
+      <link>https://doi.org/10.1109/isca66397.2026.00061</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/isca66397.2026.00061</guid>
+      <pubDate>Mon, 01 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06</dc:date>
+      <dc:creator>Neha Gholkar</dc:creator>
+      <dc:creator>Jovan Stojkovic</dc:creator>
+      <dc:creator>Hasan Al Maruf</dc:creator>
+      <dc:creator>Gregory Price</dc:creator>
+      <dc:creator>Prakash Chauhan</dc:creator>
+      <dc:creator>Hiral Patel</dc:creator>
+      <dc:creator>Cedric Van Goethem Kiran Vemuri</dc:creator>
+      <dc:creator>Kiran Malwankar</dc:creator>
+      <dc:creator>Kishore Sriadibhatla</dc:creator>
+      <dc:creator>Kalyan Subramanian</dc:creator>
+      <dc:creator>Shobhit Kanaujia</dc:creator>
+      <dc:creator>Chunqiang Tang</dc:creator>
+      <dc:creator>Abhishek Dhanotia</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Neha Gholkar, Jovan Stojkovic, Hasan Al Maruf, Gregory Price, Prakash Chauhan, Hiral Patel, Cedric Van Goethem Kiran Vemuri, Kiran Malwankar, Kishore Sriadibhatla, Kalyan Subramanian, Shobhit Kanaujia, Chunqiang Tang
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Neha Gholkar, Jovan Stojkovic, Hasan Al Maruf, Gregory Price, Prakash Chauhan, Hiral Patel, Cedric Van Goethem Kiran Vemuri, Kiran Malwankar, Kishore Sriadibhatla, Kalyan Subramanian, Shobhit Kanaujia, Chunqiang Tang, Abhishek Dhanotia<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/isca66397.2026.00061">DOI 10.1109/isca66397.2026.00061</a></p>]]></content:encoded>
+      <prism:doi>10.1109/isca66397.2026.00061</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Unlocking Pipeline Parallelism for Bootstrapping: A Pipelined Multi-Chiplet TFHE Accelerator</title>
+      <link>https://doi.org/10.1109/isca66397.2026.00138</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/isca66397.2026.00138</guid>
+      <pubDate>Mon, 01 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06</dc:date>
+      <dc:creator>Yibo Du</dc:creator>
+      <dc:creator>Mengdi Wang</dc:creator>
+      <dc:creator>Cangyuan Li</dc:creator>
+      <dc:creator>Yinhe Han</dc:creator>
+      <dc:creator>Ying Wang</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Yibo Du, Mengdi Wang, Cangyuan Li, Yinhe Han, Ying Wang
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yibo Du, Mengdi Wang, Cangyuan Li, Yinhe Han, Ying Wang<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/isca66397.2026.00138">DOI 10.1109/isca66397.2026.00138</a></p>]]></content:encoded>
+      <prism:doi>10.1109/isca66397.2026.00138</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Unifying Qubit Routing Across Diverse Quantum ISAs via Canonical Representation</title>
+      <link>https://doi.org/10.1109/isca66397.2026.00162</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/isca66397.2026.00162</guid>
+      <pubDate>Mon, 01 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06</dc:date>
+      <dc:creator>Zhaohui Yang</dc:creator>
+      <dc:creator>Kai Zhang</dc:creator>
+      <dc:creator>Xinyang Tian</dc:creator>
+      <dc:creator>Xiangyu Ren</dc:creator>
+      <dc:creator>Yingjian Liu</dc:creator>
+      <dc:creator>Yunfeng Li</dc:creator>
+      <dc:creator>Dawei Ding</dc:creator>
+      <dc:creator>Jianxin Chen</dc:creator>
+      <dc:creator>Yuan Xie</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Zhaohui Yang, Kai Zhang, Xinyang Tian, Xiangyu Ren, Yingjian Liu, Yunfeng Li, Dawei Ding, Jianxin Chen, Yuan Xie
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhaohui Yang, Kai Zhang, Xinyang Tian, Xiangyu Ren, Yingjian Liu, Yunfeng Li, Dawei Ding, Jianxin Chen, Yuan Xie<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/isca66397.2026.00162">DOI 10.1109/isca66397.2026.00162</a></p>]]></content:encoded>
+      <prism:doi>10.1109/isca66397.2026.00162</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>UniCore: A Bit-Width Scalable GEMM Unit for Unified LLM Inference</title>
+      <link>https://doi.org/10.1109/isca66397.2026.00176</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/isca66397.2026.00176</guid>
+      <pubDate>Mon, 01 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06</dc:date>
+      <dc:creator>Yonghao Chen</dc:creator>
+      <dc:creator>Jiaxiang Zou</dc:creator>
+      <dc:creator>Xingyu Chen</dc:creator>
+      <dc:creator>Chenxi Xu</dc:creator>
+      <dc:creator>Jingyu Guo</dc:creator>
+      <dc:creator>Xinyu Chen</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Yonghao Chen, Jiaxiang Zou, Xingyu Chen, Chenxi Xu, Jingyu Guo, Xinyu Chen
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yonghao Chen, Jiaxiang Zou, Xingyu Chen, Chenxi Xu, Jingyu Guo, Xinyu Chen<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/isca66397.2026.00176">DOI 10.1109/isca66397.2026.00176</a></p>]]></content:encoded>
+      <prism:doi>10.1109/isca66397.2026.00176</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Understanding Inference Scaling for LLMS: Bottlenecks, Trade-Offs, and Performance Principles</title>
+      <link>https://doi.org/10.1109/isca66397.2026.00084</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/isca66397.2026.00084</guid>
+      <pubDate>Mon, 01 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06</dc:date>
+      <dc:creator>Moiz Arif</dc:creator>
+      <dc:creator>Avinash Maurya</dc:creator>
+      <dc:creator>Sudharshan Vazhkudai</dc:creator>
+      <dc:creator>Bogdan Nicolae</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Moiz Arif, Avinash Maurya, Sudharshan Vazhkudai, Bogdan Nicolae
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Moiz Arif, Avinash Maurya, Sudharshan Vazhkudai, Bogdan Nicolae<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/isca66397.2026.00084">DOI 10.1109/isca66397.2026.00084</a></p>]]></content:encoded>
+      <prism:doi>10.1109/isca66397.2026.00084</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TUSQ: Tracking, Uncomputation, and Sampling for Noisy Quantum Simulation</title>
+      <link>https://doi.org/10.1109/isca66397.2026.00163</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/isca66397.2026.00163</guid>
+      <pubDate>Mon, 01 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06</dc:date>
+      <dc:creator>Siddharth Dangwal</dc:creator>
+      <dc:creator>Tina Oberoi</dc:creator>
+      <dc:creator>Ajay Sailopal</dc:creator>
+      <dc:creator>Dhirpal Shah</dc:creator>
+      <dc:creator>Frederic T. Chong</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Siddharth Dangwal, Tina Oberoi, Ajay Sailopal, Dhirpal Shah, Frederic T. Chong
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Siddharth Dangwal, Tina Oberoi, Ajay Sailopal, Dhirpal Shah, Frederic T. Chong<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/isca66397.2026.00163">DOI 10.1109/isca66397.2026.00163</a></p>]]></content:encoded>
+      <prism:doi>10.1109/isca66397.2026.00163</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TTP: A Hardware-Efficient Design for Precise Prefetching in Ray Tracing</title>
+      <link>https://doi.org/10.1109/isca66397.2026.00143</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/isca66397.2026.00143</guid>
+      <pubDate>Mon, 01 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06</dc:date>
+      <dc:creator>Yavuz Selim Tozlu</dc:creator>
+      <dc:creator>Anshul Naithani</dc:creator>
+      <dc:creator>Huiyang Zhou</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Yavuz Selim Tozlu, Anshul Naithani, Huiyang Zhou
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yavuz Selim Tozlu, Anshul Naithani, Huiyang Zhou<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/isca66397.2026.00143">DOI 10.1109/isca66397.2026.00143</a></p>]]></content:encoded>
+      <prism:doi>10.1109/isca66397.2026.00143</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Triage: An Adaptive Parallel Window Decoding Scheduler for Real-Time Fault-Tolerant Quantum Computation</title>
+      <link>https://doi.org/10.1109/isca66397.2026.00069</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/isca66397.2026.00069</guid>
+      <pubDate>Mon, 01 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06</dc:date>
+      <dc:creator>Jiahan Chen</dc:creator>
+      <dc:creator>Chenghong Zhu</dc:creator>
+      <dc:creator>Ge Bai</dc:creator>
+      <dc:creator>Xin Wang</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Jiahan Chen, Chenghong Zhu, Ge Bai, Xin Wang
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jiahan Chen, Chenghong Zhu, Ge Bai, Xin Wang<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/isca66397.2026.00069">DOI 10.1109/isca66397.2026.00069</a></p>]]></content:encoded>
+      <prism:doi>10.1109/isca66397.2026.00069</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Transpiler-Architecture Co-Design to Curb Clifford Costs in Fault-Tolerant Quantum Computing</title>
+      <link>https://doi.org/10.1109/isca66397.2026.00072</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/isca66397.2026.00072</guid>
+      <pubDate>Mon, 01 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06</dc:date>
+      <dc:creator>Meng Wang</dc:creator>
+      <dc:creator>Chenxu Liu</dc:creator>
+      <dc:creator>Samuel Stein</dc:creator>
+      <dc:creator>Yufei Ding</dc:creator>
+      <dc:creator>Poulami Das</dc:creator>
+      <dc:creator>Prashant J. Nair</dc:creator>
+      <dc:creator>Ang Li</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Meng Wang, Chenxu Liu, Samuel Stein, Yufei Ding, Poulami Das, Prashant J. Nair, Ang Li
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Meng Wang, Chenxu Liu, Samuel Stein, Yufei Ding, Poulami Das, Prashant J. Nair, Ang Li<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/isca66397.2026.00072">DOI 10.1109/isca66397.2026.00072</a></p>]]></content:encoded>
+      <prism:doi>10.1109/isca66397.2026.00072</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Practical Interrupt Side-Channel Attacks on macOS for Apple Silicon</title>
+      <link>https://doi.org/10.1109/isca66397.2026.00044</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/isca66397.2026.00044</guid>
+      <pubDate>Mon, 01 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06</dc:date>
+      <dc:creator>Xin Zhang</dc:creator>
+      <dc:creator>Chang Liu</dc:creator>
+      <dc:creator>Jiajun Zou</dc:creator>
+      <dc:creator>Yi Yang</dc:creator>
+      <dc:creator>Qingni Shen</dc:creator>
+      <dc:creator>Zhi Zhang</dc:creator>
+      <dc:creator>Trevor E. Carlson</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Xin Zhang, Chang Liu, Jiajun Zou, Yi Yang, Qingni Shen, Zhi Zhang, Trevor E. Carlson
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xin Zhang, Chang Liu, Jiajun Zou, Yi Yang, Qingni Shen, Zhi Zhang, Trevor E. Carlson<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/isca66397.2026.00044">DOI 10.1109/isca66397.2026.00044</a></p>]]></content:encoded>
+      <prism:doi>10.1109/isca66397.2026.00044</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TimeGaps Channels: Exploiting CPU Halted Time for Fun and Profit</title>
+      <link>https://doi.org/10.1109/isca66397.2026.00048</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/isca66397.2026.00048</guid>
+      <pubDate>Mon, 01 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06</dc:date>
+      <dc:creator>Yusi Feng</dc:creator>
+      <dc:creator>Xin Zhang</dc:creator>
+      <dc:creator>Sioli O'Connell</dc:creator>
+      <dc:creator>Liangwei Qiu</dc:creator>
+      <dc:creator>Chitchanok Chuengsatiansup</dc:creator>
+      <dc:creator>Daniel Genkin</dc:creator>
+      <dc:creator>Yuval Yarom</dc:creator>
+      <dc:creator>Yinqian Zhang</dc:creator>
+      <dc:creator>Zhi Zhang</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Yusi Feng, Xin Zhang, Sioli O'Connell, Liangwei Qiu, Chitchanok Chuengsatiansup, Daniel Genkin, Yuval Yarom, Yinqian Zhang, Zhi Zhang
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yusi Feng, Xin Zhang, Sioli O'Connell, Liangwei Qiu, Chitchanok Chuengsatiansup, Daniel Genkin, Yuval Yarom, Yinqian Zhang, Zhi Zhang<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/isca66397.2026.00048">DOI 10.1109/isca66397.2026.00048</a></p>]]></content:encoded>
+      <prism:doi>10.1109/isca66397.2026.00048</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Tetris: Efficient Long-context LLM Serving with Chunkwise Dynamic Sequence Parallelism</title>
+      <link>https://doi.org/10.1109/isca66397.2026.00098</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/isca66397.2026.00098</guid>
+      <pubDate>Mon, 01 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06</dc:date>
+      <dc:creator>Cong Li</dc:creator>
+      <dc:creator>Yuzhe Yang</dc:creator>
+      <dc:creator>Xuegui Zheng</dc:creator>
+      <dc:creator>Qifan Yang</dc:creator>
+      <dc:creator>Yijin Guan</dc:creator>
+      <dc:creator>Size Zheng</dc:creator>
+      <dc:creator>Li-Wen Chang</dc:creator>
+      <dc:creator>Shufan Liu</dc:creator>
+      <dc:creator>Xin Liu</dc:creator>
+      <dc:creator>Guangyu Sun</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Cong Li, Yuzhe Yang, Xuegui Zheng, Qifan Yang, Yijin Guan, Size Zheng, Li-Wen Chang, Shufan Liu, Xin Liu, Guangyu Sun
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Cong Li, Yuzhe Yang, Xuegui Zheng, Qifan Yang, Yijin Guan, Size Zheng, Li-Wen Chang, Shufan Liu, Xin Liu, Guangyu Sun<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/isca66397.2026.00098">DOI 10.1109/isca66397.2026.00098</a></p>]]></content:encoded>
+      <prism:doi>10.1109/isca66397.2026.00098</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TensorPrism: Rethinking Sparse High-Order Tensor Acceleration via Co-Occurrence Graph</title>
+      <link>https://doi.org/10.1109/isca66397.2026.00035</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/isca66397.2026.00035</guid>
+      <pubDate>Mon, 01 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06</dc:date>
+      <dc:creator>Fangzhou Ye</dc:creator>
+      <dc:creator>Shilin Tian</dc:creator>
+      <dc:creator>Amir Ghazizadeh Ahsaei</dc:creator>
+      <dc:creator>Hao Zheng</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Fangzhou Ye, Shilin Tian, Amir Ghazizadeh Ahsaei, Hao Zheng
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Fangzhou Ye, Shilin Tian, Amir Ghazizadeh Ahsaei, Hao Zheng<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/isca66397.2026.00035">DOI 10.1109/isca66397.2026.00035</a></p>]]></content:encoded>
+      <prism:doi>10.1109/isca66397.2026.00035</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TDMSim: Enabling High-Density and Energy-Efficient GPU DRAM Caches with 2D-Materials for Data-Intensive Applications</title>
+      <link>https://doi.org/10.1109/isca66397.2026.00096</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/isca66397.2026.00096</guid>
+      <pubDate>Mon, 01 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06</dc:date>
+      <dc:creator>Chao Fu</dc:creator>
+      <dc:creator>Jingyang Zheng</dc:creator>
+      <dc:creator>Xinliu He</dc:creator>
+      <dc:creator>Xiangqi Dong</dc:creator>
+      <dc:creator>Zheng Cao</dc:creator>
+      <dc:creator>Yuning Zhan</dc:creator>
+      <dc:creator>WenZhong Bao</dc:creator>
+      <dc:creator>Peng Zhou</dc:creator>
+      <dc:creator>Jun Han</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Chao Fu, Jingyang Zheng, Xinliu He, Xiangqi Dong, Zheng Cao, Yuning Zhan, WenZhong Bao, Peng Zhou, Jun Han
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Chao Fu, Jingyang Zheng, Xinliu He, Xiangqi Dong, Zheng Cao, Yuning Zhan, WenZhong Bao, Peng Zhou, Jun Han<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/isca66397.2026.00096">DOI 10.1109/isca66397.2026.00096</a></p>]]></content:encoded>
+      <prism:doi>10.1109/isca66397.2026.00096</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Taking Analytic Databases to the Bank</title>
+      <link>https://doi.org/10.1109/isca66397.2026.00039</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/isca66397.2026.00039</guid>
+      <pubDate>Mon, 01 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06</dc:date>
+      <dc:creator>Alexandar Devic</dc:creator>
+      <dc:creator>Martin Prammer</dc:creator>
+      <dc:creator>Kevin Gaffney</dc:creator>
+      <dc:creator>Siddhartha Balakrishna Rai</dc:creator>
+      <dc:creator>Anand Sivasubramaniam</dc:creator>
+      <dc:creator>Jignesh M. Patel</dc:creator>
+      <dc:creator>Ameen Akel</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Alexandar Devic, Martin Prammer, Kevin Gaffney, Siddhartha Balakrishna Rai, Anand Sivasubramaniam, Jignesh M. Patel, Ameen Akel
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Alexandar Devic, Martin Prammer, Kevin Gaffney, Siddhartha Balakrishna Rai, Anand Sivasubramaniam, Jignesh M. Patel, Ameen Akel<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/isca66397.2026.00039">DOI 10.1109/isca66397.2026.00039</a></p>]]></content:encoded>
+      <prism:doi>10.1109/isca66397.2026.00039</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TAGT: An Efficient Graph Transformer Accelerator with Topology-aware Sparsification and Merging</title>
+      <link>https://doi.org/10.1109/isca66397.2026.00185</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/isca66397.2026.00185</guid>
+      <pubDate>Mon, 01 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06</dc:date>
+      <dc:creator>Hui Yu</dc:creator>
+      <dc:creator>Wei Zhang</dc:creator>
+      <dc:creator>Ligang He</dc:creator>
+      <dc:creator>Jin Zhao</dc:creator>
+      <dc:creator>Yu Zhang</dc:creator>
+      <dc:creator>Zixiao Wang</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Hui Yu, Wei Zhang, Ligang He, Jin Zhao, Yu Zhang, Zixiao Wang
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hui Yu, Wei Zhang, Ligang He, Jin Zhao, Yu Zhang, Zixiao Wang<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/isca66397.2026.00185">DOI 10.1109/isca66397.2026.00185</a></p>]]></content:encoded>
+      <prism:doi>10.1109/isca66397.2026.00185</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TäKōFormal: Enabling Robust Software for Programmable Memory Hierarchies</title>
+      <link>https://doi.org/10.1109/isca66397.2026.00157</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/isca66397.2026.00157</guid>
+      <pubDate>Mon, 01 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06</dc:date>
+      <dc:creator>Pranav Srinivasan</dc:creator>
+      <dc:creator>Manos Kapritsos</dc:creator>
+      <dc:creator>Yatin A. Manerkar</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Pranav Srinivasan, Manos Kapritsos, Yatin A. Manerkar
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Pranav Srinivasan, Manos Kapritsos, Yatin A. Manerkar<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/isca66397.2026.00157">DOI 10.1109/isca66397.2026.00157</a></p>]]></content:encoded>
+      <prism:doi>10.1109/isca66397.2026.00157</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Symbiotic MLLM Serving: Dynamically Balancing Parallelism Across GPUs and Resources Within GPUs</title>
+      <link>https://doi.org/10.1109/isca66397.2026.00173</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/isca66397.2026.00173</guid>
+      <pubDate>Mon, 01 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06</dc:date>
+      <dc:creator>Zhicheng Li</dc:creator>
+      <dc:creator>Jiacheng Zhao</dc:creator>
+      <dc:creator>Yangyu Zhang</dc:creator>
+      <dc:creator>Zhaolin Duan</dc:creator>
+      <dc:creator>Xinyu Liu</dc:creator>
+      <dc:creator>Siqi Li</dc:creator>
+      <dc:creator>Shuoming Zhang</dc:creator>
+      <dc:creator>Shuaijiang Li</dc:creator>
+      <dc:creator>Donglin Yu</dc:creator>
+      <dc:creator>Yuan Wen</dc:creator>
+      <dc:creator>Chunwei Xia</dc:creator>
+      <dc:creator>Xiyu Shi</dc:creator>
+      <dc:creator>Huimin Cui</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Zhicheng Li, Jiacheng Zhao, Yangyu Zhang, Zhaolin Duan, Xinyu Liu, Siqi Li, Shuoming Zhang, Shuaijiang Li, Donglin Yu, Yuan Wen, Chunwei Xia, Xiyu Shi
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhicheng Li, Jiacheng Zhao, Yangyu Zhang, Zhaolin Duan, Xinyu Liu, Siqi Li, Shuoming Zhang, Shuaijiang Li, Donglin Yu, Yuan Wen, Chunwei Xia, Xiyu Shi, Huimin Cui<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/isca66397.2026.00173">DOI 10.1109/isca66397.2026.00173</a></p>]]></content:encoded>
+      <prism:doi>10.1109/isca66397.2026.00173</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>STEP: Spatial Footprint Prefetcher with Multi-Point Temporal Triggers</title>
+      <link>https://doi.org/10.1109/isca66397.2026.00095</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/isca66397.2026.00095</guid>
+      <pubDate>Mon, 01 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06</dc:date>
+      <dc:creator>Yuanji Ye</dc:creator>
+      <dc:creator>Oliver Lenke</dc:creator>
+      <dc:creator>Thomas Wild</dc:creator>
+      <dc:creator>Andreas Herkersdorf</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Yuanji Ye, Oliver Lenke, Thomas Wild, Andreas Herkersdorf
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yuanji Ye, Oliver Lenke, Thomas Wild, Andreas Herkersdorf<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/isca66397.2026.00095">DOI 10.1109/isca66397.2026.00095</a></p>]]></content:encoded>
+      <prism:doi>10.1109/isca66397.2026.00095</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>STEP: Adaptive Spatio-Temporal Expert Prefetching for Low-Latency and Memory-Efficient MoE Inference</title>
+      <link>https://doi.org/10.1109/isca66397.2026.00101</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/isca66397.2026.00101</guid>
+      <pubDate>Mon, 01 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06</dc:date>
+      <dc:creator>Fangxin Liu</dc:creator>
+      <dc:creator>Ning Yang</dc:creator>
+      <dc:creator>Zongwu Wang</dc:creator>
+      <dc:creator>Chenyang Guan</dc:creator>
+      <dc:creator>Haomin Li</dc:creator>
+      <dc:creator>Yu Feng</dc:creator>
+      <dc:creator>Liqiang Lu</dc:creator>
+      <dc:creator>Xiang Li</dc:creator>
+      <dc:creator>Siran Yang</dc:creator>
+      <dc:creator>Jiamang Wang</dc:creator>
+      <dc:creator>Lin Qu</dc:creator>
+      <dc:creator>Li Jiang</dc:creator>
+      <dc:creator>Haibing Guan</dc:creator>
+      <category>International Symposium on Computer Architecture</category>
+      <description>Authors: Fangxin Liu, Ning Yang, Zongwu Wang, Chenyang Guan, Haomin Li, Yu Feng, Liqiang Lu, Xiang Li, Siran Yang, Jiamang Wang, Lin Qu, Li Jiang
+International Symposium on Computer Architecture — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Fangxin Liu, Ning Yang, Zongwu Wang, Chenyang Guan, Haomin Li, Yu Feng, Liqiang Lu, Xiang Li, Siran Yang, Jiamang Wang, Lin Qu, Li Jiang, Haibing Guan<br/><strong>Venue:</strong> International Symposium on Computer Architecture (ISCA), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/isca66397.2026.00101">DOI 10.1109/isca66397.2026.00101</a></p>]]></content:encoded>
+      <prism:doi>10.1109/isca66397.2026.00101</prism:doi>
+      <sec:venue>International Symposium on Computer Architecture</sec:venue>
+      <sec:acronym>ISCA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+  </channel>
+</rss>

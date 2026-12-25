@@ -1,0 +1,1604 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS) — Research Papers</title>
+    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <description>Individual research papers from ACM International Conference on Architectural Support for Programming Languages and Operating Systems (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/asplos.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>XEG: A GPU-parallel Algorithm for Efficient and Effective E-Graph Extraction</title>
+      <link>https://doi.org/10.1145/3845814.3850040</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850040</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Yi-Hua Chung</dc:creator>
+      <dc:creator>Hao-Hsiang Hsiao</dc:creator>
+      <dc:creator>Cheng-Hsiang Chiu</dc:creator>
+      <dc:creator>Boyang Zhang</dc:creator>
+      <dc:creator>Che Chang</dc:creator>
+      <dc:creator>Joshua San Miguel</dc:creator>
+      <dc:creator>Tsung-Wei Huang</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Yi-Hua Chung, Hao-Hsiang Hsiao, Cheng-Hsiang Chiu, Boyang Zhang, Che Chang, Joshua San Miguel, Tsung-Wei Huang
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yi-Hua Chung, Hao-Hsiang Hsiao, Cheng-Hsiang Chiu, Boyang Zhang, Che Chang, Joshua San Miguel, Tsung-Wei Huang<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850040">DOI 10.1145/3845814.3850040</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850040</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Wisdom From File Systems: Fast and Reliable Update for Graph-based Vector Search via Soft Insert</title>
+      <link>https://doi.org/10.1145/3845814.3850061</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850061</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Yanqi Pan</dc:creator>
+      <dc:creator>Jiahao Chen</dc:creator>
+      <dc:creator>Hao Huang</dc:creator>
+      <dc:creator>Wen Xia</dc:creator>
+      <dc:creator>Xiangyu Zou</dc:creator>
+      <dc:creator>Shiyi Li</dc:creator>
+      <dc:creator>Chentao Wu</dc:creator>
+      <dc:creator>Jianzong Wang</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Yanqi Pan, Jiahao Chen, Hao Huang, Wen Xia, Xiangyu Zou, Shiyi Li, Chentao Wu, Jianzong Wang
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yanqi Pan, Jiahao Chen, Hao Huang, Wen Xia, Xiangyu Zou, Shiyi Li, Chentao Wu, Jianzong Wang<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850061">DOI 10.1145/3845814.3850061</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850061</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Vortex: Bridging Extreme Compression and Efficient LLM Inference</title>
+      <link>https://doi.org/10.1145/3845814.3850063</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850063</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Haoxuan Shan</dc:creator>
+      <dc:creator>Cong Guo</dc:creator>
+      <dc:creator>Bowen Duan</dc:creator>
+      <dc:creator>Chiyue Wei</dc:creator>
+      <dc:creator>Feng Cheng</dc:creator>
+      <dc:creator>Yuzhe Fu</dc:creator>
+      <dc:creator>Yintao He</dc:creator>
+      <dc:creator>Hai Li</dc:creator>
+      <dc:creator>Yiran Chen</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Haoxuan Shan, Cong Guo, Bowen Duan, Chiyue Wei, Feng Cheng, Yuzhe Fu, Yintao He, Hai Li, Yiran Chen
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Haoxuan Shan, Cong Guo, Bowen Duan, Chiyue Wei, Feng Cheng, Yuzhe Fu, Yintao He, Hai Li, Yiran Chen<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850063">DOI 10.1145/3845814.3850063</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850063</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TritonParse: Multi-IR Provenance and Reproducible Debugging for Triton Kernel Compilation</title>
+      <link>https://doi.org/10.1145/3845814.3850058</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850058</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Ying Li</dc:creator>
+      <dc:creator>Yueming Hao</dc:creator>
+      <dc:creator>David Berard</dc:creator>
+      <dc:creator>Xu Zhao</dc:creator>
+      <dc:creator>Barney Huang</dc:creator>
+      <dc:creator>Wenyuan Chi</dc:creator>
+      <dc:creator>Cheng-huan Tsai</dc:creator>
+      <dc:creator>Prithvi Patel</dc:creator>
+      <dc:creator>Srivatsan Ramesh</dc:creator>
+      <dc:creator>Manman Ren</dc:creator>
+      <dc:creator>Hongtao Yu</dc:creator>
+      <dc:creator>James Wu</dc:creator>
+      <dc:creator>Dan Zimmerman</dc:creator>
+      <dc:creator>Nicholas J. Riasanovsky</dc:creator>
+      <dc:creator>Adam Mainz</dc:creator>
+      <dc:creator>Bert Maher</dc:creator>
+      <dc:creator>Peiying Hua</dc:creator>
+      <dc:creator>Daohang Shi</dc:creator>
+      <dc:creator>Taylor Robie</dc:creator>
+      <dc:creator>Yuanwei Fang</dc:creator>
+      <dc:creator>Shuofei Zhu</dc:creator>
+      <dc:creator>Shangdi Yu</dc:creator>
+      <dc:creator>Nikhil Patel</dc:creator>
+      <dc:creator>Bin Bao</dc:creator>
+      <dc:creator>Yang Chen</dc:creator>
+      <dc:creator>Jan Szczepaniec</dc:creator>
+      <dc:creator>Haishan Zhu</dc:creator>
+      <dc:creator>Patrick Li</dc:creator>
+      <dc:creator>Shane Nay</dc:creator>
+      <dc:creator>Adnan Aziz</dc:creator>
+      <dc:creator>Bill Yoshimi</dc:creator>
+      <dc:creator>Alexey Loginov</dc:creator>
+      <dc:creator>Yifan Sun</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Ying Li, Yueming Hao, David Berard, Xu Zhao, Barney Huang, Wenyuan Chi, Cheng-huan Tsai, Prithvi Patel, Srivatsan Ramesh, Manman Ren, Hongtao Yu, James Wu
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ying Li, Yueming Hao, David Berard, Xu Zhao, Barney Huang, Wenyuan Chi, Cheng-huan Tsai, Prithvi Patel, Srivatsan Ramesh, Manman Ren, Hongtao Yu, James Wu, Dan Zimmerman, Nicholas J. Riasanovsky, Adam Mainz, Bert Maher, Peiying Hua, Daohang Shi, Taylor Robie, Yuanwei Fang, Shuofei Zhu, Shangdi Yu, Nikhil Patel, Bin Bao, Yang Chen, Jan Szczepaniec, Haishan Zhu, Patrick Li, Shane Nay, Adnan Aziz, Bill Yoshimi, Alexey Loginov, Yifan Sun<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850058">DOI 10.1145/3845814.3850058</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850058</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Trident: Efficient Load Verification for Yoked Surface Codes using a Three-Level Memory Hierarchy</title>
+      <link>https://doi.org/10.1145/3845814.3850031</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850031</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Gunagya Singh Mamak</dc:creator>
+      <dc:creator>Suhas Vittal</dc:creator>
+      <dc:creator>Kabir Dubey</dc:creator>
+      <dc:creator>Kaitlin N. Smith</dc:creator>
+      <dc:creator>Moinuddin K. Qureshi</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Gunagya Singh Mamak, Suhas Vittal, Kabir Dubey, Kaitlin N. Smith, Moinuddin K. Qureshi
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Gunagya Singh Mamak, Suhas Vittal, Kabir Dubey, Kaitlin N. Smith, Moinuddin K. Qureshi<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850031">DOI 10.1145/3845814.3850031</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850031</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TrapFuzz: Understanding and Detecting Recovery Failure Issues in Multi-Trap Mechanisms of RISC-V CPUs</title>
+      <link>https://doi.org/10.1145/3845814.3850036</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850036</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Yuanliang Chen</dc:creator>
+      <dc:creator>Xudong Zhang</dc:creator>
+      <dc:creator>Zehong Yu</dc:creator>
+      <dc:creator>Zhen Yan</dc:creator>
+      <dc:creator>Fuchen Ma</dc:creator>
+      <dc:creator>Yu Jiang</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Yuanliang Chen, Xudong Zhang, Zehong Yu, Zhen Yan, Fuchen Ma, Yu Jiang
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yuanliang Chen, Xudong Zhang, Zehong Yu, Zhen Yan, Fuchen Ma, Yu Jiang<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850036">DOI 10.1145/3845814.3850036</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850036</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TranSAGE: Automating Spatial Accelerator Generation for Large-Scale Transformer Models</title>
+      <link>https://doi.org/10.1145/3845814.3850039</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850039</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Chi Zhang</dc:creator>
+      <dc:creator>Yi Sun</dc:creator>
+      <dc:creator>Weichuang Zhang</dc:creator>
+      <dc:creator>Quan Chen</dc:creator>
+      <dc:creator>Jieru Zhao</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Chi Zhang, Yi Sun, Weichuang Zhang, Quan Chen, Jieru Zhao
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Chi Zhang, Yi Sun, Weichuang Zhang, Quan Chen, Jieru Zhao<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850039">DOI 10.1145/3845814.3850039</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850039</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TIRx: A Unified Tile Primitive ML Compiler Across Heterogeneous Backends</title>
+      <link>https://doi.org/10.1145/3845814.3850059</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850059</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Bohan Hou</dc:creator>
+      <dc:creator>Hongyi Jin</dc:creator>
+      <dc:creator>Guanjie Wang</dc:creator>
+      <dc:creator>Shushi Hong</dc:creator>
+      <dc:creator>Jinqi Chen</dc:creator>
+      <dc:creator>Yaxing Cai</dc:creator>
+      <dc:creator>Lijie Yang</dc:creator>
+      <dc:creator>Zihao Ye</dc:creator>
+      <dc:creator>Yaoyao Ding</dc:creator>
+      <dc:creator>Ruihang Lai</dc:creator>
+      <dc:creator>Todd C. Mowry</dc:creator>
+      <dc:creator>Tianqi Chen</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Bohan Hou, Hongyi Jin, Guanjie Wang, Shushi Hong, Jinqi Chen, Yaxing Cai, Lijie Yang, Zihao Ye, Yaoyao Ding, Ruihang Lai, Todd C. Mowry, Tianqi Chen
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Bohan Hou, Hongyi Jin, Guanjie Wang, Shushi Hong, Jinqi Chen, Yaxing Cai, Lijie Yang, Zihao Ye, Yaoyao Ding, Ruihang Lai, Todd C. Mowry, Tianqi Chen<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850059">DOI 10.1145/3845814.3850059</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850059</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Sutradhara: An Intelligent Orchestrator-Engine Co-design for Tool-based Agentic Inference</title>
+      <link>https://doi.org/10.1145/3845814.3850086</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850086</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Anish Biswas</dc:creator>
+      <dc:creator>Kanishk Goel</dc:creator>
+      <dc:creator>Srivarshinee S</dc:creator>
+      <dc:creator>Jayashree Mohan</dc:creator>
+      <dc:creator>Alind Khare</dc:creator>
+      <dc:creator>Anjaly Parayil</dc:creator>
+      <dc:creator>Chetan Bansal</dc:creator>
+      <dc:creator>Ram Ramjee</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Anish Biswas, Kanishk Goel, Srivarshinee S, Jayashree Mohan, Alind Khare, Anjaly Parayil, Chetan Bansal, Ram Ramjee
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Anish Biswas, Kanishk Goel, Srivarshinee S, Jayashree Mohan, Alind Khare, Anjaly Parayil, Chetan Bansal, Ram Ramjee<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850086">DOI 10.1145/3845814.3850086</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850086</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Specter: Fast MoE Inference via Quantization-Enabled Multi-Step Speculative Offloading</title>
+      <link>https://doi.org/10.1145/3845814.3850026</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850026</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Wenfeng Wang</dc:creator>
+      <dc:creator>Xiaofeng Hou</dc:creator>
+      <dc:creator>Xinfeng Xia</dc:creator>
+      <dc:creator>Xinkai Wang</dc:creator>
+      <dc:creator>Mingxuan Zhang</dc:creator>
+      <dc:creator>Peng Tang</dc:creator>
+      <dc:creator>Jiacheng Liu</dc:creator>
+      <dc:creator>Chao Li</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Wenfeng Wang, Xiaofeng Hou, Xinfeng Xia, Xinkai Wang, Mingxuan Zhang, Peng Tang, Jiacheng Liu, Chao Li
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wenfeng Wang, Xiaofeng Hou, Xinfeng Xia, Xinkai Wang, Mingxuan Zhang, Peng Tang, Jiacheng Liu, Chao Li<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850026">DOI 10.1145/3845814.3850026</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850026</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SparseX-PIM: Sparse Linear Algebra on Processing-in-Memory</title>
+      <link>https://doi.org/10.1145/3845814.3850078</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850078</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Rui Liu</dc:creator>
+      <dc:creator>Xiaoyu Zhang</dc:creator>
+      <dc:creator>Bowen Liu</dc:creator>
+      <dc:creator>Xinyu Wang</dc:creator>
+      <dc:creator>Chunmeng Dou</dc:creator>
+      <dc:creator>Xueqi Li</dc:creator>
+      <dc:creator>Minghua Tang</dc:creator>
+      <dc:creator>Xiaoming Chen</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Rui Liu, Xiaoyu Zhang, Bowen Liu, Xinyu Wang, Chunmeng Dou, Xueqi Li, Minghua Tang, Xiaoming Chen
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Rui Liu, Xiaoyu Zhang, Bowen Liu, Xinyu Wang, Chunmeng Dou, Xueqi Li, Minghua Tang, Xiaoming Chen<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850078">DOI 10.1145/3845814.3850078</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850078</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SparseDVFS: Sparsity-aware DVFS for Energy-Efficient Edge Inference</title>
+      <link>https://doi.org/10.1145/3845814.3850057</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850057</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Ziyang Zhang</dc:creator>
+      <dc:creator>Luca Mottola</dc:creator>
+      <dc:creator>Zheshun Wu</dc:creator>
+      <dc:creator>Jie Liu</dc:creator>
+      <dc:creator>Tian Wang</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Ziyang Zhang, Luca Mottola, Zheshun Wu, Jie Liu, Tian Wang
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ziyang Zhang, Luca Mottola, Zheshun Wu, Jie Liu, Tian Wang<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850057">DOI 10.1145/3845814.3850057</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850057</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SL²OT: Scaling LLM Locality on Tile with Distributed 3D-DRAM as Unified Memory</title>
+      <link>https://doi.org/10.1145/3845814.3856751</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3856751</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Haojia Hui</dc:creator>
+      <dc:creator>Mo Guang</dc:creator>
+      <dc:creator>Yaqian Li</dc:creator>
+      <dc:creator>Jiale Yan</dc:creator>
+      <dc:creator>Xiaobo Du</dc:creator>
+      <dc:creator>Laiyuan Gong</dc:creator>
+      <dc:creator>Shengcheng Wang</dc:creator>
+      <dc:creator>Anzhou Hou</dc:creator>
+      <dc:creator>Ye Zhang</dc:creator>
+      <dc:creator>Yiqiang Li</dc:creator>
+      <dc:creator>Shichun Sun</dc:creator>
+      <dc:creator>Lin Chen</dc:creator>
+      <dc:creator>Zhuoxuan Jiang</dc:creator>
+      <dc:creator>Mingkai Miao</dc:creator>
+      <dc:creator>Chen Chen</dc:creator>
+      <dc:creator>Kaiwen Long</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Haojia Hui, Mo Guang, Yaqian Li, Jiale Yan, Xiaobo Du, Laiyuan Gong, Shengcheng Wang, Anzhou Hou, Ye Zhang, Yiqiang Li, Shichun Sun, Lin Chen
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Haojia Hui, Mo Guang, Yaqian Li, Jiale Yan, Xiaobo Du, Laiyuan Gong, Shengcheng Wang, Anzhou Hou, Ye Zhang, Yiqiang Li, Shichun Sun, Lin Chen, Zhuoxuan Jiang, Mingkai Miao, Chen Chen, Kaiwen Long<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3856751">DOI 10.1145/3845814.3856751</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3856751</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Should Linux Kernel Memory Model Dependencies Be Afraid of a Big Bad Optimizing Compiler?</title>
+      <link>https://doi.org/10.1145/3845814.3850075</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850075</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Sebastian Reimers</dc:creator>
+      <dc:creator>Martin Fink</dc:creator>
+      <dc:creator>Marco Elver</dc:creator>
+      <dc:creator>Hernán Ponce de León</dc:creator>
+      <dc:creator>Dennis Sprokholt</dc:creator>
+      <dc:creator>Pramod Bhatotia</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Sebastian Reimers, Martin Fink, Marco Elver, Hernán Ponce de León, Dennis Sprokholt, Pramod Bhatotia
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sebastian Reimers, Martin Fink, Marco Elver, Hernán Ponce de León, Dennis Sprokholt, Pramod Bhatotia<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850075">DOI 10.1145/3845814.3850075</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850075</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Selecting Memory Layouts for Model-Based Microarchitectural Performance Evaluation</title>
+      <link>https://doi.org/10.1145/3845814.3850070</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850070</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Mohammad Agbarya</dc:creator>
+      <dc:creator>Idan Yaniv</dc:creator>
+      <dc:creator>Dan Tsafrir</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Mohammad Agbarya, Idan Yaniv, Dan Tsafrir
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mohammad Agbarya, Idan Yaniv, Dan Tsafrir<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850070">DOI 10.1145/3845814.3850070</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850070</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>safeL4: Rethinking Safe-Language-Based Single Address Space Microkernels</title>
+      <link>https://doi.org/10.1145/3845814.3850085</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850085</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Zheyuan Xu</dc:creator>
+      <dc:creator>Xiaobei Zhang</dc:creator>
+      <dc:creator>Zihan Li</dc:creator>
+      <dc:creator>Zekai Nie</dc:creator>
+      <dc:creator>Guangtao Zhu</dc:creator>
+      <dc:creator>Zhuang Lu</dc:creator>
+      <dc:creator>Qianying Zhang</dc:creator>
+      <dc:creator>Shijun Zhao</dc:creator>
+      <dc:creator>Haibo Chen</dc:creator>
+      <dc:creator>Rui Hou</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Zheyuan Xu, Xiaobei Zhang, Zihan Li, Zekai Nie, Guangtao Zhu, Zhuang Lu, Qianying Zhang, Shijun Zhao, Haibo Chen, Rui Hou
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zheyuan Xu, Xiaobei Zhang, Zihan Li, Zekai Nie, Guangtao Zhu, Zhuang Lu, Qianying Zhang, Shijun Zhao, Haibo Chen, Rui Hou<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850085">DOI 10.1145/3845814.3850085</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850085</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Safe and Programmable OS-Level GPU Resource Management with eBPF</title>
+      <link>https://doi.org/10.1145/3845814.3850045</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850045</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Yusheng Zheng</dc:creator>
+      <dc:creator>Tong Yu</dc:creator>
+      <dc:creator>Yiwei Yang</dc:creator>
+      <dc:creator>Minghui Jiang</dc:creator>
+      <dc:creator>Xiangyu Gao</dc:creator>
+      <dc:creator>Jianchang Su</dc:creator>
+      <dc:creator>Wenan Mao</dc:creator>
+      <dc:creator>Wei Zhang</dc:creator>
+      <dc:creator>Dan Williams</dc:creator>
+      <dc:creator>Andi Quinn</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Yusheng Zheng, Tong Yu, Yiwei Yang, Minghui Jiang, Xiangyu Gao, Jianchang Su, Wenan Mao, Wei Zhang, Dan Williams, Andi Quinn
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yusheng Zheng, Tong Yu, Yiwei Yang, Minghui Jiang, Xiangyu Gao, Jianchang Su, Wenan Mao, Wei Zhang, Dan Williams, Andi Quinn<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850045">DOI 10.1145/3845814.3850045</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850045</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>rLLM: A Serving-Aware Simulation Framework for Realistic LLM Hardware Evaluation</title>
+      <link>https://doi.org/10.1145/3845814.3850087</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850087</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Shiyi Liu</dc:creator>
+      <dc:creator>Yiran Xia</dc:creator>
+      <dc:creator>Zhenhua Zhu</dc:creator>
+      <dc:creator>Chen Bai</dc:creator>
+      <dc:creator>Ceyu Xu</dc:creator>
+      <dc:creator>Yuan Xie</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Shiyi Liu, Yiran Xia, Zhenhua Zhu, Chen Bai, Ceyu Xu, Yuan Xie
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shiyi Liu, Yiran Xia, Zhenhua Zhu, Chen Bai, Ceyu Xu, Yuan Xie<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850087">DOI 10.1145/3845814.3850087</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850087</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ReFlow: Exposing Parallelism in CPU-Offloaded LLM Training via Register-Resident SIMD Fusion and Decoupled Update Scheduling</title>
+      <link>https://doi.org/10.1145/3845814.3850051</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850051</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Seongtae Bang</dc:creator>
+      <dc:creator>Gyeongseo Park</dc:creator>
+      <dc:creator>Ki-Dong Kang</dc:creator>
+      <dc:creator>Hyunkyun Shin</dc:creator>
+      <dc:creator>Sungju Kim</dc:creator>
+      <dc:creator>Daehoon Kim</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Seongtae Bang, Gyeongseo Park, Ki-Dong Kang, Hyunkyun Shin, Sungju Kim, Daehoon Kim
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Seongtae Bang, Gyeongseo Park, Ki-Dong Kang, Hyunkyun Shin, Sungju Kim, Daehoon Kim<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850051">DOI 10.1145/3845814.3850051</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850051</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ReconLLM: Execution-Internal Interconnect Specialization for MoE Serving on Chiplet Systems</title>
+      <link>https://doi.org/10.1145/3845814.3850049</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850049</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Jiashuai Zhang</dc:creator>
+      <dc:creator>Wenyong Han</dc:creator>
+      <dc:creator>Zhimin Tang</dc:creator>
+      <dc:creator>Huiyun Li</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Jiashuai Zhang, Wenyong Han, Zhimin Tang, Huiyun Li
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jiashuai Zhang, Wenyong Han, Zhimin Tang, Huiyun Li<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850049">DOI 10.1145/3845814.3850049</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850049</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Read Without Fault: DPU-Mediated Memory Disaggregation over PCIe</title>
+      <link>https://doi.org/10.1145/3845814.3850074</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850074</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Zuher Jahshan</dc:creator>
+      <dc:creator>Shahar Belkar</dc:creator>
+      <dc:creator>Yaron Mor</dc:creator>
+      <dc:creator>Tomer Cigler</dc:creator>
+      <dc:creator>Shai Bergman</dc:creator>
+      <dc:creator>Cheng Zhang</dc:creator>
+      <dc:creator>Ben Ben-Ishay</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Zuher Jahshan, Shahar Belkar, Yaron Mor, Tomer Cigler, Shai Bergman, Cheng Zhang, Ben Ben-Ishay
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zuher Jahshan, Shahar Belkar, Yaron Mor, Tomer Cigler, Shai Bergman, Cheng Zhang, Ben Ben-Ishay<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850074">DOI 10.1145/3845814.3850074</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850074</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>RAVEN-3.5D: Rapid Architecture Validation Enabling NoC-based 3.5D Multi-CPU/GPU Chiplet Systems</title>
+      <link>https://doi.org/10.1145/3845814.3850037</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850037</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Davy Million</dc:creator>
+      <dc:creator>Alireza Monemi</dc:creator>
+      <dc:creator>Adrian Evans</dc:creator>
+      <dc:creator>César Fuguet</dc:creator>
+      <dc:creator>Lluc Alvarez</dc:creator>
+      <dc:creator>Frédéric Pétrot</dc:creator>
+      <dc:creator>Jonathan Balkind</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Davy Million, Alireza Monemi, Adrian Evans, César Fuguet, Lluc Alvarez, Frédéric Pétrot, Jonathan Balkind
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Davy Million, Alireza Monemi, Adrian Evans, César Fuguet, Lluc Alvarez, Frédéric Pétrot, Jonathan Balkind<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850037">DOI 10.1145/3845814.3850037</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850037</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Programmable Data Layouts via On-The-Fly Data Transformation</title>
+      <link>https://doi.org/10.1145/3845814.3850077</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850077</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Cole Strickler</dc:creator>
+      <dc:creator>Renato Mancuso</dc:creator>
+      <dc:creator>Manos Athanassoulis</dc:creator>
+      <dc:creator>Heechul Yun</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Cole Strickler, Renato Mancuso, Manos Athanassoulis, Heechul Yun
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Cole Strickler, Renato Mancuso, Manos Athanassoulis, Heechul Yun<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850077">DOI 10.1145/3845814.3850077</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850077</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>PhantomBox: Fully Homomorphic Web Application Firewall</title>
+      <link>https://doi.org/10.1145/3845814.3850054</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850054</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Jiaao Ma</dc:creator>
+      <dc:creator>Ning Liang</dc:creator>
+      <dc:creator>Ceyu Xu</dc:creator>
+      <dc:creator>Alexander van Lanschot</dc:creator>
+      <dc:creator>Yunming Xiao</dc:creator>
+      <dc:creator>Shihan Lin</dc:creator>
+      <dc:creator>Xiaowei Yang</dc:creator>
+      <dc:creator>Lisa Wu Wills</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Jiaao Ma, Ning Liang, Ceyu Xu, Alexander van Lanschot, Yunming Xiao, Shihan Lin, Xiaowei Yang, Lisa Wu Wills
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jiaao Ma, Ning Liang, Ceyu Xu, Alexander van Lanschot, Yunming Xiao, Shihan Lin, Xiaowei Yang, Lisa Wu Wills<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850054">DOI 10.1145/3845814.3850054</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850054</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>NanoCP: Taming Load Imbalance in Data-Expert Parallel Decoding under Variable-Length Workloads</title>
+      <link>https://doi.org/10.1145/3845814.3850079</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850079</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Jiefei Chen</dc:creator>
+      <dc:creator>Binbin Lin</dc:creator>
+      <dc:creator>Jinming Ma</dc:creator>
+      <dc:creator>Jiangfei Duan</dc:creator>
+      <dc:creator>Haojie Duanmu</dc:creator>
+      <dc:creator>Hao Liu</dc:creator>
+      <dc:creator>Qinxiu Cheng</dc:creator>
+      <dc:creator>Xiuhong Li</dc:creator>
+      <dc:creator>Zhilin Pei</dc:creator>
+      <dc:creator>Hui Wang</dc:creator>
+      <dc:creator>Xingcheng Zhang</dc:creator>
+      <dc:creator>Dahua Lin</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Jiefei Chen, Binbin Lin, Jinming Ma, Jiangfei Duan, Haojie Duanmu, Hao Liu, Qinxiu Cheng, Xiuhong Li, Zhilin Pei, Hui Wang, Xingcheng Zhang, Dahua Lin
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jiefei Chen, Binbin Lin, Jinming Ma, Jiangfei Duan, Haojie Duanmu, Hao Liu, Qinxiu Cheng, Xiuhong Li, Zhilin Pei, Hui Wang, Xingcheng Zhang, Dahua Lin<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850079">DOI 10.1145/3845814.3850079</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850079</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>mold: A Massively Parallel Linker</title>
+      <link>https://doi.org/10.1145/3845814.3850064</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850064</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Rui Ueyama</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Rui Ueyama
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Rui Ueyama<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850064">DOI 10.1145/3845814.3850064</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850064</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MagicFlow: Breaking the Magic State Bottleneck for Scalable Fault-Tolerant Quantum Computing</title>
+      <link>https://doi.org/10.1145/3845814.3850030</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850030</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Meng Wang</dc:creator>
+      <dc:creator>Prashant J. Nair</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Meng Wang, Prashant J. Nair
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Meng Wang, Prashant J. Nair<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850030">DOI 10.1145/3845814.3850030</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850030</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>LinAC: Exposing Reduction Parallelism in Linear Attention through Affine Composition</title>
+      <link>https://doi.org/10.1145/3845814.3850088</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850088</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Runxin Zhong</dc:creator>
+      <dc:creator>Yumo Chen</dc:creator>
+      <dc:creator>Yuyang Jin</dc:creator>
+      <dc:creator>Size Zheng</dc:creator>
+      <dc:creator>Qihao Zhang</dc:creator>
+      <dc:creator>Kinman Lei</dc:creator>
+      <dc:creator>Jidong Zhai</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Runxin Zhong, Yumo Chen, Yuyang Jin, Size Zheng, Qihao Zhang, Kinman Lei, Jidong Zhai
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Runxin Zhong, Yumo Chen, Yuyang Jin, Size Zheng, Qihao Zhang, Kinman Lei, Jidong Zhai<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850088">DOI 10.1145/3845814.3850088</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850088</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Leveraging Software Analysis for Better Bespoke Processor Generation</title>
+      <link>https://doi.org/10.1145/3845814.3850038</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850038</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Timothy Scholtz</dc:creator>
+      <dc:creator>Matthew Hicks</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Timothy Scholtz, Matthew Hicks
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Timothy Scholtz, Matthew Hicks<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850038">DOI 10.1145/3845814.3850038</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850038</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>KAIROS: Stateful, Context-Aware Power-Efficient Agentic Inference Serving</title>
+      <link>https://doi.org/10.1145/3845814.3850050</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850050</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Yichao Yuan</dc:creator>
+      <dc:creator>Mosharaf Chowdhury</dc:creator>
+      <dc:creator>Nishil Talati</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Yichao Yuan, Mosharaf Chowdhury, Nishil Talati
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yichao Yuan, Mosharaf Chowdhury, Nishil Talati<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850050">DOI 10.1145/3845814.3850050</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850050</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Impeller: Scalable and Efficient Zero-Knowledge Proof Computation Framework via Graph Compilation</title>
+      <link>https://doi.org/10.1145/3845814.3850027</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850027</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Liukun Yu</dc:creator>
+      <dc:creator>Xinwei Qiang</dc:creator>
+      <dc:creator>Shixuan Sun</dc:creator>
+      <dc:creator>Chen Chen</dc:creator>
+      <dc:creator>Jingwen Leng</dc:creator>
+      <dc:creator>Jin Dong</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Liukun Yu, Xinwei Qiang, Shixuan Sun, Chen Chen, Jingwen Leng, Jin Dong
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Liukun Yu, Xinwei Qiang, Shixuan Sun, Chen Chen, Jingwen Leng, Jin Dong<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850027">DOI 10.1145/3845814.3850027</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850027</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>HVKV: Scalable Long-Context Inference through Hypervector KV Cache Retrieval</title>
+      <link>https://doi.org/10.1145/3845814.3850042</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850042</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Hyunsei Lee</dc:creator>
+      <dc:creator>Sehyeon Park</dc:creator>
+      <dc:creator>Jaewoo Gwak</dc:creator>
+      <dc:creator>Shinhyoung Jang</dc:creator>
+      <dc:creator>Junyoung Lee</dc:creator>
+      <dc:creator>Yeseong Kim</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Hyunsei Lee, Sehyeon Park, Jaewoo Gwak, Shinhyoung Jang, Junyoung Lee, Yeseong Kim
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hyunsei Lee, Sehyeon Park, Jaewoo Gwak, Shinhyoung Jang, Junyoung Lee, Yeseong Kim<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850042">DOI 10.1145/3845814.3850042</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850042</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>How to Move an Immovable Page</title>
+      <link>https://doi.org/10.1145/3845814.3850068</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850068</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>David Zalman</dc:creator>
+      <dc:creator>Nizan Kafman-Raz</dc:creator>
+      <dc:creator>Omer Daube</dc:creator>
+      <dc:creator>Nadav Amit</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: David Zalman, Nizan Kafman-Raz, Omer Daube, Nadav Amit
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> David Zalman, Nizan Kafman-Raz, Omer Daube, Nadav Amit<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850068">DOI 10.1145/3845814.3850068</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850068</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Hardware Support for Deterministic User-Level Interrupts in Real-Time Embedded Systems</title>
+      <link>https://doi.org/10.1145/3845814.3850053</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850053</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Hongbin Yang</dc:creator>
+      <dc:creator>Huanle Zhang</dc:creator>
+      <dc:creator>Runyu Pan</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Hongbin Yang, Huanle Zhang, Runyu Pan
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hongbin Yang, Huanle Zhang, Runyu Pan<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850053">DOI 10.1145/3845814.3850053</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850053</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>GiTT: Forecasting the GPU Thermal Profiles in AI Datacenters with Immersion Cooling Systems</title>
+      <link>https://doi.org/10.1145/3845814.3850052</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850052</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Shuntao Zhu</dc:creator>
+      <dc:creator>Rui Lu</dc:creator>
+      <dc:creator>Hengjia Zhang</dc:creator>
+      <dc:creator>Jiahao Zhang</dc:creator>
+      <dc:creator>Dan Wang</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Shuntao Zhu, Rui Lu, Hengjia Zhang, Jiahao Zhang, Dan Wang
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shuntao Zhu, Rui Lu, Hengjia Zhang, Jiahao Zhang, Dan Wang<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850052">DOI 10.1145/3845814.3850052</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850052</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>From Specification to Kernel Commit: Verified Code Generation on Real-World Systems</title>
+      <link>https://doi.org/10.1145/3845814.3850060</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850060</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Hao Sun</dc:creator>
+      <dc:creator>Zenan Li</dc:creator>
+      <dc:creator>Cong Li</dc:creator>
+      <dc:creator>Zhendong Su</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Hao Sun, Zenan Li, Cong Li, Zhendong Su
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hao Sun, Zenan Li, Cong Li, Zhendong Su<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850060">DOI 10.1145/3845814.3850060</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850060</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Formalizing the User-Kernel Shared-Memory Boundary: The C/LKMM Compound Model</title>
+      <link>https://doi.org/10.1145/3845814.3850055</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850055</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Hastin Kapoor</dc:creator>
+      <dc:creator>Soham Bagchi</dc:creator>
+      <dc:creator>An Qi Zhang</dc:creator>
+      <dc:creator>Soham Chakraborty</dc:creator>
+      <dc:creator>Marco Elver</dc:creator>
+      <dc:creator>Andrés Goens</dc:creator>
+      <dc:creator>Susmit Sarkar</dc:creator>
+      <dc:creator>Ryan Stutsman</dc:creator>
+      <dc:creator>Vijay Nagarajan</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Hastin Kapoor, Soham Bagchi, An Qi Zhang, Soham Chakraborty, Marco Elver, Andrés Goens, Susmit Sarkar, Ryan Stutsman, Vijay Nagarajan
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hastin Kapoor, Soham Bagchi, An Qi Zhang, Soham Chakraborty, Marco Elver, Andrés Goens, Susmit Sarkar, Ryan Stutsman, Vijay Nagarajan<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850055">DOI 10.1145/3845814.3850055</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850055</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>FORGE: Procedural Weight Generation for Sparse MoE Inference</title>
+      <link>https://doi.org/10.1145/3845814.3850033</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850033</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Chanyoung Moon</dc:creator>
+      <dc:creator>Travis Pence</dc:creator>
+      <dc:creator>Daisuke Yamada</dc:creator>
+      <dc:creator>Jiaqi Mo</dc:creator>
+      <dc:creator>Yanxin Zhang</dc:creator>
+      <dc:creator>Vikas Singh</dc:creator>
+      <dc:creator>Karthikeyan Sankaralingam</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Chanyoung Moon, Travis Pence, Daisuke Yamada, Jiaqi Mo, Yanxin Zhang, Vikas Singh, Karthikeyan Sankaralingam
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Chanyoung Moon, Travis Pence, Daisuke Yamada, Jiaqi Mo, Yanxin Zhang, Vikas Singh, Karthikeyan Sankaralingam<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850033">DOI 10.1145/3845814.3850033</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850033</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Focaccia: Semantic Validation for CPU Emulators</title>
+      <link>https://doi.org/10.1145/3845814.3850076</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850076</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Theofilos Augoustis</dc:creator>
+      <dc:creator>Sebastian Reimers</dc:creator>
+      <dc:creator>Christian Krinitsin</dc:creator>
+      <dc:creator>Redha Gouicem</dc:creator>
+      <dc:creator>Dennis Sprokholt</dc:creator>
+      <dc:creator>Pramod Bhatotia</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Theofilos Augoustis, Sebastian Reimers, Christian Krinitsin, Redha Gouicem, Dennis Sprokholt, Pramod Bhatotia
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Theofilos Augoustis, Sebastian Reimers, Christian Krinitsin, Redha Gouicem, Dennis Sprokholt, Pramod Bhatotia<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850076">DOI 10.1145/3845814.3850076</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850076</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Flashpoint: Privileged-Software Isolation on RISC-V for Dynamic Root of Trust</title>
+      <link>https://doi.org/10.1145/3845814.3850073</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850073</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Neelu S. Kalani</dc:creator>
+      <dc:creator>Charly Castes</dc:creator>
+      <dc:creator>Guokai Chen</dc:creator>
+      <dc:creator>Alexandre Doukhan</dc:creator>
+      <dc:creator>Daniel Bucher</dc:creator>
+      <dc:creator>Thomas Bourgeat</dc:creator>
+      <dc:creator>Edouard Bugnion</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Neelu S. Kalani, Charly Castes, Guokai Chen, Alexandre Doukhan, Daniel Bucher, Thomas Bourgeat, Edouard Bugnion
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Neelu S. Kalani, Charly Castes, Guokai Chen, Alexandre Doukhan, Daniel Bucher, Thomas Bourgeat, Edouard Bugnion<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850073">DOI 10.1145/3845814.3850073</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850073</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Finding Performance Regressions in GPU Compilers</title>
+      <link>https://doi.org/10.1145/3845814.3850066</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850066</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Wai Kin Wong</dc:creator>
+      <dc:creator>Dongwei Xiao</dc:creator>
+      <dc:creator>Ping Fan Ke</dc:creator>
+      <dc:creator>Fengwei Zhang</dc:creator>
+      <dc:creator>Shuai Wang</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Wai Kin Wong, Dongwei Xiao, Ping Fan Ke, Fengwei Zhang, Shuai Wang
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wai Kin Wong, Dongwei Xiao, Ping Fan Ke, Fengwei Zhang, Shuai Wang<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850066">DOI 10.1145/3845814.3850066</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850066</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>FaultMesh: Characterizing and Taming GPU UVM Page Faults</title>
+      <link>https://doi.org/10.1145/3845814.3850032</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850032</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Qi Chen</dc:creator>
+      <dc:creator>Guanyi Chen</dc:creator>
+      <dc:creator>Jian Zhang</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Qi Chen, Guanyi Chen, Jian Zhang
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Qi Chen, Guanyi Chen, Jian Zhang<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850032">DOI 10.1145/3845814.3850032</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850032</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Erasynth: Improving Quantum Uncomputation with Structural Measurements</title>
+      <link>https://doi.org/10.1145/3845814.3850084</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850084</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Mingfei Zhang</dc:creator>
+      <dc:creator>Anbang Wu</dc:creator>
+      <dc:creator>Pu Pang</dc:creator>
+      <dc:creator>Liqiang Lu</dc:creator>
+      <dc:creator>Zongwu Wang</dc:creator>
+      <dc:creator>Fangxin Liu</dc:creator>
+      <dc:creator>Zihan Liu</dc:creator>
+      <dc:creator>Yu Feng</dc:creator>
+      <dc:creator>Jingwen Leng</dc:creator>
+      <dc:creator>Minyi Guo</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Mingfei Zhang, Anbang Wu, Pu Pang, Liqiang Lu, Zongwu Wang, Fangxin Liu, Zihan Liu, Yu Feng, Jingwen Leng, Minyi Guo
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mingfei Zhang, Anbang Wu, Pu Pang, Liqiang Lu, Zongwu Wang, Fangxin Liu, Zihan Liu, Yu Feng, Jingwen Leng, Minyi Guo<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850084">DOI 10.1145/3845814.3850084</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850084</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>EoSS: Exploring SASS - A Systematic Framework to Explore NVIDIA's ISA</title>
+      <link>https://doi.org/10.1145/3845814.3850082</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850082</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Cesar Avalos Baddouh</dc:creator>
+      <dc:creator>Mathias Payer</dc:creator>
+      <dc:creator>Timothy G. Rogers</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Cesar Avalos Baddouh, Mathias Payer, Timothy G. Rogers
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Cesar Avalos Baddouh, Mathias Payer, Timothy G. Rogers<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850082">DOI 10.1145/3845814.3850082</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850082</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>EDIVA: Exploiting Human Behavioral Patterns for Differential Egocentric Video Processing in AR</title>
+      <link>https://doi.org/10.1145/3845814.3850080</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850080</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Tianhua Xia</dc:creator>
+      <dc:creator>Haiyu Wang</dc:creator>
+      <dc:creator>Fengze Yu</dc:creator>
+      <dc:creator>Jieyu Lin</dc:creator>
+      <dc:creator>Ziyun Li</dc:creator>
+      <dc:creator>Barbara De Salvo</dc:creator>
+      <dc:creator>Sai Qian Zhang</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Tianhua Xia, Haiyu Wang, Fengze Yu, Jieyu Lin, Ziyun Li, Barbara De Salvo, Sai Qian Zhang
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tianhua Xia, Haiyu Wang, Fengze Yu, Jieyu Lin, Ziyun Li, Barbara De Salvo, Sai Qian Zhang<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850080">DOI 10.1145/3845814.3850080</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850080</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>EdgeAgent: Orchestrating On-Device LLM inference for End-User Multi-Agent Systems on CPU-GPU Unified Memory Architectures</title>
+      <link>https://doi.org/10.1145/3845814.3850072</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850072</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Yuhai Long</dc:creator>
+      <dc:creator>Yuanxin Wei</dc:creator>
+      <dc:creator>Kai Wu</dc:creator>
+      <dc:creator>Jinhui Wei</dc:creator>
+      <dc:creator>Dan Huang</dc:creator>
+      <dc:creator>Jiangsu Du</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Yuhai Long, Yuanxin Wei, Kai Wu, Jinhui Wei, Dan Huang, Jiangsu Du
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yuhai Long, Yuanxin Wei, Kai Wu, Jinhui Wei, Dan Huang, Jiangsu Du<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850072">DOI 10.1145/3845814.3850072</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850072</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>DNACache: Dynamic Management of Read Depletion and Resynthesis in DNA Storage</title>
+      <link>https://doi.org/10.1145/3845814.3850047</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850047</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Ramil Agliamzanov</dc:creator>
+      <dc:creator>James Tuck</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Ramil Agliamzanov, James Tuck
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ramil Agliamzanov, James Tuck<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850047">DOI 10.1145/3845814.3850047</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850047</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>DLR: Efficient Defect-Tolerant Routing at Wafer Scale</title>
+      <link>https://doi.org/10.1145/3845814.3850067</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850067</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Yi-Chieh Wang</dc:creator>
+      <dc:creator>Congjie He</dc:creator>
+      <dc:creator>Haocheng Xiao</dc:creator>
+      <dc:creator>Boris Grot</dc:creator>
+      <dc:creator>Luo Mai</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Yi-Chieh Wang, Congjie He, Haocheng Xiao, Boris Grot, Luo Mai
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yi-Chieh Wang, Congjie He, Haocheng Xiao, Boris Grot, Luo Mai<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850067">DOI 10.1145/3845814.3850067</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850067</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Direct-Access-Enabled GPU Memory Offloading with Optimal Efficiency for LLM Inference</title>
+      <link>https://doi.org/10.1145/3845814.3850046</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850046</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Shouxu Lin</dc:creator>
+      <dc:creator>Zhiyuan Guo</dc:creator>
+      <dc:creator>Jiaxin Lin</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Shouxu Lin, Zhiyuan Guo, Jiaxin Lin
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shouxu Lin, Zhiyuan Guo, Jiaxin Lin<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850046">DOI 10.1145/3845814.3850046</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850046</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>DigitsOnTurbo: Leveraging SIMD for Accelerating Large-number Arithmetic</title>
+      <link>https://doi.org/10.1145/3845814.3850035</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850035</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Subhrajit Das</dc:creator>
+      <dc:creator>Abhishek Bichhawat</dc:creator>
+      <dc:creator>Yuvraj Patel</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Subhrajit Das, Abhishek Bichhawat, Yuvraj Patel
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Subhrajit Das, Abhishek Bichhawat, Yuvraj Patel<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850035">DOI 10.1145/3845814.3850035</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850035</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Customizing Scalable Instructions via Multi-Level E-Graph Anti-Unification</title>
+      <link>https://doi.org/10.1145/3845814.3850048</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850048</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Yitian Sun</dc:creator>
+      <dc:creator>Youwei Xiao</dc:creator>
+      <dc:creator>Yuyang Zou</dc:creator>
+      <dc:creator>Chenyun Yin</dc:creator>
+      <dc:creator>Yun Liang</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Yitian Sun, Youwei Xiao, Yuyang Zou, Chenyun Yin, Yun Liang
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yitian Sun, Youwei Xiao, Yuyang Zou, Chenyun Yin, Yun Liang<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850048">DOI 10.1145/3845814.3850048</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850048</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Compression: Impossible — Securing Hardware-Level Memory Compression</title>
+      <link>https://doi.org/10.1145/3845814.3850069</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850069</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Chenfei Liu</dc:creator>
+      <dc:creator>Ali Hajiabadi</dc:creator>
+      <dc:creator>Kaveh Razavi</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Chenfei Liu, Ali Hajiabadi, Kaveh Razavi
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Chenfei Liu, Ali Hajiabadi, Kaveh Razavi<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850069">DOI 10.1145/3845814.3850069</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850069</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Cobalt: An Open Architecture for Processor Extensibility</title>
+      <link>https://doi.org/10.1145/3845814.3850065</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850065</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Siyao Zhao</dc:creator>
+      <dc:creator>Ali José Mashtizadeh</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Siyao Zhao, Ali José Mashtizadeh
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Siyao Zhao, Ali José Mashtizadeh<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850065">DOI 10.1145/3845814.3850065</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850065</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ChronoShear: Breaking Loop-Carried Dependencies in RTL Simulation via Microarchitectural Oracles</title>
+      <link>https://doi.org/10.1145/3845814.3850044</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850044</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Chuanqi Cong</dc:creator>
+      <dc:creator>Yi Liu</dc:creator>
+      <dc:creator>Rui Wang</dc:creator>
+      <dc:creator>Zidong Du</dc:creator>
+      <dc:creator>Depei Qian</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Chuanqi Cong, Yi Liu, Rui Wang, Zidong Du, Depei Qian
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Chuanqi Cong, Yi Liu, Rui Wang, Zidong Du, Depei Qian<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850044">DOI 10.1145/3845814.3850044</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850044</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Breaking the Tradeoff: Elastic and Isolated GPU Sharing with GVM</title>
+      <link>https://doi.org/10.1145/3845814.3850071</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850071</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Yicheng Liu</dc:creator>
+      <dc:creator>Yifan Qiao</dc:creator>
+      <dc:creator>Tian Xia</dc:creator>
+      <dc:creator>Yi Xu</dc:creator>
+      <dc:creator>Tony Hong</dc:creator>
+      <dc:creator>Yutong Zhou</dc:creator>
+      <dc:creator>David Sun</dc:creator>
+      <dc:creator>Shuo Yang</dc:creator>
+      <dc:creator>Yilong Zhao</dc:creator>
+      <dc:creator>Junyi Shu</dc:creator>
+      <dc:creator>Jiarong Xing</dc:creator>
+      <dc:creator>Harry Xu</dc:creator>
+      <dc:creator>Ion Stoica</dc:creator>
+      <dc:creator>Joseph Gonzalez</dc:creator>
+      <dc:creator>Sam Kumar</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Yicheng Liu, Yifan Qiao, Tian Xia, Yi Xu, Tony Hong, Yutong Zhou, David Sun, Shuo Yang, Yilong Zhao, Junyi Shu, Jiarong Xing, Harry Xu
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yicheng Liu, Yifan Qiao, Tian Xia, Yi Xu, Tony Hong, Yutong Zhou, David Sun, Shuo Yang, Yilong Zhao, Junyi Shu, Jiarong Xing, Harry Xu, Ion Stoica, Joseph Gonzalez, Sam Kumar<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850071">DOI 10.1145/3845814.3850071</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850071</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>BitLLM: Efficient Low-Bit, Conversion-Hiding LLM Decoding on Mobile GPUs</title>
+      <link>https://doi.org/10.1145/3845814.3850028</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850028</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Hangyu Zheng</dc:creator>
+      <dc:creator>Zhihao Shu</dc:creator>
+      <dc:creator>Kunxiong Zhu</dc:creator>
+      <dc:creator>Minghai Qin</dc:creator>
+      <dc:creator>Xiaolong Ma</dc:creator>
+      <dc:creator>Gagan Agrawal</dc:creator>
+      <dc:creator>Wei Niu</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Hangyu Zheng, Zhihao Shu, Kunxiong Zhu, Minghai Qin, Xiaolong Ma, Gagan Agrawal, Wei Niu
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hangyu Zheng, Zhihao Shu, Kunxiong Zhu, Minghai Qin, Xiaolong Ma, Gagan Agrawal, Wei Niu<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850028">DOI 10.1145/3845814.3850028</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850028</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Beyond the Fence: Sound Compilation for GPU and Heterogeneous CPU+GPU Systems</title>
+      <link>https://doi.org/10.1145/3845814.3850083</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850083</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Dennis Sprokholt</dc:creator>
+      <dc:creator>Reese Levine</dc:creator>
+      <dc:creator>Susmit Sarkar</dc:creator>
+      <dc:creator>Andrés Goens</dc:creator>
+      <dc:creator>Vijay Nagarajan</dc:creator>
+      <dc:creator>Soham Chakraborty</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Dennis Sprokholt, Reese Levine, Susmit Sarkar, Andrés Goens, Vijay Nagarajan, Soham Chakraborty
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Dennis Sprokholt, Reese Levine, Susmit Sarkar, Andrés Goens, Vijay Nagarajan, Soham Chakraborty<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850083">DOI 10.1145/3845814.3850083</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850083</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Beyond LLM Serving: Characterizing Vision-Language-Action Workloads for Embodied AI System Design</title>
+      <link>https://doi.org/10.1145/3845814.3850089</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850089</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Seonghun Jung</dc:creator>
+      <dc:creator>Sieun Moon</dc:creator>
+      <dc:creator>Jiyoung Jeong</dc:creator>
+      <dc:creator>Jimin Lee</dc:creator>
+      <dc:creator>Jaehyuk Huh</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Seonghun Jung, Sieun Moon, Jiyoung Jeong, Jimin Lee, Jaehyuk Huh
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Seonghun Jung, Sieun Moon, Jiyoung Jeong, Jimin Lee, Jaehyuk Huh<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850089">DOI 10.1145/3845814.3850089</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850089</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Bao: Automatic Region Placement and Memory Allocation for Intermittent Computing</title>
+      <link>https://doi.org/10.1145/3845814.3850041</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850041</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Byeongjee Kang</dc:creator>
+      <dc:creator>Jan Hoffmann</dc:creator>
+      <dc:creator>Limin Jia</dc:creator>
+      <dc:creator>Brandon Lucia</dc:creator>
+      <dc:creator>Feras A. Saad</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Byeongjee Kang, Jan Hoffmann, Limin Jia, Brandon Lucia, Feras A. Saad
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Byeongjee Kang, Jan Hoffmann, Limin Jia, Brandon Lucia, Feras A. Saad<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850041">DOI 10.1145/3845814.3850041</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850041</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ATT: High-Fidelity System-Level CPU Profiling with Accurate Basic-Block Timing</title>
+      <link>https://doi.org/10.1145/3845814.3850029</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3845814.3850029</guid>
+      <pubDate>Sat, 10 Apr 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-04-10</dc:date>
+      <dc:creator>Chengyi Lux Zhang</dc:creator>
+      <dc:creator>Tianrui Wei</dc:creator>
+      <dc:creator>Ansh Maroo</dc:creator>
+      <dc:creator>Ruohan Richard Yan</dc:creator>
+      <dc:creator>Yakun Sophia Shao</dc:creator>
+      <dc:creator>Sagar Karandikar</dc:creator>
+      <category>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</category>
+      <description>Authors: Chengyi Lux Zhang, Tianrui Wei, Ansh Maroo, Ruohan Richard Yan, Yakun Sophia Shao, Sagar Karandikar
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems — 2027 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Chengyi Lux Zhang, Tianrui Wei, Ansh Maroo, Ruohan Richard Yan, Yakun Sophia Shao, Sagar Karandikar<br/><strong>Venue:</strong> ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3845814.3850029">DOI 10.1145/3845814.3850029</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3845814.3850029</prism:doi>
+      <sec:venue>ACM International Conference on Architectural Support for Programming Languages and Operating Systems</sec:venue>
+      <sec:acronym>ASPLOS</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+  </channel>
+</rss>

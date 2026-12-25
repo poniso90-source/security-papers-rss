@@ -1,0 +1,1429 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Information Security Conference (ISC) — Research Papers</title>
+    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <description>Individual research papers from Information Security Conference (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/isc.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Understanding the Security of Cloud Storage Services: A Case Study and UC-Secure Design</title>
+      <link>https://doi.org/10.1007/978-981-92-3015-0_23</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3015-0_23</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Pengfei Wu</dc:creator>
+      <dc:creator>Yuxian Li</dc:creator>
+      <dc:creator>Lisha Yao</dc:creator>
+      <dc:creator>Xiaoguo Li</dc:creator>
+      <dc:creator>Guomin Yang</dc:creator>
+      <dc:creator>Tao Xiang</dc:creator>
+      <dc:creator>Robert H. Deng</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Pengfei Wu, Yuxian Li, Lisha Yao, Xiaoguo Li, Guomin Yang, Tao Xiang, Robert H. Deng
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Pengfei Wu, Yuxian Li, Lisha Yao, Xiaoguo Li, Guomin Yang, Tao Xiang, Robert H. Deng<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3015-0_23">DOI 10.1007/978-981-92-3015-0_23</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3015-0_23</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Public Tracing: Collaborative Traceable Secret Sharing</title>
+      <link>https://doi.org/10.1007/978-981-92-3012-9_7</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3012-9_7</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Pousali Dey</dc:creator>
+      <dc:creator>Rittwik Hajra</dc:creator>
+      <dc:creator>Subha Kar</dc:creator>
+      <dc:creator>Soumit Pal</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Pousali Dey, Rittwik Hajra, Subha Kar, Soumit Pal
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Pousali Dey, Rittwik Hajra, Subha Kar, Soumit Pal<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3012-9_7">DOI 10.1007/978-981-92-3012-9_7</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3012-9_7</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TIDE: Making Task-Agnostic Backdoors Harder to Erase in Pre-trained Language Models</title>
+      <link>https://doi.org/10.1007/978-981-92-3015-0_12</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3015-0_12</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Yan Meng</dc:creator>
+      <dc:creator>Zhigang Lu</dc:creator>
+      <dc:creator>Bing Li</dc:creator>
+      <dc:creator>Anan Du</dc:creator>
+      <dc:creator>Shuchao Pang</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Yan Meng, Zhigang Lu, Bing Li, Anan Du, Shuchao Pang
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yan Meng, Zhigang Lu, Bing Li, Anan Du, Shuchao Pang<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3015-0_12">DOI 10.1007/978-981-92-3015-0_12</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3015-0_12</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ST-Mamba: Spatio-Temporal Feature-Based Encrypted Traffic Analysis Using Mamba Network</title>
+      <link>https://doi.org/10.1007/978-981-92-3012-9_14</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3012-9_14</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Jiangwen Zhu</dc:creator>
+      <dc:creator>Mingrui Fan</dc:creator>
+      <dc:creator>Ruohan Cao</dc:creator>
+      <dc:creator>Jinxin Zuo</dc:creator>
+      <dc:creator>Yueming Lu</dc:creator>
+      <dc:creator>Shihong Zou</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Jiangwen Zhu, Mingrui Fan, Ruohan Cao, Jinxin Zuo, Yueming Lu, Shihong Zou
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jiangwen Zhu, Mingrui Fan, Ruohan Cao, Jinxin Zuo, Yueming Lu, Shihong Zou<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3012-9_14">DOI 10.1007/978-981-92-3012-9_14</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3012-9_14</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SpecGate: Spectral Decomposition and LOF-Gated Aggregation for Defending Against Backdoor Attacks in Federated Learning</title>
+      <link>https://doi.org/10.1007/978-981-92-3018-1_14</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3018-1_14</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Wenxiu Wu</dc:creator>
+      <dc:creator>Haiyong Bao</dc:creator>
+      <dc:creator>Menghong Guan</dc:creator>
+      <dc:creator>Jiaan Jiang</dc:creator>
+      <dc:creator>Hong-Ning Dai</dc:creator>
+      <dc:creator>Cheng Huang</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Wenxiu Wu, Haiyong Bao, Menghong Guan, Jiaan Jiang, Hong-Ning Dai, Cheng Huang
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wenxiu Wu, Haiyong Bao, Menghong Guan, Jiaan Jiang, Hong-Ning Dai, Cheng Huang<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3018-1_14">DOI 10.1007/978-981-92-3018-1_14</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3018-1_14</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SoK: Telemetry-Aware Runtime Assurance for Always-On On-device Intrusion Detection</title>
+      <link>https://doi.org/10.1007/978-981-92-3018-1_7</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3018-1_7</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Nuonan Ouyang</dc:creator>
+      <dc:creator>Adrian Shatte</dc:creator>
+      <dc:creator>Zhigang Lu</dc:creator>
+      <dc:creator>Chao Chen</dc:creator>
+      <dc:creator>Wei Xiang</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Nuonan Ouyang, Adrian Shatte, Zhigang Lu, Chao Chen, Wei Xiang
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Nuonan Ouyang, Adrian Shatte, Zhigang Lu, Chao Chen, Wei Xiang<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3018-1_7">DOI 10.1007/978-981-92-3018-1_7</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3018-1_7</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ShellMamba: Anomaly Detection of Shell Command Sequences</title>
+      <link>https://doi.org/10.1007/978-981-92-3018-1_10</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3018-1_10</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Qiwei Zong</dc:creator>
+      <dc:creator>Yongqiang Dong</dc:creator>
+      <dc:creator>ShiShun Zhu</dc:creator>
+      <dc:creator>Xingshen Wei</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Qiwei Zong, Yongqiang Dong, ShiShun Zhu, Xingshen Wei
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Qiwei Zong, Yongqiang Dong, ShiShun Zhu, Xingshen Wei<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3018-1_10">DOI 10.1007/978-981-92-3018-1_10</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3018-1_10</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ServiceChain: A Verifiable Cloud Service Framework for Resource-Constrained Blockchain Nodes</title>
+      <link>https://doi.org/10.1007/978-981-92-3012-9_18</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3012-9_18</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Lin Zhang</dc:creator>
+      <dc:creator>Shaowen Yao</dc:creator>
+      <dc:creator>Jiayuan Lv</dc:creator>
+      <dc:creator>Huajian Yu</dc:creator>
+      <dc:creator>Yunyun Dong</dc:creator>
+      <dc:creator>Hongxing Xu</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Lin Zhang, Shaowen Yao, Jiayuan Lv, Huajian Yu, Yunyun Dong, Hongxing Xu
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Lin Zhang, Shaowen Yao, Jiayuan Lv, Huajian Yu, Yunyun Dong, Hongxing Xu<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3012-9_18">DOI 10.1007/978-981-92-3012-9_18</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3012-9_18</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Seeing Data Rights: Understanding of Pictograms and Color Cues for Privacy and Complex Data Practices</title>
+      <link>https://doi.org/10.1007/978-981-92-3018-1_23</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3018-1_23</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Kira Mennerich</dc:creator>
+      <dc:creator>Mia Catharina Chrambach</dc:creator>
+      <dc:creator>Maya Laura Gohres</dc:creator>
+      <dc:creator>Omed Abed</dc:creator>
+      <dc:creator>Patrick-Benjamin Bök</dc:creator>
+      <dc:creator>Matteo Große-Kampmann</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Kira Mennerich, Mia Catharina Chrambach, Maya Laura Gohres, Omed Abed, Patrick-Benjamin Bök, Matteo Große-Kampmann
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kira Mennerich, Mia Catharina Chrambach, Maya Laura Gohres, Omed Abed, Patrick-Benjamin Bök, Matteo Große-Kampmann<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3018-1_23">DOI 10.1007/978-981-92-3018-1_23</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3018-1_23</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Scrutinising Parametric Distance Verification in Unlearning: A Coupling Perspective</title>
+      <link>https://doi.org/10.1007/978-981-92-3018-1_8</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3018-1_8</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Jingming Dai</dc:creator>
+      <dc:creator>Lulu Xue</dc:creator>
+      <dc:creator>Jintian Ji</dc:creator>
+      <dc:creator>Yanjun Zhang</dc:creator>
+      <dc:creator>Shengshan Hu</dc:creator>
+      <dc:creator>Leo Yu Zhang</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Jingming Dai, Lulu Xue, Jintian Ji, Yanjun Zhang, Shengshan Hu, Leo Yu Zhang
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jingming Dai, Lulu Xue, Jintian Ji, Yanjun Zhang, Shengshan Hu, Leo Yu Zhang<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3018-1_8">DOI 10.1007/978-981-92-3018-1_8</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3018-1_8</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Related-Key Secure Blockwise Universal Permutations and Non-linear SPNs</title>
+      <link>https://doi.org/10.1007/978-981-92-3015-0_6</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3015-0_6</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Yuxiang Wang</dc:creator>
+      <dc:creator>Chun Guo</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Yuxiang Wang, Chun Guo
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yuxiang Wang, Chun Guo<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3015-0_6">DOI 10.1007/978-981-92-3015-0_6</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3015-0_6</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>RC-MDNet: Risk-Controlled Malicious Domain Detection for Open-World Network Security</title>
+      <link>https://doi.org/10.1007/978-981-92-3012-9_15</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3012-9_15</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Yuning Jing</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Yuning Jing
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yuning Jing<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3012-9_15">DOI 10.1007/978-981-92-3012-9_15</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3012-9_15</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Multi-authority Attribute-Based Anonymous Credentials with Public Traceability and Revocation</title>
+      <link>https://doi.org/10.1007/978-981-92-3015-0_1</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3015-0_1</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Meng Sun</dc:creator>
+      <dc:creator>Mingmei Zheng</dc:creator>
+      <dc:creator>Junzuo Lai</dc:creator>
+      <dc:creator>Chi Wu</dc:creator>
+      <dc:creator>Xiaohan Mo</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Meng Sun, Mingmei Zheng, Junzuo Lai, Chi Wu, Xiaohan Mo
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Meng Sun, Mingmei Zheng, Junzuo Lai, Chi Wu, Xiaohan Mo<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3015-0_1">DOI 10.1007/978-981-92-3015-0_1</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3015-0_1</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MelShield: Robust Mel-Domain Audio Watermarking for Provenance Attribution of AI Generated Synthesized Speech</title>
+      <link>https://doi.org/10.1007/978-981-92-3018-1_12</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3018-1_12</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Yutong Jin</dc:creator>
+      <dc:creator>Qi Li</dc:creator>
+      <dc:creator>Lingshuang Liu</dc:creator>
+      <dc:creator>Jianbing Ni</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Yutong Jin, Qi Li, Lingshuang Liu, Jianbing Ni
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yutong Jin, Qi Li, Lingshuang Liu, Jianbing Ni<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3018-1_12">DOI 10.1007/978-981-92-3018-1_12</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3018-1_12</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Meet-LWE with Hints: Solving Ternary LWE with Information Leakage</title>
+      <link>https://doi.org/10.1007/978-981-92-3012-9_2</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3012-9_2</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Jinzheng Cao</dc:creator>
+      <dc:creator>Rongmao Chen</dc:creator>
+      <dc:creator>Haodong Jiang</dc:creator>
+      <dc:creator>Qingfeng Cheng</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Jinzheng Cao, Rongmao Chen, Haodong Jiang, Qingfeng Cheng
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jinzheng Cao, Rongmao Chen, Haodong Jiang, Qingfeng Cheng<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3012-9_2">DOI 10.1007/978-981-92-3012-9_2</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3012-9_2</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Lost in the Pages: WebAssembly Code Recovery Through SEV-SNP’s Exposed Address Space</title>
+      <link>https://doi.org/10.1007/978-981-92-3018-1_22</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3018-1_22</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Markus Berthilsson</dc:creator>
+      <dc:creator>Christian Gehrmann</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Markus Berthilsson, Christian Gehrmann
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Markus Berthilsson, Christian Gehrmann<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3018-1_22">DOI 10.1007/978-981-92-3018-1_22</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3018-1_22</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Laurent Polynomial-Based Linear Transformations for Improved Functional Bootstrapping</title>
+      <link>https://doi.org/10.1007/978-981-92-3015-0_3</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3015-0_3</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>San Ling</dc:creator>
+      <dc:creator>Benjamin Hong Meng Tan</dc:creator>
+      <dc:creator>Huaxiong Wang</dc:creator>
+      <dc:creator>Allen Siwei Yang</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: San Ling, Benjamin Hong Meng Tan, Huaxiong Wang, Allen Siwei Yang
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> San Ling, Benjamin Hong Meng Tan, Huaxiong Wang, Allen Siwei Yang<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3015-0_3">DOI 10.1007/978-981-92-3015-0_3</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3015-0_3</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Information-Theoretic Privacy for Long-Term Share Storage on Noisy Media</title>
+      <link>https://doi.org/10.1007/978-981-92-3012-9_23</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3012-9_23</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Elmo X. Huang</dc:creator>
+      <dc:creator>Huaxiong Wang</dc:creator>
+      <dc:creator>Kwok-Yan Lam</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Elmo X. Huang, Huaxiong Wang, Kwok-Yan Lam
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Elmo X. Huang, Huaxiong Wang, Kwok-Yan Lam<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3012-9_23">DOI 10.1007/978-981-92-3012-9_23</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3012-9_23</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Improved Tightly Secure (ID-Based) Signatures in the AGM</title>
+      <link>https://doi.org/10.1007/978-981-92-3012-9_8</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3012-9_8</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Yanzibo Zhou</dc:creator>
+      <dc:creator>Fuchun Guo</dc:creator>
+      <dc:creator>Willy Susilo</dc:creator>
+      <dc:creator>Nan Li</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Yanzibo Zhou, Fuchun Guo, Willy Susilo, Nan Li
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yanzibo Zhou, Fuchun Guo, Willy Susilo, Nan Li<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3012-9_8">DOI 10.1007/978-981-92-3012-9_8</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3012-9_8</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>HetAKE: Heterogeneous Authenticated Key Exchange for Post-quantum Migration</title>
+      <link>https://doi.org/10.1007/978-981-92-3018-1_2</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3018-1_2</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Xianhui Lu</dc:creator>
+      <dc:creator>Yao Cheng</dc:creator>
+      <dc:creator>Jingnan He</dc:creator>
+      <dc:creator>Haiyang Xue</dc:creator>
+      <dc:creator>Yamin Liu</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Xianhui Lu, Yao Cheng, Jingnan He, Haiyang Xue, Yamin Liu
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xianhui Lu, Yao Cheng, Jingnan He, Haiyang Xue, Yamin Liu<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3018-1_2">DOI 10.1007/978-981-92-3018-1_2</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3018-1_2</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Forward-Secure Tag-Inverse Puncturable Identity-Based Encryption</title>
+      <link>https://doi.org/10.1007/978-981-92-3015-0_11</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3015-0_11</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Dongmei Yang</dc:creator>
+      <dc:creator>Yang Ba</dc:creator>
+      <dc:creator>Xuexian Hu</dc:creator>
+      <dc:creator>Jianghong Wei</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Dongmei Yang, Yang Ba, Xuexian Hu, Jianghong Wei
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Dongmei Yang, Yang Ba, Xuexian Hu, Jianghong Wei<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3015-0_11">DOI 10.1007/978-981-92-3015-0_11</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3015-0_11</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Fine-Grained Weighted Access Control with Keyword Search and Malicious User Tracing for Cloud-Based mHealth Systems</title>
+      <link>https://doi.org/10.1007/978-981-92-3018-1_19</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3018-1_19</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Jiannan Wei</dc:creator>
+      <dc:creator>Yifan Wei</dc:creator>
+      <dc:creator>Xuansong Li</dc:creator>
+      <dc:creator>Mingxin Lu</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Jiannan Wei, Yifan Wei, Xuansong Li, Mingxin Lu
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jiannan Wei, Yifan Wei, Xuansong Li, Mingxin Lu<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3018-1_19">DOI 10.1007/978-981-92-3018-1_19</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3018-1_19</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Evaluating SAT Accelerations for Cryptanalytic Trail Search</title>
+      <link>https://doi.org/10.1007/978-981-92-3015-0_5</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3015-0_5</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Tenglong Yuan</dc:creator>
+      <dc:creator>Bingqing Li</dc:creator>
+      <dc:creator>Ling Sun</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Tenglong Yuan, Bingqing Li, Ling Sun
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tenglong Yuan, Bingqing Li, Ling Sun<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3015-0_5">DOI 10.1007/978-981-92-3015-0_5</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3015-0_5</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Ensuring Incentive Compatibility Through an Improved All-Pay Auction Model for User Recruitment</title>
+      <link>https://doi.org/10.1007/978-981-92-3015-0_21</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3015-0_21</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Hai Liu</dc:creator>
+      <dc:creator>Nana Zhou</dc:creator>
+      <dc:creator>Maoze Tian</dc:creator>
+      <dc:creator>Ying Tang</dc:creator>
+      <dc:creator>Jianfeng Ma</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Hai Liu, Nana Zhou, Maoze Tian, Ying Tang, Jianfeng Ma
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hai Liu, Nana Zhou, Maoze Tian, Ying Tang, Jianfeng Ma<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3015-0_21">DOI 10.1007/978-981-92-3015-0_21</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3015-0_21</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Empirical Analysis of Misdirected Payment Risks from Name Collisions in Blockchain Naming Services</title>
+      <link>https://doi.org/10.1007/978-981-92-3018-1_17</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3018-1_17</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Soichiro Kobayashi</dc:creator>
+      <dc:creator>Daiki Ito</dc:creator>
+      <dc:creator>Takuya Watanabe</dc:creator>
+      <dc:creator>Yuta Takata</dc:creator>
+      <dc:creator>Hiroshi Kumagai</dc:creator>
+      <dc:creator>Masaki Kamizono</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Soichiro Kobayashi, Daiki Ito, Takuya Watanabe, Yuta Takata, Hiroshi Kumagai, Masaki Kamizono
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Soichiro Kobayashi, Daiki Ito, Takuya Watanabe, Yuta Takata, Hiroshi Kumagai, Masaki Kamizono<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3018-1_17">DOI 10.1007/978-981-92-3018-1_17</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3018-1_17</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Detection and Interpretation of Malicious Network Traffic via a Novel 8-Channel Image Representation</title>
+      <link>https://doi.org/10.1007/978-981-92-3012-9_12</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3012-9_12</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Zhiqiang Wang</dc:creator>
+      <dc:creator>Junlai Luo</dc:creator>
+      <dc:creator>Sen Teng</dc:creator>
+      <dc:creator>Sicheng Yuan</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Zhiqiang Wang, Junlai Luo, Sen Teng, Sicheng Yuan
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhiqiang Wang, Junlai Luo, Sen Teng, Sicheng Yuan<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3012-9_12">DOI 10.1007/978-981-92-3012-9_12</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3012-9_12</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Compact All-but-$$\tau $$ Vector Commitments for MPC-in-the-Head Signatures</title>
+      <link>https://doi.org/10.1007/978-981-92-3012-9_3</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3012-9_3</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Lingqing Zhao</dc:creator>
+      <dc:creator>Liping Wang</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Lingqing Zhao, Liping Wang
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Lingqing Zhao, Liping Wang<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3012-9_3">DOI 10.1007/978-981-92-3012-9_3</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3012-9_3</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Backdoor Risks in Personalized Federated Learning Under Practical Constraints</title>
+      <link>https://doi.org/10.1007/978-981-92-3015-0_13</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3015-0_13</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Yiming He</dc:creator>
+      <dc:creator>Qing Ye</dc:creator>
+      <dc:creator>Xinhong Hei</dc:creator>
+      <dc:creator>Yichuan Wang</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Yiming He, Qing Ye, Xinhong Hei, Yichuan Wang
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yiming He, Qing Ye, Xinhong Hei, Yichuan Wang<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3015-0_13">DOI 10.1007/978-981-92-3015-0_13</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3015-0_13</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Autonomous Adversary: Red-Teaming in the Age of LLM</title>
+      <link>https://doi.org/10.1007/978-981-92-3018-1_11</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3018-1_11</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Mohammad Mamun</dc:creator>
+      <dc:creator>Mohamed Gaber</dc:creator>
+      <dc:creator>Scott Buffett</dc:creator>
+      <dc:creator>Sherif Saad</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Mohammad Mamun, Mohamed Gaber, Scott Buffett, Sherif Saad
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mohammad Mamun, Mohamed Gaber, Scott Buffett, Sherif Saad<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3018-1_11">DOI 10.1007/978-981-92-3018-1_11</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3018-1_11</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Attribute-Based Encryption for Circuits and Inner-Product Predicate Encryption from Middle-Product LWE</title>
+      <link>https://doi.org/10.1007/978-981-92-3015-0_4</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3015-0_4</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Takumi Nishimura</dc:creator>
+      <dc:creator>Atsushi Takayasu</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Takumi Nishimura, Atsushi Takayasu
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Takumi Nishimura, Atsushi Takayasu<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3015-0_4">DOI 10.1007/978-981-92-3015-0_4</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3015-0_4</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Analyzing Forgery Security of LeMac: Tight Bounds and Impact of Padding</title>
+      <link>https://doi.org/10.1007/978-981-92-3012-9_4</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-3012-9_4</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Taichi Nagoya</dc:creator>
+      <dc:creator>Takuro Shiraya</dc:creator>
+      <dc:creator>Kazuma Taka</dc:creator>
+      <dc:creator>Tatsuya Ishikawa</dc:creator>
+      <dc:creator>Kosei Sakamoto</dc:creator>
+      <dc:creator>Ryoma Ito</dc:creator>
+      <dc:creator>Takanori Isobe</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Taichi Nagoya, Takuro Shiraya, Kazuma Taka, Tatsuya Ishikawa, Kosei Sakamoto, Ryoma Ito, Takanori Isobe
+Information Security Conference — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Taichi Nagoya, Takuro Shiraya, Kazuma Taka, Tatsuya Ishikawa, Kosei Sakamoto, Ryoma Ito, Takanori Isobe<br/><strong>Venue:</strong> Information Security Conference (ISC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-3012-9_4">DOI 10.1007/978-981-92-3012-9_4</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-3012-9_4</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Zero Trust Continuous Authentication Models and Automated Policy Formulation</title>
+      <link>https://doi.org/10.1007/978-3-032-08124-7_30</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-08124-7_30</guid>
+      <pubDate>Fri, 31 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-31</dc:date>
+      <dc:creator>Nikhill Vombatkere</dc:creator>
+      <dc:creator>Philip W. L. Fong</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Nikhill Vombatkere, Philip W. L. Fong
+Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Nikhill Vombatkere, Philip W. L. Fong<br/><strong>Venue:</strong> Information Security Conference (ISC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-08124-7_30">DOI 10.1007/978-3-032-08124-7_30</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-08124-7_30</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Architecture-Independent Function Call Analysis for IoT Malware</title>
+      <link>https://doi.org/10.1007/978-3-032-08124-7_21</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-08124-7_21</guid>
+      <pubDate>Fri, 31 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-31</dc:date>
+      <dc:creator>Kensei Ma</dc:creator>
+      <dc:creator>Chansu Han</dc:creator>
+      <dc:creator>Akira Tanaka</dc:creator>
+      <dc:creator>Takeshi Takahashi</dc:creator>
+      <dc:creator>Jun’ichi Takeuchi</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Kensei Ma, Chansu Han, Akira Tanaka, Takeshi Takahashi, Jun’ichi Takeuchi
+Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kensei Ma, Chansu Han, Akira Tanaka, Takeshi Takahashi, Jun’ichi Takeuchi<br/><strong>Venue:</strong> Information Security Conference (ISC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-08124-7_21">DOI 10.1007/978-3-032-08124-7_21</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-08124-7_21</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Multi-user Security of GCM-SST and Further Enhancements</title>
+      <link>https://doi.org/10.1007/978-3-032-08124-7_3</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-08124-7_3</guid>
+      <pubDate>Fri, 31 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-31</dc:date>
+      <dc:creator>Yusuke Naito</dc:creator>
+      <dc:creator>Yu Sasaki</dc:creator>
+      <dc:creator>Takeshi Sugawara</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Yusuke Naito, Yu Sasaki, Takeshi Sugawara
+Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yusuke Naito, Yu Sasaki, Takeshi Sugawara<br/><strong>Venue:</strong> Information Security Conference (ISC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-08124-7_3">DOI 10.1007/978-3-032-08124-7_3</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-08124-7_3</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Spoofing Camera Source Attribution via PRNU Transfer Attacks on Physical and AI Generated Images</title>
+      <link>https://doi.org/10.1007/978-3-032-08124-7_17</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-08124-7_17</guid>
+      <pubDate>Fri, 31 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-31</dc:date>
+      <dc:creator>Shahriar Rahman Khan</dc:creator>
+      <dc:creator>Tariqul Islam</dc:creator>
+      <dc:creator>Raiful Hasan</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Shahriar Rahman Khan, Tariqul Islam, Raiful Hasan
+Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shahriar Rahman Khan, Tariqul Islam, Raiful Hasan<br/><strong>Venue:</strong> Information Security Conference (ISC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-08124-7_17">DOI 10.1007/978-3-032-08124-7_17</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-08124-7_17</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Simulation-Based Software Leakage Evaluation for the RISC-V Platform</title>
+      <link>https://doi.org/10.1007/978-3-032-08124-7_9</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-08124-7_9</guid>
+      <pubDate>Fri, 31 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-31</dc:date>
+      <dc:creator>Nicolai Schmitt</dc:creator>
+      <dc:creator>Jannik Zeitschner</dc:creator>
+      <dc:creator>Andreas Heinemann</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Nicolai Schmitt, Jannik Zeitschner, Andreas Heinemann
+Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Nicolai Schmitt, Jannik Zeitschner, Andreas Heinemann<br/><strong>Venue:</strong> Information Security Conference (ISC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-08124-7_9">DOI 10.1007/978-3-032-08124-7_9</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-08124-7_9</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SimSeq: A Robust TLS Traffic Classification Method</title>
+      <link>https://doi.org/10.1007/978-3-032-08124-7_4</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-08124-7_4</guid>
+      <pubDate>Fri, 31 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-31</dc:date>
+      <dc:creator>Jinghui Cheng</dc:creator>
+      <dc:creator>Fanping Zeng</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Jinghui Cheng, Fanping Zeng
+Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jinghui Cheng, Fanping Zeng<br/><strong>Venue:</strong> Information Security Conference (ISC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-08124-7_4">DOI 10.1007/978-3-032-08124-7_4</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-08124-7_4</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MSPP-Net: Fine-Grained Image Privacy Identification via Multi-stage Semantic Perception</title>
+      <link>https://doi.org/10.1007/978-3-032-08124-7_15</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-08124-7_15</guid>
+      <pubDate>Fri, 31 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-31</dc:date>
+      <dc:creator>Yinglong Li</dc:creator>
+      <dc:creator>Bingyuan Chen</dc:creator>
+      <dc:creator>Qingyan Jiang</dc:creator>
+      <dc:creator>Tieming Chen</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Yinglong Li, Bingyuan Chen, Qingyan Jiang, Tieming Chen
+Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yinglong Li, Bingyuan Chen, Qingyan Jiang, Tieming Chen<br/><strong>Venue:</strong> Information Security Conference (ISC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-08124-7_15">DOI 10.1007/978-3-032-08124-7_15</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-08124-7_15</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>LastRings: Lattice-Based Scalable Threshold Ring Signatures</title>
+      <link>https://doi.org/10.1007/978-3-032-08124-7_8</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-08124-7_8</guid>
+      <pubDate>Fri, 31 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-31</dc:date>
+      <dc:creator>Sohyun Jeon</dc:creator>
+      <dc:creator>Calvin Abou Haidar</dc:creator>
+      <dc:creator>Mehdi Tibouchi</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Sohyun Jeon, Calvin Abou Haidar, Mehdi Tibouchi
+Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sohyun Jeon, Calvin Abou Haidar, Mehdi Tibouchi<br/><strong>Venue:</strong> Information Security Conference (ISC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-08124-7_8">DOI 10.1007/978-3-032-08124-7_8</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-08124-7_8</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Keyless Physical-Layer Cryptography</title>
+      <link>https://doi.org/10.1007/978-3-032-08124-7_2</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-08124-7_2</guid>
+      <pubDate>Fri, 31 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-31</dc:date>
+      <dc:creator>Senlin Liu</dc:creator>
+      <dc:creator>Dongshu Cai</dc:creator>
+      <dc:creator>Dongchi Han</dc:creator>
+      <dc:creator>Hongbo Liu</dc:creator>
+      <dc:creator>Xianhui Lu</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Senlin Liu, Dongshu Cai, Dongchi Han, Hongbo Liu, Xianhui Lu
+Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Senlin Liu, Dongshu Cai, Dongchi Han, Hongbo Liu, Xianhui Lu<br/><strong>Venue:</strong> Information Security Conference (ISC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-08124-7_2">DOI 10.1007/978-3-032-08124-7_2</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-08124-7_2</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Jakiro: A Cross-Modal Contrastive Learning Framework for Detecting Vulnerabilities in Smart Contracts</title>
+      <link>https://doi.org/10.1007/978-3-032-08124-7_31</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-08124-7_31</guid>
+      <pubDate>Fri, 31 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-31</dc:date>
+      <dc:creator>Zixuan Niu</dc:creator>
+      <dc:creator>Xiaofeng Li</dc:creator>
+      <dc:creator>He Zhao</dc:creator>
+      <dc:creator>Tong Zhou</dc:creator>
+      <dc:creator>Haotian Cheng</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Zixuan Niu, Xiaofeng Li, He Zhao, Tong Zhou, Haotian Cheng
+Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zixuan Niu, Xiaofeng Li, He Zhao, Tong Zhou, Haotian Cheng<br/><strong>Venue:</strong> Information Security Conference (ISC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-08124-7_31">DOI 10.1007/978-3-032-08124-7_31</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-08124-7_31</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Inference Attacks on Encrypted Online Voting via Traffic Analysis</title>
+      <link>https://doi.org/10.1007/978-3-032-08124-7_11</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-08124-7_11</guid>
+      <pubDate>Fri, 31 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-31</dc:date>
+      <dc:creator>Anastasiia Belousova</dc:creator>
+      <dc:creator>Francesco Marchiori</dc:creator>
+      <dc:creator>Mauro Conti</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Anastasiia Belousova, Francesco Marchiori, Mauro Conti
+Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Anastasiia Belousova, Francesco Marchiori, Mauro Conti<br/><strong>Venue:</strong> Information Security Conference (ISC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-08124-7_11">DOI 10.1007/978-3-032-08124-7_11</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-08124-7_11</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Improving the Differential-Linear Attack with Applications to GIFT-COFB, GIFT-64 and HyENA</title>
+      <link>https://doi.org/10.1007/978-3-032-08124-7_1</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-08124-7_1</guid>
+      <pubDate>Fri, 31 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-31</dc:date>
+      <dc:creator>Zhongxin Zhang</dc:creator>
+      <dc:creator>Yincen Chen</dc:creator>
+      <dc:creator>Ling Song</dc:creator>
+      <dc:creator>Yin Lv</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Zhongxin Zhang, Yincen Chen, Ling Song, Yin Lv
+Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhongxin Zhang, Yincen Chen, Ling Song, Yin Lv<br/><strong>Venue:</strong> Information Security Conference (ISC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-08124-7_1">DOI 10.1007/978-3-032-08124-7_1</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-08124-7_1</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>HYPERSEC: An Extensible Hypervisor-Assisted Framework for Kernel Rootkit Detection</title>
+      <link>https://doi.org/10.1007/978-3-032-08124-7_25</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-08124-7_25</guid>
+      <pubDate>Fri, 31 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-31</dc:date>
+      <dc:creator>Lionel Hemmerlé</dc:creator>
+      <dc:creator>Guillaume Hiet</dc:creator>
+      <dc:creator>Frédéric Tronel</dc:creator>
+      <dc:creator>Pierre Wilke</dc:creator>
+      <dc:creator>Jean-Christophe Prévotet</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Lionel Hemmerlé, Guillaume Hiet, Frédéric Tronel, Pierre Wilke, Jean-Christophe Prévotet
+Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Lionel Hemmerlé, Guillaume Hiet, Frédéric Tronel, Pierre Wilke, Jean-Christophe Prévotet<br/><strong>Venue:</strong> Information Security Conference (ISC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-08124-7_25">DOI 10.1007/978-3-032-08124-7_25</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-08124-7_25</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>HoneySentry: A High-Fidelity Interactive IoT Honeypot for Advanced Threat Detection</title>
+      <link>https://doi.org/10.1007/978-3-032-08124-7_20</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-08124-7_20</guid>
+      <pubDate>Fri, 31 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-31</dc:date>
+      <dc:creator>Yanbing Shen</dc:creator>
+      <dc:creator>Hao Sun</dc:creator>
+      <dc:creator>Jiacheng Wang</dc:creator>
+      <dc:creator>Haitao Xu</dc:creator>
+      <dc:creator>Gang Liu</dc:creator>
+      <dc:creator>Fan Zhang</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Yanbing Shen, Hao Sun, Jiacheng Wang, Haitao Xu, Gang Liu, Fan Zhang
+Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yanbing Shen, Hao Sun, Jiacheng Wang, Haitao Xu, Gang Liu, Fan Zhang<br/><strong>Venue:</strong> Information Security Conference (ISC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-08124-7_20">DOI 10.1007/978-3-032-08124-7_20</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-08124-7_20</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>HGANN-Mal: A Hypergraph Attention Neural Network Approach for Android Malware Detection</title>
+      <link>https://doi.org/10.1007/978-3-032-08124-7_23</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-08124-7_23</guid>
+      <pubDate>Fri, 31 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-31</dc:date>
+      <dc:creator>Mohammad Reza Norouzian</dc:creator>
+      <dc:creator>Claudia Eckert</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Mohammad Reza Norouzian, Claudia Eckert
+Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mohammad Reza Norouzian, Claudia Eckert<br/><strong>Venue:</strong> Information Security Conference (ISC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-08124-7_23">DOI 10.1007/978-3-032-08124-7_23</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-08124-7_23</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>GIR-Cache: Mitigating Conflict-Based Cache Side-Channel Attacks via Global Indirect Replacement</title>
+      <link>https://doi.org/10.1007/978-3-032-08124-7_10</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-08124-7_10</guid>
+      <pubDate>Fri, 31 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-31</dc:date>
+      <dc:creator>Hao Ma</dc:creator>
+      <dc:creator>Zhidong Wang</dc:creator>
+      <dc:creator>Da Xie</dc:creator>
+      <dc:creator>Ciyan Ouyang</dc:creator>
+      <dc:creator>Wei Song</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Hao Ma, Zhidong Wang, Da Xie, Ciyan Ouyang, Wei Song
+Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hao Ma, Zhidong Wang, Da Xie, Ciyan Ouyang, Wei Song<br/><strong>Venue:</strong> Information Security Conference (ISC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-08124-7_10">DOI 10.1007/978-3-032-08124-7_10</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-08124-7_10</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Exploring Backdoor Attacks in Federated Learning Under Parameter-Efficient Fine-Tuning</title>
+      <link>https://doi.org/10.1007/978-3-032-08124-7_16</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-08124-7_16</guid>
+      <pubDate>Fri, 31 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-31</dc:date>
+      <dc:creator>Xiaofei Huang</dc:creator>
+      <dc:creator>Xiaojie Zhu</dc:creator>
+      <dc:creator>Chi Chen</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Xiaofei Huang, Xiaojie Zhu, Chi Chen
+Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiaofei Huang, Xiaojie Zhu, Chi Chen<br/><strong>Venue:</strong> Information Security Conference (ISC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-08124-7_16">DOI 10.1007/978-3-032-08124-7_16</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-08124-7_16</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>EvoFuzz: Enhancing State Space Exploration and Seed Prioritization in Stateful Protocol Fuzzing Using Evolutionary Game Theory</title>
+      <link>https://doi.org/10.1007/978-3-032-08124-7_5</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-08124-7_5</guid>
+      <pubDate>Fri, 31 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-31</dc:date>
+      <dc:creator>Chengdong Wang</dc:creator>
+      <dc:creator>Bo Yu</dc:creator>
+      <dc:creator>Lin Yang</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Chengdong Wang, Bo Yu, Lin Yang
+Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Chengdong Wang, Bo Yu, Lin Yang<br/><strong>Venue:</strong> Information Security Conference (ISC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-08124-7_5">DOI 10.1007/978-3-032-08124-7_5</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-08124-7_5</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Efficient Dynamic Group Signatures with Forward Security</title>
+      <link>https://doi.org/10.1007/978-3-032-08124-7_29</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-08124-7_29</guid>
+      <pubDate>Fri, 31 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-31</dc:date>
+      <dc:creator>Amin Mohammadali</dc:creator>
+      <dc:creator>Riham AlTawy</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Amin Mohammadali, Riham AlTawy
+Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Amin Mohammadali, Riham AlTawy<br/><strong>Venue:</strong> Information Security Conference (ISC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-08124-7_29">DOI 10.1007/978-3-032-08124-7_29</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-08124-7_29</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>CryptNyx: Password-Hardened Encryption with Strong Anonymity Guarantees</title>
+      <link>https://doi.org/10.1007/978-3-032-08124-7_28</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-08124-7_28</guid>
+      <pubDate>Fri, 31 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-31</dc:date>
+      <dc:creator>Tassos Dimitriou</dc:creator>
+      <dc:creator>Shahad Alshaher</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Tassos Dimitriou, Shahad Alshaher
+Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tassos Dimitriou, Shahad Alshaher<br/><strong>Venue:</strong> Information Security Conference (ISC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-08124-7_28">DOI 10.1007/978-3-032-08124-7_28</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-08124-7_28</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Conditional Attribute-Based PRE: Definition and Construction from LWE</title>
+      <link>https://doi.org/10.1007/978-3-032-08124-7_7</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-08124-7_7</guid>
+      <pubDate>Fri, 31 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-31</dc:date>
+      <dc:creator>Lisha Yao</dc:creator>
+      <dc:creator>Jian Weng</dc:creator>
+      <dc:creator>Pengfei Wu</dc:creator>
+      <dc:creator>Guofeng Tang</dc:creator>
+      <dc:creator>Guomin Yang</dc:creator>
+      <dc:creator>Haiyang Xue</dc:creator>
+      <dc:creator>Robert H. Deng</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Lisha Yao, Jian Weng, Pengfei Wu, Guofeng Tang, Guomin Yang, Haiyang Xue, Robert H. Deng
+Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Lisha Yao, Jian Weng, Pengfei Wu, Guofeng Tang, Guomin Yang, Haiyang Xue, Robert H. Deng<br/><strong>Venue:</strong> Information Security Conference (ISC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-08124-7_7">DOI 10.1007/978-3-032-08124-7_7</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-08124-7_7</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Comparative Evaluation of Lattices for Fuzzy Extractors and Fuzzy Signatures</title>
+      <link>https://doi.org/10.1007/978-3-032-08124-7_18</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-08124-7_18</guid>
+      <pubDate>Fri, 31 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-31</dc:date>
+      <dc:creator>Wataru Nakamura</dc:creator>
+      <dc:creator>Yusei Suzuki</dc:creator>
+      <dc:creator>Masakazu Fujio</dc:creator>
+      <dc:creator>Kenta Takahashi</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Wataru Nakamura, Yusei Suzuki, Masakazu Fujio, Kenta Takahashi
+Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wataru Nakamura, Yusei Suzuki, Masakazu Fujio, Kenta Takahashi<br/><strong>Venue:</strong> Information Security Conference (ISC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-08124-7_18">DOI 10.1007/978-3-032-08124-7_18</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-08124-7_18</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>BootMarker: UEFI Bootkit Defense via Control-Flow Verification</title>
+      <link>https://doi.org/10.1007/978-3-032-08124-7_26</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-08124-7_26</guid>
+      <pubDate>Fri, 31 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-31</dc:date>
+      <dc:creator>Jihoon Kwon</dc:creator>
+      <dc:creator>Junho Lee</dc:creator>
+      <dc:creator>MyeongYeol Lee</dc:creator>
+      <dc:creator>HyunA Seo</dc:creator>
+      <dc:creator>Jinho Jung</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Jihoon Kwon, Junho Lee, MyeongYeol Lee, HyunA Seo, Jinho Jung
+Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jihoon Kwon, Junho Lee, MyeongYeol Lee, HyunA Seo, Jinho Jung<br/><strong>Venue:</strong> Information Security Conference (ISC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-08124-7_26">DOI 10.1007/978-3-032-08124-7_26</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-08124-7_26</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>BlockLens: Detecting Malicious Transactions in Ethereum Using LLM Techniques</title>
+      <link>https://doi.org/10.1007/978-3-032-08124-7_32</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-08124-7_32</guid>
+      <pubDate>Fri, 31 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-31</dc:date>
+      <dc:creator>Chi Feng</dc:creator>
+      <dc:creator>Lei Fan</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Chi Feng, Lei Fan
+Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Chi Feng, Lei Fan<br/><strong>Venue:</strong> Information Security Conference (ISC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-08124-7_32">DOI 10.1007/978-3-032-08124-7_32</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-08124-7_32</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Ali2Vul: Binary Vulnerability Dataset Expansion via Cross-Modal Alignment</title>
+      <link>https://doi.org/10.1007/978-3-032-08124-7_27</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-08124-7_27</guid>
+      <pubDate>Fri, 31 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-31</dc:date>
+      <dc:creator>Xinyu Bai</dc:creator>
+      <dc:creator>Yisen Wang</dc:creator>
+      <dc:creator>Jiajun Du</dc:creator>
+      <dc:creator>Chen Liang</dc:creator>
+      <dc:creator>Siyuan Liang</dc:creator>
+      <dc:creator>Zirui Jiang</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Xinyu Bai, Yisen Wang, Jiajun Du, Chen Liang, Siyuan Liang, Zirui Jiang
+Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xinyu Bai, Yisen Wang, Jiajun Du, Chen Liang, Siyuan Liang, Zirui Jiang<br/><strong>Venue:</strong> Information Security Conference (ISC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-08124-7_27">DOI 10.1007/978-3-032-08124-7_27</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-08124-7_27</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A New Code-Based Formulation of the Fuzzy Vault Scheme</title>
+      <link>https://doi.org/10.1007/978-3-032-08124-7_19</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-08124-7_19</guid>
+      <pubDate>Fri, 31 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-31</dc:date>
+      <dc:creator>Sara Majbour</dc:creator>
+      <dc:creator>Morgan Barbier</dc:creator>
+      <dc:creator>Jean-Marie Le Bars</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Sara Majbour, Morgan Barbier, Jean-Marie Le Bars
+Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sara Majbour, Morgan Barbier, Jean-Marie Le Bars<br/><strong>Venue:</strong> Information Security Conference (ISC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-08124-7_19">DOI 10.1007/978-3-032-08124-7_19</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-08124-7_19</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A Lot of Data and Added Complexity. How Does PQC Affect the Performance of My TLS Connection?</title>
+      <link>https://doi.org/10.1007/978-3-032-08124-7_6</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-08124-7_6</guid>
+      <pubDate>Fri, 31 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-31</dc:date>
+      <dc:creator>Johanna Henrich</dc:creator>
+      <dc:creator>Nicolai Schmitt</dc:creator>
+      <dc:creator>Nouri Alnahawi</dc:creator>
+      <dc:creator>Andreas Heinemann</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Johanna Henrich, Nicolai Schmitt, Nouri Alnahawi, Andreas Heinemann
+Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Johanna Henrich, Nicolai Schmitt, Nouri Alnahawi, Andreas Heinemann<br/><strong>Venue:</strong> Information Security Conference (ISC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-08124-7_6">DOI 10.1007/978-3-032-08124-7_6</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-08124-7_6</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A Graph-Based Approach to Alert Contextualisation in Security Operations Centres</title>
+      <link>https://doi.org/10.1007/978-3-032-08124-7_24</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-08124-7_24</guid>
+      <pubDate>Fri, 31 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-31</dc:date>
+      <dc:creator>Magnus Wiik Eckhoff</dc:creator>
+      <dc:creator>Peter Marius Flydal</dc:creator>
+      <dc:creator>Siem Peters</dc:creator>
+      <dc:creator>Martin Eian</dc:creator>
+      <dc:creator>Jonas Halvorsen</dc:creator>
+      <dc:creator>Vasileios Mavroeidis</dc:creator>
+      <dc:creator>Gudmund Grov</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Magnus Wiik Eckhoff, Peter Marius Flydal, Siem Peters, Martin Eian, Jonas Halvorsen, Vasileios Mavroeidis, Gudmund Grov
+Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Magnus Wiik Eckhoff, Peter Marius Flydal, Siem Peters, Martin Eian, Jonas Halvorsen, Vasileios Mavroeidis, Gudmund Grov<br/><strong>Venue:</strong> Information Security Conference (ISC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-08124-7_24">DOI 10.1007/978-3-032-08124-7_24</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-08124-7_24</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Zeroth-Order Federated Private Tuning for Pretrained Large Language Models</title>
+      <link>https://doi.org/10.1007/978-981-96-9101-2_15</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-96-9101-2_15</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Xiaoyu Zhang</dc:creator>
+      <dc:creator>Yong Lin</dc:creator>
+      <dc:creator>Meixia Miao</dc:creator>
+      <dc:creator>Jian Lou</dc:creator>
+      <dc:creator>Jin Li</dc:creator>
+      <dc:creator>Xiaofeng Chen</dc:creator>
+      <category>Information Security Conference</category>
+      <description>Authors: Xiaoyu Zhang, Yong Lin, Meixia Miao, Jian Lou, Jin Li, Xiaofeng Chen
+Information Security Conference — 2025 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiaoyu Zhang, Yong Lin, Meixia Miao, Jian Lou, Jin Li, Xiaofeng Chen<br/><strong>Venue:</strong> Information Security Conference (ISC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-96-9101-2_15">DOI 10.1007/978-981-96-9101-2_15</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-96-9101-2_15</prism:doi>
+      <sec:venue>Information Security Conference</sec:venue>
+      <sec:acronym>ISC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+  </channel>
+</rss>

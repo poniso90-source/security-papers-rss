@@ -1,0 +1,738 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb) — Research Papers</title>
+    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <description>Individual research papers from NDSS Workshop on Measurements, Attacks, and Defenses for the Web (a security/systems/software research workshop), aggregated by the Security Research Papers aggregator.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/ndss-madweb.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Work-in-progress: Uncovering the Invisible: A Large-Scale Analysis of Service Worker Security Risks in the Wild</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-723/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-723/</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Sivakanesan Dhanushkanda</dc:creator>
+      <dc:creator>Mustafa Ibrahim</dc:creator>
+      <dc:creator>Shuai Hao</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>Sivakanesan Dhanushkanda (Old Dominion University), Mustafa Ibrahim (Old Dominion University), Shuai Hao (Old Dominion University)</description>
+      <content:encoded><![CDATA[<p>Sivakanesan Dhanushkanda (Old Dominion University), Mustafa Ibrahim (Old Dominion University), Shuai Hao (Old Dominion University)</p>
+<p><strong>Authors:</strong> Sivakanesan Dhanushkanda, Mustafa Ibrahim, Shuai Hao<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2026, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-723/">Publisher page</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Work-in-progress: Spurious Credentials in Breach Compilations</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-719/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-719/</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Lucas Stephens</dc:creator>
+      <dc:creator>Jacob Porter</dc:creator>
+      <dc:creator>Zane Ma</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>Authors: Lucas Stephens, Jacob Porter, Zane Ma
+NDSS Workshop on Measurements, Attacks, and Defenses for the Web — 2026 — Workshop paper — NDSS Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Lucas Stephens, Jacob Porter, Zane Ma<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2026, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-719/">Publisher page</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Work-in-progress: RegTrack: Uncovering Global Disparities in Third-party Advertising and Tracking</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/24077/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/24077/</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Tanya Prasad</dc:creator>
+      <dc:creator>Rut Vora</dc:creator>
+      <dc:creator>Soo Yee Lim</dc:creator>
+      <dc:creator>Nguyen Phong Hoang</dc:creator>
+      <dc:creator>Thomas Pasquier</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>Third-party advertising and tracking (A&amp;T) are pervasive across the web, yet user exposure varies significantly with browser choice, browsing location, and hosting jurisdiction. We systematically study how these three factors shape tracking by conducting synchronized crawls of 743 popular websites from 8 geographic vantage points using 4 browsers and 2 consent states. Our analysis reveals that browser choice, user location, and hosting jurisdiction each shape tracking exposure in distinct ways. Privacy-focused browsers block more third-party trackers, reducing observed A&amp;T domains by up to 30% in permissive regulatory environments, but offer smaller relative gains in stricter regions. User location influences the tracking volume, the prevalence of consent banners, and the extent of cross-border tracking: GDPR-regulated locations exhibit about 80% fewer third-party A&amp;T domains before consent and keep 89–91% of A&amp;T requests within the EEA or adequacy countries. Hosting jurisdiction plays a smaller role; tracking exposure varies most strongly with inferred user location rather than where sites are hosted. These findings underscore both the power and limitations of user agency, informing the design of privacy tools, regulatory enforcement strategies, and future measurement methodologies.</description>
+      <content:encoded><![CDATA[<p>Third-party advertising and tracking (A&amp;T) are pervasive across the web, yet user exposure varies significantly with browser choice, browsing location, and hosting jurisdiction. We systematically study how these three factors shape tracking by conducting synchronized crawls of 743 popular websites from 8 geographic vantage points using 4 browsers and 2 consent states. Our analysis reveals that browser choice, user location, and hosting jurisdiction each shape tracking exposure in distinct ways. Privacy-focused browsers block more third-party trackers, reducing observed A&amp;T domains by up to 30% in permissive regulatory environments, but offer smaller relative gains in stricter regions. User location influences the tracking volume, the prevalence of consent banners, and the extent of cross-border tracking: GDPR-regulated locations exhibit about 80% fewer third-party A&amp;T domains before consent and keep 89–91% of A&amp;T requests within the EEA or adequacy countries. Hosting jurisdiction plays a smaller role; tracking exposure varies most strongly with inferred user location rather than where sites are hosted. These findings underscore both the power and limitations of user agency, informing the design of privacy tools, regulatory enforcement strategies, and future measurement methodologies.</p>
+<p><strong>Authors:</strong> Tanya Prasad, Rut Vora, Soo Yee Lim, Nguyen Phong Hoang, Thomas Pasquier<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2026, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/24077/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/madweb2026-10.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/madweb2026-10.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Work-in-progress: JaVulIn: Scalable Vulnerability Injection for JavaScript Web Applications</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-718/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-718/</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Dominic Troppmann</dc:creator>
+      <dc:creator>Cristian-Alexandru Staicu</dc:creator>
+      <dc:creator>Aurore Fass</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>Dominic Troppmann (CISPA Helmholtz Center for Information Security), Cristian-Alexandru Staicu (Endor Labs), Aurore Fass (Inria Centre at Université Côte d’Azur)</description>
+      <content:encoded><![CDATA[<p>Dominic Troppmann (CISPA Helmholtz Center for Information Security), Cristian-Alexandru Staicu (Endor Labs), Aurore Fass (Inria Centre at Université Côte d’Azur)</p>
+<p><strong>Authors:</strong> Dominic Troppmann, Cristian-Alexandru Staicu, Aurore Fass<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2026, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-718/">Publisher page</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Work-in-progress: From the Wild Web to the Zoo: A Realistic Environment for Evaluating Web Agents</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-721/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-721/</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Brian Grinstead</dc:creator>
+      <dc:creator>Christoph Kerschbaumer</dc:creator>
+      <dc:creator>Mariana Meireles</dc:creator>
+      <dc:creator>Cameron Allen</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>Brian Grinstead (Mozilla Corporation), Christoph Kerschbaumer (Mozilla Corporation), Mariana Meireles (Independent), Cameron Allen (UC Berkeley)</description>
+      <content:encoded><![CDATA[<p>Brian Grinstead (Mozilla Corporation), Christoph Kerschbaumer (Mozilla Corporation), Mariana Meireles (Independent), Cameron Allen (UC Berkeley)</p>
+<p><strong>Authors:</strong> Brian Grinstead, Christoph Kerschbaumer, Mariana Meireles, Cameron Allen<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2026, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-721/">Publisher page</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Work-in-progress: Deobfuscating Academic Email Addresses: A Security Evaluation of LLMs</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-720/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-720/</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Ron Amsalem</dc:creator>
+      <dc:creator>Harel Berger</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>Phishing attacks remain a widespread and persistent security threat, increasingly targeting academic institutions and university researchers. Because researchers often publish their contact information online, their email addresses become easy targets for automated harvesting systems. To reduce this risk, many university researchers employ basic obfuscation techniques such as replacing symbols with words (e.g., “name at domain dot com”) to prevent automated tools from identifying their addresses. This study examines whether modern large language models can infer or reconstruct researchers’ true email addresses despite such obfuscation. In particular, we evaluate three widely used models, ChatGPT, Gemini, and Claude, on their ability to extract contact information from webpages of security researchers publishing in leading venues. Our results show that the models differ substantially in their ability to recover obfuscated emails, exhibiting inconsistencies and blind spots. Our evaluation further shows that Gemini performs best (74% correct), followed by ChatGPT (60%) and Claude (40%). We additionally analyze the specific error patterns and points of disagreement across the models.</description>
+      <content:encoded><![CDATA[<p>Phishing attacks remain a widespread and persistent security threat, increasingly targeting academic institutions and university researchers. Because researchers often publish their contact information online, their email addresses become easy targets for automated harvesting systems. To reduce this risk, many university researchers employ basic obfuscation techniques such as replacing symbols with words (e.g., “name at domain dot com”) to prevent automated tools from identifying their addresses. This study examines whether modern large language models can infer or reconstruct researchers’ true email addresses despite such obfuscation. In particular, we evaluate three widely used models, ChatGPT, Gemini, and Claude, on their ability to extract contact information from webpages of security researchers publishing in leading venues. Our results show that the models differ substantially in their ability to recover obfuscated emails, exhibiting inconsistencies and blind spots. Our evaluation further shows that Gemini performs best (74% correct), followed by ChatGPT (60%) and Claude (40%). We additionally analyze the specific error patterns and points of disagreement across the models.</p>
+<p><strong>Authors:</strong> Ron Amsalem, Harel Berger<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2026, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-720/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/madweb2026-20.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/madweb2026-20.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Work-in-progress: Assertive Trace</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-722/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-722/</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Shun Kashiwa</dc:creator>
+      <dc:creator>Michael Coblenz</dc:creator>
+      <dc:creator>Deian Stefan</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>Authors: Shun Kashiwa, Michael Coblenz, Deian Stefan
+NDSS Workshop on Measurements, Attacks, and Defenses for the Web — 2026 — Workshop paper — NDSS Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shun Kashiwa, Michael Coblenz, Deian Stefan<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2026, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-722/">Publisher page</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Two Heads are Better Than One: Analysing Browser Extensions Across Stores</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-713/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-713/</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Abdullah Hassan Chaudhry</dc:creator>
+      <dc:creator>Valentino Dalla Valle</dc:creator>
+      <dc:creator>Aurore Fass</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>Browser extension stores operate independently of each other and each have their own governance structure, creating a situation where threats identified on one platform can persist on others. We present the first cross-store analysis of security inconsistencies between the Chrome Web Store (CWS) and Edge Add-ons Store (EAS). We study extensions published on both stores, and discover 11 malicious extensions (affecting almost 134k users) that were present on the EAS, despite having already been removed from the CWS for containing malware. These extensions persisted on Edge for an average of 551 days (1.5 years) after their Chrome counterparts were removed for malware, with some even receiving updates during this period. We additionally find that malicious extensions change their names and developer names more often than other extensions and that these changes are larger. We also examine extensions that have been reinstated after having been removed (e.g., for containing malware), revealing inconsistencies in extension store governance. These findings show that malicious actors can exploit the lack of coordination in an interconnected extension ecosystem.</description>
+      <content:encoded><![CDATA[<p>Browser extension stores operate independently of each other and each have their own governance structure, creating a situation where threats identified on one platform can persist on others. We present the first cross-store analysis of security inconsistencies between the Chrome Web Store (CWS) and Edge Add-ons Store (EAS). We study extensions published on both stores, and discover 11 malicious extensions (affecting almost 134k users) that were present on the EAS, despite having already been removed from the CWS for containing malware. These extensions persisted on Edge for an average of 551 days (1.5 years) after their Chrome counterparts were removed for malware, with some even receiving updates during this period. We additionally find that malicious extensions change their names and developer names more often than other extensions and that these changes are larger. We also examine extensions that have been reinstated after having been removed (e.g., for containing malware), revealing inconsistencies in extension store governance. These findings show that malicious actors can exploit the lack of coordination in an interconnected extension ecosystem.</p>
+<p><strong>Authors:</strong> Abdullah Hassan Chaudhry, Valentino Dalla Valle, Aurore Fass<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2026, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-713/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/madweb2026-27.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/madweb2026-27.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>The Fragility of DNS-Based Security Under Imperfect DNS Operation</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-717/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-717/</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Tino Hager</dc:creator>
+      <dc:creator>Ronald Petrlic</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>The widespread enforcement of email authentication mechanisms such as SPF, DKIM, and DMARC by major email providers has become a cornerstone in the fight against email spoofing. However, since these policies have been rigorously checked in practice, a paradoxical problem has emerged: emails that are correctly authenticated and fully compliant with all policies are nevertheless rejected. In particular, temp errors appear to occur arbitrarily and can account for substantial email delivery failures. To date, no systematic explanation for this phenomenon has been provided. In this paper, we present the first comprehensive study that shows that these errors are not caused by the authentication mechanisms themselves, but by limitations and failures in the underlying DNS infrastructure. Our measurements reveal that the DNS zones of some—especially large—organizations are overcrowded with TXT records used for domain verification. We show that the resulting number and size of DNS records can directly interfere with SPF evaluation, leading to rejected emails. Furthermore, we identify issues in the DNS infrastructure of Amazon Web Services, where oversized DNS responses can trigger errors and, consequently, render emails undeliverable. Beyond SPF, we show that DKIM configurations also contribute to delivery failures: RSA key lengths exceeding 2000 bits—despite being considered state of the art—can already result in non-delivery due to excessively large DNS responses. Finally, we are the first to uncover that Microsoft’s Exchange Online infrastructure exhibits shortcomings in handling long DNS responses, which explains a significant number of email delivery failures, particularly for large enterprises with extensive DNS configurations. Overall, our findings provide a new perspective on the reliability of modern email authentication and demonstrate that DNS scalability and implementation limitations represent a critical, yet previously overlooked, root cause of authentication-related email delivery failures.</description>
+      <content:encoded><![CDATA[<p>The widespread enforcement of email authentication mechanisms such as SPF, DKIM, and DMARC by major email providers has become a cornerstone in the fight against email spoofing. However, since these policies have been rigorously checked in practice, a paradoxical problem has emerged: emails that are correctly authenticated and fully compliant with all policies are nevertheless rejected. In particular, temp errors appear to occur arbitrarily and can account for substantial email delivery failures. To date, no systematic explanation for this phenomenon has been provided. In this paper, we present the first comprehensive study that shows that these errors are not caused by the authentication mechanisms themselves, but by limitations and failures in the underlying DNS infrastructure. Our measurements reveal that the DNS zones of some—especially large—organizations are overcrowded with TXT records used for domain verification. We show that the resulting number and size of DNS records can directly interfere with SPF evaluation, leading to rejected emails. Furthermore, we identify issues in the DNS infrastructure of Amazon Web Services, where oversized DNS responses can trigger errors and, consequently, render emails undeliverable. Beyond SPF, we show that DKIM configurations also contribute to delivery failures: RSA key lengths exceeding 2000 bits—despite being considered state of the art—can already result in non-delivery due to excessively large DNS responses. Finally, we are the first to uncover that Microsoft’s Exchange Online infrastructure exhibits shortcomings in handling long DNS responses, which explains a significant number of email delivery failures, particularly for large enterprises with extensive DNS configurations. Overall, our findings provide a new perspective on the reliability of modern email authentication and demonstrate that DNS scalability and implementation limitations represent a critical, yet previously overlooked, root cause of authentication-related email delivery failures.</p>
+<p><strong>Authors:</strong> Tino Hager, Ronald Petrlic<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2026, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-717/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/madweb2026-41.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/madweb2026-41.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>STETOSCOPE: Understand Targeting and Manipulations via Collaborative Private data Collection</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-710/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-710/</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Antoine Boutet</dc:creator>
+      <dc:creator>Tao Beaufils</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>Content personalization is ubiquitous on the web and mobile applications. However, the mechanisms that practically control this personalization by the different parties in the targeted advertising ecosystem remain unclear, raising serious questions about possible user manipulations to encourage them to take certain actions (e.g., consent to cookies, purchase a product). Due to its user-centric nature, it is technically difficult to collect this personalization in order to analyze it on a large scale. In this paper, we present STETOSCOPE (underSTand targETing and manipulatiOnS via COllaborative Private data collEction), a participative mobile application to analyze content personalization. Instead of relying on bots for data collection (which are subject to detection by platforms and may induce bias in the content), STETOSCOPE engages individuals by providing them with data collection campaigns linked to legitimate questions posed by citizens (e.g., is there price discrimination on this platform? Is this incentive message trustworthy?). A data collection campaign guides the user to specific web pages or mobile applications where a screenshot is triggered by the participant to collect the targeted information. These screenshots are then analyzed on a backend server to draw conclusions. This participatory application allows users to be involved in issues related to different forms of personalization on mobile, such as the analysis of dark patterns, price or search discrimination, the exchange of personal information with third parties, trust in incentive messages, or information bubbles for instance. To assess the prospects and limitations of the STETOSCOPE, we conducted preliminary data collection campaigns on e-commerce, bus and hotel booking, and recruitment platforms. Our preliminary results show evidence of search discrimination on most platforms, evidence of price discrimination on AliExpress, and evidence of fake discounts during Black Friday on Temu and on many ecommerce platforms before and after Christmas.</description>
+      <content:encoded><![CDATA[<p>Content personalization is ubiquitous on the web and mobile applications. However, the mechanisms that practically control this personalization by the different parties in the targeted advertising ecosystem remain unclear, raising serious questions about possible user manipulations to encourage them to take certain actions (e.g., consent to cookies, purchase a product). Due to its user-centric nature, it is technically difficult to collect this personalization in order to analyze it on a large scale. In this paper, we present STETOSCOPE (underSTand targETing and manipulatiOnS via COllaborative Private data collEction), a participative mobile application to analyze content personalization. Instead of relying on bots for data collection (which are subject to detection by platforms and may induce bias in the content), STETOSCOPE engages individuals by providing them with data collection campaigns linked to legitimate questions posed by citizens (e.g., is there price discrimination on this platform? Is this incentive message trustworthy?). A data collection campaign guides the user to specific web pages or mobile applications where a screenshot is triggered by the participant to collect the targeted information. These screenshots are then analyzed on a backend server to draw conclusions. This participatory application allows users to be involved in issues related to different forms of personalization on mobile, such as the analysis of dark patterns, price or search discrimination, the exchange of personal information with third parties, trust in incentive messages, or information bubbles for instance. To assess the prospects and limitations of the STETOSCOPE, we conducted preliminary data collection campaigns on e-commerce, bus and hotel booking, and recruitment platforms. Our preliminary results show evidence of search discrimination on most platforms, evidence of price discrimination on AliExpress, and evidence of fake discounts during Black Friday on Temu and on many ecommerce platforms before and after Christmas.</p>
+<p><strong>Authors:</strong> Antoine Boutet, Tao Beaufils<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2026, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-710/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/madweb2026-19.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/madweb2026-19.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Not What It Used To Be: Generational Analysis of Top-level Domain Reputation</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-714/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-714/</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Janos Szurdi</dc:creator>
+      <dc:creator>Reethika Ramesh</dc:creator>
+      <dc:creator>Ram Sundara Raman</dc:creator>
+      <dc:creator>Daiping Liu</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>Over the past decade, ICANN’s New gTLD Program has dramatically expanded the DNS namespace, raising persistent concerns about its security implications as another round of applications approaches in 2026. In this paper, we present a large-scale, longitudinal study of both malicious and benign domain usage across four generations of gTLDs—legacy, first-wave, second-wave, and third-wave—alongside country-code TLDs. Using four years of longitudinal data from 2021 to 2025, collected from multiple sources including zone files, active DNS measurements, passive DNS feeds, and domain categorizations from a leading global cybersecurity vendor, we develop three reputation metrics to capture utilization trends: the malicious ratio, the malicious-to-benign ratio, and the non-benign ratio. Our analysis shows that newer gTLD generations are substantially more malicious and significantly less utilized for benign purposes than legacy TLDs. Compared to legacy gTLDs, newer generations exhibit malicious-to-benign ratios that are 3.1–9.2× worse, with these ratios worsening rapidly over time: up to 50× growth in malicious-to-benign ratios within four years for the newest gTLDs. We examine contributing factors to show that lower pricing, higher popularity, and certain TLD categories are strongly associated with worse reputation, while defensive registrations account for only a negligible fraction of domain registrations. Finally, we identify a small number of sponsoring organizations that disproportionately operate gTLDs with severe abuse. Our results underscore the need for continued scrutiny and rigorous evaluation of new gTLDs.</description>
+      <content:encoded><![CDATA[<p>Over the past decade, ICANN’s New gTLD Program has dramatically expanded the DNS namespace, raising persistent concerns about its security implications as another round of applications approaches in 2026. In this paper, we present a large-scale, longitudinal study of both malicious and benign domain usage across four generations of gTLDs—legacy, first-wave, second-wave, and third-wave—alongside country-code TLDs. Using four years of longitudinal data from 2021 to 2025, collected from multiple sources including zone files, active DNS measurements, passive DNS feeds, and domain categorizations from a leading global cybersecurity vendor, we develop three reputation metrics to capture utilization trends: the malicious ratio, the malicious-to-benign ratio, and the non-benign ratio. Our analysis shows that newer gTLD generations are substantially more malicious and significantly less utilized for benign purposes than legacy TLDs. Compared to legacy gTLDs, newer generations exhibit malicious-to-benign ratios that are 3.1–9.2× worse, with these ratios worsening rapidly over time: up to 50× growth in malicious-to-benign ratios within four years for the newest gTLDs. We examine contributing factors to show that lower pricing, higher popularity, and certain TLD categories are strongly associated with worse reputation, while defensive registrations account for only a negligible fraction of domain registrations. Finally, we identify a small number of sponsoring organizations that disproportionately operate gTLDs with severe abuse. Our results underscore the need for continued scrutiny and rigorous evaluation of new gTLDs.</p>
+<p><strong>Authors:</strong> Janos Szurdi, Reethika Ramesh, Ram Sundara Raman, Daiping Liu<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2026, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-714/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/madweb2026-30.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/madweb2026-30.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>NinjaDoH: A Censorship-Resistant Moving Target DoH Server Using Hyperscalers and IPNS</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-709/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-709/</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Scott Seidenberger</dc:creator>
+      <dc:creator>Marc Beret</dc:creator>
+      <dc:creator>Raveen Wijewickrama</dc:creator>
+      <dc:creator>Murtuza Jadliwala</dc:creator>
+      <dc:creator>Anindya Maiti</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>We introduce NinjaDoH, a novel DNS over HTTPS (DoH) protocol that leverages the InterPlanetary Name System (IPNS), along with public cloud infrastructure, to create a censorship-resistant moving target DoH service. NinjaDoH is specifically designed to evade traditional censorship methods that involve blocking DoH servers by IP addresses or domains by continually altering the server’s network identifiers, significantly increasing the complexity of effectively censoring NinjaDoH traffic without disruption of other web traffic. We also present an analysis that quantifies the DNS query latency and financial costs of running our implementation of this protocol as a service. Further tests assess the ability of NinjaDoH to elude detection mechanisms, including both commercial firewall products and advanced machine learning-based detection systems. The results broadly support NinjaDoH’s efficacy as a robust, moving target DNS solution that can ensure continuous and secure internet access in environments with heavy DNS-based censorship.</description>
+      <content:encoded><![CDATA[<p>We introduce NinjaDoH, a novel DNS over HTTPS (DoH) protocol that leverages the InterPlanetary Name System (IPNS), along with public cloud infrastructure, to create a censorship-resistant moving target DoH service. NinjaDoH is specifically designed to evade traditional censorship methods that involve blocking DoH servers by IP addresses or domains by continually altering the server’s network identifiers, significantly increasing the complexity of effectively censoring NinjaDoH traffic without disruption of other web traffic. We also present an analysis that quantifies the DNS query latency and financial costs of running our implementation of this protocol as a service. Further tests assess the ability of NinjaDoH to elude detection mechanisms, including both commercial firewall products and advanced machine learning-based detection systems. The results broadly support NinjaDoH’s efficacy as a robust, moving target DNS solution that can ensure continuous and secure internet access in environments with heavy DNS-based censorship.</p>
+<p><strong>Authors:</strong> Scott Seidenberger, Marc Beret, Raveen Wijewickrama, Murtuza Jadliwala, Anindya Maiti<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2026, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-709/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/madweb2026-6.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/madweb2026-6.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>From Reports to Insights: Challenges and Opportunities in Citizen-Driven Malicious Website Datasets</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-716/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-716/</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Daan Vansteenhuyse</dc:creator>
+      <dc:creator>Hadji Musaev</dc:creator>
+      <dc:creator>Lieven Desmet</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>Cybercriminals increasingly exploit the web, targeting millions of users and causing substantial financial losses. To combat these online scams, industry and academia have created databases consisting of malicious websites. By analyzing its properties, various detection mechanisms have been proposed to automatically identify fraudulent activity on the web. Although proven useful, these databases are curated, focus on the global perspective and lack insights of benign websites perceived as malicious by users. In this paper, we analyze user-reported scams from an anti-scam initiative, deployed in a European country, using topic modeling to uncover regional trends and user perceptions. Our findings inform the design of localized anti-cybercrime datasets and detection strategies. Based on an initial manual analysis, we find most reported malicious activity takes place in the form of dating scams while a main portion of the dataset contains benign newsletters indicating the varying accuracy of user reports. Using BERTopic to extend the manual analysis, we show how it can be used to study the evolution of campaigns over time. We combine our insights into advice that can be used by anti-cybercrime organizations to set up similar datasets and describe how tools, such as topic modeling, can further aid both industry partners, to harden their anti-phishing defenses, and research institutions, to better study regional and psychological aspects associated with online fraud.</description>
+      <content:encoded><![CDATA[<p>Cybercriminals increasingly exploit the web, targeting millions of users and causing substantial financial losses. To combat these online scams, industry and academia have created databases consisting of malicious websites. By analyzing its properties, various detection mechanisms have been proposed to automatically identify fraudulent activity on the web. Although proven useful, these databases are curated, focus on the global perspective and lack insights of benign websites perceived as malicious by users. In this paper, we analyze user-reported scams from an anti-scam initiative, deployed in a European country, using topic modeling to uncover regional trends and user perceptions. Our findings inform the design of localized anti-cybercrime datasets and detection strategies. Based on an initial manual analysis, we find most reported malicious activity takes place in the form of dating scams while a main portion of the dataset contains benign newsletters indicating the varying accuracy of user reports. Using BERTopic to extend the manual analysis, we show how it can be used to study the evolution of campaigns over time. We combine our insights into advice that can be used by anti-cybercrime organizations to set up similar datasets and describe how tools, such as topic modeling, can further aid both industry partners, to harden their anti-phishing defenses, and research institutions, to better study regional and psychological aspects associated with online fraud.</p>
+<p><strong>Authors:</strong> Daan Vansteenhuyse, Hadji Musaev, Lieven Desmet<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2026, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-716/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/madweb2026-33.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/madweb2026-33.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>From Matrix to Metrics: Introducing and Applying a Configuration Matrix to Evaluate DMARC Policies</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-715/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-715/</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Tobias Länge</dc:creator>
+      <dc:creator>Fabian Lucas Ballreich</dc:creator>
+      <dc:creator>Anne Hennig</dc:creator>
+      <dc:creator>Peter Mayer</dc:creator>
+      <dc:creator>Melanie Volkamer</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>Email spoofing, the practice of sending illegitimate messages that appear to come from a legitimate sender, is a phishing technique frequently employed by attackers. In an effort to prevent such phishing, anti-spoofing mechanisms like DMARC were introduced and have been examined in the research community with respect to describing adoption rates, policies used, and potential problems. However, prior research has not yet taken into account all aspects of DMARC when evaluating how effectively configurations prevent spoofing attacks. To address this research gap, we developed a utility-oriented configuration matrix – focusing on the anti-spoofing effectiveness of different DMARC configurations – and provide clear recommendations for selecting the appropriate configuration. We then collected data from the Tranco Top-100k list daily for a duration of eight months and applied our classification to the collected data. Our analyses of the collected data reveals how configurations evolve over time and provides insights into the actual deployment of DMARC in practice. This allows us to identify potential issues that hinder the adoption of more secure configurations and to identify the most common errors in invalid DMARC records found in the wild, which could serve as a basis for enhancing the DMARC standard. Our results show that domains move towards configurations that are more effective against email spoofing, however, still exhibiting a lack of knowledge with respect to different policy settings.</description>
+      <content:encoded><![CDATA[<p>Email spoofing, the practice of sending illegitimate messages that appear to come from a legitimate sender, is a phishing technique frequently employed by attackers. In an effort to prevent such phishing, anti-spoofing mechanisms like DMARC were introduced and have been examined in the research community with respect to describing adoption rates, policies used, and potential problems. However, prior research has not yet taken into account all aspects of DMARC when evaluating how effectively configurations prevent spoofing attacks. To address this research gap, we developed a utility-oriented configuration matrix – focusing on the anti-spoofing effectiveness of different DMARC configurations – and provide clear recommendations for selecting the appropriate configuration. We then collected data from the Tranco Top-100k list daily for a duration of eight months and applied our classification to the collected data. Our analyses of the collected data reveals how configurations evolve over time and provides insights into the actual deployment of DMARC in practice. This allows us to identify potential issues that hinder the adoption of more secure configurations and to identify the most common errors in invalid DMARC records found in the wild, which could serve as a basis for enhancing the DMARC standard. Our results show that domains move towards configurations that are more effective against email spoofing, however, still exhibiting a lack of knowledge with respect to different policy settings.</p>
+<p><strong>Authors:</strong> Tobias Länge, Fabian Lucas Ballreich, Anne Hennig, Peter Mayer, Melanie Volkamer<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2026, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-715/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/madweb2026-31.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/madweb2026-31.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Finding Behavioural Biometrics Scripts on the Web Using Dynamic Taint Analysis</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-711/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-711/</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Alexandru Bara</dc:creator>
+      <dc:creator>Aswad Tariq</dc:creator>
+      <dc:creator>Urs Hengartner</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>Behavioural biometrics have emerged as a transformative security mechanism for the web, leveraging user interaction patterns like keystrokes and mouse movements for authentication. Detecting scripts that perform behavioural biometrics at scale remains challenging due to code obfuscation, dynamic execution, and overlap with analytics scripts. We aim to get an understanding of how widely deployed such scripts are by crawling more than 20K websites, including the Tranco Top 20K list, 500 bank websites, and more than 1K e-commerce websites. Our crawlers can locate checkout and login webpages where sensitive information is entered, making these websites more likely to deploy behavioural biometrics. We develop the first opensource crawler to navigate an e-commerce website to its checkout page, achieving 78% accuracy on Shopify-based websites. Our crawlers rely on a dynamic taint analysis-aware web browser to find websites that use scripts to access keystroke or mouse information and that extract this information to backend servers. We also build a ground truth dataset of behavioural biometrics scripts and create a machine learning pipeline to automatically filter out scripts that show no behavioural biometrics characteristics. Our analysis reveals that behavioural biometrics scripts are deployed on at least 0.31% and potentially up to 0.50% of the Tranco Top 20K websites, with significantly higher adoption on bank login pages. We conclude with recommendations to balance security benefits with privacy risks, advocating for transparency, deobfuscation, and regulatory oversight.</description>
+      <content:encoded><![CDATA[<p>Behavioural biometrics have emerged as a transformative security mechanism for the web, leveraging user interaction patterns like keystrokes and mouse movements for authentication. Detecting scripts that perform behavioural biometrics at scale remains challenging due to code obfuscation, dynamic execution, and overlap with analytics scripts. We aim to get an understanding of how widely deployed such scripts are by crawling more than 20K websites, including the Tranco Top 20K list, 500 bank websites, and more than 1K e-commerce websites. Our crawlers can locate checkout and login webpages where sensitive information is entered, making these websites more likely to deploy behavioural biometrics. We develop the first opensource crawler to navigate an e-commerce website to its checkout page, achieving 78% accuracy on Shopify-based websites. Our crawlers rely on a dynamic taint analysis-aware web browser to find websites that use scripts to access keystroke or mouse information and that extract this information to backend servers. We also build a ground truth dataset of behavioural biometrics scripts and create a machine learning pipeline to automatically filter out scripts that show no behavioural biometrics characteristics. Our analysis reveals that behavioural biometrics scripts are deployed on at least 0.31% and potentially up to 0.50% of the Tranco Top 20K websites, with significantly higher adoption on bank login pages. We conclude with recommendations to balance security benefits with privacy risks, advocating for transparency, deobfuscation, and regulatory oversight.</p>
+<p><strong>Authors:</strong> Alexandru Bara, Aswad Tariq, Urs Hengartner<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2026, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-711/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/madweb2026-23.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/madweb2026-23.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Echoes of the Past: Detecting and Classifying Re-registered Domains in Enterprise DNS Traffic</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-708/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-708/</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Muhammad Muzammil</dc:creator>
+      <dc:creator>Zafir Ansari</dc:creator>
+      <dc:creator>Nick Nikiforakis</dc:creator>
+      <dc:creator>Darin Johnson</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>The Domain Name System (DNS) is a critical component of the Internet, yet its foundational processes, such as domain registration and ownership changes, are generally opaque to end users. This lack of transparency enables adversaries to re-register expired domains and host malicious content that continues to receive traffic from users who trust and revisit the domain. In this paper, we introduce EchoLoc, a scalable system for detecting malicious re-registered domains across the entire TLD space that appear in live DNS resolution telemetry from Infoblox, a major DNS resolution and threat intelligence provider. We deploy EchoLoc for a one-month period, during which it analyzed 144.6M new domain registrations and identified 1.5M re-registrations, of which 66K were queried by customers. Using a machine learning-based website classification pipeline that combines structural features from web content with semantic signals derived from a large language model, we identify over 9K malicious re-registered domains. The classifier achieves 0.95 precision and recall for malicious domain detection, with an overall accuracy of 98.1%. Our analysis further shows that these domains exhibit user activity both prior to expiration and after re-registration.</description>
+      <content:encoded><![CDATA[<p>The Domain Name System (DNS) is a critical component of the Internet, yet its foundational processes, such as domain registration and ownership changes, are generally opaque to end users. This lack of transparency enables adversaries to re-register expired domains and host malicious content that continues to receive traffic from users who trust and revisit the domain. In this paper, we introduce EchoLoc, a scalable system for detecting malicious re-registered domains across the entire TLD space that appear in live DNS resolution telemetry from Infoblox, a major DNS resolution and threat intelligence provider. We deploy EchoLoc for a one-month period, during which it analyzed 144.6M new domain registrations and identified 1.5M re-registrations, of which 66K were queried by customers. Using a machine learning-based website classification pipeline that combines structural features from web content with semantic signals derived from a large language model, we identify over 9K malicious re-registered domains. The classifier achieves 0.95 precision and recall for malicious domain detection, with an overall accuracy of 98.1%. Our analysis further shows that these domains exhibit user activity both prior to expiration and after re-registration.</p>
+<p><strong>Authors:</strong> Muhammad Muzammil, Zafir Ansari, Nick Nikiforakis, Darin Johnson<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2026, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-708/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/madweb2026-2.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/madweb2026-2.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>A Closer Look at QUIC Traffic: Characterizing QUIC Usage and Privacy Issues in the Wild</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-712/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-712/</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Shaoqi Jiang</dc:creator>
+      <dc:creator>Mohammad Mannan</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>The availability of modern proxy tools has enabled more detailed analysis of application-layer traffic. Existing research has shown that open-source tools like mitmproxy are effective in observing the inner content of on-the-fly traffic, especially in HTTP and HTTPS requests. However, with HTTP/3 being increasingly adopted in both apps and web services, new challenges are posed because QUIC, the foundational protocol for HTTP/3, lacks full support in widely-used open-source mitm-proxy versions, which significantly hinders comprehensive research on HTTP/3 traffic within mobile applications. To address this limitation, we develop QuicMitm, a specialized QUIC man-in-the-middle proxy. Our proxy can observe plaintext HTTP/3 based on QUIC and handle HTTP requests from Android mobile apps. Using QuicMitm, we tested 3,452 popular apps to observe their HTTP/3 traffic. Also, we compared the privacy-related information leakage of HTTP/3 and HTTP/2 in these apps. Our observations provide a glance of the real-world prevalence of QUIC usage across mobile applications. We hope that our tool can assist researchers in conducting large-scale, dedicated measurements and analysis of QUIC-transmitted content.</description>
+      <content:encoded><![CDATA[<p>The availability of modern proxy tools has enabled more detailed analysis of application-layer traffic. Existing research has shown that open-source tools like mitmproxy are effective in observing the inner content of on-the-fly traffic, especially in HTTP and HTTPS requests. However, with HTTP/3 being increasingly adopted in both apps and web services, new challenges are posed because QUIC, the foundational protocol for HTTP/3, lacks full support in widely-used open-source mitm-proxy versions, which significantly hinders comprehensive research on HTTP/3 traffic within mobile applications. To address this limitation, we develop QuicMitm, a specialized QUIC man-in-the-middle proxy. Our proxy can observe plaintext HTTP/3 based on QUIC and handle HTTP requests from Android mobile apps. Using QuicMitm, we tested 3,452 popular apps to observe their HTTP/3 traffic. Also, we compared the privacy-related information leakage of HTTP/3 and HTTP/2 in these apps. Our observations provide a glance of the real-world prevalence of QUIC usage across mobile applications. We hope that our tool can assist researchers in conducting large-scale, dedicated measurements and analysis of QUIC-transmitted content.</p>
+<p><strong>Authors:</strong> Shaoqi Jiang, Mohammad Mannan<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2026, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-712/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/madweb2026-24.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/madweb2026-24.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Work-in-Progress: Uncovering Dark Patterns: A Longitudinal Study of Cookie Banner Practices under GDPR (2017-2024)</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-615/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-615/</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Zihan Qu</dc:creator>
+      <dc:creator>Xinyi Qu</dc:creator>
+      <dc:creator>Xin Shen</dc:creator>
+      <dc:creator>Zhen Liang</dc:creator>
+      <dc:creator>Jianjia Yu</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>Zihan Qu (Johns Hopkins University), Xinyi Qu (University College London), Xin Shen, Zhen Liang, and Jianjia Yu (Johns Hopkins University)</description>
+      <content:encoded><![CDATA[<p>Zihan Qu (Johns Hopkins University), Xinyi Qu (University College London), Xin Shen, Zhen Liang, and Jianjia Yu (Johns Hopkins University)</p>
+<p><strong>Authors:</strong> Zihan Qu, Xinyi Qu, Xin Shen, Zhen Liang, Jianjia Yu<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2025, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-615/">Publisher page</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Work-in-Progress: Towards Browser-Based Consent Management</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-614/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-614/</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Gayatri Priyadarsini Kancherla</dc:creator>
+      <dc:creator>Abhishek Bichhawat</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>Authors: Gayatri Priyadarsini Kancherla, Abhishek Bichhawat
+NDSS Workshop on Measurements, Attacks, and Defenses for the Web — 2025 — Workshop paper — NDSS Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Gayatri Priyadarsini Kancherla, Abhishek Bichhawat<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2025, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-614/">Publisher page</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Work-in-Progress: Detecting Browser-in-the-Browser Attacks from Their Behaviors and DOM Structures</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-613/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-613/</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Ryusei Ishikawa</dc:creator>
+      <dc:creator>Soramichi Akiyama</dc:creator>
+      <dc:creator>Tetsutaro Uehara</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>Authors: Ryusei Ishikawa, Soramichi Akiyama, Tetsutaro Uehara
+NDSS Workshop on Measurements, Attacks, and Defenses for the Web — 2025 — Workshop paper — NDSS Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ryusei Ishikawa, Soramichi Akiyama, Tetsutaro Uehara<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2025, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-613/">Publisher page</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Towards Anonymous Chatbots with (Un)Trustworthy Browser Proxies</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-612/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-612/</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Dzung Pham</dc:creator>
+      <dc:creator>Jade Sheffey</dc:creator>
+      <dc:creator>Chau Minh Pham</dc:creator>
+      <dc:creator>Amir Houmansadr</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>Authors: Dzung Pham, Jade Sheffey, Chau Minh Pham, Amir Houmansadr
+NDSS Workshop on Measurements, Attacks, and Defenses for the Web — 2025 — Workshop paper — NDSS Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Dzung Pham, Jade Sheffey, Chau Minh Pham, Amir Houmansadr<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2025, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-612/">Publisher page</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>The State of https Adoption on the Web</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-572/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-572/</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Christoph Kerschbaumer</dc:creator>
+      <dc:creator>Frederik Braun</dc:creator>
+      <dc:creator>Simon Friedberger</dc:creator>
+      <dc:creator>Malte Jürgens</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>The web was originally developed in an attempt to allow scientists from around the world to share information efficiently. As the web evolved, the threat model for the web evolved as well. While it was probably acceptable for research to be freely shared with the world, current use cases like online shopping, media consumption or private messaging require stronger security safeguards which ensure that network attackers are not able to view, steal, or even tamper with the transmitted data. Unfortunately the Hypertext Transfer Protocol (http) does not provide any of these required security guarantees. The Hypertext Transfer Protocol Secure (https) on the other hand allows carrying http over the Transport Layer Security (TLS) protocol and in turn fixes these security shortcomings of http by creating a secure and encrypted connection between the browser and the website. While the majority of websites support https nowadays, https remains an opt-in mechanism that not everyone perceives as necessary or affordable. In this paper we evaluate the state of https adoption on the web. We survey different mechanisms which allow upgrading connections from http to https, and provide real world browsing data from over 140 million Firefox release users. We provide numbers showcasing https adoption in different geographical regions as well as on different operating systems and highlight the effectiveness of the different upgrading mechanisms. In the end, we can use this analysis to make actionable suggestions to further improve https adoption on the web.</description>
+      <content:encoded><![CDATA[<p>The web was originally developed in an attempt to allow scientists from around the world to share information efficiently. As the web evolved, the threat model for the web evolved as well. While it was probably acceptable for research to be freely shared with the world, current use cases like online shopping, media consumption or private messaging require stronger security safeguards which ensure that network attackers are not able to view, steal, or even tamper with the transmitted data. Unfortunately the Hypertext Transfer Protocol (http) does not provide any of these required security guarantees. The Hypertext Transfer Protocol Secure (https) on the other hand allows carrying http over the Transport Layer Security (TLS) protocol and in turn fixes these security shortcomings of http by creating a secure and encrypted connection between the browser and the website. While the majority of websites support https nowadays, https remains an opt-in mechanism that not everyone perceives as necessary or affordable. In this paper we evaluate the state of https adoption on the web. We survey different mechanisms which allow upgrading connections from http to https, and provide real world browsing data from over 140 million Firefox release users. We provide numbers showcasing https adoption in different geographical regions as well as on different operating systems and highlight the effectiveness of the different upgrading mechanisms. In the end, we can use this analysis to make actionable suggestions to further improve https adoption on the web.</p>
+<p><strong>Authors:</strong> Christoph Kerschbaumer, Frederik Braun, Simon Friedberger, Malte Jürgens<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2025, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-572/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/madweb25-1.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/madweb25-1.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>SNITCH: Leveraging IP Geolocation for Active VPN Detection</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-576/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-576/</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Tomer Schwartz</dc:creator>
+      <dc:creator>Ofir Manor</dc:creator>
+      <dc:creator>Andikan Otung</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>Cyber attacks and fraud pose significant risks to online platforms, with malicious actors who often employ VPN servers to conceal their identities and bypass geolocation-based security measures. Current passive VPN detection methods identify VPN connections with more than 95% accuracy, but depend on prior knowledge, such as known VPN to IP mappings and predefined communication patterns. This makes them ineffective against sophisticated attackers who leverage compromised machines as VPN servers. On the other hand, current active detection methods are effective in detecting proxy usage but are mostly ineffective in VPN detection. This paper introduces SNITCH (Server-side Non-intrusive Identification of Tunneled CHaracteristics), a novel approach designed to enhance web security by identifying VPN use without prior data collection on known VPN servers or utilizing intrusive client-side software. SNITCH combines IP geolocation, ground-truth landmarks, and communication delay measurements to detect VPN activity in real time and seamlessly integrates into the authentication process, preserving user experience while enhancing security. We measured 130 thousand connections from over 24 thousand globally distributed VPN servers and client nodes to validate the feasibility of our solution in the real world. Our experiments revealed that in scenarios where the State of the Art fails to detect, SNITCH achieves a detection accuracy of up to 93%, depending on the geographical region.</description>
+      <content:encoded><![CDATA[<p>Cyber attacks and fraud pose significant risks to online platforms, with malicious actors who often employ VPN servers to conceal their identities and bypass geolocation-based security measures. Current passive VPN detection methods identify VPN connections with more than 95% accuracy, but depend on prior knowledge, such as known VPN to IP mappings and predefined communication patterns. This makes them ineffective against sophisticated attackers who leverage compromised machines as VPN servers. On the other hand, current active detection methods are effective in detecting proxy usage but are mostly ineffective in VPN detection. This paper introduces SNITCH (Server-side Non-intrusive Identification of Tunneled CHaracteristics), a novel approach designed to enhance web security by identifying VPN use without prior data collection on known VPN servers or utilizing intrusive client-side software. SNITCH combines IP geolocation, ground-truth landmarks, and communication delay measurements to detect VPN activity in real time and seamlessly integrates into the authentication process, preserving user experience while enhancing security. We measured 130 thousand connections from over 24 thousand globally distributed VPN servers and client nodes to validate the feasibility of our solution in the real world. Our experiments revealed that in scenarios where the State of the Art fails to detect, SNITCH achieves a detection accuracy of up to 93%, depending on the geographical region.</p>
+<p><strong>Authors:</strong> Tomer Schwartz, Ofir Manor, Andikan Otung<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2025, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-576/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/madweb25-8.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/madweb25-8.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Security Signals: Making Web Security Posture Measurable at Scale</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-573/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-573/</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Michele Spagnuolo</dc:creator>
+      <dc:creator>David Dworken</dc:creator>
+      <dc:creator>Artur Janc</dc:creator>
+      <dc:creator>Santiago Díaz</dc:creator>
+      <dc:creator>Lukas Weichselbaum</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>The area of security measurability is gaining increased attention, with a wide range of organizations calling for the development of scalable approaches for assessing the security of software systems and infrastructure. In this paper, we present our experience developing Security Signals, a comprehensive system providing security measurability for web services, deployed in a complex application ecosystem of thousands of web services handling traffic from billions of users. The system collects security-relevant information from production HTTP traffic at the reverse proxy layer, utilizing novel concepts such as synthetic signals augmented with additional risk information to provide a holistic view of the security posture of individual services and the broader application ecosystem. This approach to measurability has enabled large-scale security improvements to our services, including prioritized rollouts of security enhancements and the implementation of automated regression monitoring. Furthermore, it has proven valuable for security research and prioritization of defensive work. Security Signals addresses shortcomings of prior web measurability proposals by tracking a comprehensive set of security properties relevant to web applications, and by extracting insights from collected data for use by both security experts and non-experts. We believe the lessons learned from the implementation and use of Security Signals offer valuable insights for practitioners responsible for web service security, potentially inspiring new approaches to web security measurability.</description>
+      <content:encoded><![CDATA[<p>The area of security measurability is gaining increased attention, with a wide range of organizations calling for the development of scalable approaches for assessing the security of software systems and infrastructure. In this paper, we present our experience developing Security Signals, a comprehensive system providing security measurability for web services, deployed in a complex application ecosystem of thousands of web services handling traffic from billions of users. The system collects security-relevant information from production HTTP traffic at the reverse proxy layer, utilizing novel concepts such as synthetic signals augmented with additional risk information to provide a holistic view of the security posture of individual services and the broader application ecosystem. This approach to measurability has enabled large-scale security improvements to our services, including prioritized rollouts of security enhancements and the implementation of automated regression monitoring. Furthermore, it has proven valuable for security research and prioritization of defensive work. Security Signals addresses shortcomings of prior web measurability proposals by tracking a comprehensive set of security properties relevant to web applications, and by extracting insights from collected data for use by both security experts and non-experts. We believe the lessons learned from the implementation and use of Security Signals offer valuable insights for practitioners responsible for web service security, potentially inspiring new approaches to web security measurability.</p>
+<p><strong>Authors:</strong> Michele Spagnuolo, David Dworken, Artur Janc, Santiago Díaz, Lukas Weichselbaum<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2025, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-573/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/madweb25-3.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/madweb25-3.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Five Word Password Composition Policy</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-581/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-581/</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Sirvan Almasi</dc:creator>
+      <dc:creator>William J. Knottenbelt</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>Password composition policies (PCPs) are critical security rules that govern how users create passwords for online authentication. Despite passwords remaining the primary authentication method online, there is significant disagreement among experts, regulatory bodies, and researchers about what constitutes effective password policies. This lack of consensus has led to high variance in PCP implementations across websites, leaving both developers and users uncertain. Current approaches lack a theoretical foundation for evaluating and comparing different password composition policies. We show that a structure-based policy, such as the three-random words recommended by UK’s National Cyber Security Centre (NCSC), can improve password security. We demonstrate this using an empirical evaluation of labelled password datasets and a new theoretical framework. Using these methods we demonstrate the feasibility and security of multi-word password policy and extend the NCSC’s recommendation to five words to account for nonuniform word selection. These findings provide an evidence-based framework for password policy development and suggest that current web authentication systems should adjust their minimum word requirements upward while maintaining usability.</description>
+      <content:encoded><![CDATA[<p>Password composition policies (PCPs) are critical security rules that govern how users create passwords for online authentication. Despite passwords remaining the primary authentication method online, there is significant disagreement among experts, regulatory bodies, and researchers about what constitutes effective password policies. This lack of consensus has led to high variance in PCP implementations across websites, leaving both developers and users uncertain. Current approaches lack a theoretical foundation for evaluating and comparing different password composition policies. We show that a structure-based policy, such as the three-random words recommended by UK’s National Cyber Security Centre (NCSC), can improve password security. We demonstrate this using an empirical evaluation of labelled password datasets and a new theoretical framework. Using these methods we demonstrate the feasibility and security of multi-word password policy and extend the NCSC’s recommendation to five words to account for nonuniform word selection. These findings provide an evidence-based framework for password policy development and suggest that current web authentication systems should adjust their minimum word requirements upward while maintaining usability.</p>
+<p><strong>Authors:</strong> Sirvan Almasi, William J. Knottenbelt<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2025, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-581/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/madweb25-20.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/madweb25-20.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Evaluating the Strength and Availability of Multilingual Passphrase Authentication</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-574/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-574/</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Chi-en Amy Tai</dc:creator>
+      <dc:creator>Urs Hengartner</dc:creator>
+      <dc:creator>Alexander Wong</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>Passwords are a ubiquitous form of authentication that is still present for many online services and platforms. Researchers have measured password creation policies for a multitude of websites and studied password creation behaviour for users who speak various languages. Evidence shows that limiting all users to alphanumeric characters and select special characters resulted in weaker passwords for certain demographics. However, password creation policies still concentrate on only alphanumeric characters and focus on increasing the length of passwords rather than the diversity of potential characters in the password. With the recent recommendation towards passphrases, further concerns arise pertaining to the potential consequences of not being inclusive in password creation. Previous work studying multilingual passphrase policies that combined English and African languages showed that multilingual passphrases are more user-friendly and also more difficult to guess than a passphrase based on a single language. However, their work only studied passphrases based on standard alphanumeric characters. In this paper, we measure the password strength of using a multilingual passphrase that contains characters outside of the standard alphanumeric characters and assess the availability of such multilingual passwords for websites with free account creation in the Tranco top 50 list and the Semrush top 20 websites in China list. We find that password strength meters like zxcvbn and MultiPSM surprisingly struggle with correctly assessing the strength of non-English-only passphrases with MultiPSM encountering an encoding issue with non-alphanumeric characters. In addition, we find that half of all tested valid websites accept multilingual passphrases but three websites struggled in general due to imposing a maximum password character limitation.</description>
+      <content:encoded><![CDATA[<p>Passwords are a ubiquitous form of authentication that is still present for many online services and platforms. Researchers have measured password creation policies for a multitude of websites and studied password creation behaviour for users who speak various languages. Evidence shows that limiting all users to alphanumeric characters and select special characters resulted in weaker passwords for certain demographics. However, password creation policies still concentrate on only alphanumeric characters and focus on increasing the length of passwords rather than the diversity of potential characters in the password. With the recent recommendation towards passphrases, further concerns arise pertaining to the potential consequences of not being inclusive in password creation. Previous work studying multilingual passphrase policies that combined English and African languages showed that multilingual passphrases are more user-friendly and also more difficult to guess than a passphrase based on a single language. However, their work only studied passphrases based on standard alphanumeric characters. In this paper, we measure the password strength of using a multilingual passphrase that contains characters outside of the standard alphanumeric characters and assess the availability of such multilingual passwords for websites with free account creation in the Tranco top 50 list and the Semrush top 20 websites in China list. We find that password strength meters like zxcvbn and MultiPSM surprisingly struggle with correctly assessing the strength of non-English-only passphrases with MultiPSM encountering an encoding issue with non-alphanumeric characters. In addition, we find that half of all tested valid websites accept multilingual passphrases but three websites struggled in general due to imposing a maximum password character limitation.</p>
+<p><strong>Authors:</strong> Chi-en Amy Tai, Urs Hengartner, Alexander Wong<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2025, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-574/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/madweb25-4.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/madweb25-4.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>DeFiIntel: A Dataset Bridging On-Chain and Off-Chain Data for DeFi Token Scam Investigation</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-580/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-580/</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Iori Suzuki</dc:creator>
+      <dc:creator>Yin Minn Pa Pa</dc:creator>
+      <dc:creator>Nguyen Thi Van Anh</dc:creator>
+      <dc:creator>Katsunari Yoshioka</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>Decentralized Finance (DeFi) token scams have become one of the most prevalent forms of fraud in Web-3 technology, generating approximately $241.6 million in illicit revenue in 2023 [1]. Detecting these scams requires analyzing both on-chain data, such as transaction records on the blockchain, and off-chain data, such as websites related to the DeFi token project and associated social media accounts. Relying solely on one type of data may fail to capture the full context of fraudulent transparency inherent in blockchain technology, off-chain data often disappears alongside DeFi scam campaigns, making it difficult for the security community to study these scams. To address this challenge, we propose a dataset comprising more than 550 thousand archived web and social media data as off-chain data, in addition to on-chain data related to 32,144 DeFi tokens deployed on Ethereum blockchain from September 24, 2024 to January 14, 2025. This dataset aims to support the security community in studying and detecting DeFi token scams. To illustrate its utility, our case studies demonstrated the potential of the dataset in identifying patterns and behaviors associated with scam tokens. These findings highlight the dataset’s capability to provide insights into fraudulent activities and support further research in developing effective detection mechanisms.</description>
+      <content:encoded><![CDATA[<p>Decentralized Finance (DeFi) token scams have become one of the most prevalent forms of fraud in Web-3 technology, generating approximately $241.6 million in illicit revenue in 2023 [1]. Detecting these scams requires analyzing both on-chain data, such as transaction records on the blockchain, and off-chain data, such as websites related to the DeFi token project and associated social media accounts. Relying solely on one type of data may fail to capture the full context of fraudulent transparency inherent in blockchain technology, off-chain data often disappears alongside DeFi scam campaigns, making it difficult for the security community to study these scams. To address this challenge, we propose a dataset comprising more than 550 thousand archived web and social media data as off-chain data, in addition to on-chain data related to 32,144 DeFi tokens deployed on Ethereum blockchain from September 24, 2024 to January 14, 2025. This dataset aims to support the security community in studying and detecting DeFi token scams. To illustrate its utility, our case studies demonstrated the potential of the dataset in identifying patterns and behaviors associated with scam tokens. These findings highlight the dataset’s capability to provide insights into fraudulent activities and support further research in developing effective detection mechanisms.</p>
+<p><strong>Authors:</strong> Iori Suzuki, Yin Minn Pa Pa, Nguyen Thi Van Anh, Katsunari Yoshioka<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2025, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-580/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/madweb25-19.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/madweb25-19.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Can Public IP Blocklists Explain Internet Radiation?</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-578/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-578/</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Simone Cossaro</dc:creator>
+      <dc:creator>Damiano Ravalico</dc:creator>
+      <dc:creator>Rodolfo Vieira Valentim</dc:creator>
+      <dc:creator>Martino Trevisan</dc:creator>
+      <dc:creator>Idilio Drago</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>Network telescopes (IP addresses hosting no services) are valuable for observing unsolicited Internet traffic from scanners, crawlers, botnets, and misconfigured hosts. This traffic is known as Internet radiation, and its monitoring with telescopes helps in identifying malicious activities. Yet, the deployment of telescopes is expensive. Meanwhile, numerous public blocklists aggregate data from various sources to track IP addresses involved in malicious activity. This raises the question of whether public blocklists already provide sufficient coverage of these actors, thus rendering new network telescopes unnecessary. We address this question by analyzing traffic from four geographically distributed telescopes and dozens of public blocklists over a two-month period. Our findings show that public blocklists include approximately 71% of IP addresses observed in the telescopes. Moreover, telescopes typically observe scanning activities days before they appear in blocklists. We also find that only 4 out of 50 lists contribute the majority of the coverage, while the addresses evading blocklists present more sporadic activity. Our results demonstrate that distributed telescopes remain valuable assets for network security, providing early detection of threats and complementary coverage to public blocklists. These results call for more coordination among telescope operators and blocklist providers to enhance the defense against emerging threats.</description>
+      <content:encoded><![CDATA[<p>Network telescopes (IP addresses hosting no services) are valuable for observing unsolicited Internet traffic from scanners, crawlers, botnets, and misconfigured hosts. This traffic is known as Internet radiation, and its monitoring with telescopes helps in identifying malicious activities. Yet, the deployment of telescopes is expensive. Meanwhile, numerous public blocklists aggregate data from various sources to track IP addresses involved in malicious activity. This raises the question of whether public blocklists already provide sufficient coverage of these actors, thus rendering new network telescopes unnecessary. We address this question by analyzing traffic from four geographically distributed telescopes and dozens of public blocklists over a two-month period. Our findings show that public blocklists include approximately 71% of IP addresses observed in the telescopes. Moreover, telescopes typically observe scanning activities days before they appear in blocklists. We also find that only 4 out of 50 lists contribute the majority of the coverage, while the addresses evading blocklists present more sporadic activity. Our results demonstrate that distributed telescopes remain valuable assets for network security, providing early detection of threats and complementary coverage to public blocklists. These results call for more coordination among telescope operators and blocklist providers to enhance the defense against emerging threats.</p>
+<p><strong>Authors:</strong> Simone Cossaro, Damiano Ravalico, Rodolfo Vieira Valentim, Martino Trevisan, Idilio Drago<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2025, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-578/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/madweb25-9.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/madweb25-9.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>BrowserFM: A Feature Model-based Approach to Browser Fingerprint Analysis</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-579/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-579/</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Maxime Huyghe</dc:creator>
+      <dc:creator>Clément Quinton</dc:creator>
+      <dc:creator>Walter Rudametkin</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>Web browsers have become complex tools used by billions of people. The complexity is in large part due to its adaptability and variability as a deployment platform for modern applications, with features continuously being added. This also has the side effect of exposing configuration and hardware properties that are exploited by browser fingerprinting techniques. In this paper, we generate a large dataset of browser fingerprints using multiple browser versions, system and hardware configurations, and describe a tool that allows reasoning over the links between configuration parameters and browser fingerprints. We argue that using generated datasets that exhaustively explore configurations provides developers, and attackers, with important information related to the links between configuration parameters (i.e., browser, system and hardware configurations) and their exhibited browser fingerprints. We also exploit Browser Object Model (BOM) enumeration to obtain exhaustive browser fingerprints composed of up to 16, 000 attributes. We propose to represent browser fingerprints and their configurations with feature models, a tree-based representation commonly used in Software Product Line Engineering (SPLE) to respond to the challenges of variability, to provide a better abstraction to represent browser fingerprints and configurations. With translate 89, 486 browser fingerprints into a feature model with 35, 857 nodes from 1, 748 configurations. We show the advantages of this approach, a more elegant tree-based solution, and propose an API to query the dataset. With these tools and our exhaustive configuration exploration, we provide multiple use cases, including differences between headless and headful browsers or the selection of a minimal set of attributes from browser fingerprints to re-identify a configuration parameter from the browser.</description>
+      <content:encoded><![CDATA[<p>Web browsers have become complex tools used by billions of people. The complexity is in large part due to its adaptability and variability as a deployment platform for modern applications, with features continuously being added. This also has the side effect of exposing configuration and hardware properties that are exploited by browser fingerprinting techniques. In this paper, we generate a large dataset of browser fingerprints using multiple browser versions, system and hardware configurations, and describe a tool that allows reasoning over the links between configuration parameters and browser fingerprints. We argue that using generated datasets that exhaustively explore configurations provides developers, and attackers, with important information related to the links between configuration parameters (i.e., browser, system and hardware configurations) and their exhibited browser fingerprints. We also exploit Browser Object Model (BOM) enumeration to obtain exhaustive browser fingerprints composed of up to 16, 000 attributes. We propose to represent browser fingerprints and their configurations with feature models, a tree-based representation commonly used in Software Product Line Engineering (SPLE) to respond to the challenges of variability, to provide a better abstraction to represent browser fingerprints and configurations. With translate 89, 486 browser fingerprints into a feature model with 35, 857 nodes from 1, 748 configurations. We show the advantages of this approach, a more elegant tree-based solution, and propose an API to query the dataset. With these tools and our exhaustive configuration exploration, we provide multiple use cases, including differences between headless and headful browsers or the selection of a minimal set of attributes from browser fingerprints to re-identify a configuration parameter from the browser.</p>
+<p><strong>Authors:</strong> Maxime Huyghe, Clément Quinton, Walter Rudametkin<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2025, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-579/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/madweb25-17.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/madweb25-17.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>The impact of data-heavy, post-quantum TLS 1.3 on the Time-To-Last-Byte of Web connections</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-484/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-484/</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Panos Kampanakis</dc:creator>
+      <dc:creator>Will Childs-Klein</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>It has been shown that post-quantum key exchange and authentication with ML-KEM and ML-DSA, NIST’s post-quantum algorithm picks, will have an impact on TLS 1.3 performance used in the Web or other applications. Studies so far have focused on the overhead of quantum-resistant algorithms on TLS time-to-first-byte (handshake time). Although these works have been important in quantifying the slowdown in connection establishment, they do not capture the full picture regarding real-world TLS 1.3 connections which carry sizable amounts of data. Intuitively, the introduction of an extra 10KB of ML-KEM and ML-DSA exchanges in the connection negotiation will inflate the connection establishment time proportionally more than it will increase the total connection time of a Web connection carrying 200KB of data. In this work, we quantify the impact of ML-KEM and ML-DSA on typical TLS 1.3 connections which transfer a few hundreds of KB from the server to the client. We study the slowdown in the time-to-last-byte of post-quantum connections under normal network conditions and in more unstable environments with high packet delay variability and loss probabilities. We show that the impact of ML-KEM and ML-DSA on the TLS 1.3 time-to-last-byte under stable network conditions is lower than the impact on the time-to-first-byte and diminishes as the transferred data increases. The time-to-last-byte increase stays below 5% for high-bandwidth, stable networks. It goes from 32% increase of the time-to-first-byte to under 15% increase of the time-to-last-byte when transferring 50KiB of data or more under low-bandwidth, stable network conditions. Even when congestion control affects connection establishment, the additional slowdown drops below 10% as the connection data increases to 200KiB. We also show that connections in lossy or volatile networks could see higher impact from post-quantum handshakes, but these connections’ time-to-last-byte degradation still drops as the transferred data increases. Finally, we show that such connections are already significantly slow and volatile regardless of the TLS handshake.</description>
+      <content:encoded><![CDATA[<p>It has been shown that post-quantum key exchange and authentication with ML-KEM and ML-DSA, NIST’s post-quantum algorithm picks, will have an impact on TLS 1.3 performance used in the Web or other applications. Studies so far have focused on the overhead of quantum-resistant algorithms on TLS time-to-first-byte (handshake time). Although these works have been important in quantifying the slowdown in connection establishment, they do not capture the full picture regarding real-world TLS 1.3 connections which carry sizable amounts of data. Intuitively, the introduction of an extra 10KB of ML-KEM and ML-DSA exchanges in the connection negotiation will inflate the connection establishment time proportionally more than it will increase the total connection time of a Web connection carrying 200KB of data. In this work, we quantify the impact of ML-KEM and ML-DSA on typical TLS 1.3 connections which transfer a few hundreds of KB from the server to the client. We study the slowdown in the time-to-last-byte of post-quantum connections under normal network conditions and in more unstable environments with high packet delay variability and loss probabilities. We show that the impact of ML-KEM and ML-DSA on the TLS 1.3 time-to-last-byte under stable network conditions is lower than the impact on the time-to-first-byte and diminishes as the transferred data increases. The time-to-last-byte increase stays below 5% for high-bandwidth, stable networks. It goes from 32% increase of the time-to-first-byte to under 15% increase of the time-to-last-byte when transferring 50KiB of data or more under low-bandwidth, stable network conditions. Even when congestion control affects connection establishment, the additional slowdown drops below 10% as the connection data increases to 200KiB. We also show that connections in lossy or volatile networks could see higher impact from post-quantum handshakes, but these connections’ time-to-last-byte degradation still drops as the transferred data increases. Finally, we show that such connections are already significantly slow and volatile regardless of the TLS handshake.</p>
+<p><strong>Authors:</strong> Panos Kampanakis, Will Childs-Klein<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2024, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-484/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/madweb2024-10-paper.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/madweb2024-10-paper.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>The Fault in Our Stars: An Analysis of GitHub Stars as an Importance Metric for Web Source Code</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-490/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-490/</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Simon Koch</dc:creator>
+      <dc:creator>David Klein</dc:creator>
+      <dc:creator>Martin Johns</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>Are GitHub stars a good surrogate metric to assess the importance of open-source code? While security research frequently uses them as a proxy for importance, the reliability of this relationship has not been studied yet. Furthermore, its relationship to download numbers provided by code registries – another commonly used metric – has yet to be ascertained. We address this research gap by analyzing the correlation between both GitHub stars and download numbers as well as their correlation with detected deployments across websites. Our data set consists of 925 978 data points across three web programming languages: PHP, Ruby, and JavaScript. We assess deployment across websites using 58 hand-crafted fingerprints for JavaScript libraries. Our results reveal a weak relationship between GitHub Stars and download numbers ranging from a correlation of 0.47 for PHP down to 0.14 for JavaScript, as well as a high amount of low star and high download projects for PHP and Ruby and an opposite pattern for JavaScript with a noticeably higher count of high star and apparently low download libraries. Concerning the relationship for detected deployments, we discovered a correlation of 0.61 and 0.63 with stars and downloads, respectively. Our results indicate that both downloads and stars pose a moderately strong indicator of the importance of client-side deployed JavaScript libraries.</description>
+      <content:encoded><![CDATA[<p>Are GitHub stars a good surrogate metric to assess the importance of open-source code? While security research frequently uses them as a proxy for importance, the reliability of this relationship has not been studied yet. Furthermore, its relationship to download numbers provided by code registries – another commonly used metric – has yet to be ascertained. We address this research gap by analyzing the correlation between both GitHub stars and download numbers as well as their correlation with detected deployments across websites. Our data set consists of 925 978 data points across three web programming languages: PHP, Ruby, and JavaScript. We assess deployment across websites using 58 hand-crafted fingerprints for JavaScript libraries. Our results reveal a weak relationship between GitHub Stars and download numbers ranging from a correlation of 0.47 for PHP down to 0.14 for JavaScript, as well as a high amount of low star and high download projects for PHP and Ruby and an opposite pattern for JavaScript with a noticeably higher count of high star and apparently low download libraries. Concerning the relationship for detected deployments, we discovered a correlation of 0.61 and 0.63 with stars and downloads, respectively. Our results indicate that both downloads and stars pose a moderately strong indicator of the importance of client-side deployed JavaScript libraries.</p>
+<p><strong>Authors:</strong> Simon Koch, David Klein, Martin Johns<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2024, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-490/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/madweb2024-4-paper.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/madweb2024-4-paper.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Free Proxies Unmasked: A Vulnerability and Longitudinal Analysis of Free Proxy Services</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-486/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-486/</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Naif Mehanna</dc:creator>
+      <dc:creator>Walter Rudametkin</dc:creator>
+      <dc:creator>Pierre Laperdrix</dc:creator>
+      <dc:creator>Antoine Vastel</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>Free-proxies have been widespread since the early days of the Web, helping users bypass geo-blocked content and conceal their IP addresses. Various proxy providers promise faster Internet or increased privacy while advertising their lists comprised of hundreds of readily available free proxies. However, while paid proxy services advertise the support of encrypted connections and high stability, free proxies often lack such guarantees, making them prone to malicious activities such as eavesdropping or modifying content. Furthermore, there’s a market that encourages exploiting devices to install proxies. In this paper, we present a 30-month longitudinal study analyzing the stability, security, and potential manipulation of free web proxies that we collected from 11 providers. Our collection resulted in over 640, 600 proxies, that we cumulatively tested daily. We find that only 34.5% of proxies were active at least once during our tests, showcasing the general instability of free proxies. Geographically, a majority of proxies originate from the US and China. Leveraging the Shodan search engine, we identified 4, 452 distinct vulnerabilities on the proxies’ IP addresses, including 1, 755 vulnerabilities that allow unauthorized remote code execution and 2, 036 that enable privilege escalation on the host device. Through the software analysis on the proxies’ IP addresses, we find that 42, 206 of them appear to run on MikroTik routers. Worryingly, we also discovered 16, 923 proxies that manipulate content, indicating potential malicious intent by proxy owners. Ultimately, our research reveals that the use of free web proxies poses significant risks to users’ privacy and security. The instability, vulnerabilities, and potential for malicious actions uncovered in our analysis lead us to strongly caution users against relying on free proxies.</description>
+      <content:encoded><![CDATA[<p>Free-proxies have been widespread since the early days of the Web, helping users bypass geo-blocked content and conceal their IP addresses. Various proxy providers promise faster Internet or increased privacy while advertising their lists comprised of hundreds of readily available free proxies. However, while paid proxy services advertise the support of encrypted connections and high stability, free proxies often lack such guarantees, making them prone to malicious activities such as eavesdropping or modifying content. Furthermore, there’s a market that encourages exploiting devices to install proxies. In this paper, we present a 30-month longitudinal study analyzing the stability, security, and potential manipulation of free web proxies that we collected from 11 providers. Our collection resulted in over 640, 600 proxies, that we cumulatively tested daily. We find that only 34.5% of proxies were active at least once during our tests, showcasing the general instability of free proxies. Geographically, a majority of proxies originate from the US and China. Leveraging the Shodan search engine, we identified 4, 452 distinct vulnerabilities on the proxies’ IP addresses, including 1, 755 vulnerabilities that allow unauthorized remote code execution and 2, 036 that enable privilege escalation on the host device. Through the software analysis on the proxies’ IP addresses, we find that 42, 206 of them appear to run on MikroTik routers. Worryingly, we also discovered 16, 923 proxies that manipulate content, indicating potential malicious intent by proxy owners. Ultimately, our research reveals that the use of free web proxies poses significant risks to users’ privacy and security. The instability, vulnerabilities, and potential for malicious actions uncovered in our analysis lead us to strongly caution users against relying on free proxies.</p>
+<p><strong>Authors:</strong> Naif Mehanna, Walter Rudametkin, Pierre Laperdrix, Antoine Vastel<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2024, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-486/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/madweb2024-35-paper.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/madweb2024-35-paper.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>EMMasker: EM Obfuscation Against Website Fingerprinting</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-485/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-485/</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Mohammed Aldeen</dc:creator>
+      <dc:creator>Sisheng Liang</dc:creator>
+      <dc:creator>Zhenkai Zhang</dc:creator>
+      <dc:creator>Linke Guo</dc:creator>
+      <dc:creator>Zheng Song</dc:creator>
+      <dc:creator>Long Cheng</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>—Graphics processing units (GPUs) on modern computers are susceptible to electromagnetic (EM) side-channel attacks that can leak sensitive information without physical access to the target device. Website fingerprinting through these EM emanations poses a significant privacy threat, capable of revealing user activities from a distance. This paper introduces EMMasker, a novel software-based solution designed to mitigate such attacks by obfuscating the EM signals associated with web activity. EMMasker operates by generating rendering noise within the GPU using WebGL shaders, thereby disrupting the patterns of EM signals and confounding any attempts at identifying user online activities. Our approach strikes a balance between the effectiveness of obfuscation and system efficiency, ensuring minimal impact on GPU performance and user browsing experience. Our evaluation shows that EMMasker can significantly reduce the accuracy of state-of-the-art EM website fingerprinting attacks from average accuracy from 81.03% to 22.56%, without imposing a high resource overhead. Our results highlight the potential of EMMasker as a practical countermeasure against EM side-channel website fingerprinting attacks, enhancing privacy and security for web users.</description>
+      <content:encoded><![CDATA[<p>—Graphics processing units (GPUs) on modern computers are susceptible to electromagnetic (EM) side-channel attacks that can leak sensitive information without physical access to the target device. Website fingerprinting through these EM emanations poses a significant privacy threat, capable of revealing user activities from a distance. This paper introduces EMMasker, a novel software-based solution designed to mitigate such attacks by obfuscating the EM signals associated with web activity. EMMasker operates by generating rendering noise within the GPU using WebGL shaders, thereby disrupting the patterns of EM signals and confounding any attempts at identifying user online activities. Our approach strikes a balance between the effectiveness of obfuscation and system efficiency, ensuring minimal impact on GPU performance and user browsing experience. Our evaluation shows that EMMasker can significantly reduce the accuracy of state-of-the-art EM website fingerprinting attacks from average accuracy from 81.03% to 22.56%, without imposing a high resource overhead. Our results highlight the potential of EMMasker as a practical countermeasure against EM side-channel website fingerprinting attacks, enhancing privacy and security for web users.</p>
+<p><strong>Authors:</strong> Mohammed Aldeen, Sisheng Liang, Zhenkai Zhang, Linke Guo, Zheng Song, Long Cheng<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2024, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-485/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/madweb2024-18-paper.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/madweb2024-18-paper.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+    <item>
+      <title>Analysis of the Effect of the Difference between Japanese and English Input on ChatGPT-Generated Secure Codes</title>
+      <link>https://www.ndss-symposium.org/ndss-paper/auto-draft-491/</link>
+      <guid isPermaLink="true">https://www.ndss-symposium.org/ndss-paper/auto-draft-491/</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Rei Yamagishi</dc:creator>
+      <dc:creator>Shinya Sasa</dc:creator>
+      <dc:creator>Shota Fujii</dc:creator>
+      <category>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</category>
+      <description>Codes automatically generated by large-scale language models are expected to be used in software development. A previous study verified the security of 21 types of code generated by ChatGPT and found that ChatGPT sometimes generates vulnerable code. On the other hand, although ChatGPT produces different output depending on the input language, the effect on the security of the generated code is not clear. Thus, there is concern that non-native English-speaking developers may generate insecure code or be forced to bear unnecessary burdens. To investigate the effect of language differences on code security, we instructed ChatGPT to generate code in English and Japanese, each with the same content, and generated a total of 450 codes under six different conditions. Our analysis showed that insecure codes were generated in both English and Japanese, but in most cases they were independent of the input language. In addition, the results of validating the same content in different programming languages suggested that the security of the code tends to depend on the security and usability of the API provided by the programming language of the output.</description>
+      <content:encoded><![CDATA[<p>Codes automatically generated by large-scale language models are expected to be used in software development. A previous study verified the security of 21 types of code generated by ChatGPT and found that ChatGPT sometimes generates vulnerable code. On the other hand, although ChatGPT produces different output depending on the input language, the effect on the security of the generated code is not clear. Thus, there is concern that non-native English-speaking developers may generate insecure code or be forced to bear unnecessary burdens. To investigate the effect of language differences on code security, we instructed ChatGPT to generate code in English and Japanese, each with the same content, and generated a total of 450 codes under six different conditions. Our analysis showed that insecure codes were generated in both English and Japanese, but in most cases they were independent of the input language. In addition, the results of validating the same content in different programming languages suggested that the security of the code tends to depend on the security and usability of the API provided by the programming language of the output.</p>
+<p><strong>Authors:</strong> Rei Yamagishi, Shinya Sasa, Shota Fujii<br/><strong>Venue:</strong> NDSS Workshop on Measurements, Attacks, and Defenses for the Web (MADWeb), 2024, Workshop paper<br/><strong>Publisher:</strong> NDSS Symposium</p>
+<p><a href="https://www.ndss-symposium.org/ndss-paper/auto-draft-491/">Publisher page</a> &#183; <a href="https://www.ndss-symposium.org/wp-content/uploads/madweb2024-84-paper.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>NDSS Workshop on Measurements, Attacks, and Defenses for the Web</sec:venue>
+      <sec:acronym>MADWeb</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>NDSS Symposium</sec:publisher>
+      <sec:pdf>https://www.ndss-symposium.org/wp-content/uploads/madweb2024-84-paper.pdf</sec:pdf>
+      <sec:source>ndss</sec:source>
+    </item>
+  </channel>
+</rss>

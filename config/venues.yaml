@@ -1,0 +1,759 @@
+# Venue catalog.
+#
+# kind:      conference | workshop | group
+# field:     security | systems | software
+# dblp_stream: used ONLY by the DBLP last-resort adapter (streamid query).
+# crossref:  publisher-registered metadata via api.crossref.org
+#   start_year: first proceedings year to query
+#   queries:    list of {container: [required tokens], prefixes: [DOI prefixes],
+#               exclude: [tokens that must not appear], issues: [issue codes],
+#               type: proceedings-article|journal-article}
+# scraper:   official-site scrapers
+#   engine: usenix | ndss | vusec | generic
+#   slug/listing/start_year for usenix; start_year for ndss; bib_url for vusec.
+#
+# Order matters for cross-venue deduplication: group entries (VUSec) are kept
+# LAST so recognized conferences/workshops always win as canonical venue.
+
+venues:
+  # ------------------------------------------------------------------
+  # Security conferences
+  # ------------------------------------------------------------------
+  - id: sp
+    name: IEEE Symposium on Security and Privacy
+    acronym: IEEE S&P
+    kind: conference
+    field: security
+    publisher: IEEE
+    dblp_stream: conf/sp
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["IEEE Symposium on Security and Privacy"]
+          prefixes: ["10.1109"]
+          exclude: ["European", "Workshops", "Workshop"]
+
+  - id: usenix-security
+    name: USENIX Security Symposium
+    acronym: USENIX Security
+    kind: conference
+    field: security
+    publisher: USENIX Association
+    dblp_stream: conf/uss
+    scraper:
+      engine: usenix
+      slug: "usenixsecurity{yy}"
+      listing: technical-sessions
+      start_year: 2015
+
+  - id: ccs
+    name: ACM Conference on Computer and Communications Security
+    acronym: ACM CCS
+    kind: conference
+    field: security
+    publisher: ACM
+    dblp_stream: conf/ccs
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["Conference on Computer and Communications Security"]
+          prefixes: ["10.1145"]
+          exclude: ["Asia"]
+
+  - id: ndss
+    name: Network and Distributed System Security Symposium
+    acronym: NDSS
+    kind: conference
+    field: security
+    publisher: NDSS Symposium
+    dblp_stream: conf/ndss
+    scraper:
+      engine: ndss
+      start_year: 2020
+
+  - id: asiaccs
+    name: ACM Asia Conference on Computer and Communications Security
+    acronym: AsiaCCS
+    kind: conference
+    field: security
+    publisher: ACM
+    dblp_stream: conf/asiaccs
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["Asia Conference on Computer and Communications Security"]
+          prefixes: ["10.1145"]
+        - container: ["Symposium on Information, Computer and Communications Security"]
+          prefixes: ["10.1145"]
+
+  - id: esorics
+    name: European Symposium on Research in Computer Security
+    acronym: ESORICS
+    kind: conference
+    field: security
+    publisher: Springer
+    dblp_stream: conf/esorics
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["ESORICS", "European Symposium on Research in Computer Security"]
+          type: book-chapter
+          prefixes: ["10.1007"]
+          exclude: ["International Workshops"]
+
+  - id: codaspy
+    name: ACM Conference on Data and Application Security and Privacy
+    acronym: CODASPY
+    kind: conference
+    field: security
+    publisher: ACM
+    dblp_stream: conf/codaspy
+    crossref:
+      start_year: 2011
+      queries:
+        - container: ["Data and Application Security and Privacy"]
+          prefixes: ["10.1145"]
+
+  - id: acsac
+    name: Annual Computer Security Applications Conference
+    acronym: ACSAC
+    kind: conference
+    field: security
+    publisher: ACM
+    dblp_stream: conf/acsac
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["Computer Security Applications Conference"]
+          prefixes: ["10.1145", "10.1109"]
+
+  - id: raid
+    name: International Symposium on Research in Attacks, Intrusions and Defenses
+    acronym: RAID
+    kind: conference
+    field: security
+    publisher: ACM / Springer / USENIX
+    dblp_stream: conf/raid
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["Research in Attacks, Intrusions and Defenses",
+                      "Research in Attacks, Intrusions and Defense"]
+          type: proceedings-article
+          prefixes: ["10.1145", "10.1109"]
+        - container: ["Research in Attacks, Intrusions and Defenses",
+                      "Research in Attacks, Intrusions and Defense"]
+          type: book-chapter
+          prefixes: ["10.1007"]
+
+  - id: pets
+    name: Privacy Enhancing Technologies Symposium
+    acronym: PETS
+    kind: conference
+    field: security
+    publisher: De Gruyter (PoPETs)
+    dblp_stream: j/pets
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["Proceedings on Privacy Enhancing Technologies"]
+          type: journal-article
+
+  - id: eurosp
+    name: IEEE European Symposium on Security and Privacy
+    acronym: EuroS&P
+    kind: conference
+    field: security
+    publisher: IEEE
+    dblp_stream: conf/eurosp
+    crossref:
+      start_year: 2016
+      queries:
+        - container: ["European Symposium on Security and Privacy"]
+          prefixes: ["10.1109"]
+
+  - id: dimva
+    name: Conference on Detection of Intrusions and Malware, and Vulnerability Assessment
+    acronym: DIMVA
+    kind: conference
+    field: security
+    publisher: Springer
+    dblp_stream: conf/dimva
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["Detection of Intrusions and Malware, and Vulnerability Assessment"]
+          type: book-chapter
+          prefixes: ["10.1007"]
+
+  - id: soups
+    name: Symposium on Usable Privacy and Security
+    acronym: SOUPS
+    kind: conference
+    field: security
+    publisher: USENIX Association
+    dblp_stream: conf/soups
+    scraper:
+      engine: usenix
+      slug: "soups{yyyy}"
+      listing: accepted-papers
+      start_year: 2020
+
+  - id: sacmat
+    name: ACM Symposium on Access Control Models and Technologies
+    acronym: SACMAT
+    kind: conference
+    field: security
+    publisher: ACM
+    dblp_stream: conf/sacmat
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["Access Control Models and Technologies"]
+          prefixes: ["10.1145"]
+
+  - id: wisec
+    name: ACM Conference on Security and Privacy in Wireless and Mobile Networks
+    acronym: WiSec
+    kind: conference
+    field: security
+    publisher: ACM
+    dblp_stream: conf/wisec
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["Wireless and Mobile Networks"]
+          prefixes: ["10.1145"]
+
+  - id: securecomm
+    name: International Conference on Security and Privacy in Communication Networks
+    acronym: SecureComm
+    kind: conference
+    field: security
+    publisher: Springer
+    dblp_stream: conf/securecomm
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["Security and Privacy in Communication Networks"]
+          type: book-chapter
+          prefixes: ["10.1007"]
+          issns: ["1867-8211"]
+          walk: true
+          exclude: ["Wireless and Mobile Networks", "New Computing Environments"]
+
+  - id: trustcom
+    name: IEEE International Conference on Trust, Security and Privacy in Computing and Communications
+    acronym: TrustCom
+    kind: conference
+    field: security
+    publisher: IEEE
+    dblp_stream: conf/trustcom
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["Trust, Security and Privacy in Computing and Communications"]
+          prefixes: ["10.1109"]
+
+  - id: icics
+    name: International Conference on Information and Communications Security
+    acronym: ICICS
+    kind: conference
+    field: security
+    publisher: Springer
+    dblp_stream: conf/icics
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["Information and Communications Security"]
+          type: book-chapter
+          prefixes: ["10.1007"]
+
+  - id: isc
+    name: Information Security Conference
+    acronym: ISC
+    kind: conference
+    field: security
+    publisher: Springer
+    dblp_stream: conf/isc
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["Information Security"]
+          type: book-chapter
+          prefixes: ["10.1007"]
+          issns: ["0302-9743"]
+          walk: true
+          exclude: ["Practice and Experience", "Cryptology", "ICISC", "Education",
+                    "Applications", "Australasian", "Forensics", "South America", "Journal"]
+
+  - id: ifip-sec
+    name: IFIP International Information Security Conference
+    acronym: IFIP SEC
+    kind: conference
+    field: security
+    publisher: Springer
+    dblp_stream: conf/sec
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["ICT Systems Security and Privacy Protection",
+                      "IFIP International Information Security Conference"]
+          type: book-chapter
+          prefixes: ["10.1007"]
+
+  # ------------------------------------------------------------------
+  # Systems and software security conferences
+  # ------------------------------------------------------------------
+  - id: sosp
+    name: ACM Symposium on Operating Systems Principles
+    acronym: SOSP
+    kind: conference
+    field: systems
+    publisher: ACM
+    dblp_stream: conf/sosp
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["Symposium on Operating Systems Principles"]
+          prefixes: ["10.1145"]
+
+  - id: osdi
+    name: USENIX Symposium on Operating Systems Design and Implementation
+    acronym: OSDI
+    kind: conference
+    field: systems
+    publisher: USENIX Association
+    dblp_stream: conf/osdi
+    scraper:
+      engine: usenix
+      slug: "osdi{yy}"
+      listing: technical-sessions
+      start_year: 2014
+
+  - id: usenix-atc
+    name: USENIX Annual Technical Conference
+    acronym: USENIX ATC
+    kind: conference
+    field: systems
+    publisher: USENIX Association
+    dblp_stream: conf/usenix
+    scraper:
+      engine: usenix
+      slug: "atc{yy}"
+      listing: technical-sessions
+      start_year: 2018
+
+  - id: eurosys
+    name: European Conference on Computer Systems
+    acronym: EuroSys
+    kind: conference
+    field: systems
+    publisher: ACM
+    dblp_stream: conf/eurosys
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["European Conference on Computer Systems"]
+          prefixes: ["10.1145"]
+
+  - id: asplos
+    name: ACM International Conference on Architectural Support for Programming Languages and Operating Systems
+    acronym: ASPLOS
+    kind: conference
+    field: systems
+    publisher: ACM
+    dblp_stream: conf/asplos
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["Architectural Support for Programming Languages and Operating Systems"]
+          prefixes: ["10.1145"]
+
+  - id: isca
+    name: International Symposium on Computer Architecture
+    acronym: ISCA
+    kind: conference
+    field: systems
+    publisher: ACM / IEEE
+    dblp_stream: conf/isca
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["International Symposium on Computer Architecture"]
+          prefixes: ["10.1145", "10.1109"]
+
+  - id: micro
+    name: IEEE/ACM International Symposium on Microarchitecture
+    acronym: MICRO
+    kind: conference
+    field: systems
+    publisher: ACM / IEEE
+    dblp_stream: conf/micro
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["International Symposium on Microarchitecture"]
+          prefixes: ["10.1145", "10.1109"]
+          exclude: ["Workshop"]
+
+  - id: pldi
+    name: ACM SIGPLAN Conference on Programming Language Design and Implementation
+    acronym: PLDI
+    kind: conference
+    field: software
+    publisher: ACM
+    dblp_stream: conf/pldi
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["Proceedings of the ACM on Programming Languages"]
+          issues: ["PLDI"]
+          type: journal-article
+          pub_type: "Conference paper"
+          prefixes: ["10.1145"]
+        - container: ["Programming Language Design and Implementation"]
+          type: proceedings-article
+          prefixes: ["10.1145"]
+
+  - id: popl
+    name: ACM SIGPLAN Symposium on Principles of Programming Languages
+    acronym: POPL
+    kind: conference
+    field: software
+    publisher: ACM
+    dblp_stream: conf/popl
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["Proceedings of the ACM on Programming Languages"]
+          issues: ["POPL"]
+          type: journal-article
+          pub_type: "Conference paper"
+          prefixes: ["10.1145"]
+        - container: ["Symposium on Principles of Programming Languages"]
+          type: proceedings-article
+          prefixes: ["10.1145"]
+
+  - id: oopsla
+    name: ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications
+    acronym: OOPSLA
+    kind: conference
+    field: software
+    publisher: ACM
+    dblp_stream: conf/oopsla
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["Proceedings of the ACM on Programming Languages"]
+          issues: ["OOPSLA1", "OOPSLA2"]
+          type: journal-article
+          pub_type: "Conference paper"
+          prefixes: ["10.1145"]
+        - container: ["Object-Oriented Programming, Systems, Languages, and Applications"]
+          type: proceedings-article
+          prefixes: ["10.1145"]
+
+  - id: icse
+    name: International Conference on Software Engineering
+    acronym: ICSE
+    kind: conference
+    field: software
+    publisher: ACM / IEEE
+    dblp_stream: conf/icse
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["International Conference on Software Engineering"]
+          prefixes: ["10.1145", "10.1109"]
+          exclude: ["Automated Software Engineering"]
+
+  - id: fse
+    name: ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)
+    acronym: FSE
+    kind: conference
+    field: software
+    publisher: ACM
+    dblp_stream: conf/esec
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["Foundations of Software Engineering",
+                      "European Software Engineering Conference"]
+          prefixes: ["10.1145"]
+
+  - id: ase
+    name: International Conference on Automated Software Engineering
+    acronym: ASE
+    kind: conference
+    field: software
+    publisher: ACM / IEEE
+    dblp_stream: conf/ase
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["Automated Software Engineering"]
+          type: proceedings-article
+
+  - id: issta
+    name: ACM SIGSOFT International Symposium on Software Testing and Analysis
+    acronym: ISSTA
+    kind: conference
+    field: software
+    publisher: ACM
+    dblp_stream: conf/issta
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["Software Testing and Analysis"]
+          prefixes: ["10.1145"]
+
+  - id: saner
+    name: International Conference on Software Analysis, Evolution and Reengineering
+    acronym: SANER
+    kind: conference
+    field: software
+    publisher: IEEE
+    dblp_stream: conf/saner
+    crossref:
+      start_year: 2015
+      queries:
+        - container: ["Software Analysis, Evolution and Reengineering"]
+          prefixes: ["10.1109"]
+
+  - id: msr
+    name: International Conference on Mining Software Repositories
+    acronym: MSR
+    kind: conference
+    field: software
+    publisher: ACM / IEEE
+    dblp_stream: conf/msr
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["Mining Software Repositories"]
+          prefixes: ["10.1145", "10.1109"]
+
+  # ------------------------------------------------------------------
+  # Security and systems workshops (each workshop = independent venue)
+  # ------------------------------------------------------------------
+  - id: woot
+    name: USENIX Workshop on Offensive Technologies
+    acronym: WOOT
+    kind: workshop
+    field: security
+    publisher: USENIX Association
+    dblp_stream: conf/woot
+    scraper:
+      engine: usenix
+      slug: "woot{yy}"
+      listing: technical-sessions
+      start_year: 2019
+
+  - id: eurosec
+    name: European Workshop on Systems Security
+    acronym: EuroSec
+    kind: workshop
+    field: systems
+    publisher: ACM / Springer
+    dblp_stream: conf/eurosec
+
+  - id: foci
+    name: Workshop on Free and Open Communications on the Internet
+    acronym: FOCI
+    kind: workshop
+    field: security
+    publisher: PETS Symposium / USENIX Association
+    dblp_stream: conf/foci
+    scraper:
+      engine: generic
+      publisher: "Privacy Enhancing Technologies Symposium"
+      listings:
+        - url: "https://petsymposium.org/foci/2024/"
+          year: 2024
+          item_selector: "div.accepted-list ul li"
+          title_selector: "b a"
+          link_selector: "b a"
+          authors_selector: "i"
+          pdf_selector: 'a[href$=".pdf"]'
+        - url: "https://petsymposium.org/foci/2025/"
+          year: 2025
+          item_selector: "div.accepted-list ul li"
+          title_selector: "b a"
+          link_selector: "b a"
+          authors_selector: "i"
+          pdf_selector: 'a[href$=".pdf"]'
+        - url: "https://petsymposium.org/foci/2026/"
+          year: 2026
+          item_selector: "div.accepted-list ul li"
+          title_selector: "b a"
+          link_selector: "b a"
+          authors_selector: "i"
+          pdf_selector: 'a[href$=".pdf"]'
+
+  - id: cset
+    name: Workshop on Cyber Security Experimentation and Test
+    acronym: CSET
+    kind: workshop
+    field: security
+    publisher: USENIX Association / IEEE
+    dblp_stream: conf/cset
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["Cyber Security Experimentation and Test Workshop"]
+          type: proceedings-article
+
+  - id: ndss-bar
+    name: NDSS Workshop on Binary Analysis Research
+    acronym: BAR
+    kind: workshop
+    field: security
+    publisher: NDSS Symposium
+    dblp_stream: conf/bar
+    scraper:
+      engine: ndss
+      listing_template: "ndss{yyyy}/co-located-events/bar/accepted-papers/"
+      start_year: 2024
+
+  - id: ndss-madweb
+    name: NDSS Workshop on Measurements, Attacks, and Defenses for the Web
+    acronym: MADWeb
+    kind: workshop
+    field: security
+    publisher: NDSS Symposium
+    dblp_stream: conf/madweb
+    scraper:
+      engine: ndss
+      listing_template: "ndss{yyyy}/co-located-events/madweb/accepted-papers/"
+      start_year: 2024
+
+  - id: aisec
+    name: ACM Workshop on Artificial Intelligence and Security
+    acronym: AISec
+    kind: workshop
+    field: security
+    publisher: ACM
+    dblp_stream: conf/aisec
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["Artificial Intelligence and Security"]
+          prefixes: ["10.1145"]
+
+  - id: wpes
+    name: ACM Workshop on Privacy in the Electronic Society
+    acronym: WPES
+    kind: workshop
+    field: security
+    publisher: ACM
+    dblp_stream: conf/wpes
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["Privacy in the Electronic Society"]
+          prefixes: ["10.1145"]
+
+  - id: spma
+    name: ACM Workshop on Security and Privacy Analytics
+    acronym: SPMA
+    kind: workshop
+    field: security
+    publisher: ACM
+    dblp_stream: conf/spma
+    crossref:
+      start_year: 2016
+      queries:
+        - container: ["Security and Privacy Analytics"]
+          prefixes: ["10.1145"]
+
+  - id: mtd
+    name: ACM Workshop on Moving Target Defense
+    acronym: MTD
+    kind: workshop
+    field: security
+    publisher: ACM
+    dblp_stream: conf/mtd
+    crossref:
+      start_year: 2014
+      queries:
+        - container: ["Moving Target Defense"]
+          prefixes: ["10.1145"]
+
+  - id: fmse
+    name: ACM Workshop on Formal Methods in Security Engineering
+    acronym: FMSE
+    kind: workshop
+    field: security
+    publisher: ACM
+    dblp_stream: conf/fmse
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["Formal Methods in Security Engineering"]
+          prefixes: ["10.1145"]
+
+  - id: hotos
+    name: Workshop on Hot Topics in Operating Systems
+    acronym: HotOS
+    kind: workshop
+    field: systems
+    publisher: ACM / USENIX
+    dblp_stream: conf/hotos
+    crossref:
+      start_year: 2008
+      queries:
+        - container: ["Hot Topics in Operating Systems"]
+          prefixes: ["10.1145"]
+
+  # ------------------------------------------------------------------
+  # Research groups (kept LAST so their papers map to recognized venues)
+  # ------------------------------------------------------------------
+  - id: vusec
+    name: VUSec — Systems and Network Security Group (VU Amsterdam)
+    acronym: VUSec
+    kind: group
+    field: security
+    dblp_stream: ""
+    scraper:
+      engine: vusec
+      bib_url: "https://download.vusec.net/papers/zotero.php?tag=&full=1&format=bibtex&sort=date"
+    # VUSec labels each publication with its actual venue; recognized labels
+    # route the paper into that venue's feed (dedup keeps one record).
+    booktitle_map:
+      "USENIX Security": usenix-security
+      "IEEE S&P": sp
+      "S&P": sp
+      "CCS": ccs
+      "NDSS": ndss
+      "ACSAC": acsac
+      "ASE": ase
+      "ASIACCS": asiaccs
+      "ASPLOS": asplos
+      "CODASPY": codaspy
+      "DIMVA": dimva
+      "ESORICS": esorics
+      "EuroS&P": eurosp
+      "EuroSec": eurosec
+      "EuroSys": eurosys
+      "ISCA": isca
+      "MICRO": micro
+      "OSDI": osdi
+      "SOSP": sosp
+      "PLDI": pldi
+      "POPL": popl
+      "OOPSLA": oopsla
+      "ICSE": icse
+      "FSE": fse
+      "ESEC/FSE": fse
+      "ISSTA": issta
+      "SANER": saner
+      "MSR": msr
+      "SACMAT": sacmat
+      "WiSec": wisec
+      "RAID": raid
+      "HOTOS": hotos
+      "USENIX ATC": usenix-atc
+      "USENIX Annual Technical Conference": usenix-atc
+      "SOUPS": soups
+      "WOOT": woot

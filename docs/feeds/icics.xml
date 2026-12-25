@@ -1,0 +1,1449 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>International Conference on Information and Communications Security (ICICS) — Research Papers</title>
+    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <description>Individual research papers from International Conference on Information and Communications Security (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/icics.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>When Secrets Get Committed: The Role of Code Platforms in Avoiding Secret Leakage</title>
+      <link>https://doi.org/10.1007/978-981-92-6837-5_14</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6837-5_14</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Ruining Yang</dc:creator>
+      <dc:creator>Billy Tsouvalas</dc:creator>
+      <dc:creator>Nick Nikiforakis</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Ruining Yang, Billy Tsouvalas, Nick Nikiforakis
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ruining Yang, Billy Tsouvalas, Nick Nikiforakis<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6837-5_14">DOI 10.1007/978-981-92-6837-5_14</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6837-5_14</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>When Packages Lie: Mitigating Package Hallucinations with a Sufficient Context RAG Framework</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_26</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_26</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Duhyeon Baek</dc:creator>
+      <dc:creator>Jiwon Yoon</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Duhyeon Baek, Jiwon Yoon
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Duhyeon Baek, Jiwon Yoon<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_26">DOI 10.1007/978-981-92-6843-6_26</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_26</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>When Facts Mislead: Defeating Search-Augmented Multi-agent Debate via Factual Persuasion</title>
+      <link>https://doi.org/10.1007/978-981-92-6837-5_9</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6837-5_9</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Enhua Zhang</dc:creator>
+      <dc:creator>Yan Chang</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Enhua Zhang, Yan Chang
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Enhua Zhang, Yan Chang<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6837-5_9">DOI 10.1007/978-981-92-6837-5_9</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6837-5_9</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>WhalingX: A Concurrent Multi-agent Penetration Testing Framework via BDI Cognition and Queueing Theory</title>
+      <link>https://doi.org/10.1007/978-981-92-6837-5_6</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6837-5_6</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Zhengxi Shao</dc:creator>
+      <dc:creator>Chenfeng Nie</dc:creator>
+      <dc:creator>Junyou Zhang</dc:creator>
+      <dc:creator>Bohan Xue</dc:creator>
+      <dc:creator>Qiuliang Ye</dc:creator>
+      <dc:creator>Zi Liang</dc:creator>
+      <dc:creator>Jiafei Wu</dc:creator>
+      <dc:creator>Haoyi Yuan</dc:creator>
+      <dc:creator>Qipeng Xie</dc:creator>
+      <dc:creator>Brian C. W. Kei</dc:creator>
+      <dc:creator>Zhiquan Liu</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Zhengxi Shao, Chenfeng Nie, Junyou Zhang, Bohan Xue, Qiuliang Ye, Zi Liang, Jiafei Wu, Haoyi Yuan, Qipeng Xie, Brian C. W. Kei, Zhiquan Liu
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhengxi Shao, Chenfeng Nie, Junyou Zhang, Bohan Xue, Qiuliang Ye, Zi Liang, Jiafei Wu, Haoyi Yuan, Qipeng Xie, Brian C. W. Kei, Zhiquan Liu<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6837-5_6">DOI 10.1007/978-981-92-6837-5_6</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6837-5_6</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>VulnPilot: A Multi-agent LLM Framework for Automated Penetration Testing</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_5</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_5</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Xi Zhang</dc:creator>
+      <dc:creator>Bailin Xie</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Xi Zhang, Bailin Xie
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xi Zhang, Bailin Xie<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_5">DOI 10.1007/978-981-92-6843-6_5</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_5</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>VERDE: Semantic-Aware Weight Adaptation via Large Language Models for Green AI Orchestration</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_3</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_3</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Yi Wu</dc:creator>
+      <dc:creator>Ruiran Yu</dc:creator>
+      <dc:creator>Yiyang Ye</dc:creator>
+      <dc:creator>Xianlong Hu</dc:creator>
+      <dc:creator>Yuanyi Jiang</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Yi Wu, Ruiran Yu, Yiyang Ye, Xianlong Hu, Yuanyi Jiang
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yi Wu, Ruiran Yu, Yiyang Ye, Xianlong Hu, Yuanyi Jiang<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_3">DOI 10.1007/978-981-92-6843-6_3</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_3</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>VeinoCert: Binding an Object to an Owner</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_37</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_37</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Serge Vaudenay</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Serge Vaudenay
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Serge Vaudenay<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_37">DOI 10.1007/978-981-92-6843-6_37</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_37</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Unveiling the Sentinels: Assessing AI Performance in Cybersecurity Peer Review</title>
+      <link>https://doi.org/10.1007/978-981-92-6837-5_29</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6837-5_29</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Nian Xue</dc:creator>
+      <dc:creator>Liang Niu</dc:creator>
+      <dc:creator>Cheng Yuan</dc:creator>
+      <dc:creator>Liyuan Zhao</dc:creator>
+      <dc:creator>Christina Pöpper</dc:creator>
+      <dc:creator>Zhen Li</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Nian Xue, Liang Niu, Cheng Yuan, Liyuan Zhao, Christina Pöpper, Zhen Li
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Nian Xue, Liang Niu, Cheng Yuan, Liyuan Zhao, Christina Pöpper, Zhen Li<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6837-5_29">DOI 10.1007/978-981-92-6837-5_29</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6837-5_29</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TraceShield: Boundary-Aware Semantic Auditing and Risk-Graph Analysis for Secure LLM Agent Tool Chains</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_2</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_2</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Shiheng Guo</dc:creator>
+      <dc:creator>Mingyi Liu</dc:creator>
+      <dc:creator>Xueyang Wang</dc:creator>
+      <dc:creator>Ruiqing Huang</dc:creator>
+      <dc:creator>Xuan Kan</dc:creator>
+      <dc:creator>Zhiyang Fang</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Shiheng Guo, Mingyi Liu, Xueyang Wang, Ruiqing Huang, Xuan Kan, Zhiyang Fang
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shiheng Guo, Mingyi Liu, Xueyang Wang, Ruiqing Huang, Xuan Kan, Zhiyang Fang<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_2">DOI 10.1007/978-981-92-6843-6_2</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_2</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Personalized Information Security Awareness: A User-, Risk and Context-Based Framework Enhanced by Artificial Intelligence</title>
+      <link>https://doi.org/10.1007/978-981-92-6837-5_30</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6837-5_30</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Aaron Kutzner</dc:creator>
+      <dc:creator>David Henkelmann</dc:creator>
+      <dc:creator>Kristin Weber</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Aaron Kutzner, David Henkelmann, Kristin Weber
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Aaron Kutzner, David Henkelmann, Kristin Weber<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6837-5_30">DOI 10.1007/978-981-92-6837-5_30</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6837-5_30</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Toward Robust Fingerprint Recognition: An Anchor-Guided Pre-emptive Protection Method Based on Forced Breeding Evolution</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_11</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_11</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Yu-An Chen</dc:creator>
+      <dc:creator>Yen-Chia Kuo</dc:creator>
+      <dc:creator>Hsin-Hung Cho</dc:creator>
+      <dc:creator>Chi-Yuan Chen</dc:creator>
+      <dc:creator>Jiang-Yi Zeng</dc:creator>
+      <dc:creator>Fan-Hsun Tseng</dc:creator>
+      <dc:creator>Yeon Lee</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Yu-An Chen, Yen-Chia Kuo, Hsin-Hung Cho, Chi-Yuan Chen, Jiang-Yi Zeng, Fan-Hsun Tseng, Yeon Lee
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yu-An Chen, Yen-Chia Kuo, Hsin-Hung Cho, Chi-Yuan Chen, Jiang-Yi Zeng, Fan-Hsun Tseng, Yeon Lee<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_11">DOI 10.1007/978-981-92-6843-6_11</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_11</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Toward Comprehensive Cryptographic API Misuse Detection: Fine-Tuning Discriminative LLMs on Sliced Code Snippets</title>
+      <link>https://doi.org/10.1007/978-981-92-6837-5_20</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6837-5_20</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Hao Wang</dc:creator>
+      <dc:creator>Jingdian Ming</dc:creator>
+      <dc:creator>Yuejun Liu</dc:creator>
+      <dc:creator>Dandan Xu</dc:creator>
+      <dc:creator>Yiwen Gao</dc:creator>
+      <dc:creator>Yongbin Zhou</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Hao Wang, Jingdian Ming, Yuejun Liu, Dandan Xu, Yiwen Gao, Yongbin Zhou
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hao Wang, Jingdian Ming, Yuejun Liu, Dandan Xu, Yiwen Gao, Yongbin Zhou<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6837-5_20">DOI 10.1007/978-981-92-6837-5_20</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6837-5_20</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TIEE Role Inversion for Sensitive Data Protection in Smart Home Hubs</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_36</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_36</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Krishnava Ghosh</dc:creator>
+      <dc:creator>Samyak Khare</dc:creator>
+      <dc:creator>Anubhav Goyal</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Krishnava Ghosh, Samyak Khare, Anubhav Goyal
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Krishnava Ghosh, Samyak Khare, Anubhav Goyal<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_36">DOI 10.1007/978-981-92-6843-6_36</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_36</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Targeted Semantic Subspace Perturbation Against Model Inversion Attacks</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_8</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_8</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Peiyao Yuan</dc:creator>
+      <dc:creator>Laiwen Yan</dc:creator>
+      <dc:creator>Qizhi Zhang</dc:creator>
+      <dc:creator>Yiru Zhao</dc:creator>
+      <dc:creator>Lei Zhao</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Peiyao Yuan, Laiwen Yan, Qizhi Zhang, Yiru Zhao, Lei Zhao
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Peiyao Yuan, Laiwen Yan, Qizhi Zhang, Yiru Zhao, Lei Zhao<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_8">DOI 10.1007/978-981-92-6843-6_8</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_8</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Synchronized Process-Network Datasets for Wireless Attacks in SDN-Enabled Industrial Control Systems</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_40</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_40</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Muhammed Adekunle Azeez</dc:creator>
+      <dc:creator>Stefan Katzenbeisser</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Muhammed Adekunle Azeez, Stefan Katzenbeisser
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Muhammed Adekunle Azeez, Stefan Katzenbeisser<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_40">DOI 10.1007/978-981-92-6843-6_40</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_40</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SSIB: A Security-Centric Benchmark and Multi-agent Framework for Detecting Stablecoin-Specific Vulnerabilities</title>
+      <link>https://doi.org/10.1007/978-981-92-6837-5_11</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6837-5_11</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Jiahao He</dc:creator>
+      <dc:creator>Zhenwei Liu</dc:creator>
+      <dc:creator>Zhihui Zhou</dc:creator>
+      <dc:creator>Wenxuan Luo</dc:creator>
+      <dc:creator>Zihao Li</dc:creator>
+      <dc:creator>Ting Chen</dc:creator>
+      <dc:creator>Hao Song</dc:creator>
+      <dc:creator>Yang Liu</dc:creator>
+      <dc:creator>Jiachi Chen</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Jiahao He, Zhenwei Liu, Zhihui Zhou, Wenxuan Luo, Zihao Li, Ting Chen, Hao Song, Yang Liu, Jiachi Chen
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jiahao He, Zhenwei Liu, Zhihui Zhou, Wenxuan Luo, Zihao Li, Ting Chen, Hao Song, Yang Liu, Jiachi Chen<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6837-5_11">DOI 10.1007/978-981-92-6837-5_11</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6837-5_11</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Small Models, Big Variances: Unveiling the Impact of Execution Environments on SLMs’ Security</title>
+      <link>https://doi.org/10.1007/978-981-92-6837-5_4</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6837-5_4</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Zijun Li</dc:creator>
+      <dc:creator>Tengfei Tu</dc:creator>
+      <dc:creator>Yuxin Lian</dc:creator>
+      <dc:creator>Zicheng Kong</dc:creator>
+      <dc:creator>Yiling Zhou</dc:creator>
+      <dc:creator>Aofan Liu</dc:creator>
+      <dc:creator>Wenmin Li</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Zijun Li, Tengfei Tu, Yuxin Lian, Zicheng Kong, Yiling Zhou, Aofan Liu, Wenmin Li
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zijun Li, Tengfei Tu, Yuxin Lian, Zicheng Kong, Yiling Zhou, Aofan Liu, Wenmin Li<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6837-5_4">DOI 10.1007/978-981-92-6837-5_4</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6837-5_4</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SimulAPT: LLM-Driven Reconstruction and Simulation of APT Campaigns</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_1</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_1</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Yeali Sun</dc:creator>
+      <dc:creator>WeiHsiang Shih</dc:creator>
+      <dc:creator>Meng chang Chen</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Yeali Sun, WeiHsiang Shih, Meng chang Chen
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yeali Sun, WeiHsiang Shih, Meng chang Chen<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_1">DOI 10.1007/978-981-92-6843-6_1</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_1</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Seeing Through Compression: Static Detection of Packed IoT Malware</title>
+      <link>https://doi.org/10.1007/978-981-92-6837-5_33</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6837-5_33</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Po-Lin Lai</dc:creator>
+      <dc:creator>Tao Ban</dc:creator>
+      <dc:creator>Shin-Ming Cheng</dc:creator>
+      <dc:creator>Tomohiro Morikawa</dc:creator>
+      <dc:creator>Takeshi Takahashi</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Po-Lin Lai, Tao Ban, Shin-Ming Cheng, Tomohiro Morikawa, Takeshi Takahashi
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Po-Lin Lai, Tao Ban, Shin-Ming Cheng, Tomohiro Morikawa, Takeshi Takahashi<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6837-5_33">DOI 10.1007/978-981-92-6837-5_33</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6837-5_33</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Security Weaknesses and Privacy Leakage in Mini-Apps: An Analysis Based on Structural, Behavioral, and Indicators</title>
+      <link>https://doi.org/10.1007/978-981-92-6837-5_27</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6837-5_27</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Pinghai Yuan</dc:creator>
+      <dc:creator>Hao Jiang</dc:creator>
+      <dc:creator>Zhixiang Lu</dc:creator>
+      <dc:creator>Jie Sun</dc:creator>
+      <dc:creator>Fulong Chen</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Pinghai Yuan, Hao Jiang, Zhixiang Lu, Jie Sun, Fulong Chen
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Pinghai Yuan, Hao Jiang, Zhixiang Lu, Jie Sun, Fulong Chen<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6837-5_27">DOI 10.1007/978-981-92-6837-5_27</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6837-5_27</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SCOUT: Structural Coverage-Guided Diffusion for Testing Deep Classifiers</title>
+      <link>https://doi.org/10.1007/978-981-92-6837-5_5</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6837-5_5</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Shilin Zhang</dc:creator>
+      <dc:creator>Benxiao Tang</dc:creator>
+      <dc:creator>Jianpeng Ke</dc:creator>
+      <dc:creator>Aoshuang Ye</dc:creator>
+      <dc:creator>Yiru Zhao</dc:creator>
+      <dc:creator>Lei Zhao</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Shilin Zhang, Benxiao Tang, Jianpeng Ke, Aoshuang Ye, Yiru Zhao, Lei Zhao
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shilin Zhang, Benxiao Tang, Jianpeng Ke, Aoshuang Ye, Yiru Zhao, Lei Zhao<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6837-5_5">DOI 10.1007/978-981-92-6837-5_5</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6837-5_5</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>RL-ChainGuard: Reinforcement Learning-Based Evidence Chain Selection for Explainable Malware Detection</title>
+      <link>https://doi.org/10.1007/978-981-92-6837-5_40</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6837-5_40</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Lei Wang</dc:creator>
+      <dc:creator>Xizheng Pan</dc:creator>
+      <dc:creator>Fenglin Bi</dc:creator>
+      <dc:creator>Fei Wu</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Lei Wang, Xizheng Pan, Fenglin Bi, Fei Wu
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Lei Wang, Xizheng Pan, Fenglin Bi, Fei Wu<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6837-5_40">DOI 10.1007/978-981-92-6837-5_40</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6837-5_40</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Rethinking Neural Decompilation: Candidate Selection as the Hidden Bottleneck</title>
+      <link>https://doi.org/10.1007/978-981-92-6837-5_38</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6837-5_38</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Felix Mächtle</dc:creator>
+      <dc:creator>Gautham Sriram</dc:creator>
+      <dc:creator>Manjil Neupane</dc:creator>
+      <dc:creator>Nils Loose</dc:creator>
+      <dc:creator>Thomas Eisenbarth</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Felix Mächtle, Gautham Sriram, Manjil Neupane, Nils Loose, Thomas Eisenbarth
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Felix Mächtle, Gautham Sriram, Manjil Neupane, Nils Loose, Thomas Eisenbarth<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6837-5_38">DOI 10.1007/978-981-92-6837-5_38</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6837-5_38</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Quantum Origami Access Control: Authorization as Structural Compatibility in Quantum Systems</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_39</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_39</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Gabriela Mogos</dc:creator>
+      <dc:creator>Ho-Pun Lam</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Gabriela Mogos, Ho-Pun Lam
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Gabriela Mogos, Ho-Pun Lam<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_39">DOI 10.1007/978-981-92-6843-6_39</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_39</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Quantifying Network-Visible Exposure and Vulnerability-Risk Reduction Through Reconnaissance-Driven Hardening in a Controlled Virtual Testbed</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_22</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_22</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Mohammed F. Suleiman</dc:creator>
+      <dc:creator>Ajoze Abdulraheem Zubair</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Mohammed F. Suleiman, Ajoze Abdulraheem Zubair
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mohammed F. Suleiman, Ajoze Abdulraheem Zubair<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_22">DOI 10.1007/978-981-92-6843-6_22</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_22</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>POSTER: Why Do Vulnerability Scanners Disagree? Statistical Evidence and Scenario-Based Selection Guidance for Nessus and Rapid7</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_45</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_45</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Che-Wei Li</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Che-Wei Li
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Che-Wei Li<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_45">DOI 10.1007/978-981-92-6843-6_45</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_45</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>POSTER: Towards an IoIV Classification Framework for Post-quantum Cryptographic Implementation Vulnerabilities</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_55</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_55</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Vincent Tan</dc:creator>
+      <dc:creator>Jonathan Pan</dc:creator>
+      <dc:creator>Amal Raj</dc:creator>
+      <dc:creator>Vivek Balachandran</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Vincent Tan, Jonathan Pan, Amal Raj, Vivek Balachandran
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Vincent Tan, Jonathan Pan, Amal Raj, Vivek Balachandran<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_55">DOI 10.1007/978-981-92-6843-6_55</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_55</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>POSTER: Threshold Blind Identity-Based Encryption with Certified Identities</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_41</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_41</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Wei-Cheng Pan</dc:creator>
+      <dc:creator>Ting-Yu Wang</dc:creator>
+      <dc:creator>Zi-Yuan Liu</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Wei-Cheng Pan, Ting-Yu Wang, Zi-Yuan Liu
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wei-Cheng Pan, Ting-Yu Wang, Zi-Yuan Liu<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_41">DOI 10.1007/978-981-92-6843-6_41</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_41</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>POSTER: Security Analysis on a Secure Medical Data Sharing System in Digital Twin Environments</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_43</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_43</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Mizuki Hayashi</dc:creator>
+      <dc:creator>Keita Emura</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Mizuki Hayashi, Keita Emura
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mizuki Hayashi, Keita Emura<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_43">DOI 10.1007/978-981-92-6843-6_43</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_43</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>POSTER: Privacy-Preserving and Verifiable Dynamic Billing for Edge–Cloud Collaboration</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_50</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_50</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Jianfeng Zhao</dc:creator>
+      <dc:creator>Lixin Liu</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Jianfeng Zhao, Lixin Liu
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jianfeng Zhao, Lixin Liu<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_50">DOI 10.1007/978-981-92-6843-6_50</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_50</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>POSTER: Multi-objective Fine-Tuning for Secure Code Generation: A Comparative Study of LoRA and Prefix-Tuning Methods</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_56</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_56</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Wakato Maeda</dc:creator>
+      <dc:creator>Nikolay Matyunin</dc:creator>
+      <dc:creator>Ali Raza</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Wakato Maeda, Nikolay Matyunin, Ali Raza
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wakato Maeda, Nikolay Matyunin, Ali Raza<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_56">DOI 10.1007/978-981-92-6843-6_56</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_56</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>POSTER: Multi-key Homomorphic Encryption-Based TTP-Free Privacy-Preserving Federated Learning Framework</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_52</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_52</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Fumiya Inoue</dc:creator>
+      <dc:creator>Yuntao Wang</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Fumiya Inoue, Yuntao Wang
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Fumiya Inoue, Yuntao Wang<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_52">DOI 10.1007/978-981-92-6843-6_52</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_52</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>POSTER: LABA: A Query-Efficient Black-Box Textual Attack via Adaptive N-ary Search and LLM-Guided Substitution</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_53</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_53</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Mingsheng Cao</dc:creator>
+      <dc:creator>Lihong Wang</dc:creator>
+      <dc:creator>Jun Wang</dc:creator>
+      <dc:creator>Jiuzhou Chen</dc:creator>
+      <dc:creator>Yin Zhang</dc:creator>
+      <dc:creator>Yulin Huang</dc:creator>
+      <dc:creator>Yi Ding</dc:creator>
+      <dc:creator>Qin Ma</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Mingsheng Cao, Lihong Wang, Jun Wang, Jiuzhou Chen, Yin Zhang, Yulin Huang, Yi Ding, Qin Ma
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mingsheng Cao, Lihong Wang, Jun Wang, Jiuzhou Chen, Yin Zhang, Yulin Huang, Yi Ding, Qin Ma<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_53">DOI 10.1007/978-981-92-6843-6_53</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_53</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>POSTER: From Leakage Detection to Leakage-Aware Compilation of Masked Implementations in Jasmin</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_49</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_49</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Nicolai Schmitt</dc:creator>
+      <dc:creator>Sven Wroblewski</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Nicolai Schmitt, Sven Wroblewski
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Nicolai Schmitt, Sven Wroblewski<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_49">DOI 10.1007/978-981-92-6843-6_49</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_49</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>POSTER: Exploring Connectionless MQTT to Achieve End-to-End Security and High Performance</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_42</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_42</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Hung-Yu Chien</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Hung-Yu Chien
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hung-Yu Chien<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_42">DOI 10.1007/978-981-92-6843-6_42</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_42</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>POSTER: Defending LLMs Against Non-natural Language Obfuscated Attacks</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_46</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_46</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Huynh Phuong Thanh Nguyen</dc:creator>
+      <dc:creator>Razvan Beuran</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Huynh Phuong Thanh Nguyen, Razvan Beuran
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Huynh Phuong Thanh Nguyen, Razvan Beuran<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_46">DOI 10.1007/978-981-92-6843-6_46</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_46</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>POSTER: Blind Revocable Identity-Based Encryption with Certified Identities</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_44</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_44</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Jia-Sin Yang</dc:creator>
+      <dc:creator>Cheng-Wei Liao</dc:creator>
+      <dc:creator>Zi-Yuan Liu</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Jia-Sin Yang, Cheng-Wei Liao, Zi-Yuan Liu
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jia-Sin Yang, Cheng-Wei Liao, Zi-Yuan Liu<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_44">DOI 10.1007/978-981-92-6843-6_44</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_44</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>POSTER: A Cuckoo-Filter-Based Local Differential Privacy Scheme for Multi-task F-MCS</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_47</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_47</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Xiaodi Wang</dc:creator>
+      <dc:creator>Yunwei Dong</dc:creator>
+      <dc:creator>Yuxing Wei</dc:creator>
+      <dc:creator>Yining Liu</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Xiaodi Wang, Yunwei Dong, Yuxing Wei, Yining Liu
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiaodi Wang, Yunwei Dong, Yuxing Wei, Yining Liu<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_47">DOI 10.1007/978-981-92-6843-6_47</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_47</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>OP-UMKL: Ordinality-Preserving Unsupervised Multi-kernel Learning for Provenance-Graph-Based APT Detection</title>
+      <link>https://doi.org/10.1007/978-981-92-6837-5_35</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6837-5_35</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Hong Mou</dc:creator>
+      <dc:creator>Cong Wang</dc:creator>
+      <dc:creator>Guohua Xin</dc:creator>
+      <dc:creator>Tuoyu Chen</dc:creator>
+      <dc:creator>Guangquan Xu</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Hong Mou, Cong Wang, Guohua Xin, Tuoyu Chen, Guangquan Xu
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hong Mou, Cong Wang, Guohua Xin, Tuoyu Chen, Guangquan Xu<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6837-5_35">DOI 10.1007/978-981-92-6837-5_35</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6837-5_35</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Nephology: Characterizing the Security of Base Images Across Cloud Providers</title>
+      <link>https://doi.org/10.1007/978-981-92-6837-5_25</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6837-5_25</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Narong Chaiwut</dc:creator>
+      <dc:creator>Nick Nikiforakis</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Narong Chaiwut, Nick Nikiforakis
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Narong Chaiwut, Nick Nikiforakis<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6837-5_25">DOI 10.1007/978-981-92-6837-5_25</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6837-5_25</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>NanoZK: Privacy-Preserving Verifiable Inference for Large Language Models via Layerwise Zero-Knowledge Proofs</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_4</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_4</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Zhaohui Wang</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Zhaohui Wang
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhaohui Wang<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_4">DOI 10.1007/978-981-92-6843-6_4</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_4</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MIST: Malicious In-Distribution Stealth Attack on LLMs via Benign Interspersion</title>
+      <link>https://doi.org/10.1007/978-981-92-6837-5_8</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6837-5_8</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Yuxiang Chen</dc:creator>
+      <dc:creator>Zekai He</dc:creator>
+      <dc:creator>Haibo Hong</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Yuxiang Chen, Zekai He, Haibo Hong
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yuxiang Chen, Zekai He, Haibo Hong<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6837-5_8">DOI 10.1007/978-981-92-6837-5_8</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6837-5_8</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Loom: A Balanced String-Based Transformer for Android Malware Detection</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_17</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_17</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Hantang Zhang</dc:creator>
+      <dc:creator>Mojtaba Eshghie</dc:creator>
+      <dc:creator>Bruno Kreyssig</dc:creator>
+      <dc:creator>Tommy Löfstedt</dc:creator>
+      <dc:creator>Alexandre Bartel</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Hantang Zhang, Mojtaba Eshghie, Bruno Kreyssig, Tommy Löfstedt, Alexandre Bartel
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hantang Zhang, Mojtaba Eshghie, Bruno Kreyssig, Tommy Löfstedt, Alexandre Bartel<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_17">DOI 10.1007/978-981-92-6843-6_17</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_17</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>LLM-ETKG: Event-Centric and Evidence-Grounded Knowledge Graph Construction for Cyber Threat Intelligence</title>
+      <link>https://doi.org/10.1007/978-981-92-6837-5_3</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6837-5_3</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Zerun Wang</dc:creator>
+      <dc:creator>Yongxing Du</dc:creator>
+      <dc:creator>Lingfang Li</dc:creator>
+      <dc:creator>Weijian Hu</dc:creator>
+      <dc:creator>Heng Pan</dc:creator>
+      <dc:creator>Jiayu Wang</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Zerun Wang, Yongxing Du, Lingfang Li, Weijian Hu, Heng Pan, Jiayu Wang
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zerun Wang, Yongxing Du, Lingfang Li, Weijian Hu, Heng Pan, Jiayu Wang<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6837-5_3">DOI 10.1007/978-981-92-6837-5_3</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6837-5_3</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Learning Human-Computable Passwords: What Makes Them Hard (or Easy) for Neural Models?</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_38</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_38</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Shohei Ogawa</dc:creator>
+      <dc:creator>Yuto Ikeda</dc:creator>
+      <dc:creator>Kouichi Sakurai</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Shohei Ogawa, Yuto Ikeda, Kouichi Sakurai
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shohei Ogawa, Yuto Ikeda, Kouichi Sakurai<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_38">DOI 10.1007/978-981-92-6843-6_38</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_38</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>LAVD: Cross-Project Vulnerability Detection via Layer-Fading and Logical Alignment</title>
+      <link>https://doi.org/10.1007/978-981-92-6837-5_16</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6837-5_16</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Huiming Zhuo</dc:creator>
+      <dc:creator>Xia Li</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Huiming Zhuo, Xia Li
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Huiming Zhuo, Xia Li<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6837-5_16">DOI 10.1007/978-981-92-6837-5_16</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6837-5_16</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>LAPSE: Guided Program-Slice Representations for Project-Level Vulnerability Triage</title>
+      <link>https://doi.org/10.1007/978-981-92-6837-5_15</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6837-5_15</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Leon Gonzalez</dc:creator>
+      <dc:creator>Yinzhi Cao</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Leon Gonzalez, Yinzhi Cao
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Leon Gonzalez, Yinzhi Cao<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6837-5_15">DOI 10.1007/978-981-92-6837-5_15</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6837-5_15</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>HostCFI: Host-Side Control-Flow Integrity for Unmodified Guest Kernels in Cloud Environments</title>
+      <link>https://doi.org/10.1007/978-981-92-6837-5_26</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6837-5_26</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Pinghai Yuan</dc:creator>
+      <dc:creator>Hao Jiang</dc:creator>
+      <dc:creator>Wenjie Li</dc:creator>
+      <dc:creator>Fulong Chen</dc:creator>
+      <dc:creator>Zhenjiang Qian</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Pinghai Yuan, Hao Jiang, Wenjie Li, Fulong Chen, Zhenjiang Qian
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Pinghai Yuan, Hao Jiang, Wenjie Li, Fulong Chen, Zhenjiang Qian<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6837-5_26">DOI 10.1007/978-981-92-6837-5_26</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6837-5_26</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Hidden Ciphers and Where to Find Them: Static Discovery and Assessment of Cryptographic Assets in Software</title>
+      <link>https://doi.org/10.1007/978-981-92-6837-5_18</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6837-5_18</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Christian Näther</dc:creator>
+      <dc:creator>Eduard Hirsch</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Christian Näther, Eduard Hirsch
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Christian Näther, Eduard Hirsch<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6837-5_18">DOI 10.1007/978-981-92-6837-5_18</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6837-5_18</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>GraceTI: A Graph Relation-Aware Contrastive Embedding Method for Threat Intelligence</title>
+      <link>https://doi.org/10.1007/978-981-92-6837-5_36</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6837-5_36</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Haiyan Wang</dc:creator>
+      <dc:creator>Shanshan Tang</dc:creator>
+      <dc:creator>Wenying Feng</dc:creator>
+      <dc:creator>Huchen Zhou</dc:creator>
+      <dc:creator>Shizhu Li</dc:creator>
+      <dc:creator>Xiangyu Song</dc:creator>
+      <dc:creator>Zhaoquan Gu</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Haiyan Wang, Shanshan Tang, Wenying Feng, Huchen Zhou, Shizhu Li, Xiangyu Song, Zhaoquan Gu
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Haiyan Wang, Shanshan Tang, Wenying Feng, Huchen Zhou, Shizhu Li, Xiangyu Song, Zhaoquan Gu<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6837-5_36">DOI 10.1007/978-981-92-6837-5_36</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6837-5_36</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Fusing Code Semantics and Dynamic Execution Traces: A Multi-modal Framework for Detecting Cryptographic API Misuse</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_21</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_21</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Wentao Zhou</dc:creator>
+      <dc:creator>Shijie Jia</dc:creator>
+      <dc:creator>Yingjiao Niu</dc:creator>
+      <dc:creator>Daren Zha</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Wentao Zhou, Shijie Jia, Yingjiao Niu, Daren Zha
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wentao Zhou, Shijie Jia, Yingjiao Niu, Daren Zha<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_21">DOI 10.1007/978-981-92-6843-6_21</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_21</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>FRIME-TCN: A Feature-Adaptive RIME Optimization Framework for Efficient Network Intrusion Detection</title>
+      <link>https://doi.org/10.1007/978-981-92-6837-5_34</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6837-5_34</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Hongxin Zhao</dc:creator>
+      <dc:creator>Shiao Mi</dc:creator>
+      <dc:creator>Jinping Cao</dc:creator>
+      <dc:creator>Xin Liu</dc:creator>
+      <dc:creator>Shuai Zhang</dc:creator>
+      <dc:creator>Yiying Zhang</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Hongxin Zhao, Shiao Mi, Jinping Cao, Xin Liu, Shuai Zhang, Yiying Zhang
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hongxin Zhao, Shiao Mi, Jinping Cao, Xin Liu, Shuai Zhang, Yiying Zhang<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6837-5_34">DOI 10.1007/978-981-92-6837-5_34</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6837-5_34</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Expose-then-Use: Multi-label Medical Model Extraction via Victim-Induced Label Structure</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_12</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_12</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Chuyang Ma</dc:creator>
+      <dc:creator>Yali Liu</dc:creator>
+      <dc:creator>Jianting Ning</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Chuyang Ma, Yali Liu, Jianting Ning
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Chuyang Ma, Yali Liu, Jianting Ning<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_12">DOI 10.1007/978-981-92-6843-6_12</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_12</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Exploring Function-Level Vulnerability Detection with Vulnerability Intelligence-Enhanced LLMs</title>
+      <link>https://doi.org/10.1007/978-981-92-6837-5_17</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6837-5_17</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Guangxiang Dai</dc:creator>
+      <dc:creator>Peng Wang</dc:creator>
+      <dc:creator>Duohe Ma</dc:creator>
+      <dc:creator>Qiru Pan</dc:creator>
+      <dc:creator>Yaqin Zhang</dc:creator>
+      <dc:creator>Kai Chen</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Guangxiang Dai, Peng Wang, Duohe Ma, Qiru Pan, Yaqin Zhang, Kai Chen
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Guangxiang Dai, Peng Wang, Duohe Ma, Qiru Pan, Yaqin Zhang, Kai Chen<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6837-5_17">DOI 10.1007/978-981-92-6837-5_17</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6837-5_17</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>EvoJudge: Confidence-Aware Rule Evolution for LLM Safety Auditing</title>
+      <link>https://doi.org/10.1007/978-981-92-6837-5_1</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6837-5_1</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Yanqing Li</dc:creator>
+      <dc:creator>Jiangtao Wang</dc:creator>
+      <dc:creator>Gang Xu</dc:creator>
+      <dc:creator>Yueling Zhang</dc:creator>
+      <dc:creator>Qing Zhang</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Yanqing Li, Jiangtao Wang, Gang Xu, Yueling Zhang, Qing Zhang
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yanqing Li, Jiangtao Wang, Gang Xu, Yueling Zhang, Qing Zhang<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6837-5_1">DOI 10.1007/978-981-92-6837-5_1</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6837-5_1</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Enhancing Post-inversion Detection of Tree-Ring Watermarks under Image Distortions</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_13</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_13</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Saige Sun</dc:creator>
+      <dc:creator>Ruiqiang Ma</dc:creator>
+      <dc:creator>Jerry Yongsheng Jiang</dc:creator>
+      <dc:creator>Jinyang Han</dc:creator>
+      <dc:creator>Haoran Yang</dc:creator>
+      <dc:creator>Yanan Guo</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Saige Sun, Ruiqiang Ma, Jerry Yongsheng Jiang, Jinyang Han, Haoran Yang, Yanan Guo
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Saige Sun, Ruiqiang Ma, Jerry Yongsheng Jiang, Jinyang Han, Haoran Yang, Yanan Guo<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_13">DOI 10.1007/978-981-92-6843-6_13</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_13</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Edge-Aware Heterogeneous Graph Transformer for Source Code Vulnerability Detection</title>
+      <link>https://doi.org/10.1007/978-981-92-6837-5_19</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6837-5_19</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Qiaoguo Zhang</dc:creator>
+      <dc:creator>Fuyong Zhang</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Qiaoguo Zhang, Fuyong Zhang
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Qiaoguo Zhang, Fuyong Zhang<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6837-5_19">DOI 10.1007/978-981-92-6837-5_19</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6837-5_19</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>DUFuzz: Define-Use Chain Guided Fuzzing for RESTful API Vulnerability Discovery</title>
+      <link>https://doi.org/10.1007/978-981-92-6837-5_21</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6837-5_21</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Ziben Jin</dc:creator>
+      <dc:creator>Libo Chen</dc:creator>
+      <dc:creator>Qinsheng Hou</dc:creator>
+      <dc:creator>Zhi Xue</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Ziben Jin, Libo Chen, Qinsheng Hou, Zhi Xue
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ziben Jin, Libo Chen, Qinsheng Hou, Zhi Xue<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6837-5_21">DOI 10.1007/978-981-92-6837-5_21</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6837-5_21</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Dual-View Semantic–Structural Learning for Source-Code Vulnerability Detection in IoT Firmware</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_35</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_35</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Hao Liu</dc:creator>
+      <dc:creator>Liquan Chen</dc:creator>
+      <dc:creator>Suhui Liu</dc:creator>
+      <dc:creator>Gerhard Petrus Hancke</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Hao Liu, Liquan Chen, Suhui Liu, Gerhard Petrus Hancke
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hao Liu, Liquan Chen, Suhui Liu, Gerhard Petrus Hancke<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_35">DOI 10.1007/978-981-92-6843-6_35</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_35</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>DiffScope: Auditing Functionality-Level Data Over-Collection in Mobile Apps via Cross-Platform Differential Analysis</title>
+      <link>https://doi.org/10.1007/978-981-92-6843-6_25</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-981-92-6843-6_25</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-23</dc:date>
+      <dc:creator>Jiangrong Wu</dc:creator>
+      <dc:creator>Yuming Xiao</dc:creator>
+      <dc:creator>Mengyi Long</dc:creator>
+      <dc:creator>Yuhong Nan</dc:creator>
+      <category>International Conference on Information and Communications Security</category>
+      <description>Authors: Jiangrong Wu, Yuming Xiao, Mengyi Long, Yuhong Nan
+International Conference on Information and Communications Security — 2026 — Conference paper — Springer Nature Singapore
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jiangrong Wu, Yuming Xiao, Mengyi Long, Yuhong Nan<br/><strong>Venue:</strong> International Conference on Information and Communications Security (ICICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Singapore</p>
+<p><a href="https://doi.org/10.1007/978-981-92-6843-6_25">DOI 10.1007/978-981-92-6843-6_25</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-981-92-6843-6_25</prism:doi>
+      <sec:venue>International Conference on Information and Communications Security</sec:venue>
+      <sec:acronym>ICICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Singapore</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+  </channel>
+</rss>

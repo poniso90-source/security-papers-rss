@@ -1,0 +1,1471 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>International Conference on Mining Software Repositories (MSR) — Research Papers</title>
+    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <description>Individual research papers from International Conference on Mining Software Repositories (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/msr.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>World of Logs: A Dataset of Logs from Online Documents</title>
+      <link>https://doi.org/10.1145/3793302.3793319</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793319</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Xiaohui Wang</dc:creator>
+      <dc:creator>Kundi Yao</dc:creator>
+      <dc:creator>Lizhi Liao</dc:creator>
+      <dc:creator>Pengyu Nie</dc:creator>
+      <dc:creator>Xuan Zhang</dc:creator>
+      <dc:creator>Weiyi Shang</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Xiaohui Wang, Kundi Yao, Lizhi Liao, Pengyu Nie, Xuan Zhang, Weiyi Shang
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiaohui Wang, Kundi Yao, Lizhi Liao, Pengyu Nie, Xuan Zhang, Weiyi Shang<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793319">DOI 10.1145/3793302.3793319</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793319</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Why Are AI Agent–Involved Pull Requests (Fix-Related) Remain Unmerged? An Empirical Study</title>
+      <link>https://doi.org/10.1145/3793302.3793611</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793611</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Khairul Alam</dc:creator>
+      <dc:creator>Saikat Mondal</dc:creator>
+      <dc:creator>Banani Roy</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Khairul Alam, Saikat Mondal, Banani Roy
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Khairul Alam, Saikat Mondal, Banani Roy<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793611">DOI 10.1145/3793302.3793611</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793611</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Why Are Agentic Pull Requests Merged or Rejected? An Empirical Study</title>
+      <link>https://doi.org/10.1145/3793302.3793575</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793575</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Sien Reeve Ordonez Peralta</dc:creator>
+      <dc:creator>Fumika Hoshi</dc:creator>
+      <dc:creator>Hironori Washizaki</dc:creator>
+      <dc:creator>Naoyasu Ubayashi</dc:creator>
+      <dc:creator>Inase Kondo</dc:creator>
+      <dc:creator>Yoshiki Higo</dc:creator>
+      <dc:creator>Hiroki Mukai</dc:creator>
+      <dc:creator>Norihiro Yoshida</dc:creator>
+      <dc:creator>Kazuki Kusama</dc:creator>
+      <dc:creator>Hidetake Tanaka</dc:creator>
+      <dc:creator>Youmei Fan</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Sien Reeve Ordonez Peralta, Fumika Hoshi, Hironori Washizaki, Naoyasu Ubayashi, Inase Kondo, Yoshiki Higo, Hiroki Mukai, Norihiro Yoshida, Kazuki Kusama, Hidetake Tanaka, Youmei Fan
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sien Reeve Ordonez Peralta, Fumika Hoshi, Hironori Washizaki, Naoyasu Ubayashi, Inase Kondo, Yoshiki Higo, Hiroki Mukai, Norihiro Yoshida, Kazuki Kusama, Hidetake Tanaka, Youmei Fan<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793575">DOI 10.1145/3793302.3793575</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793575</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Why and When Agentic Pull Requests are (not) Accepted: An Exploratory Study</title>
+      <link>https://doi.org/10.1145/3793302.3793571</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793571</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Marius Christoph Strauss</dc:creator>
+      <dc:creator>Sandro Schulze</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Marius Christoph Strauss, Sandro Schulze
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Marius Christoph Strauss, Sandro Schulze<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793571">DOI 10.1145/3793302.3793571</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793571</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Who Writes the Docs in SE 3.0?</title>
+      <link>https://doi.org/10.1145/3793302.3793612</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793612</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Kazuma Yamasaki</dc:creator>
+      <dc:creator>Joseph Ayobami Joshua</dc:creator>
+      <dc:creator>Tasha Settewong</dc:creator>
+      <dc:creator>Mahmoud Alfadel</dc:creator>
+      <dc:creator>Kazumasa Shimari</dc:creator>
+      <dc:creator>Kenichi Matsumoto</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Kazuma Yamasaki, Joseph Ayobami Joshua, Tasha Settewong, Mahmoud Alfadel, Kazumasa Shimari, Kenichi Matsumoto
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kazuma Yamasaki, Joseph Ayobami Joshua, Tasha Settewong, Mahmoud Alfadel, Kazumasa Shimari, Kenichi Matsumoto<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793612">DOI 10.1145/3793302.3793612</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793612</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Who Said CVE? How Vulnerability Identifiers Are Mentioned by Humans, Bots, and Agents in Pull Requests</title>
+      <link>https://doi.org/10.1145/3793302.3793616</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793616</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Pien Rooijendijk</dc:creator>
+      <dc:creator>Christoph Treude</dc:creator>
+      <dc:creator>Mairieli Wessel</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Pien Rooijendijk, Christoph Treude, Mairieli Wessel
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Pien Rooijendijk, Christoph Treude, Mairieli Wessel<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793616">DOI 10.1145/3793302.3793616</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793616</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Where Do Smart Contract Security Analyzers Fall Short?</title>
+      <link>https://doi.org/10.1145/3793302.3793338</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793338</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Tamer Abdelaziz</dc:creator>
+      <dc:creator>Salma Alsaghir</dc:creator>
+      <dc:creator>Karim Ali</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Tamer Abdelaziz, Salma Alsaghir, Karim Ali
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tamer Abdelaziz, Salma Alsaghir, Karim Ali<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793338">DOI 10.1145/3793302.3793338</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793338</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Where Do AI Coding Agents Fail? An Empirical Study of Failed Agentic Pull Requests in GitHub</title>
+      <link>https://doi.org/10.1145/3793302.3793579</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793579</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Ramtin Ehsani</dc:creator>
+      <dc:creator>Sakshi Pathak</dc:creator>
+      <dc:creator>Shriya Rawal</dc:creator>
+      <dc:creator>Abdullah Al Mujahid</dc:creator>
+      <dc:creator>Mia Mohammad Imran</dc:creator>
+      <dc:creator>Preetha Chatterjee</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Ramtin Ehsani, Sakshi Pathak, Shriya Rawal, Abdullah Al Mujahid, Mia Mohammad Imran, Preetha Chatterjee
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ramtin Ehsani, Sakshi Pathak, Shriya Rawal, Abdullah Al Mujahid, Mia Mohammad Imran, Preetha Chatterjee<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793579">DOI 10.1145/3793302.3793579</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793579</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>When is Generated Code Difficult to Comprehend? Assessing AI Agent Python Code Proficiency in the Wild</title>
+      <link>https://doi.org/10.1145/3793302.3793580</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793580</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Nanthit Temkulkiat</dc:creator>
+      <dc:creator>Chaiyong Ragkhitwetsagul</dc:creator>
+      <dc:creator>Morakot Choetkiertikul</dc:creator>
+      <dc:creator>Ruksit Rojpaisarnkit</dc:creator>
+      <dc:creator>Raula Gaikovina Kula</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Nanthit Temkulkiat, Chaiyong Ragkhitwetsagul, Morakot Choetkiertikul, Ruksit Rojpaisarnkit, Raula Gaikovina Kula
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Nanthit Temkulkiat, Chaiyong Ragkhitwetsagul, Morakot Choetkiertikul, Ruksit Rojpaisarnkit, Raula Gaikovina Kula<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793580">DOI 10.1145/3793302.3793580</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793580</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>When Bots Get the Boot: Understanding Pull Request Rejections in the Era of AI Coders</title>
+      <link>https://doi.org/10.1145/3793302.3793572</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793572</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Karla Gonzalez</dc:creator>
+      <dc:creator>Mariam El Mezouar</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Karla Gonzalez, Mariam El Mezouar
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Karla Gonzalez, Mariam El Mezouar<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793572">DOI 10.1145/3793302.3793572</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793572</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>When AI Writes Code: Investigating Security Issues in Agentic Software Changes</title>
+      <link>https://doi.org/10.1145/3793302.3793584</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793584</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Esteban Dectot--Le Monnier de Gouville</dc:creator>
+      <dc:creator>Mohammad Hamdaqa</dc:creator>
+      <dc:creator>Moataz Chouchen</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Esteban Dectot--Le Monnier de Gouville, Mohammad Hamdaqa, Moataz Chouchen
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Esteban Dectot--Le Monnier de Gouville, Mohammad Hamdaqa, Moataz Chouchen<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793584">DOI 10.1145/3793302.3793584</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793584</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>When AI Teammates Meet Code Review: Collaboration Signals Shaping the Integration of Agent-Authored Pull Requests</title>
+      <link>https://doi.org/10.1145/3793302.3793561</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793561</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Costain Nachuma</dc:creator>
+      <dc:creator>Minhaz Zibran</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Costain Nachuma, Minhaz Zibran
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Costain Nachuma, Minhaz Zibran<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793561">DOI 10.1145/3793302.3793561</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793561</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>When AI Code Doesn’t Stick: An Empirical Study on Reverted Changes Introduced by AI Coding Agents</title>
+      <link>https://doi.org/10.1145/3793302.3793587</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793587</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Issam Oukhay</dc:creator>
+      <dc:creator>Mahi Begoug</dc:creator>
+      <dc:creator>Moataz Chouchen</dc:creator>
+      <dc:creator>Ali Ouni</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Issam Oukhay, Mahi Begoug, Moataz Chouchen, Ali Ouni
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Issam Oukhay, Mahi Begoug, Moataz Chouchen, Ali Ouni<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793587">DOI 10.1145/3793302.3793587</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793587</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>When AI Agents Touch CI/CD Configurations: Frequency and Success</title>
+      <link>https://doi.org/10.1145/3793302.3793581</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793581</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Taher A. Ghaleb</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Taher A. Ghaleb
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Taher A. Ghaleb<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793581">DOI 10.1145/3793302.3793581</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793581</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>What to Cut? Predicting Unnecessary Methods in Agentic Code Generation</title>
+      <link>https://doi.org/10.1145/3793302.3793591</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793591</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Kan Watanabe</dc:creator>
+      <dc:creator>Tatsuya Shirai</dc:creator>
+      <dc:creator>Yutaro Kashiwa</dc:creator>
+      <dc:creator>Hajimu Iida</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Kan Watanabe, Tatsuya Shirai, Yutaro Kashiwa, Hajimu Iida
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kan Watanabe, Tatsuya Shirai, Yutaro Kashiwa, Hajimu Iida<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793591">DOI 10.1145/3793302.3793591</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793591</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Web3BlockSet: A Dataset for Empirical Research in Blockchain-Oriented Software Engineering</title>
+      <link>https://doi.org/10.1145/3793302.3793323</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793323</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Pamella Soares</dc:creator>
+      <dc:creator>Giuseppe Destefanis</dc:creator>
+      <dc:creator>Allan C. N. dos Santos</dc:creator>
+      <dc:creator>Allysson Allex Araújo</dc:creator>
+      <dc:creator>Raphael Saraiva</dc:creator>
+      <dc:creator>Jerffeson Souza</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Pamella Soares, Giuseppe Destefanis, Allan C. N. dos Santos, Allysson Allex Araújo, Raphael Saraiva, Jerffeson Souza
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Pamella Soares, Giuseppe Destefanis, Allan C. N. dos Santos, Allysson Allex Araújo, Raphael Saraiva, Jerffeson Souza<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793323">DOI 10.1145/3793302.3793323</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793323</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>VoxTransPD: A Reusable Framework for Noise-Resilient Speech Analysis and Early Parkinson's Detection</title>
+      <link>https://doi.org/10.1145/3793302.3793326</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793326</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Tengfei Qu</dc:creator>
+      <dc:creator>Tao Ren</dc:creator>
+      <dc:creator>Yanmiao Kong</dc:creator>
+      <dc:creator>Aite Zhao</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Tengfei Qu, Tao Ren, Yanmiao Kong, Aite Zhao
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tengfei Qu, Tao Ren, Yanmiao Kong, Aite Zhao<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793326">DOI 10.1145/3793302.3793326</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793326</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Underutilization in Research GPU Clusters: SE Challenges</title>
+      <link>https://doi.org/10.1145/3793302.3793559</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793559</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Krzysztof Kaczmarski</dc:creator>
+      <dc:creator>Jakub Narębski</dc:creator>
+      <dc:creator>Piotr Przymus</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Krzysztof Kaczmarski, Jakub Narębski, Piotr Przymus
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Krzysztof Kaczmarski, Jakub Narębski, Piotr Przymus<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793559">DOI 10.1145/3793302.3793559</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793559</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Understanding the Rejection of Fixes Generated by Agentic Pull Requests - Insights from the AIDev Dataset</title>
+      <link>https://doi.org/10.1145/3793302.3793592</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793592</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Mahmoud Abujadallah</dc:creator>
+      <dc:creator>Ali Arabat</dc:creator>
+      <dc:creator>Mohammed Sayagh</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Mahmoud Abujadallah, Ali Arabat, Mohammed Sayagh
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mahmoud Abujadallah, Ali Arabat, Mohammed Sayagh<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793592">DOI 10.1145/3793302.3793592</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793592</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Understanding Dominant Themes in Reviewing Agentic AI-authored Code</title>
+      <link>https://doi.org/10.1145/3793302.3793566</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793566</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Md. Asif Haider</dc:creator>
+      <dc:creator>Thomas Zimmermann</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Md. Asif Haider, Thomas Zimmermann
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Md. Asif Haider, Thomas Zimmermann<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793566">DOI 10.1145/3793302.3793566</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793566</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Tracing Stereotypes in Pre-trained Transformers: From Biased Neurons to Fairer Models</title>
+      <link>https://doi.org/10.1145/3793302.3793356</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793356</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Gianmario Voria</dc:creator>
+      <dc:creator>Moses Openja</dc:creator>
+      <dc:creator>Foutse Khomh</dc:creator>
+      <dc:creator>Gemma Catolino</dc:creator>
+      <dc:creator>Fabio Palomba</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Gianmario Voria, Moses Openja, Foutse Khomh, Gemma Catolino, Fabio Palomba
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Gianmario Voria, Moses Openja, Foutse Khomh, Gemma Catolino, Fabio Palomba<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793356">DOI 10.1145/3793302.3793356</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793356</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Toward Linking Declined Proposals and Source Code: An Exploratory Study on the Go Repository</title>
+      <link>https://doi.org/10.1145/3793302.3793336</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793336</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Sota Nakashima</dc:creator>
+      <dc:creator>Masanari Kondo</dc:creator>
+      <dc:creator>Mahmoud Alfadel</dc:creator>
+      <dc:creator>Aly Ahmad</dc:creator>
+      <dc:creator>Toshihiro Nakae</dc:creator>
+      <dc:creator>Hidenori Matsuzaki</dc:creator>
+      <dc:creator>Yasutaka Kamei</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Sota Nakashima, Masanari Kondo, Mahmoud Alfadel, Aly Ahmad, Toshihiro Nakae, Hidenori Matsuzaki, Yasutaka Kamei
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sota Nakashima, Masanari Kondo, Mahmoud Alfadel, Aly Ahmad, Toshihiro Nakae, Hidenori Matsuzaki, Yasutaka Kamei<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793336">DOI 10.1145/3793302.3793336</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793336</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Toward Instructions-as-Code: Understanding the Impact of Instruction Files on Agentic Pull Requests</title>
+      <link>https://doi.org/10.1145/3793302.3793601</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793601</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Ali Arabat</dc:creator>
+      <dc:creator>Mohammed Sayagh</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Ali Arabat, Mohammed Sayagh
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ali Arabat, Mohammed Sayagh<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793601">DOI 10.1145/3793302.3793601</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793601</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Value of Effective Pull Request Description</title>
+      <link>https://doi.org/10.1145/3793302.3793368</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793368</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Shirin Pirouzkhah</dc:creator>
+      <dc:creator>Pavlína Wurzel Gonçalves</dc:creator>
+      <dc:creator>Alberto Bacchelli</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Shirin Pirouzkhah, Pavlína Wurzel Gonçalves, Alberto Bacchelli
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shirin Pirouzkhah, Pavlína Wurzel Gonçalves, Alberto Bacchelli<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793368">DOI 10.1145/3793302.3793368</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793368</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Quiet Contributions: Insights into AI-Generated Silent Pull Requests</title>
+      <link>https://doi.org/10.1145/3793302.3793574</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793574</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>S. M. Mahedy Hasan</dc:creator>
+      <dc:creator>Md Fazle Rabbi</dc:creator>
+      <dc:creator>Minhaz Zibran</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: S. M. Mahedy Hasan, Md Fazle Rabbi, Minhaz Zibran
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> S. M. Mahedy Hasan, Md Fazle Rabbi, Minhaz Zibran<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793574">DOI 10.1145/3793302.3793574</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793574</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Dose Makes the Agent: Therapeutic Index Analysis of AI Coding Contributions</title>
+      <link>https://doi.org/10.1145/3793302.3793600</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793600</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Giuseppe Destefanis</dc:creator>
+      <dc:creator>Ronnie de Souza Santos</dc:creator>
+      <dc:creator>Marco Ortu</dc:creator>
+      <dc:creator>Mairieli Wessel</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Giuseppe Destefanis, Ronnie de Souza Santos, Marco Ortu, Mairieli Wessel
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Giuseppe Destefanis, Ronnie de Souza Santos, Marco Ortu, Mairieli Wessel<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793600">DOI 10.1145/3793302.3793600</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793600</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Testing with AI Agents: An Empirical Study of Test Generation Frequency, Quality, and Coverage</title>
+      <link>https://doi.org/10.1145/3793302.3793620</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793620</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Suzuka Yoshimoto</dc:creator>
+      <dc:creator>Shun Fujita</dc:creator>
+      <dc:creator>Kosei Horikawa</dc:creator>
+      <dc:creator>Daniel Feitosa</dc:creator>
+      <dc:creator>Yutaro Kashiwa</dc:creator>
+      <dc:creator>Hajimu Iida</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Suzuka Yoshimoto, Shun Fujita, Kosei Horikawa, Daniel Feitosa, Yutaro Kashiwa, Hajimu Iida
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Suzuka Yoshimoto, Shun Fujita, Kosei Horikawa, Daniel Feitosa, Yutaro Kashiwa, Hajimu Iida<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793620">DOI 10.1145/3793302.3793620</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793620</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Test Coverage of Code Changes in AI-Generated Pull Requests</title>
+      <link>https://doi.org/10.1145/3793302.3793618</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793618</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Tales Alves</dc:creator>
+      <dc:creator>Leopoldo Teixeira</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Tales Alves, Leopoldo Teixeira
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tales Alves, Leopoldo Teixeira<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793618">DOI 10.1145/3793302.3793618</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793618</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Studying the Footprints of AI Coding Agents in Blockchain Repositories</title>
+      <link>https://doi.org/10.1145/3793302.3793598</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793598</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Munim Iftikhar</dc:creator>
+      <dc:creator>Maaz Shahid</dc:creator>
+      <dc:creator>Shahreyar Ashraf</dc:creator>
+      <dc:creator>Muhammad Saqib Ilyas</dc:creator>
+      <dc:creator>Abdul Ali Bangash</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Munim Iftikhar, Maaz Shahid, Shahreyar Ashraf, Muhammad Saqib Ilyas, Abdul Ali Bangash
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Munim Iftikhar, Maaz Shahid, Shahreyar Ashraf, Muhammad Saqib Ilyas, Abdul Ali Bangash<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793598">DOI 10.1145/3793302.3793598</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793598</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Stop Comparing Apples and Oranges: Matching for Better Results in Mining Software Repositories Studies</title>
+      <link>https://doi.org/10.1145/3793302.3793378</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793378</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Sabato Nocera</dc:creator>
+      <dc:creator>Nyyti Saarimäki</dc:creator>
+      <dc:creator>Valentina Lenarduzzi</dc:creator>
+      <dc:creator>Davide Taibi</dc:creator>
+      <dc:creator>Sira Vegas</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Sabato Nocera, Nyyti Saarimäki, Valentina Lenarduzzi, Davide Taibi, Sira Vegas
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sabato Nocera, Nyyti Saarimäki, Valentina Lenarduzzi, Davide Taibi, Sira Vegas<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793378">DOI 10.1145/3793302.3793378</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793378</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SQuaD: The Software Quality Dataset</title>
+      <link>https://doi.org/10.1145/3793302.3793312</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793312</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Mikel Robredo</dc:creator>
+      <dc:creator>Matteo Esposito</dc:creator>
+      <dc:creator>Davide Taibi</dc:creator>
+      <dc:creator>Rafael Penaloza</dc:creator>
+      <dc:creator>Valentina Lenarduzzi</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Mikel Robredo, Matteo Esposito, Davide Taibi, Rafael Penaloza, Valentina Lenarduzzi
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mikel Robredo, Matteo Esposito, Davide Taibi, Rafael Penaloza, Valentina Lenarduzzi<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793312">DOI 10.1145/3793302.3793312</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793312</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Speed at the Cost of Quality</title>
+      <link>https://doi.org/10.1145/3793302.3793349</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793349</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Hao He</dc:creator>
+      <dc:creator>Courtney Miller</dc:creator>
+      <dc:creator>Shyam Agarwal</dc:creator>
+      <dc:creator>Christian Kästner</dc:creator>
+      <dc:creator>Bogdan Vasilescu</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Hao He, Courtney Miller, Shyam Agarwal, Christian Kästner, Bogdan Vasilescu
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hao He, Courtney Miller, Shyam Agarwal, Christian Kästner, Bogdan Vasilescu<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793349">DOI 10.1145/3793302.3793349</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793349</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Source Code Hotspots: A Diagnostic Method for Quality Issues</title>
+      <link>https://doi.org/10.1145/3793302.3793334</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793334</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Saleha Muzammil</dc:creator>
+      <dc:creator>Mughees Ur Rehman</dc:creator>
+      <dc:creator>Zoe Kotti</dc:creator>
+      <dc:creator>Diomidis Spinellis</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Saleha Muzammil, Mughees Ur Rehman, Zoe Kotti, Diomidis Spinellis
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Saleha Muzammil, Mughees Ur Rehman, Zoe Kotti, Diomidis Spinellis<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793334">DOI 10.1145/3793302.3793334</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793334</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SMELLDroid: A Dataset for Code Smells in Android Apps</title>
+      <link>https://doi.org/10.1145/3793302.3793330</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793330</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Joyce Champie</dc:creator>
+      <dc:creator>Karim Elish</dc:creator>
+      <dc:creator>Mahmoud Elish</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Joyce Champie, Karim Elish, Mahmoud Elish
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Joyce Champie, Karim Elish, Mahmoud Elish<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793330">DOI 10.1145/3793302.3793330</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793330</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Skyt: Prompt Contracts for Software Repeatability in LLM-Assisted Development</title>
+      <link>https://doi.org/10.1145/3793302.3793318</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793318</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Heitor Roriz Filho</dc:creator>
+      <dc:creator>Nasser Jazdi-Motlagh</dc:creator>
+      <dc:creator>Vicente Lucena Jr.</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Heitor Roriz Filho, Nasser Jazdi-Motlagh, Vicente Lucena Jr.
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Heitor Roriz Filho, Nasser Jazdi-Motlagh, Vicente Lucena Jr.<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793318">DOI 10.1145/3793302.3793318</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793318</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Selecting the Data Source that Matter: Fine-Tuning Domain-Specific Ecosystem Studies with MARIN</title>
+      <link>https://doi.org/10.1145/3793302.3793382</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793382</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Johannes Düsing</dc:creator>
+      <dc:creator>Ben Hermann</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Johannes Düsing, Ben Hermann
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Johannes Düsing, Ben Hermann<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793382">DOI 10.1145/3793302.3793382</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793382</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Secret Leak Detection in Software Issue Reports using LLMs: A Comprehensive Evaluation</title>
+      <link>https://doi.org/10.1145/3793302.3793348</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793348</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Sadif Ahmed</dc:creator>
+      <dc:creator>Md Nafiu Rahman</dc:creator>
+      <dc:creator>Zahin Wahab</dc:creator>
+      <dc:creator>Gias Uddin</dc:creator>
+      <dc:creator>Rifat Shahriyar</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Sadif Ahmed, Md Nafiu Rahman, Zahin Wahab, Gias Uddin, Rifat Shahriyar
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sadif Ahmed, Md Nafiu Rahman, Zahin Wahab, Gias Uddin, Rifat Shahriyar<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793348">DOI 10.1145/3793302.3793348</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793348</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Safer Builders, Risky Maintainers: A Comparative Study of Breaking Changes in Human vs Agentic PRs</title>
+      <link>https://doi.org/10.1145/3793302.3793610</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793610</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>K M Ferdous</dc:creator>
+      <dc:creator>Dipayan Banik</dc:creator>
+      <dc:creator>Kowshik Chowdhury</dc:creator>
+      <dc:creator>Shazibul Islam Shamim</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: K M Ferdous, Dipayan Banik, Kowshik Chowdhury, Shazibul Islam Shamim
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> K M Ferdous, Dipayan Banik, Kowshik Chowdhury, Shazibul Islam Shamim<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793610">DOI 10.1145/3793302.3793610</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793610</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>RustXec: A Vulnerability Reproduction Dataset for Assessing Security Risks in Open-Source Rust Applications</title>
+      <link>https://doi.org/10.1145/3793302.3793307</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793307</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Zhengjie Ji</dc:creator>
+      <dc:creator>Xin Wang</dc:creator>
+      <dc:creator>Wang Lingxiang</dc:creator>
+      <dc:creator>Geng Li</dc:creator>
+      <dc:creator>Fan Yang</dc:creator>
+      <dc:creator>Ying Zhang</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Zhengjie Ji, Xin Wang, Wang Lingxiang, Geng Li, Fan Yang, Ying Zhang
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhengjie Ji, Xin Wang, Wang Lingxiang, Geng Li, Fan Yang, Ying Zhang<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793307">DOI 10.1145/3793302.3793307</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793307</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Running Large Language Models at Scale for Mining Software Repositories: Lessons Learned from HPC-Based Batch Inference</title>
+      <link>https://doi.org/10.1145/3793302.3793383</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793383</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Ruoyu Su</dc:creator>
+      <dc:creator>Matteo Esposito</dc:creator>
+      <dc:creator>Davide Taibi</dc:creator>
+      <dc:creator>Valentina Lenarduzzi</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Ruoyu Su, Matteo Esposito, Davide Taibi, Valentina Lenarduzzi
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ruoyu Su, Matteo Esposito, Davide Taibi, Valentina Lenarduzzi<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793383">DOI 10.1145/3793302.3793383</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793383</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Role of CI Adoption in Mobile App Success: An Empirical Study of Open-Source Android Projects</title>
+      <link>https://doi.org/10.1145/3793302.3793343</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793343</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Xiaoxin Zhou</dc:creator>
+      <dc:creator>Taher A. Ghaleb</dc:creator>
+      <dc:creator>Safwat Hassan</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Xiaoxin Zhou, Taher A. Ghaleb, Safwat Hassan
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiaoxin Zhou, Taher A. Ghaleb, Safwat Hassan<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793343">DOI 10.1145/3793302.3793343</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793343</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Reliability of AI Bots Footprints in GitHub Actions CI/CD Workflows</title>
+      <link>https://doi.org/10.1145/3793302.3793569</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793569</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Syed Muhammad Ashhar Shah</dc:creator>
+      <dc:creator>Sehrish Habib</dc:creator>
+      <dc:creator>Muizz Ahmed Hussain</dc:creator>
+      <dc:creator>Maryam Abdul Ghafoor</dc:creator>
+      <dc:creator>Abdul Ali Bangash</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Syed Muhammad Ashhar Shah, Sehrish Habib, Muizz Ahmed Hussain, Maryam Abdul Ghafoor, Abdul Ali Bangash
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Syed Muhammad Ashhar Shah, Sehrish Habib, Muizz Ahmed Hussain, Maryam Abdul Ghafoor, Abdul Ali Bangash<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793569">DOI 10.1145/3793302.3793569</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793569</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Readability of AI-Generated Pull Request Descriptions Across Pull Request Types</title>
+      <link>https://doi.org/10.1145/3793302.3793607</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793607</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Aidan Tobar</dc:creator>
+      <dc:creator>Joseph Peterson</dc:creator>
+      <dc:creator>Abbas Heydarnoori</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Aidan Tobar, Joseph Peterson, Abbas Heydarnoori
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Aidan Tobar, Joseph Peterson, Abbas Heydarnoori<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793607">DOI 10.1145/3793302.3793607</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793607</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Quantifying Competitive Relationships Among Open-Source Software Projects</title>
+      <link>https://doi.org/10.1145/3793302.3793339</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793339</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Yuki Takei</dc:creator>
+      <dc:creator>Toshiaki Aoki</dc:creator>
+      <dc:creator>Chaiyong Ragkhitwetsagul</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Yuki Takei, Toshiaki Aoki, Chaiyong Ragkhitwetsagul
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yuki Takei, Toshiaki Aoki, Chaiyong Ragkhitwetsagul<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793339">DOI 10.1145/3793302.3793339</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793339</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Promises, Perils, and (Timely) Heuristics for Mining Coding Agent Activity</title>
+      <link>https://doi.org/10.1145/3793302.3793375</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793375</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Romain Robbes</dc:creator>
+      <dc:creator>Théo Matricon</dc:creator>
+      <dc:creator>Thomas Degueule</dc:creator>
+      <dc:creator>Andre Hora</dc:creator>
+      <dc:creator>Stefano Zacchiroli</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Romain Robbes, Théo Matricon, Thomas Degueule, Andre Hora, Stefano Zacchiroli
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Romain Robbes, Théo Matricon, Thomas Degueule, Andre Hora, Stefano Zacchiroli<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793375">DOI 10.1145/3793302.3793375</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793375</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>PoolinGH: Fast, Efficient, and Robust GitHub Repository Mining</title>
+      <link>https://doi.org/10.1145/3793302.3793321</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793321</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Maxime André</dc:creator>
+      <dc:creator>Marco Raglianti</dc:creator>
+      <dc:creator>Souhaila Serbout</dc:creator>
+      <dc:creator>Anthony Cleve</dc:creator>
+      <dc:creator>Michele Lanza</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Maxime André, Marco Raglianti, Souhaila Serbout, Anthony Cleve, Michele Lanza
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Maxime André, Marco Raglianti, Souhaila Serbout, Anthony Cleve, Michele Lanza<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793321">DOI 10.1145/3793302.3793321</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793321</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>PhantomRun: Auto Repair of Compilation Errors in Embedded Open Source Software</title>
+      <link>https://doi.org/10.1145/3793302.3793346</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793346</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Han Fu</dc:creator>
+      <dc:creator>Andreas Ermedahl</dc:creator>
+      <dc:creator>Sigrid Eldh</dc:creator>
+      <dc:creator>Kristian Wiklund</dc:creator>
+      <dc:creator>Philipp Haller</dc:creator>
+      <dc:creator>Cyrille Artho</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Han Fu, Andreas Ermedahl, Sigrid Eldh, Kristian Wiklund, Philipp Haller, Cyrille Artho
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Han Fu, Andreas Ermedahl, Sigrid Eldh, Kristian Wiklund, Philipp Haller, Cyrille Artho<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793346">DOI 10.1145/3793302.3793346</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793346</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>OSSGameBench: A Large-Scale Dataset of Development Activities in Open-Source Video Games</title>
+      <link>https://doi.org/10.1145/3793302.3793313</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793313</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Faiz Marsad</dc:creator>
+      <dc:creator>Nimmi Weeraddana</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Faiz Marsad, Nimmi Weeraddana
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Faiz Marsad, Nimmi Weeraddana<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793313">DOI 10.1145/3793302.3793313</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793313</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>On the Reliability of Agentic AI in Continuous Integration Pipelines</title>
+      <link>https://doi.org/10.1145/3793302.3793585</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793585</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Moataz Chouchen</dc:creator>
+      <dc:creator>Jasem Khelifi</dc:creator>
+      <dc:creator>Mahi Begoug</dc:creator>
+      <dc:creator>Ali Ouni</dc:creator>
+      <dc:creator>Mohammed Sayagh</dc:creator>
+      <dc:creator>Mohamed Aymen Saied</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Moataz Chouchen, Jasem Khelifi, Mahi Begoug, Ali Ouni, Mohammed Sayagh, Mohamed Aymen Saied
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Moataz Chouchen, Jasem Khelifi, Mahi Begoug, Ali Ouni, Mohammed Sayagh, Mohamed Aymen Saied<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793585">DOI 10.1145/3793302.3793585</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793585</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>On the Footprints of Reviewer Bots' Feedback on Agentic Pull Requests in OSS GitHub Repositories</title>
+      <link>https://doi.org/10.1145/3793302.3793599</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793599</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Syeda Kaneez Fatima</dc:creator>
+      <dc:creator>Yousuf Abrar</dc:creator>
+      <dc:creator>Abdul Rehman</dc:creator>
+      <dc:creator>Amelia Nawaz</dc:creator>
+      <dc:creator>Shamsa Abid</dc:creator>
+      <dc:creator>Abdul Ali Bangash</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Syeda Kaneez Fatima, Yousuf Abrar, Abdul Rehman, Amelia Nawaz, Shamsa Abid, Abdul Ali Bangash
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Syeda Kaneez Fatima, Yousuf Abrar, Abdul Rehman, Amelia Nawaz, Shamsa Abid, Abdul Ali Bangash<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793599">DOI 10.1145/3793302.3793599</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793599</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>On the Adoption of AI Coding Agents in Open-source Android and iOS Development</title>
+      <link>https://doi.org/10.1145/3793302.3793596</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793596</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Muhammad Ahmad Khan</dc:creator>
+      <dc:creator>Hasnain Ali</dc:creator>
+      <dc:creator>Muneeb Rana</dc:creator>
+      <dc:creator>Muhammad Saqib Ilyas</dc:creator>
+      <dc:creator>Abdul Ali Bangash</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Muhammad Ahmad Khan, Hasnain Ali, Muneeb Rana, Muhammad Saqib Ilyas, Abdul Ali Bangash
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Muhammad Ahmad Khan, Hasnain Ali, Muneeb Rana, Muhammad Saqib Ilyas, Abdul Ali Bangash<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793596">DOI 10.1145/3793302.3793596</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793596</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>On Autopilot? An Empirical Study of Human–AI Teaming and Review Practices in Open Source</title>
+      <link>https://doi.org/10.1145/3793302.3793573</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793573</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Haoyu Gao</dc:creator>
+      <dc:creator>Peerachai Banyongrakkul</dc:creator>
+      <dc:creator>Hao Guan</dc:creator>
+      <dc:creator>Mansooreh Zahedi</dc:creator>
+      <dc:creator>Christoph Treude</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Haoyu Gao, Peerachai Banyongrakkul, Hao Guan, Mansooreh Zahedi, Christoph Treude
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Haoyu Gao, Peerachai Banyongrakkul, Hao Guan, Mansooreh Zahedi, Christoph Treude<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793573">DOI 10.1145/3793302.3793573</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793573</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>OmniCCG: Agnostic Code Clone Genealogy Extractor</title>
+      <link>https://doi.org/10.1145/3793302.3793316</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793316</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Denis Sousa</dc:creator>
+      <dc:creator>Matheus Paixao</dc:creator>
+      <dc:creator>Thiago Lima</dc:creator>
+      <dc:creator>Adriely Silva</dc:creator>
+      <dc:creator>Italo Uchoa</dc:creator>
+      <dc:creator>Chaiyong Ragkhitwetsagul</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Denis Sousa, Matheus Paixao, Thiago Lima, Adriely Silva, Italo Uchoa, Chaiyong Ragkhitwetsagul
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Denis Sousa, Matheus Paixao, Thiago Lima, Adriely Silva, Italo Uchoa, Chaiyong Ragkhitwetsagul<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793316">DOI 10.1145/3793302.3793316</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793316</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Novice Developers Produce Larger Review Overhead for Project Maintainers while Vibe Coding</title>
+      <link>https://doi.org/10.1145/3793302.3793597</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793597</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Syed Ammar Asdaque</dc:creator>
+      <dc:creator>Imran Haider</dc:creator>
+      <dc:creator>Muhammad Umar Malik</dc:creator>
+      <dc:creator>Maryam Abdul Ghafoor</dc:creator>
+      <dc:creator>Abdul Ali Bangash</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Syed Ammar Asdaque, Imran Haider, Muhammad Umar Malik, Maryam Abdul Ghafoor, Abdul Ali Bangash
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Syed Ammar Asdaque, Imran Haider, Muhammad Umar Malik, Maryam Abdul Ghafoor, Abdul Ali Bangash<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793597">DOI 10.1145/3793302.3793597</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793597</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>More Code, Less Reuse: Investigation on Code Quality and Reviewer Sentiment towards AI-generated Pull Requests</title>
+      <link>https://doi.org/10.1145/3793302.3793622</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793622</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Haoming Huang</dc:creator>
+      <dc:creator>Pongchai Jaisri</dc:creator>
+      <dc:creator>Shota Shimizu</dc:creator>
+      <dc:creator>Lingfeng Chen</dc:creator>
+      <dc:creator>Sota Nakashima</dc:creator>
+      <dc:creator>Gema Rodríguez-Pérez</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Haoming Huang, Pongchai Jaisri, Shota Shimizu, Lingfeng Chen, Sota Nakashima, Gema Rodríguez-Pérez
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Haoming Huang, Pongchai Jaisri, Shota Shimizu, Lingfeng Chen, Sota Nakashima, Gema Rodríguez-Pérez<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793622">DOI 10.1145/3793302.3793622</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793622</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MOOT: a Repository of many Multi-objective Optimization Tasks</title>
+      <link>https://doi.org/10.1145/3793302.3793306</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793306</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Tim Menzies</dc:creator>
+      <dc:creator>Tao Chen</dc:creator>
+      <dc:creator>Yulong Ye</dc:creator>
+      <dc:creator>Kishan Kumar Ganguly</dc:creator>
+      <dc:creator>Amirali Rayegan</dc:creator>
+      <dc:creator>Srinath Srinivasan</dc:creator>
+      <dc:creator>Andre Lustosa</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Tim Menzies, Tao Chen, Yulong Ye, Kishan Kumar Ganguly, Amirali Rayegan, Srinath Srinivasan, Andre Lustosa
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tim Menzies, Tao Chen, Yulong Ye, Kishan Kumar Ganguly, Amirali Rayegan, Srinath Srinivasan, Andre Lustosa<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793306">DOI 10.1145/3793302.3793306</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793306</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Modeling Sampling Workflows for Code Repositories</title>
+      <link>https://doi.org/10.1145/3793302.3793369</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793369</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Romain Lefeuvre</dc:creator>
+      <dc:creator>Maïwenn Le Goasteller</dc:creator>
+      <dc:creator>Jessie Galasso</dc:creator>
+      <dc:creator>Benoit Combemale</dc:creator>
+      <dc:creator>Quentin Perez</dc:creator>
+      <dc:creator>Houari Sahraoui</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Romain Lefeuvre, Maïwenn Le Goasteller, Jessie Galasso, Benoit Combemale, Quentin Perez, Houari Sahraoui
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Romain Lefeuvre, Maïwenn Le Goasteller, Jessie Galasso, Benoit Combemale, Quentin Perez, Houari Sahraoui<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793369">DOI 10.1145/3793302.3793369</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793369</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Model See, Model Do? Exposure-Aware Evaluation of Bug-vs-Fix Preference in Code LLMs</title>
+      <link>https://doi.org/10.1145/3793302.3793341</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793341</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Ali Al-Kaswan</dc:creator>
+      <dc:creator>Claudio Spiess</dc:creator>
+      <dc:creator>Prem Devanbu</dc:creator>
+      <dc:creator>Arie van Deursen</dc:creator>
+      <dc:creator>Maliheh Izadi</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Ali Al-Kaswan, Claudio Spiess, Prem Devanbu, Arie van Deursen, Maliheh Izadi
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ali Al-Kaswan, Claudio Spiess, Prem Devanbu, Arie van Deursen, Maliheh Izadi<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793341">DOI 10.1145/3793302.3793341</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793341</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ML in a Box: Analyzing Containerization Practices in Open Source ML Projects</title>
+      <link>https://doi.org/10.1145/3793302.3793344</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793344</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Faten Jebari</dc:creator>
+      <dc:creator>Emna Ksontini</dc:creator>
+      <dc:creator>Amine Barrak</dc:creator>
+      <dc:creator>Wael Kessentini</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Faten Jebari, Emna Ksontini, Amine Barrak, Wael Kessentini
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Faten Jebari, Emna Ksontini, Amine Barrak, Wael Kessentini<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793344">DOI 10.1145/3793302.3793344</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793344</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Mining Type Constructs Using Patterns in AI-Generated Code</title>
+      <link>https://doi.org/10.1145/3793302.3793578</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3793302.3793578</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-13</dc:date>
+      <dc:creator>Imgyeong Lee</dc:creator>
+      <dc:creator>Tayyib Ul Hassan</dc:creator>
+      <dc:creator>Abram Hindle</dc:creator>
+      <category>International Conference on Mining Software Repositories</category>
+      <description>Authors: Imgyeong Lee, Tayyib Ul Hassan, Abram Hindle
+International Conference on Mining Software Repositories — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Imgyeong Lee, Tayyib Ul Hassan, Abram Hindle<br/><strong>Venue:</strong> International Conference on Mining Software Repositories (MSR), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3793302.3793578">DOI 10.1145/3793302.3793578</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3793302.3793578</prism:doi>
+      <sec:venue>International Conference on Mining Software Repositories</sec:venue>
+      <sec:acronym>MSR</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+  </channel>
+</rss>

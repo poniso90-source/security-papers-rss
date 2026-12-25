@@ -1,0 +1,1522 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Workshop on Hot Topics in Operating Systems (HotOS) — Research Papers</title>
+    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <description>Individual research papers from Workshop on Hot Topics in Operating Systems (a security/systems/software research workshop), aggregated by the Security Research Papers aggregator.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/hotos.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Uniting the World by Dividing it: Federated Maps to Enable Spatial Applications</title>
+      <link>https://doi.org/10.1145/3713082.3730371</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713082.3730371</guid>
+      <pubDate>Wed, 14 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05-14</dc:date>
+      <dc:creator>Sagar Bharadwaj</dc:creator>
+      <dc:creator>Anthony Rowe</dc:creator>
+      <dc:creator>Srinivasan Seshan</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Sagar Bharadwaj, Anthony Rowe, Srinivasan Seshan
+Workshop on Hot Topics in Operating Systems — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sagar Bharadwaj, Anthony Rowe, Srinivasan Seshan<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713082.3730371">DOI 10.1145/3713082.3730371</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713082.3730371</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Understanding the limitations of pubsub systems</title>
+      <link>https://doi.org/10.1145/3713082.3730397</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713082.3730397</guid>
+      <pubDate>Wed, 14 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05-14</dc:date>
+      <dc:creator>Atul Adya</dc:creator>
+      <dc:creator>Phil Bogle</dc:creator>
+      <dc:creator>Colin Meek</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Atul Adya, Phil Bogle, Colin Meek
+Workshop on Hot Topics in Operating Systems — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Atul Adya, Phil Bogle, Colin Meek<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713082.3730397">DOI 10.1145/3713082.3730397</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713082.3730397</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Resource-Efficient Compound AI Systems</title>
+      <link>https://doi.org/10.1145/3713082.3730377</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713082.3730377</guid>
+      <pubDate>Wed, 14 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05-14</dc:date>
+      <dc:creator>Gohar Irfan Chaudhry</dc:creator>
+      <dc:creator>Esha Choukse</dc:creator>
+      <dc:creator>Íñigo Goiri</dc:creator>
+      <dc:creator>Rodrigo Fonseca</dc:creator>
+      <dc:creator>Adam Belay</dc:creator>
+      <dc:creator>Ricardo Bianchini</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Gohar Irfan Chaudhry, Esha Choukse, Íñigo Goiri, Rodrigo Fonseca, Adam Belay, Ricardo Bianchini
+Workshop on Hot Topics in Operating Systems — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Gohar Irfan Chaudhry, Esha Choukse, Íñigo Goiri, Rodrigo Fonseca, Adam Belay, Ricardo Bianchini<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713082.3730377">DOI 10.1145/3713082.3730377</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713082.3730377</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards ML System Extensibility</title>
+      <link>https://doi.org/10.1145/3713082.3730392</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713082.3730392</guid>
+      <pubDate>Wed, 14 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05-14</dc:date>
+      <dc:creator>Weixin Deng</dc:creator>
+      <dc:creator>Andy Ruan</dc:creator>
+      <dc:creator>Megan Frisella</dc:creator>
+      <dc:creator>Kai-Hsun Chen</dc:creator>
+      <dc:creator>SangBin Cho</dc:creator>
+      <dc:creator>Jack Tigar Humphries</dc:creator>
+      <dc:creator>Rui Qiao</dc:creator>
+      <dc:creator>Stephanie Wang</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Weixin Deng, Andy Ruan, Megan Frisella, Kai-Hsun Chen, SangBin Cho, Jack Tigar Humphries, Rui Qiao, Stephanie Wang
+Workshop on Hot Topics in Operating Systems — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Weixin Deng, Andy Ruan, Megan Frisella, Kai-Hsun Chen, SangBin Cho, Jack Tigar Humphries, Rui Qiao, Stephanie Wang<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713082.3730392">DOI 10.1145/3713082.3730392</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713082.3730392</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Tolerate It if You Cannot Reduce It: Handling Latency in Tiered Memory</title>
+      <link>https://doi.org/10.1145/3713082.3730376</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713082.3730376</guid>
+      <pubDate>Wed, 14 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05-14</dc:date>
+      <dc:creator>Musa Unal</dc:creator>
+      <dc:creator>Vishal Gupta</dc:creator>
+      <dc:creator>Yueyang Pan</dc:creator>
+      <dc:creator>Yujie Ren</dc:creator>
+      <dc:creator>Sanidhya Kashyap</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Musa Unal, Vishal Gupta, Yueyang Pan, Yujie Ren, Sanidhya Kashyap
+Workshop on Hot Topics in Operating Systems — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Musa Unal, Vishal Gupta, Yueyang Pan, Yujie Ren, Sanidhya Kashyap<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713082.3730376">DOI 10.1145/3713082.3730376</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713082.3730376</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The NIC should be part of the OS</title>
+      <link>https://doi.org/10.1145/3713082.3730388</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713082.3730388</guid>
+      <pubDate>Wed, 14 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05-14</dc:date>
+      <dc:creator>Pengcheng Xu</dc:creator>
+      <dc:creator>Timothy Roscoe</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Pengcheng Xu, Timothy Roscoe
+Workshop on Hot Topics in Operating Systems — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Pengcheng Xu, Timothy Roscoe<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713082.3730388">DOI 10.1145/3713082.3730388</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713082.3730388</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Case for Energy Clarity</title>
+      <link>https://doi.org/10.1145/3713082.3730370</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713082.3730370</guid>
+      <pubDate>Wed, 14 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05-14</dc:date>
+      <dc:creator>Fan Chung</dc:creator>
+      <dc:creator>Henry Kuo</dc:creator>
+      <dc:creator>George Candea</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Fan Chung, Henry Kuo, George Candea
+Workshop on Hot Topics in Operating Systems — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Fan Chung, Henry Kuo, George Candea<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713082.3730370">DOI 10.1145/3713082.3730370</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713082.3730370</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Storage Class Memory is Dead, All Hail Managed-Retention Memory: Rethinking Memory for the AI Era</title>
+      <link>https://doi.org/10.1145/3713082.3730381</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713082.3730381</guid>
+      <pubDate>Wed, 14 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05-14</dc:date>
+      <dc:creator>Sergey Legtchenko</dc:creator>
+      <dc:creator>Ioan Stefanovici</dc:creator>
+      <dc:creator>Richard Black</dc:creator>
+      <dc:creator>Antony Rowstron</dc:creator>
+      <dc:creator>Junyi Liu</dc:creator>
+      <dc:creator>Paolo Costa</dc:creator>
+      <dc:creator>Burcu Canakci</dc:creator>
+      <dc:creator>Dushyanth Narayanan</dc:creator>
+      <dc:creator>Xingbo Wu</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Sergey Legtchenko, Ioan Stefanovici, Richard Black, Antony Rowstron, Junyi Liu, Paolo Costa, Burcu Canakci, Dushyanth Narayanan, Xingbo Wu
+Workshop on Hot Topics in Operating Systems — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sergey Legtchenko, Ioan Stefanovici, Richard Black, Antony Rowstron, Junyi Liu, Paolo Costa, Burcu Canakci, Dushyanth Narayanan, Xingbo Wu<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713082.3730381">DOI 10.1145/3713082.3730381</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713082.3730381</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Stop Taking the Scenic Route: the Shortest Distance Between the CPU and the NIC is MMIO</title>
+      <link>https://doi.org/10.1145/3713082.3730389</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713082.3730389</guid>
+      <pubDate>Wed, 14 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05-14</dc:date>
+      <dc:creator>Wei Siew Liew</dc:creator>
+      <dc:creator>Md Ashfaqur Rahaman</dc:creator>
+      <dc:creator>James McMahon</dc:creator>
+      <dc:creator>Ryan Stutsman</dc:creator>
+      <dc:creator>Vijay Nagarajan</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Wei Siew Liew, Md Ashfaqur Rahaman, James McMahon, Ryan Stutsman, Vijay Nagarajan
+Workshop on Hot Topics in Operating Systems — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wei Siew Liew, Md Ashfaqur Rahaman, James McMahon, Ryan Stutsman, Vijay Nagarajan<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713082.3730389">DOI 10.1145/3713082.3730389</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713082.3730389</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Spork: A posix_spawn you can use as a fork</title>
+      <link>https://doi.org/10.1145/3713082.3730396</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713082.3730396</guid>
+      <pubDate>Wed, 14 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05-14</dc:date>
+      <dc:creator>Manuel Vögele</dc:creator>
+      <dc:creator>Christopher Thomas</dc:creator>
+      <dc:creator>Timo Hönig</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Manuel Vögele, Christopher Thomas, Timo Hönig
+Workshop on Hot Topics in Operating Systems — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Manuel Vögele, Christopher Thomas, Timo Hönig<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713082.3730396">DOI 10.1145/3713082.3730396</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713082.3730396</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Serve Programs, Not Prompts</title>
+      <link>https://doi.org/10.1145/3713082.3730398</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713082.3730398</guid>
+      <pubDate>Wed, 14 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05-14</dc:date>
+      <dc:creator>In Gim</dc:creator>
+      <dc:creator>Lin Zhong</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: In Gim, Lin Zhong
+Workshop on Hot Topics in Operating Systems — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> In Gim, Lin Zhong<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713082.3730398">DOI 10.1145/3713082.3730398</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713082.3730398</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Rethinking Tiered Storage: Talk to File Systems, Not Device Drivers</title>
+      <link>https://doi.org/10.1145/3713082.3730383</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713082.3730383</guid>
+      <pubDate>Wed, 14 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05-14</dc:date>
+      <dc:creator>Jiyuan Zhang</dc:creator>
+      <dc:creator>Jongyul Kim</dc:creator>
+      <dc:creator>Chloe Alverti</dc:creator>
+      <dc:creator>Peizhe Liu</dc:creator>
+      <dc:creator>Weiwei Jia</dc:creator>
+      <dc:creator>Tianyin Xu</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Jiyuan Zhang, Jongyul Kim, Chloe Alverti, Peizhe Liu, Weiwei Jia, Tianyin Xu
+Workshop on Hot Topics in Operating Systems — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jiyuan Zhang, Jongyul Kim, Chloe Alverti, Peizhe Liu, Weiwei Jia, Tianyin Xu<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713082.3730383">DOI 10.1145/3713082.3730383</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713082.3730383</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Rethinking RPC Communication for Microservices-based Applications</title>
+      <link>https://doi.org/10.1145/3713082.3730375</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713082.3730375</guid>
+      <pubDate>Wed, 14 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05-14</dc:date>
+      <dc:creator>Xiangfeng Zhu</dc:creator>
+      <dc:creator>Yang Zhou</dc:creator>
+      <dc:creator>Yuyao Wang</dc:creator>
+      <dc:creator>Xiangyu Gao</dc:creator>
+      <dc:creator>Arvind Krishnamurthy</dc:creator>
+      <dc:creator>Sam Kumar</dc:creator>
+      <dc:creator>Ratul Mahajan</dc:creator>
+      <dc:creator>Danyang Zhuo</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Xiangfeng Zhu, Yang Zhou, Yuyao Wang, Xiangyu Gao, Arvind Krishnamurthy, Sam Kumar, Ratul Mahajan, Danyang Zhuo
+Workshop on Hot Topics in Operating Systems — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiangfeng Zhu, Yang Zhou, Yuyao Wang, Xiangyu Gao, Arvind Krishnamurthy, Sam Kumar, Ratul Mahajan, Danyang Zhuo<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713082.3730375">DOI 10.1145/3713082.3730375</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713082.3730375</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Real Life Is Uncertain. Consensus Should Be Too!</title>
+      <link>https://doi.org/10.1145/3713082.3730374</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713082.3730374</guid>
+      <pubDate>Wed, 14 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05-14</dc:date>
+      <dc:creator>Reginald Frank</dc:creator>
+      <dc:creator>Octavio Lomeli</dc:creator>
+      <dc:creator>Neil Giridharan</dc:creator>
+      <dc:creator>Soujanya Ponnapalli</dc:creator>
+      <dc:creator>Marcos K. Aguilera</dc:creator>
+      <dc:creator>Natacha Crooks</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Reginald Frank, Octavio Lomeli, Neil Giridharan, Soujanya Ponnapalli, Marcos K. Aguilera, Natacha Crooks
+Workshop on Hot Topics in Operating Systems — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Reginald Frank, Octavio Lomeli, Neil Giridharan, Soujanya Ponnapalli, Marcos K. Aguilera, Natacha Crooks<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713082.3730374">DOI 10.1145/3713082.3730374</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713082.3730374</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>My CXL Pool Obviates Your PCIe Switch</title>
+      <link>https://doi.org/10.1145/3713082.3730393</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713082.3730393</guid>
+      <pubDate>Wed, 14 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05-14</dc:date>
+      <dc:creator>Yuhong Zhong</dc:creator>
+      <dc:creator>Daniel S. Berger</dc:creator>
+      <dc:creator>Pantea Zardoshti</dc:creator>
+      <dc:creator>Enrique Saurez</dc:creator>
+      <dc:creator>Jacob Nelson</dc:creator>
+      <dc:creator>Antonis Psistakis</dc:creator>
+      <dc:creator>Joshua Fried</dc:creator>
+      <dc:creator>Asaf Cidon</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Yuhong Zhong, Daniel S. Berger, Pantea Zardoshti, Enrique Saurez, Jacob Nelson, Antonis Psistakis, Joshua Fried, Asaf Cidon
+Workshop on Hot Topics in Operating Systems — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yuhong Zhong, Daniel S. Berger, Pantea Zardoshti, Enrique Saurez, Jacob Nelson, Antonis Psistakis, Joshua Fried, Asaf Cidon<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713082.3730393">DOI 10.1145/3713082.3730393</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713082.3730393</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Modular, Full-System Verification</title>
+      <link>https://doi.org/10.1145/3713082.3730387</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713082.3730387</guid>
+      <pubDate>Wed, 14 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05-14</dc:date>
+      <dc:creator>Gregory Malecha</dc:creator>
+      <dc:creator>Hoang-Hai Dang</dc:creator>
+      <dc:creator>Paolo G. Giarrusso</dc:creator>
+      <dc:creator>Simon Hudon</dc:creator>
+      <dc:creator>Jan-Oliver Kaiser</dc:creator>
+      <dc:creator>David Swasey</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Gregory Malecha, Hoang-Hai Dang, Paolo G. Giarrusso, Simon Hudon, Jan-Oliver Kaiser, David Swasey
+Workshop on Hot Topics in Operating Systems — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Gregory Malecha, Hoang-Hai Dang, Paolo G. Giarrusso, Simon Hudon, Jan-Oliver Kaiser, David Swasey<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713082.3730387">DOI 10.1145/3713082.3730387</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713082.3730387</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Lightweight Hypervisor Verification: Putting the Hardware Burger on a Diet</title>
+      <link>https://doi.org/10.1145/3713082.3730373</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713082.3730373</guid>
+      <pubDate>Wed, 14 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05-14</dc:date>
+      <dc:creator>Charly Castes</dc:creator>
+      <dc:creator>François Costa</dc:creator>
+      <dc:creator>Nate Foster</dc:creator>
+      <dc:creator>Thomas Bourgeat</dc:creator>
+      <dc:creator>Edouard Bugnion</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Charly Castes, François Costa, Nate Foster, Thomas Bourgeat, Edouard Bugnion
+Workshop on Hot Topics in Operating Systems — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Charly Castes, François Costa, Nate Foster, Thomas Bourgeat, Edouard Bugnion<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713082.3730373">DOI 10.1145/3713082.3730373</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713082.3730373</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Leveraging Software Fault Tolerance for Longer Flash Hardware Lifespan</title>
+      <link>https://doi.org/10.1145/3713082.3730386</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713082.3730386</guid>
+      <pubDate>Wed, 14 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05-14</dc:date>
+      <dc:creator>Aviad Zuck</dc:creator>
+      <dc:creator>Rob Johnson</dc:creator>
+      <dc:creator>Donald E. Porter</dc:creator>
+      <dc:creator>Dan Tsafrir</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Aviad Zuck, Rob Johnson, Donald E. Porter, Dan Tsafrir
+Workshop on Hot Topics in Operating Systems — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Aviad Zuck, Rob Johnson, Donald E. Porter, Dan Tsafrir<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713082.3730386">DOI 10.1145/3713082.3730386</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713082.3730386</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>How I learned to stop worrying and love learned OS policies</title>
+      <link>https://doi.org/10.1145/3713082.3730384</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713082.3730384</guid>
+      <pubDate>Wed, 14 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05-14</dc:date>
+      <dc:creator>Divyanshu Saxena</dc:creator>
+      <dc:creator>Jiayi Chen</dc:creator>
+      <dc:creator>Sujay Yadalam</dc:creator>
+      <dc:creator>Yeonju Ro</dc:creator>
+      <dc:creator>Rohit Dwivedula</dc:creator>
+      <dc:creator>Eric H. Campbell</dc:creator>
+      <dc:creator>Aditya Akella</dc:creator>
+      <dc:creator>Christopher J. Rossbach</dc:creator>
+      <dc:creator>Michael Swift</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Divyanshu Saxena, Jiayi Chen, Sujay Yadalam, Yeonju Ro, Rohit Dwivedula, Eric H. Campbell, Aditya Akella, Christopher J. Rossbach, Michael Swift
+Workshop on Hot Topics in Operating Systems — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Divyanshu Saxena, Jiayi Chen, Sujay Yadalam, Yeonju Ro, Rohit Dwivedula, Eric H. Campbell, Aditya Akella, Christopher J. Rossbach, Michael Swift<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713082.3730384">DOI 10.1145/3713082.3730384</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713082.3730384</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Guillotine: Hypervisors for Isolating Malicious AIs</title>
+      <link>https://doi.org/10.1145/3713082.3730391</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713082.3730391</guid>
+      <pubDate>Wed, 14 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05-14</dc:date>
+      <dc:creator>James Mickens</dc:creator>
+      <dc:creator>Sarah Radway</dc:creator>
+      <dc:creator>Ravi Netravali</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: James Mickens, Sarah Radway, Ravi Netravali
+Workshop on Hot Topics in Operating Systems — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> James Mickens, Sarah Radway, Ravi Netravali<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713082.3730391">DOI 10.1145/3713082.3730391</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713082.3730391</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Granular Resource Demand Heterogeneity</title>
+      <link>https://doi.org/10.1145/3713082.3730379</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713082.3730379</guid>
+      <pubDate>Wed, 14 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05-14</dc:date>
+      <dc:creator>Yizhuo Liang</dc:creator>
+      <dc:creator>Ramesh Govindan</dc:creator>
+      <dc:creator>Seo Jin Park</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Yizhuo Liang, Ramesh Govindan, Seo Jin Park
+Workshop on Hot Topics in Operating Systems — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yizhuo Liang, Ramesh Govindan, Seo Jin Park<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713082.3730379">DOI 10.1145/3713082.3730379</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713082.3730379</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Good things come in small packages: Should we build AI clusters with Lite-GPUs?</title>
+      <link>https://doi.org/10.1145/3713082.3730390</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713082.3730390</guid>
+      <pubDate>Wed, 14 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05-14</dc:date>
+      <dc:creator>Burcu Canakci</dc:creator>
+      <dc:creator>Junyi Liu</dc:creator>
+      <dc:creator>Xingbo Wu</dc:creator>
+      <dc:creator>Nathanaël Cheriere</dc:creator>
+      <dc:creator>Paolo Costa</dc:creator>
+      <dc:creator>Sergey Legtchenko</dc:creator>
+      <dc:creator>Dushyanth Narayanan</dc:creator>
+      <dc:creator>Antony Rowstron</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Burcu Canakci, Junyi Liu, Xingbo Wu, Nathanaël Cheriere, Paolo Costa, Sergey Legtchenko, Dushyanth Narayanan, Antony Rowstron
+Workshop on Hot Topics in Operating Systems — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Burcu Canakci, Junyi Liu, Xingbo Wu, Nathanaël Cheriere, Paolo Costa, Sergey Legtchenko, Dushyanth Narayanan, Antony Rowstron<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713082.3730390">DOI 10.1145/3713082.3730390</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713082.3730390</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>From Ahead-of- to Just-in-Time and Back Again: Static Analysis for Unix Shell Programs</title>
+      <link>https://doi.org/10.1145/3713082.3730395</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713082.3730395</guid>
+      <pubDate>Wed, 14 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05-14</dc:date>
+      <dc:creator>Lukas Lazarek</dc:creator>
+      <dc:creator>Seong-Heon Jung</dc:creator>
+      <dc:creator>Evangelos Lamprou</dc:creator>
+      <dc:creator>Zekai Li</dc:creator>
+      <dc:creator>Anirudh Narsipur</dc:creator>
+      <dc:creator>Eric Zhao</dc:creator>
+      <dc:creator>Michael Greenberg</dc:creator>
+      <dc:creator>Konstantinos Kallas</dc:creator>
+      <dc:creator>Konstantinos Mamouras</dc:creator>
+      <dc:creator>Nikos Vasilakis</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Lukas Lazarek, Seong-Heon Jung, Evangelos Lamprou, Zekai Li, Anirudh Narsipur, Eric Zhao, Michael Greenberg, Konstantinos Kallas, Konstantinos Mamouras, Nikos Vasilakis
+Workshop on Hot Topics in Operating Systems — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Lukas Lazarek, Seong-Heon Jung, Evangelos Lamprou, Zekai Li, Anirudh Narsipur, Eric Zhao, Michael Greenberg, Konstantinos Kallas, Konstantinos Mamouras, Nikos Vasilakis<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713082.3730395">DOI 10.1145/3713082.3730395</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713082.3730395</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Designing a Datacenter-wide Distributed Shared Log</title>
+      <link>https://doi.org/10.1145/3713082.3730394</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713082.3730394</guid>
+      <pubDate>Wed, 14 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05-14</dc:date>
+      <dc:creator>Micah Murray</dc:creator>
+      <dc:creator>Wen Zhang</dc:creator>
+      <dc:creator>Aisha Mushtaq</dc:creator>
+      <dc:creator>Natacha Crooks</dc:creator>
+      <dc:creator>Aurojit Panda</dc:creator>
+      <dc:creator>Scott Shenker</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Micah Murray, Wen Zhang, Aisha Mushtaq, Natacha Crooks, Aurojit Panda, Scott Shenker
+Workshop on Hot Topics in Operating Systems — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Micah Murray, Wen Zhang, Aisha Mushtaq, Natacha Crooks, Aurojit Panda, Scott Shenker<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713082.3730394">DOI 10.1145/3713082.3730394</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713082.3730394</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Contextual Agent Security: A Policy for Every Purpose</title>
+      <link>https://doi.org/10.1145/3713082.3730378</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713082.3730378</guid>
+      <pubDate>Wed, 14 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05-14</dc:date>
+      <dc:creator>Lillian Tsai</dc:creator>
+      <dc:creator>Eugene Bagdasarian</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Lillian Tsai, Eugene Bagdasarian
+Workshop on Hot Topics in Operating Systems — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Lillian Tsai, Eugene Bagdasarian<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713082.3730378">DOI 10.1145/3713082.3730378</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713082.3730378</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Can Large Language Models Verify System Software? A Case Study Using FSCQ as a Benchmark</title>
+      <link>https://doi.org/10.1145/3713082.3730382</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713082.3730382</guid>
+      <pubDate>Wed, 14 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05-14</dc:date>
+      <dc:creator>Jianxing Qin</dc:creator>
+      <dc:creator>Alexander Du</dc:creator>
+      <dc:creator>Danfeng Zhang</dc:creator>
+      <dc:creator>Matthew Lentz</dc:creator>
+      <dc:creator>Danyang Zhuo</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Jianxing Qin, Alexander Du, Danfeng Zhang, Matthew Lentz, Danyang Zhuo
+Workshop on Hot Topics in Operating Systems — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jianxing Qin, Alexander Du, Danfeng Zhang, Matthew Lentz, Danyang Zhuo<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713082.3730382">DOI 10.1145/3713082.3730382</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713082.3730382</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Batching with End-to-End Performance Estimation</title>
+      <link>https://doi.org/10.1145/3713082.3730372</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713082.3730372</guid>
+      <pubDate>Wed, 14 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05-14</dc:date>
+      <dc:creator>Avidan Borisov</dc:creator>
+      <dc:creator>Nadav Amit</dc:creator>
+      <dc:creator>Dan Tsafrir</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Avidan Borisov, Nadav Amit, Dan Tsafrir
+Workshop on Hot Topics in Operating Systems — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Avidan Borisov, Nadav Amit, Dan Tsafrir<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713082.3730372">DOI 10.1145/3713082.3730372</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713082.3730372</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Apiary: An OS for the Modern FPGA</title>
+      <link>https://doi.org/10.1145/3713082.3730385</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713082.3730385</guid>
+      <pubDate>Wed, 14 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05-14</dc:date>
+      <dc:creator>Katie Lim</dc:creator>
+      <dc:creator>Matthew Giordano</dc:creator>
+      <dc:creator>Irene Zhang</dc:creator>
+      <dc:creator>Baris Kasikci</dc:creator>
+      <dc:creator>Thomas Anderson</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Katie Lim, Matthew Giordano, Irene Zhang, Baris Kasikci, Thomas Anderson
+Workshop on Hot Topics in Operating Systems — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Katie Lim, Matthew Giordano, Irene Zhang, Baris Kasikci, Thomas Anderson<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713082.3730385">DOI 10.1145/3713082.3730385</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713082.3730385</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Analyzing Metastable Failures</title>
+      <link>https://doi.org/10.1145/3713082.3730380</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713082.3730380</guid>
+      <pubDate>Wed, 14 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05-14</dc:date>
+      <dc:creator>Rebecca Isaacs</dc:creator>
+      <dc:creator>Peter Alvaro</dc:creator>
+      <dc:creator>Rupak Majumdar</dc:creator>
+      <dc:creator>Kiran-Kumar Muniswamy-Reddy</dc:creator>
+      <dc:creator>Mahmoud Salamati</dc:creator>
+      <dc:creator>Sadegh Soudjani</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Rebecca Isaacs, Peter Alvaro, Rupak Majumdar, Kiran-Kumar Muniswamy-Reddy, Mahmoud Salamati, Sadegh Soudjani
+Workshop on Hot Topics in Operating Systems — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Rebecca Isaacs, Peter Alvaro, Rupak Majumdar, Kiran-Kumar Muniswamy-Reddy, Mahmoud Salamati, Sadegh Soudjani<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713082.3730380">DOI 10.1145/3713082.3730380</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713082.3730380</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Why write address translation OS code yourself when you can synthesize it?</title>
+      <link>https://doi.org/10.1145/3593856.3595895</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3593856.3595895</guid>
+      <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06-22</dc:date>
+      <dc:creator>Reto Achermann</dc:creator>
+      <dc:creator>Ilias Karimalis</dc:creator>
+      <dc:creator>Margo Seltzer</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Reto Achermann, Ilias Karimalis, Margo Seltzer
+Workshop on Hot Topics in Operating Systems — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Reto Achermann, Ilias Karimalis, Margo Seltzer<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3593856.3595895">DOI 10.1145/3593856.3595895</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3593856.3595895</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Unleashing True Utility Computing with Quicksand</title>
+      <link>https://doi.org/10.1145/3593856.3595893</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3593856.3595893</guid>
+      <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06-22</dc:date>
+      <dc:creator>Zhenyuan Ruan</dc:creator>
+      <dc:creator>Shihang Li</dc:creator>
+      <dc:creator>Kaiyan Fan</dc:creator>
+      <dc:creator>Marcos K. Aguilera</dc:creator>
+      <dc:creator>Adam Belay</dc:creator>
+      <dc:creator>Seo Jin Park</dc:creator>
+      <dc:creator>Malte Schwarzkopf</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Zhenyuan Ruan, Shihang Li, Kaiyan Fan, Marcos K. Aguilera, Adam Belay, Seo Jin Park, Malte Schwarzkopf
+Workshop on Hot Topics in Operating Systems — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhenyuan Ruan, Shihang Li, Kaiyan Fan, Marcos K. Aguilera, Adam Belay, Seo Jin Park, Malte Schwarzkopf<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3593856.3595893">DOI 10.1145/3593856.3595893</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3593856.3595893</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards (Really) Safe and Fast Confidential I/O</title>
+      <link>https://doi.org/10.1145/3593856.3595913</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3593856.3595913</guid>
+      <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06-22</dc:date>
+      <dc:creator>Hugo Lefeuvre</dc:creator>
+      <dc:creator>David Chisnall</dc:creator>
+      <dc:creator>Marios Kogias</dc:creator>
+      <dc:creator>Pierre Olivier</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Hugo Lefeuvre, David Chisnall, Marios Kogias, Pierre Olivier
+Workshop on Hot Topics in Operating Systems — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hugo Lefeuvre, David Chisnall, Marios Kogias, Pierre Olivier<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3593856.3595913">DOI 10.1145/3593856.3595913</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3593856.3595913</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Modern Development of Cloud Applications</title>
+      <link>https://doi.org/10.1145/3593856.3595909</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3593856.3595909</guid>
+      <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06-22</dc:date>
+      <dc:creator>Sanjay Ghemawat</dc:creator>
+      <dc:creator>Robert Grandl</dc:creator>
+      <dc:creator>Srdjan Petrovic</dc:creator>
+      <dc:creator>Michael Whittaker</dc:creator>
+      <dc:creator>Parveen Patel</dc:creator>
+      <dc:creator>Ivan Posva</dc:creator>
+      <dc:creator>Amin Vahdat</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Sanjay Ghemawat, Robert Grandl, Srdjan Petrovic, Michael Whittaker, Parveen Patel, Ivan Posva, Amin Vahdat
+Workshop on Hot Topics in Operating Systems — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sanjay Ghemawat, Robert Grandl, Srdjan Petrovic, Michael Whittaker, Parveen Patel, Ivan Posva, Amin Vahdat<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3593856.3595909">DOI 10.1145/3593856.3595909</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3593856.3595909</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Increased Datacenter Efficiency with Soft Memory</title>
+      <link>https://doi.org/10.1145/3593856.3595902</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3593856.3595902</guid>
+      <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06-22</dc:date>
+      <dc:creator>Megan Frisella</dc:creator>
+      <dc:creator>Shirley Loayza Sanchez</dc:creator>
+      <dc:creator>Malte Schwarzkopf</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Megan Frisella, Shirley Loayza Sanchez, Malte Schwarzkopf
+Workshop on Hot Topics in Operating Systems — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Megan Frisella, Shirley Loayza Sanchez, Malte Schwarzkopf<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3593856.3595902">DOI 10.1145/3593856.3595902</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3593856.3595902</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards a Manageable Intra-Host Network</title>
+      <link>https://doi.org/10.1145/3593856.3595890</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3593856.3595890</guid>
+      <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06-22</dc:date>
+      <dc:creator>Xinhao Kong</dc:creator>
+      <dc:creator>Jiaqi Lou</dc:creator>
+      <dc:creator>Wei Bai</dc:creator>
+      <dc:creator>Nam Sung Kim</dc:creator>
+      <dc:creator>Danyang Zhuo</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Xinhao Kong, Jiaqi Lou, Wei Bai, Nam Sung Kim, Danyang Zhuo
+Workshop on Hot Topics in Operating Systems — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xinhao Kong, Jiaqi Lou, Wei Bai, Nam Sung Kim, Danyang Zhuo<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3593856.3595890">DOI 10.1145/3593856.3595890</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3593856.3595890</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Case for Performance Interfaces for Hardware Accelerators</title>
+      <link>https://doi.org/10.1145/3593856.3595904</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3593856.3595904</guid>
+      <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06-22</dc:date>
+      <dc:creator>Rishabh Iyer</dc:creator>
+      <dc:creator>Jiacheng Ma</dc:creator>
+      <dc:creator>Katerina Argyraki</dc:creator>
+      <dc:creator>George Candea</dc:creator>
+      <dc:creator>Sylvia Ratnasamy</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Rishabh Iyer, Jiacheng Ma, Katerina Argyraki, George Candea, Sylvia Ratnasamy
+Workshop on Hot Topics in Operating Systems — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Rishabh Iyer, Jiacheng Ma, Katerina Argyraki, George Candea, Sylvia Ratnasamy<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3593856.3595904">DOI 10.1145/3593856.3595904</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3593856.3595904</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>System Virtualization for Neural Processing Units</title>
+      <link>https://doi.org/10.1145/3593856.3595912</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3593856.3595912</guid>
+      <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06-22</dc:date>
+      <dc:creator>Yuqi Xue</dc:creator>
+      <dc:creator>Yiqi Liu</dc:creator>
+      <dc:creator>Jian Huang</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Yuqi Xue, Yiqi Liu, Jian Huang
+Workshop on Hot Topics in Operating Systems — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yuqi Xue, Yiqi Liu, Jian Huang<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3593856.3595912">DOI 10.1145/3593856.3595912</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3593856.3595912</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Software-Defined CPU Modes</title>
+      <link>https://doi.org/10.1145/3593856.3595894</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3593856.3595894</guid>
+      <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06-22</dc:date>
+      <dc:creator>Michael Roitzsch</dc:creator>
+      <dc:creator>Till Miemietz</dc:creator>
+      <dc:creator>Christian Von Elm</dc:creator>
+      <dc:creator>Nils Asmussen</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Michael Roitzsch, Till Miemietz, Christian Von Elm, Nils Asmussen
+Workshop on Hot Topics in Operating Systems — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Michael Roitzsch, Till Miemietz, Christian Von Elm, Nils Asmussen<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3593856.3595894">DOI 10.1145/3593856.3595894</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3593856.3595894</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Skadi: Building a Distributed Runtime for Data Systems in Disaggregated Data Centers</title>
+      <link>https://doi.org/10.1145/3593856.3595897</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3593856.3595897</guid>
+      <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06-22</dc:date>
+      <dc:creator>Cunchen Hu</dc:creator>
+      <dc:creator>Chenxi Wang</dc:creator>
+      <dc:creator>Sa Wang</dc:creator>
+      <dc:creator>Ninghui Sun</dc:creator>
+      <dc:creator>Yungang Bao</dc:creator>
+      <dc:creator>Jieru Zhao</dc:creator>
+      <dc:creator>Sanidhya Kashyap</dc:creator>
+      <dc:creator>Pengfei Zuo</dc:creator>
+      <dc:creator>Xusheng Chen</dc:creator>
+      <dc:creator>Liangliang Xu</dc:creator>
+      <dc:creator>Qin Zhang</dc:creator>
+      <dc:creator>Hao Feng</dc:creator>
+      <dc:creator>Yizhou Shan</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Cunchen Hu, Chenxi Wang, Sa Wang, Ninghui Sun, Yungang Bao, Jieru Zhao, Sanidhya Kashyap, Pengfei Zuo, Xusheng Chen, Liangliang Xu, Qin Zhang, Hao Feng
+Workshop on Hot Topics in Operating Systems — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Cunchen Hu, Chenxi Wang, Sa Wang, Ninghui Sun, Yungang Bao, Jieru Zhao, Sanidhya Kashyap, Pengfei Zuo, Xusheng Chen, Liangliang Xu, Qin Zhang, Hao Feng, Yizhou Shan<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3593856.3595897">DOI 10.1145/3593856.3595897</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3593856.3595897</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Putting out the hardware dumpster fire</title>
+      <link>https://doi.org/10.1145/3593856.3595903</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3593856.3595903</guid>
+      <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06-22</dc:date>
+      <dc:creator>Ben Fiedler</dc:creator>
+      <dc:creator>Daniel Schwyn</dc:creator>
+      <dc:creator>Constantin Gierczak-Galle</dc:creator>
+      <dc:creator>David Cock</dc:creator>
+      <dc:creator>Timothy Roscoe</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Ben Fiedler, Daniel Schwyn, Constantin Gierczak-Galle, David Cock, Timothy Roscoe
+Workshop on Hot Topics in Operating Systems — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ben Fiedler, Daniel Schwyn, Constantin Gierczak-Galle, David Cock, Timothy Roscoe<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3593856.3595903">DOI 10.1145/3593856.3595903</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3593856.3595903</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Programming Fully Disaggregated Systems</title>
+      <link>https://doi.org/10.1145/3593856.3595889</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3593856.3595889</guid>
+      <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06-22</dc:date>
+      <dc:creator>Christoph Anneser</dc:creator>
+      <dc:creator>Lukas Vogel</dc:creator>
+      <dc:creator>Ferdinand Gruber</dc:creator>
+      <dc:creator>Maximilian Bandle</dc:creator>
+      <dc:creator>Jana Giceva</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Christoph Anneser, Lukas Vogel, Ferdinand Gruber, Maximilian Bandle, Jana Giceva
+Workshop on Hot Topics in Operating Systems — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Christoph Anneser, Lukas Vogel, Ferdinand Gruber, Maximilian Bandle, Jana Giceva<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3593856.3595889">DOI 10.1145/3593856.3595889</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3593856.3595889</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Prefetching Using Principles of Hippocampal-Neocortical Interaction</title>
+      <link>https://doi.org/10.1145/3593856.3595901</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3593856.3595901</guid>
+      <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06-22</dc:date>
+      <dc:creator>Michael Wu</dc:creator>
+      <dc:creator>Ketaki Joshi</dc:creator>
+      <dc:creator>Andrew Sheinberg</dc:creator>
+      <dc:creator>Guilherme Cox</dc:creator>
+      <dc:creator>Anurag Khandelwal</dc:creator>
+      <dc:creator>Raghavendra Pradyumna Pothukuchi</dc:creator>
+      <dc:creator>Abhishek Bhattacharjee</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Michael Wu, Ketaki Joshi, Andrew Sheinberg, Guilherme Cox, Anurag Khandelwal, Raghavendra Pradyumna Pothukuchi, Abhishek Bhattacharjee
+Workshop on Hot Topics in Operating Systems — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Michael Wu, Ketaki Joshi, Andrew Sheinberg, Guilherme Cox, Anurag Khandelwal, Raghavendra Pradyumna Pothukuchi, Abhishek Bhattacharjee<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3593856.3595901">DOI 10.1145/3593856.3595901</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3593856.3595901</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Out of Hand for Hardware? Within Reach for Software!</title>
+      <link>https://doi.org/10.1145/3593856.3595898</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3593856.3595898</guid>
+      <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06-22</dc:date>
+      <dc:creator>Zhihong Luo</dc:creator>
+      <dc:creator>Silvery Fu</dc:creator>
+      <dc:creator>Emmanuel Amaro</dc:creator>
+      <dc:creator>Amy Ousterhout</dc:creator>
+      <dc:creator>Sylvia Ratnasamy</dc:creator>
+      <dc:creator>Scott Shenker</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Zhihong Luo, Silvery Fu, Emmanuel Amaro, Amy Ousterhout, Sylvia Ratnasamy, Scott Shenker
+Workshop on Hot Topics in Operating Systems — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhihong Luo, Silvery Fu, Emmanuel Amaro, Amy Ousterhout, Sylvia Ratnasamy, Scott Shenker<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3593856.3595898">DOI 10.1145/3593856.3595898</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3593856.3595898</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>NextGen-Malloc: Giving Memory Allocator Its Own Room in the House</title>
+      <link>https://doi.org/10.1145/3593856.3595911</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3593856.3595911</guid>
+      <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06-22</dc:date>
+      <dc:creator>Ruihao Li</dc:creator>
+      <dc:creator>Qinzhe Wu</dc:creator>
+      <dc:creator>Krishna Kavi</dc:creator>
+      <dc:creator>Gayatri Mehta</dc:creator>
+      <dc:creator>Neeraja J. Yadwadkar</dc:creator>
+      <dc:creator>Lizy K. John</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Ruihao Li, Qinzhe Wu, Krishna Kavi, Gayatri Mehta, Neeraja J. Yadwadkar, Lizy K. John
+Workshop on Hot Topics in Operating Systems — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ruihao Li, Qinzhe Wu, Krishna Kavi, Gayatri Mehta, Neeraja J. Yadwadkar, Lizy K. John<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3593856.3595911">DOI 10.1145/3593856.3595911</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3593856.3595911</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Metal: An Open Architecture for Developing Processor Features</title>
+      <link>https://doi.org/10.1145/3593856.3595915</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3593856.3595915</guid>
+      <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06-22</dc:date>
+      <dc:creator>Siyao Zhao</dc:creator>
+      <dc:creator>Ali José Mashtizadeh</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Siyao Zhao, Ali José Mashtizadeh
+Workshop on Hot Topics in Operating Systems — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Siyao Zhao, Ali José Mashtizadeh<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3593856.3595915">DOI 10.1145/3593856.3595915</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3593856.3595915</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Kernel extension verification is untenable</title>
+      <link>https://doi.org/10.1145/3593856.3595892</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3593856.3595892</guid>
+      <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06-22</dc:date>
+      <dc:creator>Jinghao Jia</dc:creator>
+      <dc:creator>Raj Sahu</dc:creator>
+      <dc:creator>Adam Oswald</dc:creator>
+      <dc:creator>Dan Williams</dc:creator>
+      <dc:creator>Michael V. Le</dc:creator>
+      <dc:creator>Tianyin Xu</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Jinghao Jia, Raj Sahu, Adam Oswald, Dan Williams, Michael V. Le, Tianyin Xu
+Workshop on Hot Topics in Operating Systems — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jinghao Jia, Raj Sahu, Adam Oswald, Dan Williams, Michael V. Le, Tianyin Xu<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3593856.3595892">DOI 10.1145/3593856.3595892</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3593856.3595892</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>HotGPT: How to Make Software Documentation More Useful with a Large Language Model?</title>
+      <link>https://doi.org/10.1145/3593856.3595910</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3593856.3595910</guid>
+      <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06-22</dc:date>
+      <dc:creator>Yiming Su</dc:creator>
+      <dc:creator>Chengcheng Wan</dc:creator>
+      <dc:creator>Utsav Sethi</dc:creator>
+      <dc:creator>Shan Lu</dc:creator>
+      <dc:creator>Madan Musuvathi</dc:creator>
+      <dc:creator>Suman Nath</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Yiming Su, Chengcheng Wan, Utsav Sethi, Shan Lu, Madan Musuvathi, Suman Nath
+Workshop on Hot Topics in Operating Systems — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yiming Su, Chengcheng Wan, Utsav Sethi, Shan Lu, Madan Musuvathi, Suman Nath<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3593856.3595910">DOI 10.1145/3593856.3595910</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3593856.3595910</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>FIFO can be Better than LRU: the Power of Lazy Promotion and Quick Demotion</title>
+      <link>https://doi.org/10.1145/3593856.3595887</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3593856.3595887</guid>
+      <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06-22</dc:date>
+      <dc:creator>Juncheng Yang</dc:creator>
+      <dc:creator>Ziyue Qiu</dc:creator>
+      <dc:creator>Yazhuo Zhang</dc:creator>
+      <dc:creator>Yao Yue</dc:creator>
+      <dc:creator>K. V. Rashmi</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Juncheng Yang, Ziyue Qiu, Yazhuo Zhang, Yao Yue, K. V. Rashmi
+Workshop on Hot Topics in Operating Systems — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Juncheng Yang, Ziyue Qiu, Yazhuo Zhang, Yao Yue, K. V. Rashmi<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3593856.3595887">DOI 10.1145/3593856.3595887</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3593856.3595887</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>FBMM: Using the VFS for Extensibility in Kernel Memory Management</title>
+      <link>https://doi.org/10.1145/3593856.3595908</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3593856.3595908</guid>
+      <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06-22</dc:date>
+      <dc:creator>Bijan Tabatabai</dc:creator>
+      <dc:creator>Mark Mansi</dc:creator>
+      <dc:creator>Michael M. Swift</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Bijan Tabatabai, Mark Mansi, Michael M. Swift
+Workshop on Hot Topics in Operating Systems — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Bijan Tabatabai, Mark Mansi, Michael M. Swift<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3593856.3595908">DOI 10.1145/3593856.3595908</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3593856.3595908</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Fabric-Centric Computing</title>
+      <link>https://doi.org/10.1145/3593856.3595907</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3593856.3595907</guid>
+      <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06-22</dc:date>
+      <dc:creator>Ming Liu</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Ming Liu
+Workshop on Hot Topics in Operating Systems — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ming Liu<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3593856.3595907">DOI 10.1145/3593856.3595907</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3593856.3595907</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Executing Shell Scripts in the Wrong Order, Correctly</title>
+      <link>https://doi.org/10.1145/3593856.3595891</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3593856.3595891</guid>
+      <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06-22</dc:date>
+      <dc:creator>Georgios Liargkovas</dc:creator>
+      <dc:creator>Konstantinos Kallas</dc:creator>
+      <dc:creator>Michael Greenberg</dc:creator>
+      <dc:creator>Nikos Vasilakis</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Georgios Liargkovas, Konstantinos Kallas, Michael Greenberg, Nikos Vasilakis
+Workshop on Hot Topics in Operating Systems — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Georgios Liargkovas, Konstantinos Kallas, Michael Greenberg, Nikos Vasilakis<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3593856.3595891">DOI 10.1145/3593856.3595891</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3593856.3595891</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Evolving Operating System Kernels Towards Secure Kernel-Driver Interfaces</title>
+      <link>https://doi.org/10.1145/3593856.3595914</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3593856.3595914</guid>
+      <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06-22</dc:date>
+      <dc:creator>Anton Burtsev</dc:creator>
+      <dc:creator>Vikram Narayanan</dc:creator>
+      <dc:creator>Yongzhe Huang</dc:creator>
+      <dc:creator>Kaiming Huang</dc:creator>
+      <dc:creator>Gang Tan</dc:creator>
+      <dc:creator>Trent Jaeger</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Anton Burtsev, Vikram Narayanan, Yongzhe Huang, Kaiming Huang, Gang Tan, Trent Jaeger
+Workshop on Hot Topics in Operating Systems — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Anton Burtsev, Vikram Narayanan, Yongzhe Huang, Kaiming Huang, Gang Tan, Trent Jaeger<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3593856.3595914">DOI 10.1145/3593856.3595914</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3593856.3595914</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Degrading Data to Save the Planet</title>
+      <link>https://doi.org/10.1145/3593856.3595896</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3593856.3595896</guid>
+      <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06-22</dc:date>
+      <dc:creator>Aviad Zuck</dc:creator>
+      <dc:creator>Donald Porter</dc:creator>
+      <dc:creator>Dan Tsafrir</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Aviad Zuck, Donald Porter, Dan Tsafrir
+Workshop on Hot Topics in Operating Systems — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Aviad Zuck, Donald Porter, Dan Tsafrir<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3593856.3595896">DOI 10.1145/3593856.3595896</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3593856.3595896</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Creating Trust by Abolishing Hierarchies</title>
+      <link>https://doi.org/10.1145/3593856.3595900</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3593856.3595900</guid>
+      <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06-22</dc:date>
+      <dc:creator>Charly Castes</dc:creator>
+      <dc:creator>Adrien Ghosn</dc:creator>
+      <dc:creator>Neelu S. Kalani</dc:creator>
+      <dc:creator>Yuchen Qian</dc:creator>
+      <dc:creator>Marios Kogias</dc:creator>
+      <dc:creator>Mathias Payer</dc:creator>
+      <dc:creator>Edouard Bugnion</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Charly Castes, Adrien Ghosn, Neelu S. Kalani, Yuchen Qian, Marios Kogias, Mathias Payer, Edouard Bugnion
+Workshop on Hot Topics in Operating Systems — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Charly Castes, Adrien Ghosn, Neelu S. Kalani, Yuchen Qian, Marios Kogias, Mathias Payer, Edouard Bugnion<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3593856.3595900">DOI 10.1145/3593856.3595900</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3593856.3595900</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>CPU-free Computing: A Vision with a Blueprint</title>
+      <link>https://doi.org/10.1145/3593856.3595906</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3593856.3595906</guid>
+      <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06-22</dc:date>
+      <dc:creator>Animesh Trivedi</dc:creator>
+      <dc:creator>Marco Spaziani Brunella</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Animesh Trivedi, Marco Spaziani Brunella
+Workshop on Hot Topics in Operating Systems — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Animesh Trivedi, Marco Spaziani Brunella<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3593856.3595906">DOI 10.1145/3593856.3595906</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3593856.3595906</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Beyond isolation: OS verification as a foundation for correct applications</title>
+      <link>https://doi.org/10.1145/3593856.3595899</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3593856.3595899</guid>
+      <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06-22</dc:date>
+      <dc:creator>Matthias Brun</dc:creator>
+      <dc:creator>Reto Achermann</dc:creator>
+      <dc:creator>Tej Chajed</dc:creator>
+      <dc:creator>Jon Howell</dc:creator>
+      <dc:creator>Gerd Zellweger</dc:creator>
+      <dc:creator>Andrea Lattuada</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Matthias Brun, Reto Achermann, Tej Chajed, Jon Howell, Gerd Zellweger, Andrea Lattuada
+Workshop on Hot Topics in Operating Systems — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Matthias Brun, Reto Achermann, Tej Chajed, Jon Howell, Gerd Zellweger, Andrea Lattuada<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3593856.3595899">DOI 10.1145/3593856.3595899</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3593856.3595899</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Automatic Kernel Offload Using BPF</title>
+      <link>https://doi.org/10.1145/3593856.3595888</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3593856.3595888</guid>
+      <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06-22</dc:date>
+      <dc:creator>Farbod Shahinfar</dc:creator>
+      <dc:creator>Sebastiano Miano</dc:creator>
+      <dc:creator>Giuseppe Siracusano</dc:creator>
+      <dc:creator>Roberto Bifulco</dc:creator>
+      <dc:creator>Aurojit Panda</dc:creator>
+      <dc:creator>Gianni Antichi</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Farbod Shahinfar, Sebastiano Miano, Giuseppe Siracusano, Roberto Bifulco, Aurojit Panda, Gianni Antichi
+Workshop on Hot Topics in Operating Systems — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Farbod Shahinfar, Sebastiano Miano, Giuseppe Siracusano, Roberto Bifulco, Aurojit Panda, Gianni Antichi<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3593856.3595888">DOI 10.1145/3593856.3595888</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3593856.3595888</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Access Control for Database Applications: Beyond Policy Enforcement</title>
+      <link>https://doi.org/10.1145/3593856.3595905</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3593856.3595905</guid>
+      <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06-22</dc:date>
+      <dc:creator>Wen Zhang</dc:creator>
+      <dc:creator>Aurojit Panda</dc:creator>
+      <dc:creator>Scott Shenker</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Wen Zhang, Aurojit Panda, Scott Shenker
+Workshop on Hot Topics in Operating Systems — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wen Zhang, Aurojit Panda, Scott Shenker<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3593856.3595905">DOI 10.1145/3593856.3595905</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3593856.3595905</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Zerializer</title>
+      <link>https://doi.org/10.1145/3458336.3465283</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3458336.3465283</guid>
+      <pubDate>Tue, 01 Jun 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-06</dc:date>
+      <dc:creator>Adam Wolnikowski</dc:creator>
+      <dc:creator>Stephen Ibanez</dc:creator>
+      <dc:creator>Jonathan Stone</dc:creator>
+      <dc:creator>Changhoon Kim</dc:creator>
+      <dc:creator>Rajit Manohar</dc:creator>
+      <dc:creator>Robert Soulé</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Adam Wolnikowski, Stephen Ibanez, Jonathan Stone, Changhoon Kim, Rajit Manohar, Robert Soulé
+Workshop on Hot Topics in Operating Systems — 2021 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Adam Wolnikowski, Stephen Ibanez, Jonathan Stone, Changhoon Kim, Rajit Manohar, Robert Soulé<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2021, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3458336.3465283">DOI 10.1145/3458336.3465283</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3458336.3465283</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>We need kernel interposition over the network dataplane</title>
+      <link>https://doi.org/10.1145/3458336.3465281</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3458336.3465281</guid>
+      <pubDate>Tue, 01 Jun 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-06</dc:date>
+      <dc:creator>Hugo Sadok</dc:creator>
+      <dc:creator>Zhipeng Zhao</dc:creator>
+      <dc:creator>Valerie Choung</dc:creator>
+      <dc:creator>Nirav Atre</dc:creator>
+      <dc:creator>Daniel S. Berger</dc:creator>
+      <dc:creator>James C. Hoe</dc:creator>
+      <dc:creator>Aurojit Panda</dc:creator>
+      <dc:creator>Justine Sherry</dc:creator>
+      <category>Workshop on Hot Topics in Operating Systems</category>
+      <description>Authors: Hugo Sadok, Zhipeng Zhao, Valerie Choung, Nirav Atre, Daniel S. Berger, James C. Hoe, Aurojit Panda, Justine Sherry
+Workshop on Hot Topics in Operating Systems — 2021 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hugo Sadok, Zhipeng Zhao, Valerie Choung, Nirav Atre, Daniel S. Berger, James C. Hoe, Aurojit Panda, Justine Sherry<br/><strong>Venue:</strong> Workshop on Hot Topics in Operating Systems (HotOS), 2021, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3458336.3465281">DOI 10.1145/3458336.3465281</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3458336.3465281</prism:doi>
+      <sec:venue>Workshop on Hot Topics in Operating Systems</sec:venue>
+      <sec:acronym>HotOS</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+  </channel>
+</rss>

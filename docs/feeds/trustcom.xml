@@ -1,0 +1,1483 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom) — Research Papers</title>
+    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <description>Individual research papers from IEEE International Conference on Trust, Security and Privacy in Computing and Communications (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/trustcom.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Zero Trust-Based Dynamic and Continuous Access Control for Mobile Devices</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00344</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00344</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Xiaoya Cao</dc:creator>
+      <dc:creator>Zhenya Chen</dc:creator>
+      <dc:creator>Ming Yang</dc:creator>
+      <dc:creator>Xin Wang</dc:creator>
+      <dc:creator>Xiaoming Wu</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Xiaoya Cao, Zhenya Chen, Ming Yang, Xin Wang, Xiaoming Wu
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiaoya Cao, Zhenya Chen, Ming Yang, Xin Wang, Xiaoming Wu<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00344">DOI 10.1109/trustcom66490.2025.00344</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00344</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Zero-Knowledge Quantized Weighted Majority Algorithm</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00024</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00024</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Li Quan</dc:creator>
+      <dc:creator>Xikun Jiang</dc:creator>
+      <dc:creator>Boris Düdder</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Li Quan, Xikun Jiang, Boris Düdder
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Li Quan, Xikun Jiang, Boris Düdder<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00024">DOI 10.1109/trustcom66490.2025.00024</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00024</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Zephyr: Secure and Non-interactive Two-Party Inference for Transformers</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00238</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00238</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Wenchao Liu</dc:creator>
+      <dc:creator>Huiyu Xie</dc:creator>
+      <dc:creator>Tanping Zhou</dc:creator>
+      <dc:creator>Shuo Chen</dc:creator>
+      <dc:creator>Weidong Zhong</dc:creator>
+      <dc:creator>Xiaoyuan Yang</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Wenchao Liu, Huiyu Xie, Tanping Zhou, Shuo Chen, Weidong Zhong, Xiaoyuan Yang
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wenchao Liu, Huiyu Xie, Tanping Zhou, Shuo Chen, Weidong Zhong, Xiaoyuan Yang<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00238">DOI 10.1109/trustcom66490.2025.00238</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00238</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>You May Not Be Your Username: Cross-Market Vendor Alias Attribution with Automatic Multi-Signal Evaluation</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00129</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00129</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Wesley H. Kwan</dc:creator>
+      <dc:creator>Lynn K. Takahashi</dc:creator>
+      <dc:creator>Nathan Pham</dc:creator>
+      <dc:creator>Apurva Sista</dc:creator>
+      <dc:creator>Ericsson Marin</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Wesley H. Kwan, Lynn K. Takahashi, Nathan Pham, Apurva Sista, Ericsson Marin
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wesley H. Kwan, Lynn K. Takahashi, Nathan Pham, Apurva Sista, Ericsson Marin<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00129">DOI 10.1109/trustcom66490.2025.00129</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00129</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>WSDNet: A Dual-Branch Wavelet-Structured Network for Image Forgery Detection</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00328</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00328</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Xiao Ke</dc:creator>
+      <dc:creator>Song Yun</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Xiao Ke, Song Yun
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiao Ke, Song Yun<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00328">DOI 10.1109/trustcom66490.2025.00328</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00328</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Who Appraises the Appraiser? Decentralized Attestation with Partial Appraisal and Aggregated Results</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00138</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00138</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Michael Eckel</dc:creator>
+      <dc:creator>Georgios Gkoktsis</dc:creator>
+      <dc:creator>Markus Horn</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Michael Eckel, Georgios Gkoktsis, Markus Horn
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Michael Eckel, Georgios Gkoktsis, Markus Horn<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00138">DOI 10.1109/trustcom66490.2025.00138</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00138</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>When Voices Deceive: Evaluating and Improving the Robustness of Audio Deepfake Detectors Under Adversarial Attacks</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00029</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00029</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Karla Schäfer</dc:creator>
+      <dc:creator>Leon Ludwig</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Karla Schäfer, Leon Ludwig
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Karla Schäfer, Leon Ludwig<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00029">DOI 10.1109/trustcom66490.2025.00029</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00029</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>VLAH: A Lightweight and Verifiable Framework for Approximate Nearest Neighbor Search in High-Dimensional Space</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00187</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00187</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Yiping Teng</dc:creator>
+      <dc:creator>Yuyao Tang</dc:creator>
+      <dc:creator>Gang Wang</dc:creator>
+      <dc:creator>Shiqing Wang</dc:creator>
+      <dc:creator>Changze Li</dc:creator>
+      <dc:creator>Liang Zhao</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Yiping Teng, Yuyao Tang, Gang Wang, Shiqing Wang, Changze Li, Liang Zhao
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yiping Teng, Yuyao Tang, Gang Wang, Shiqing Wang, Changze Li, Liang Zhao<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00187">DOI 10.1109/trustcom66490.2025.00187</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00187</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Verifiable Outsourced CP-ABE with Authority Audit for Public Computing Devices</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00293</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00293</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Dan Gao</dc:creator>
+      <dc:creator>Huanhuan Xu</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Dan Gao, Huanhuan Xu
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Dan Gao, Huanhuan Xu<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00293">DOI 10.1109/trustcom66490.2025.00293</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00293</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Verifiable and Robust Distributed Deep Learning based on Blockchain Infrastructure</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00237</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00237</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Mikołaj Pietrek</dc:creator>
+      <dc:creator>Łukasz Krzywiecki</dc:creator>
+      <dc:creator>Karol Niczyj</dc:creator>
+      <dc:creator>Witold Karaś</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Mikołaj Pietrek, Łukasz Krzywiecki, Karol Niczyj, Witold Karaś
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mikołaj Pietrek, Łukasz Krzywiecki, Karol Niczyj, Witold Karaś<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00237">DOI 10.1109/trustcom66490.2025.00237</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00237</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>VCR: Fast Private Set Intersection with Improved VOLE and CRT-Batching</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00219</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00219</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Weizhan Jing</dc:creator>
+      <dc:creator>Xiaojun Chen</dc:creator>
+      <dc:creator>Xudong Chen</dc:creator>
+      <dc:creator>Ye Dong</dc:creator>
+      <dc:creator>Yaxi Yang</dc:creator>
+      <dc:creator>Qiang Liu</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Weizhan Jing, Xiaojun Chen, Xudong Chen, Ye Dong, Yaxi Yang, Qiang Liu
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Weizhan Jing, Xiaojun Chen, Xudong Chen, Ye Dong, Yaxi Yang, Qiang Liu<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00219">DOI 10.1109/trustcom66490.2025.00219</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00219</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>VarAgent: LLM-Enhanced Variable Name Recovery in Binaries via Reinforcement Learning and Semantic Fusion</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00025</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00025</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Yuyao Huang</dc:creator>
+      <dc:creator>Hui Shu</dc:creator>
+      <dc:creator>Fei Kang</dc:creator>
+      <dc:creator>Cong Li</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Yuyao Huang, Hui Shu, Fei Kang, Cong Li
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yuyao Huang, Hui Shu, Fei Kang, Cong Li<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00025">DOI 10.1109/trustcom66490.2025.00025</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00025</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Validation of a Governance Framework Supporting Security Controls across Emerging Systems</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00362</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00362</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Maysa Sinan</dc:creator>
+      <dc:creator>Mojtaba Shahin</dc:creator>
+      <dc:creator>Iqbal Gondal</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Maysa Sinan, Mojtaba Shahin, Iqbal Gondal
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Maysa Sinan, Mojtaba Shahin, Iqbal Gondal<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00362">DOI 10.1109/trustcom66490.2025.00362</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00362</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>User Demands Based Multi-Agent Reinforcement Learning Satellite Handover Strategy*</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00191</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00191</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Qiyun Yu</dc:creator>
+      <dc:creator>Yanrong Lu</dc:creator>
+      <dc:creator>Weiwei Jiang</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Qiyun Yu, Yanrong Lu, Weiwei Jiang
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Qiyun Yu, Yanrong Lu, Weiwei Jiang<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00191">DOI 10.1109/trustcom66490.2025.00191</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00191</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Ultra-Reliable Routing Strategy for Large-Scale Optical Free-Space Low Earth Orbit Satellite Networks</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00325</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00325</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Haowen Wu</dc:creator>
+      <dc:creator>Wei Ren</dc:creator>
+      <dc:creator>Yong Wang</dc:creator>
+      <dc:creator>Yan Zhang</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Haowen Wu, Wei Ren, Yong Wang, Yan Zhang
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Haowen Wu, Wei Ren, Yong Wang, Yan Zhang<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00325">DOI 10.1109/trustcom66490.2025.00325</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00325</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TSDAs: Enhanced Statistics-Based Query Recovery in Dynamic Searchable Symmetric Encryption via Probabilistic Modeling</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00172</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00172</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Yikang Fan</dc:creator>
+      <dc:creator>Xiaojie Zhu</dc:creator>
+      <dc:creator>Chi Chen</dc:creator>
+      <dc:creator>Yong Li</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Yikang Fan, Xiaojie Zhu, Chi Chen, Yong Li
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yikang Fan, Xiaojie Zhu, Chi Chen, Yong Li<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00172">DOI 10.1109/trustcom66490.2025.00172</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00172</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TrustMonitor: A Secured Container Framework via Virtualization and Pointer Authentication for Cross-Domain Data Sharing</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00179</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00179</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Xin Wang</dc:creator>
+      <dc:creator>Yulun Song</dc:creator>
+      <dc:creator>Fan Zhang</dc:creator>
+      <dc:creator>Feng Qi</dc:creator>
+      <dc:creator>Yunlong Xie</dc:creator>
+      <dc:creator>Lin Sun</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Xin Wang, Yulun Song, Fan Zhang, Feng Qi, Yunlong Xie, Lin Sun
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xin Wang, Yulun Song, Fan Zhang, Feng Qi, Yunlong Xie, Lin Sun<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00179">DOI 10.1109/trustcom66490.2025.00179</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00179</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TrustMFA: A Privacy-Preserving Multi-Factor Authentication Scheme with Anonymous Credential</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00037</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00037</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Wenjun Zhu</dc:creator>
+      <dc:creator>Jianan Hong</dc:creator>
+      <dc:creator>Shiyao Wang</dc:creator>
+      <dc:creator>Kunling Li</dc:creator>
+      <dc:creator>Kun He</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Wenjun Zhu, Jianan Hong, Shiyao Wang, Kunling Li, Kun He
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wenjun Zhu, Jianan Hong, Shiyao Wang, Kunling Li, Kun He<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00037">DOI 10.1109/trustcom66490.2025.00037</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00037</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TrustIoT: Building Trust in Human-Thing Interactions for Healthcare Systems Using Machine Learning</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00378</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00378</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Abir Al-Ansari</dc:creator>
+      <dc:creator>Kristiaan D’Août</dc:creator>
+      <dc:creator>Valerio Selis</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Abir Al-Ansari, Kristiaan D’Août, Valerio Selis
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Abir Al-Ansari, Kristiaan D’Août, Valerio Selis<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00378">DOI 10.1109/trustcom66490.2025.00378</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00378</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Trust-Aware V2V Charging Coordination via Hierarchical Decision under Mode Uncertainty</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00060</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00060</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Shuohan Liu</dc:creator>
+      <dc:creator>Wei Zhang</dc:creator>
+      <dc:creator>Yue Cao</dc:creator>
+      <dc:creator>Qiang Ni</dc:creator>
+      <dc:creator>Lu Zhang</dc:creator>
+      <dc:creator>Xinyu Li</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Shuohan Liu, Wei Zhang, Yue Cao, Qiang Ni, Lu Zhang, Xinyu Li
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shuohan Liu, Wei Zhang, Yue Cao, Qiang Ni, Lu Zhang, Xinyu Li<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00060">DOI 10.1109/trustcom66490.2025.00060</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00060</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TriDNet: 3D Reconstruction and Generalized Feature Disentanglement for Deepfake Detection</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00168</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00168</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Yaqi Liu</dc:creator>
+      <dc:creator>Hanhan Wang</dc:creator>
+      <dc:creator>Weichen Zhu</dc:creator>
+      <dc:creator>Kunbai Zhang</dc:creator>
+      <dc:creator>Chao Xia</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Yaqi Liu, Hanhan Wang, Weichen Zhu, Kunbai Zhang, Chao Xia
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yaqi Liu, Hanhan Wang, Weichen Zhu, Kunbai Zhang, Chao Xia<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00168">DOI 10.1109/trustcom66490.2025.00168</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00168</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Transfer Learning based Fingerprint Database Reconstruction Scheme in Indoor Location Scenarios</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00394</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00394</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Qian Miao</dc:creator>
+      <dc:creator>Hui Zhang</dc:creator>
+      <dc:creator>Weixin Wang</dc:creator>
+      <dc:creator>Yuanji Shi</dc:creator>
+      <dc:creator>Lihua Yang</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Qian Miao, Hui Zhang, Weixin Wang, Yuanji Shi, Lihua Yang
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Qian Miao, Hui Zhang, Weixin Wang, Yuanji Shi, Lihua Yang<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00394">DOI 10.1109/trustcom66490.2025.00394</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00394</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Traceable and Revocable Key-Policy Attribute-Based Encryption scheme from Lattices</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00221</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00221</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Yanqi Ma</dc:creator>
+      <dc:creator>Yuan Liu</dc:creator>
+      <dc:creator>Yongbin Zhou</dc:creator>
+      <dc:creator>Yiwen Gao</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Yanqi Ma, Yuan Liu, Yongbin Zhou, Yiwen Gao
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yanqi Ma, Yuan Liu, Yongbin Zhou, Yiwen Gao<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00221">DOI 10.1109/trustcom66490.2025.00221</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00221</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards System-of-Systems Bill of Material Solution for Vulnerability Operational Impact Analysis</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00275</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00275</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Lucas Tesson</dc:creator>
+      <dc:creator>Jamal El Hachem</dc:creator>
+      <dc:creator>Patrice Guillou</dc:creator>
+      <dc:creator>Jérémy Buisson</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Lucas Tesson, Jamal El Hachem, Patrice Guillou, Jérémy Buisson
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Lucas Tesson, Jamal El Hachem, Patrice Guillou, Jérémy Buisson<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00275">DOI 10.1109/trustcom66490.2025.00275</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00275</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Stateless Post-Quantum Remote Attestation for IoT Using TPM and DICE</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00350</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00350</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Michael Eckel</dc:creator>
+      <dc:creator>Janik Gorbracht</dc:creator>
+      <dc:creator>Georgios Gkoktsis</dc:creator>
+      <dc:creator>Tobias Kaupat</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Michael Eckel, Janik Gorbracht, Georgios Gkoktsis, Tobias Kaupat
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Michael Eckel, Janik Gorbracht, Georgios Gkoktsis, Tobias Kaupat<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00350">DOI 10.1109/trustcom66490.2025.00350</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00350</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Privacy-Preserving Range Queries with Secure Learned Spatial Index over Encrypted Data</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00049</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00049</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Zuan Wang</dc:creator>
+      <dc:creator>Juntao Lu</dc:creator>
+      <dc:creator>Jiazhuang Wu</dc:creator>
+      <dc:creator>Youliang Tian</dc:creator>
+      <dc:creator>Wei Song</dc:creator>
+      <dc:creator>Qiuxian Li</dc:creator>
+      <dc:creator>Duo Zhang</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Zuan Wang, Juntao Lu, Jiazhuang Wu, Youliang Tian, Wei Song, Qiuxian Li, Duo Zhang
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zuan Wang, Juntao Lu, Jiazhuang Wu, Youliang Tian, Wei Song, Qiuxian Li, Duo Zhang<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00049">DOI 10.1109/trustcom66490.2025.00049</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00049</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Automated and Robust Forensic Event Reconstruction</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00030</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00030</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Lukas Schmidt</dc:creator>
+      <dc:creator>Sebastian Schinzel</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Lukas Schmidt, Sebastian Schinzel
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Lukas Schmidt, Sebastian Schinzel<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00030">DOI 10.1109/trustcom66490.2025.00030</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00030</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards a Deep Understanding and Practical Guideline on the SameSite Policy</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00249</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00249</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Shuang Wu</dc:creator>
+      <dc:creator>Ying Yu</dc:creator>
+      <dc:creator>Yan Liu</dc:creator>
+      <dc:creator>Xiangyu Gao</dc:creator>
+      <dc:creator>Zhe Qu</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Shuang Wu, Ying Yu, Yan Liu, Xiangyu Gao, Zhe Qu
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shuang Wu, Ying Yu, Yan Liu, Xiangyu Gao, Zhe Qu<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00249">DOI 10.1109/trustcom66490.2025.00249</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00249</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Toward Robust Encrypted Traffic Detection via Graph Contrastive Learning</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00056</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00056</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Jiahao Huang</dc:creator>
+      <dc:creator>Mohan Li</dc:creator>
+      <dc:creator>Yanbin Sun</dc:creator>
+      <dc:creator>Yu Jiang</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Jiahao Huang, Mohan Li, Yanbin Sun, Yu Jiang
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jiahao Huang, Mohan Li, Yanbin Sun, Yu Jiang<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00056">DOI 10.1109/trustcom66490.2025.00056</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00056</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TLSA: Transfer Learning Enhanced Link Stealing Attacks on Graph Neural Networks</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00136</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00136</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Zhenkun Jin</dc:creator>
+      <dc:creator>Jiaqi Ma</dc:creator>
+      <dc:creator>Yuanyuan He</dc:creator>
+      <dc:creator>Wei Xiang</dc:creator>
+      <dc:creator>Qiankun Zhang</dc:creator>
+      <dc:creator>Tao Zhang</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Zhenkun Jin, Jiaqi Ma, Yuanyuan He, Wei Xiang, Qiankun Zhang, Tao Zhang
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhenkun Jin, Jiaqi Ma, Yuanyuan He, Wei Xiang, Qiankun Zhang, Tao Zhang<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00136">DOI 10.1109/trustcom66490.2025.00136</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00136</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Theoretical Min-Entropy Bounds for Physical-Layer Key Generation over Weibull Fading Channels</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00063</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00063</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Dongchi Han</dc:creator>
+      <dc:creator>Yuan Ma</dc:creator>
+      <dc:creator>Xianhui Lu</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Dongchi Han, Yuan Ma, Xianhui Lu
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Dongchi Han, Yuan Ma, Xianhui Lu<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00063">DOI 10.1109/trustcom66490.2025.00063</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00063</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Sound of Reduction: Minimal Inputs, Maximal Coverage</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00051</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00051</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Iaroslav Gridin</dc:creator>
+      <dc:creator>Antonis Michalas</dc:creator>
+      <dc:creator>Alejandro Cabrera Aldaya</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Iaroslav Gridin, Antonis Michalas, Alejandro Cabrera Aldaya
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Iaroslav Gridin, Antonis Michalas, Alejandro Cabrera Aldaya<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00051">DOI 10.1109/trustcom66490.2025.00051</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00051</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TeGCN:Temporal Evolution-Aware Trust Evaluation for Dynamic Social Networks</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00297</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00297</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Chunhui Liu</dc:creator>
+      <dc:creator>Geming Xia</dc:creator>
+      <dc:creator>Chaodong Yu</dc:creator>
+      <dc:creator>Yuze Zhang</dc:creator>
+      <dc:creator>Jiawen Wu</dc:creator>
+      <dc:creator>Hongwei Huang</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Chunhui Liu, Geming Xia, Chaodong Yu, Yuze Zhang, Jiawen Wu, Hongwei Huang
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Chunhui Liu, Geming Xia, Chaodong Yu, Yuze Zhang, Jiawen Wu, Hongwei Huang<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00297">DOI 10.1109/trustcom66490.2025.00297</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00297</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TCP-Awareness Augmented Robust TLS Traffic Classification: A Hybrid Deep Learning Approach</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00072</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00072</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Yewa Li</dc:creator>
+      <dc:creator>Yitan Huang</dc:creator>
+      <dc:creator>Bo Jiang</dc:creator>
+      <dc:creator>Zhigang Lu</dc:creator>
+      <dc:creator>Zelin Cui</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Yewa Li, Yitan Huang, Bo Jiang, Zhigang Lu, Zelin Cui
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yewa Li, Yitan Huang, Bo Jiang, Zhigang Lu, Zelin Cui<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00072">DOI 10.1109/trustcom66490.2025.00072</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00072</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Targeted and Transferable Adversarial Attacks on Large Vision-Language Models via Two-Stage Region-Specific Perturbations</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00039</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00039</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Zhuoran Wang</dc:creator>
+      <dc:creator>Jiawei Zhao</dc:creator>
+      <dc:creator>Liang Zhang</dc:creator>
+      <dc:creator>Zheng Wang</dc:creator>
+      <dc:creator>Yining Hu</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Zhuoran Wang, Jiawei Zhao, Liang Zhang, Zheng Wang, Yining Hu
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhuoran Wang, Jiawei Zhao, Liang Zhang, Zheng Wang, Yining Hu<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00039">DOI 10.1109/trustcom66490.2025.00039</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00039</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TAR – PCH: Traceable and Revocable Blockchain Rewriting via Partial Policy-Hiding Chameleon Hashing under Cloud Assistance</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00267</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00267</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Lifeng Guo</dc:creator>
+      <dc:creator>Jingjing Xie</dc:creator>
+      <dc:creator>Runtao Zhang</dc:creator>
+      <dc:creator>Wei-Chuen Yau</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Lifeng Guo, Jingjing Xie, Runtao Zhang, Wei-Chuen Yau
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Lifeng Guo, Jingjing Xie, Runtao Zhang, Wei-Chuen Yau<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00267">DOI 10.1109/trustcom66490.2025.00267</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00267</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>T2F2L: Towards Trustworthy Fairness in Federated Learning Through A Verifiable Approach</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00048</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00048</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Ghazaleh Keshavarzkalhori</dc:creator>
+      <dc:creator>Cristina Pérez-Solà</dc:creator>
+      <dc:creator>Guillermo Navarro-Arribas</dc:creator>
+      <dc:creator>Jordi Herrera-Joancomartí</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Ghazaleh Keshavarzkalhori, Cristina Pérez-Solà, Guillermo Navarro-Arribas, Jordi Herrera-Joancomartí
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ghazaleh Keshavarzkalhori, Cristina Pérez-Solà, Guillermo Navarro-Arribas, Jordi Herrera-Joancomartí<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00048">DOI 10.1109/trustcom66490.2025.00048</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00048</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SwCC: A Swapped-Contrastive Clustering Learning for Few-shot Website Fingerprinting Attacks</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00213</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00213</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Jing Bai</dc:creator>
+      <dc:creator>Gaopeng Gou</dc:creator>
+      <dc:creator>Zheyuan Gu</dc:creator>
+      <dc:creator>Wenqi Dong</dc:creator>
+      <dc:creator>Gang Xiong</dc:creator>
+      <dc:creator>Zhen Li</dc:creator>
+      <dc:creator>Zhenzhen Li</dc:creator>
+      <dc:creator>Qingya Yang</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Jing Bai, Gaopeng Gou, Zheyuan Gu, Wenqi Dong, Gang Xiong, Zhen Li, Zhenzhen Li, Qingya Yang
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jing Bai, Gaopeng Gou, Zheyuan Gu, Wenqi Dong, Gang Xiong, Zhen Li, Zhenzhen Li, Qingya Yang<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00213">DOI 10.1109/trustcom66490.2025.00213</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00213</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>STAR-Shield: Self-Tuning Adaptive Rules for Web Application Firewall-as-a-Service via Multiple Large Language Models</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00228</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00228</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Letian Sha</dc:creator>
+      <dc:creator>Lei Xue</dc:creator>
+      <dc:creator>Nan Yi</dc:creator>
+      <dc:creator>Fu Xiao</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Letian Sha, Lei Xue, Nan Yi, Fu Xiao
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Letian Sha, Lei Xue, Nan Yi, Fu Xiao<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00228">DOI 10.1109/trustcom66490.2025.00228</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00228</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SSRCorr: A Self-Supervised Robust Flow Representation Learning Framework for Flow Correlation Attacks on Tor</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00247</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00247</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Chen Chen</dc:creator>
+      <dc:creator>Mengyan Liu</dc:creator>
+      <dc:creator>Zhong Guan</dc:creator>
+      <dc:creator>Yaochen Ren</dc:creator>
+      <dc:creator>Yanbo Wu</dc:creator>
+      <dc:creator>Yangyang Guan</dc:creator>
+      <dc:creator>Zhen Li</dc:creator>
+      <dc:creator>Gaopeng Gou</dc:creator>
+      <dc:creator>Junzheng Shi</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Chen Chen, Mengyan Liu, Zhong Guan, Yaochen Ren, Yanbo Wu, Yangyang Guan, Zhen Li, Gaopeng Gou, Junzheng Shi
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Chen Chen, Mengyan Liu, Zhong Guan, Yaochen Ren, Yanbo Wu, Yangyang Guan, Zhen Li, Gaopeng Gou, Junzheng Shi<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00247">DOI 10.1109/trustcom66490.2025.00247</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00247</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SPPF: A Speech-Semantic and Privacy-Preserving Framework with Prompt-Tuning Large Language Models</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00052</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00052</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Ben Niu</dc:creator>
+      <dc:creator>Tiantian Kong</dc:creator>
+      <dc:creator>Yuqiao Hou</dc:creator>
+      <dc:creator>Bohao Li</dc:creator>
+      <dc:creator>Guoli Zhao</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Ben Niu, Tiantian Kong, Yuqiao Hou, Bohao Li, Guoli Zhao
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ben Niu, Tiantian Kong, Yuqiao Hou, Bohao Li, Guoli Zhao<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00052">DOI 10.1109/trustcom66490.2025.00052</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00052</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SPFuzz: Program-State-Aware Fuzzing for Mail Protocols</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00313</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00313</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Hangzhou Fei</dc:creator>
+      <dc:creator>Xiaobing Xiong</dc:creator>
+      <dc:creator>Hui Shu</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Hangzhou Fei, Xiaobing Xiong, Hui Shu
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hangzhou Fei, Xiaobing Xiong, Hui Shu<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00313">DOI 10.1109/trustcom66490.2025.00313</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00313</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Solving Small LWE Instances with the Dropping Meet-in-the-Middle Algorithm</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00087</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00087</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Xiaofei Tong</dc:creator>
+      <dc:creator>Jingguo Bi</dc:creator>
+      <dc:creator>Shuwen Luo</dc:creator>
+      <dc:creator>Licheng Wang</dc:creator>
+      <dc:creator>Lixiang Li</dc:creator>
+      <dc:creator>Lin Wang</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Xiaofei Tong, Jingguo Bi, Shuwen Luo, Licheng Wang, Lixiang Li, Lin Wang
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiaofei Tong, Jingguo Bi, Shuwen Luo, Licheng Wang, Lixiang Li, Lin Wang<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00087">DOI 10.1109/trustcom66490.2025.00087</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00087</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SoK: Credential-Based Trust Management in Decentralized Ledger Systems</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00197</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00197</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Yanna Jiang</dc:creator>
+      <dc:creator>Haiyu Deng</dc:creator>
+      <dc:creator>Qin Wang</dc:creator>
+      <dc:creator>Guangsheng Yu</dc:creator>
+      <dc:creator>Xu Wang</dc:creator>
+      <dc:creator>Yilin Sai</dc:creator>
+      <dc:creator>Shiping Chen</dc:creator>
+      <dc:creator>Wei Ni</dc:creator>
+      <dc:creator>Ren Ping Liu</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Yanna Jiang, Haiyu Deng, Qin Wang, Guangsheng Yu, Xu Wang, Yilin Sai, Shiping Chen, Wei Ni, Ren Ping Liu
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yanna Jiang, Haiyu Deng, Qin Wang, Guangsheng Yu, Xu Wang, Yilin Sai, Shiping Chen, Wei Ni, Ren Ping Liu<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00197">DOI 10.1109/trustcom66490.2025.00197</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00197</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SERA: Semantic Entity Recognition and Alignment for Threat Intelligence Representation</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00198</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00198</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Xinyu Liu</dc:creator>
+      <dc:creator>Tianbo Wang</dc:creator>
+      <dc:creator>Chunhe Xia</dc:creator>
+      <dc:creator>Yingming Zeng</dc:creator>
+      <dc:creator>Ruidong Wang</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Xinyu Liu, Tianbo Wang, Chunhe Xia, Yingming Zeng, Ruidong Wang
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xinyu Liu, Tianbo Wang, Chunhe Xia, Yingming Zeng, Ruidong Wang<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00198">DOI 10.1109/trustcom66490.2025.00198</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00198</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SemiFlow: Website Fingerprinting Using Semi-Supervised Learning</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00294</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00294</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Shanpeng Lv</dc:creator>
+      <dc:creator>Ying Yang</dc:creator>
+      <dc:creator>Yuling Huang</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Shanpeng Lv, Ying Yang, Yuling Huang
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shanpeng Lv, Ying Yang, Yuling Huang<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00294">DOI 10.1109/trustcom66490.2025.00294</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00294</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Semantic-Graph-Indistinguishability: A Novel Approach to Location Privacy Protection Under Road Networks</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00366</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00366</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Sai Wang</dc:creator>
+      <dc:creator>Huijuan Lian</dc:creator>
+      <dc:creator>Lei Shi</dc:creator>
+      <dc:creator>Gaolei Li</dc:creator>
+      <dc:creator>Yan Cao</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Sai Wang, Huijuan Lian, Lei Shi, Gaolei Li, Yan Cao
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sai Wang, Huijuan Lian, Lei Shi, Gaolei Li, Yan Cao<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00366">DOI 10.1109/trustcom66490.2025.00366</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00366</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SEMA: A Structural Entropy Guided Multimodal Framework for Adversarial Face Attacks</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00155</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00155</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Ruixin Song</dc:creator>
+      <dc:creator>Youliang Tian</dc:creator>
+      <dc:creator>Mengqian Li</dc:creator>
+      <dc:creator>Ze Yang</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Ruixin Song, Youliang Tian, Mengqian Li, Ze Yang
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ruixin Song, Youliang Tian, Mengqian Li, Ze Yang<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00155">DOI 10.1109/trustcom66490.2025.00155</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00155</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Security Risks of Transpiling C Programs to Rust</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00217</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00217</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Si Wu</dc:creator>
+      <dc:creator>Huyao Yang</dc:creator>
+      <dc:creator>Baojian Hua</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Si Wu, Huyao Yang, Baojian Hua
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Si Wu, Huyao Yang, Baojian Hua<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00217">DOI 10.1109/trustcom66490.2025.00217</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00217</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Security of LLM Agents: A Case Study Approach</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00226</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00226</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Casey Fan</dc:creator>
+      <dc:creator>Diyana Tial</dc:creator>
+      <dc:creator>Vladislav Dubrovenski</dc:creator>
+      <dc:creator>Mengtao Zhang</dc:creator>
+      <dc:creator>Yugyung Lee</dc:creator>
+      <dc:creator>Dianxiang Xu</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Casey Fan, Diyana Tial, Vladislav Dubrovenski, Mengtao Zhang, Yugyung Lee, Dianxiang Xu
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Casey Fan, Diyana Tial, Vladislav Dubrovenski, Mengtao Zhang, Yugyung Lee, Dianxiang Xu<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00226">DOI 10.1109/trustcom66490.2025.00226</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00226</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Secure Non-Interactive Authentication in Satellite Networks Using Time Lock Encryption</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00222</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00222</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Xinhong Hei</dc:creator>
+      <dc:creator>Xi Zuo</dc:creator>
+      <dc:creator>Yichuan Wang</dc:creator>
+      <dc:creator>Mengjie Tian</dc:creator>
+      <dc:creator>YanHua Feng</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Xinhong Hei, Xi Zuo, Yichuan Wang, Mengjie Tian, YanHua Feng
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xinhong Hei, Xi Zuo, Yichuan Wang, Mengjie Tian, YanHua Feng<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00222">DOI 10.1109/trustcom66490.2025.00222</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00222</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Secure Computation Scheme for the Intersection Area of Polygons Resistant to Malicious Participants</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00381</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00381</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Xin Liu</dc:creator>
+      <dc:creator>Anyang Qi</dc:creator>
+      <dc:creator>Lanying Liang</dc:creator>
+      <dc:creator>Dan Luo</dc:creator>
+      <dc:creator>Yuchen Zhang</dc:creator>
+      <dc:creator>Wei Ye</dc:creator>
+      <dc:creator>Baohua Zhang</dc:creator>
+      <dc:creator>Yu Gu</dc:creator>
+      <dc:creator>Gang Xu</dc:creator>
+      <dc:creator>Xiubo Chen</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Xin Liu, Anyang Qi, Lanying Liang, Dan Luo, Yuchen Zhang, Wei Ye, Baohua Zhang, Yu Gu, Gang Xu, Xiubo Chen
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xin Liu, Anyang Qi, Lanying Liang, Dan Luo, Yuchen Zhang, Wei Ye, Baohua Zhang, Yu Gu, Gang Xu, Xiubo Chen<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00381">DOI 10.1109/trustcom66490.2025.00381</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00381</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Secure Communication Protocols and Video Streaming Demonstrations in Open RAN through DTLS and LKH</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00074</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00074</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Sudarson Karmaker</dc:creator>
+      <dc:creator>Haitham Cruickshank</dc:creator>
+      <dc:creator>Mohammad Shojafar</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Sudarson Karmaker, Haitham Cruickshank, Mohammad Shojafar
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sudarson Karmaker, Haitham Cruickshank, Mohammad Shojafar<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00074">DOI 10.1109/trustcom66490.2025.00074</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00074</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SCodeGen: A Real-Time Trustworthy Constrained Decoding Framework for Secure Code Generation with LLMs</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00061</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00061</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Muzi Qu</dc:creator>
+      <dc:creator>Jie Liu</dc:creator>
+      <dc:creator>Liangyi Kang</dc:creator>
+      <dc:creator>Shuyi Ling</dc:creator>
+      <dc:creator>Shuai Wang</dc:creator>
+      <dc:creator>Dan Ye</dc:creator>
+      <dc:creator>Tao Huang</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Muzi Qu, Jie Liu, Liangyi Kang, Shuyi Ling, Shuai Wang, Dan Ye, Tao Huang
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Muzi Qu, Jie Liu, Liangyi Kang, Shuyi Ling, Shuai Wang, Dan Ye, Tao Huang<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00061">DOI 10.1109/trustcom66490.2025.00061</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00061</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Scalable Private k-Nearest Neighbors Search Based on Secret Sharing</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00121</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00121</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Peizhao Zhou</dc:creator>
+      <dc:creator>Lihai Nie</dc:creator>
+      <dc:creator>Zheli Liu</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Peizhao Zhou, Lihai Nie, Zheli Liu
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Peizhao Zhou, Lihai Nie, Zheli Liu<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00121">DOI 10.1109/trustcom66490.2025.00121</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00121</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Scalable Distance-aware Fuzzy Private Set Intersection</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00050</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00050</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Zhenyu Xiong</dc:creator>
+      <dc:creator>Kai Chen</dc:creator>
+      <dc:creator>Xingwei Ren</dc:creator>
+      <dc:creator>Yongqiang Li</dc:creator>
+      <dc:creator>Mingsheng Wang</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Zhenyu Xiong, Kai Chen, Xingwei Ren, Yongqiang Li, Mingsheng Wang
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhenyu Xiong, Kai Chen, Xingwei Ren, Yongqiang Li, Mingsheng Wang<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00050">DOI 10.1109/trustcom66490.2025.00050</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00050</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SATA: A Distributed Stealthy and Persistent Backdoor Attack via Trigger Association in Federated Learning</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00306</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00306</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Xin Ai</dc:creator>
+      <dc:creator>Yang Cao</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Xin Ai, Yang Cao
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xin Ai, Yang Cao<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00306">DOI 10.1109/trustcom66490.2025.00306</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00306</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SafeMLLM: Extending Safety Alignment from Single-Modal LLMs to Multimodal LLMs</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00169</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00169</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Di Jiang</dc:creator>
+      <dc:creator>Xiaojie Zhu</dc:creator>
+      <dc:creator>Chi Chen</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Di Jiang, Xiaojie Zhu, Chi Chen
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Di Jiang, Xiaojie Zhu, Chi Chen<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00169">DOI 10.1109/trustcom66490.2025.00169</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00169</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Rusty: Effectively Detecting Multilingual Rust Memory Bugs with Interprocedural Static Analysis</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00091</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00091</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Mingliang Liu</dc:creator>
+      <dc:creator>Baojian Hua</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Mingliang Liu, Baojian Hua
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mingliang Liu, Baojian Hua<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00091">DOI 10.1109/trustcom66490.2025.00091</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00091</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>RuDyna: Towards A Dynamic Analysis Framework for Rust</title>
+      <link>https://doi.org/10.1109/trustcom66490.2025.00085</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/trustcom66490.2025.00085</guid>
+      <pubDate>Fri, 14 Nov 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-11-14</dc:date>
+      <dc:creator>Shanlin Deng</dc:creator>
+      <dc:creator>Baojian Hua</dc:creator>
+      <category>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</category>
+      <description>Authors: Shanlin Deng, Baojian Hua
+IEEE International Conference on Trust, Security and Privacy in Computing and Communications — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shanlin Deng, Baojian Hua<br/><strong>Venue:</strong> IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/trustcom66490.2025.00085">DOI 10.1109/trustcom66490.2025.00085</a></p>]]></content:encoded>
+      <prism:doi>10.1109/trustcom66490.2025.00085</prism:doi>
+      <sec:venue>IEEE International Conference on Trust, Security and Privacy in Computing and Communications</sec:venue>
+      <sec:acronym>TrustCom</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+  </channel>
+</rss>

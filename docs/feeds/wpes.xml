@@ -1,0 +1,1432 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ACM Workshop on Privacy in the Electronic Society (WPES) — Research Papers</title>
+    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <description>Individual research papers from ACM Workshop on Privacy in the Electronic Society (a security/systems/software research workshop), aggregated by the Security Research Papers aggregator.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/wpes.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Verifiable Blind Pseudonymization via Polymorphic Encryption Using Zero-Knowledge Proofs</title>
+      <link>https://doi.org/10.1145/3847192.3847358</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847358</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Job Doesburg</dc:creator>
+      <dc:creator>Bernard van Gastel</dc:creator>
+      <dc:creator>Erik Poll</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Job Doesburg, Bernard van Gastel, Erik Poll
+ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Job Doesburg, Bernard van Gastel, Erik Poll<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3847192.3847358">DOI 10.1145/3847192.3847358</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3847192.3847358</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Toward Privacy-Preserving Crowd-Flow Estimation Based on Camera Detections</title>
+      <link>https://doi.org/10.1145/3847192.3847372</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847372</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Fatemeh Marzani</dc:creator>
+      <dc:creator>Thijs van Ede</dc:creator>
+      <dc:creator>Geert Heijenk</dc:creator>
+      <dc:creator>Maarten van Steen</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Fatemeh Marzani, Thijs van Ede, Geert Heijenk, Maarten van Steen
+ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Fatemeh Marzani, Thijs van Ede, Geert Heijenk, Maarten van Steen<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3847192.3847372">DOI 10.1145/3847192.3847372</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3847192.3847372</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Supporting Private and Efficient Consumer Requests to Data Brokers</title>
+      <link>https://doi.org/10.1145/3847192.3847365</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847365</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Elina van Kempen</dc:creator>
+      <dc:creator>Pavel Frolikov</dc:creator>
+      <dc:creator>Chloe Georgiou</dc:creator>
+      <dc:creator>Gene Tsudik</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Elina van Kempen, Pavel Frolikov, Chloe Georgiou, Gene Tsudik
+ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Elina van Kempen, Pavel Frolikov, Chloe Georgiou, Gene Tsudik<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3847192.3847365">DOI 10.1145/3847192.3847365</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3847192.3847365</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Sociotechnical Aspects of Tor Relay Rejection</title>
+      <link>https://doi.org/10.1145/3847192.3847370</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847370</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Jules Dejaeghere</dc:creator>
+      <dc:creator>Lionel Goffaux</dc:creator>
+      <dc:creator>Pierre Luycx</dc:creator>
+      <dc:creator>Hosam Elkoulak</dc:creator>
+      <dc:creator>Florentin Rochet</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Jules Dejaeghere, Lionel Goffaux, Pierre Luycx, Hosam Elkoulak, Florentin Rochet
+ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jules Dejaeghere, Lionel Goffaux, Pierre Luycx, Hosam Elkoulak, Florentin Rochet<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3847192.3847370">DOI 10.1145/3847192.3847370</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3847192.3847370</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Side Attack: Off-Path Website Fingerprinting via Cross-Circuit Interference in Tor</title>
+      <link>https://doi.org/10.1145/3847192.3847375</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847375</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Mohamed Farrag Gad</dc:creator>
+      <dc:creator>Sebastian Pahl</dc:creator>
+      <dc:creator>Stefan Gast</dc:creator>
+      <dc:creator>Daniel Gruss</dc:creator>
+      <dc:creator>Florian Adamsky</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Mohamed Farrag Gad, Sebastian Pahl, Stefan Gast, Daniel Gruss, Florian Adamsky
+ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mohamed Farrag Gad, Sebastian Pahl, Stefan Gast, Daniel Gruss, Florian Adamsky<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3847192.3847375">DOI 10.1145/3847192.3847375</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3847192.3847375</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Self-Defeating Privacy: Privacy Coins as a Blockchain Liability</title>
+      <link>https://doi.org/10.1145/3847192.3847362</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847362</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Danielle Movsowitz Davidow</dc:creator>
+      <dc:creator>Eran Toch</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Danielle Movsowitz Davidow, Eran Toch
+ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Danielle Movsowitz Davidow, Eran Toch<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3847192.3847362">DOI 10.1145/3847192.3847362</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3847192.3847362</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Rethinking Anonymity Claims in Synthetic Data Generation: A Model-Centric Privacy Attack Perspective</title>
+      <link>https://doi.org/10.1145/3847192.3847359</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847359</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Georgi Ganev</dc:creator>
+      <dc:creator>Emiliano De Cristofaro</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Georgi Ganev, Emiliano De Cristofaro
+ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Georgi Ganev, Emiliano De Cristofaro<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3847192.3847359">DOI 10.1145/3847192.3847359</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3847192.3847359</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Recovering GTP-U Secrets behind NAT for Practical 5G Network Attacks</title>
+      <link>https://doi.org/10.1145/3847192.3847360</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847360</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Wei Lin</dc:creator>
+      <dc:creator>Binbin Chen</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Wei Lin, Binbin Chen
+ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wei Lin, Binbin Chen<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3847192.3847360">DOI 10.1145/3847192.3847360</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3847192.3847360</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Punching Down: Deflation Attacks on the Tor Network</title>
+      <link>https://doi.org/10.1145/3847192.3847374</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847374</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Ran Tao</dc:creator>
+      <dc:creator>Ryan Wails</dc:creator>
+      <dc:creator>Cameron Daly</dc:creator>
+      <dc:creator>James Trombo</dc:creator>
+      <dc:creator>Micah Sherr</dc:creator>
+      <dc:creator>Benjamin E. Ujcich</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Ran Tao, Ryan Wails, Cameron Daly, James Trombo, Micah Sherr, Benjamin E. Ujcich
+ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ran Tao, Ryan Wails, Cameron Daly, James Trombo, Micah Sherr, Benjamin E. Ujcich<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3847192.3847374">DOI 10.1145/3847192.3847374</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3847192.3847374</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Private SCT Auditing, Revisited</title>
+      <link>https://doi.org/10.1145/3847192.3847363</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847363</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Lena Heimberger</dc:creator>
+      <dc:creator>Christopher Patton</dc:creator>
+      <dc:creator>Bas Westerbaan</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Lena Heimberger, Christopher Patton, Bas Westerbaan
+ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Lena Heimberger, Christopher Patton, Bas Westerbaan<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3847192.3847363">DOI 10.1145/3847192.3847363</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3847192.3847363</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Out of Tune: How Different Fine-Tuning Methods Affect Information Security</title>
+      <link>https://doi.org/10.1145/3847192.3847356</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847356</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Joseph Moretto</dc:creator>
+      <dc:creator>Hunter Moore</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Joseph Moretto, Hunter Moore
+ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Joseph Moretto, Hunter Moore<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3847192.3847356">DOI 10.1145/3847192.3847356</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3847192.3847356</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Neural Architecture Search for Adaptive Website Fingerprinting</title>
+      <link>https://doi.org/10.1145/3847192.3847366</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847366</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Gurjot Singh</dc:creator>
+      <dc:creator>Rob Jansen</dc:creator>
+      <dc:creator>Diogo Barradas</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Gurjot Singh, Rob Jansen, Diogo Barradas
+ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Gurjot Singh, Rob Jansen, Diogo Barradas<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3847192.3847366">DOI 10.1145/3847192.3847366</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3847192.3847366</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Multidimensional Evaluation of LLM-Generated MPC Programs</title>
+      <link>https://doi.org/10.1145/3847192.3847379</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847379</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Kou Matsuda</dc:creator>
+      <dc:creator>Kana Shimizu</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Kou Matsuda, Kana Shimizu
+ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kou Matsuda, Kana Shimizu<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3847192.3847379">DOI 10.1145/3847192.3847379</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3847192.3847379</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Modular Traffic Shaping for Censorship Evasion</title>
+      <link>https://doi.org/10.1145/3847192.3847369</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847369</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Aaron Johnson</dc:creator>
+      <dc:creator>Rob Jansen</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Aaron Johnson, Rob Jansen
+ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Aaron Johnson, Rob Jansen<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3847192.3847369">DOI 10.1145/3847192.3847369</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3847192.3847369</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Making Sense of Consent: A Feasibility Study on Simplifying Cookie Banners with Plain Language</title>
+      <link>https://doi.org/10.1145/3847192.3847364</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847364</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Minela Bećirović</dc:creator>
+      <dc:creator>Ha Dao</dc:creator>
+      <dc:creator>Mannat Kaur</dc:creator>
+      <dc:creator>Martin Johns</dc:creator>
+      <dc:creator>Alexandra Dirksen</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Minela Bećirović, Ha Dao, Mannat Kaur, Martin Johns, Alexandra Dirksen
+ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Minela Bećirović, Ha Dao, Mannat Kaur, Martin Johns, Alexandra Dirksen<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3847192.3847364">DOI 10.1145/3847192.3847364</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3847192.3847364</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Machine-in-the-Tunnel: Practical Connection Inference, DNS Injection, and Defenses for Modern VPNs</title>
+      <link>https://doi.org/10.1145/3847192.3847368</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847368</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Beau Kujath</dc:creator>
+      <dc:creator>William J. Tolley</dc:creator>
+      <dc:creator>Jedidiah R. Crandall</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Beau Kujath, William J. Tolley, Jedidiah R. Crandall
+ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Beau Kujath, William J. Tolley, Jedidiah R. Crandall<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3847192.3847368">DOI 10.1145/3847192.3847368</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3847192.3847368</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Machination: An Application-Agnostic Framework for Black-Box WebRTC Testing</title>
+      <link>https://doi.org/10.1145/3847192.3847355</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847355</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Nico Heitmann</dc:creator>
+      <dc:creator>Lukas Knittel</dc:creator>
+      <dc:creator>Juraj Somorovsky</dc:creator>
+      <dc:creator>Jörg Schwenk</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Nico Heitmann, Lukas Knittel, Juraj Somorovsky, Jörg Schwenk
+ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Nico Heitmann, Lukas Knittel, Juraj Somorovsky, Jörg Schwenk<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3847192.3847355">DOI 10.1145/3847192.3847355</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3847192.3847355</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Leaked in Translation: Measuring and Mitigating Sensitive Data Exposure to Third-Party Services via Browser-Based Translation</title>
+      <link>https://doi.org/10.1145/3847192.3847371</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847371</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Tianlang Xie</dc:creator>
+      <dc:creator>Xavier de Carné de Carnavalet</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Tianlang Xie, Xavier de Carné de Carnavalet
+ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tianlang Xie, Xavier de Carné de Carnavalet<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3847192.3847371">DOI 10.1145/3847192.3847371</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3847192.3847371</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>JsRipper: Enabling In-Browser, Signature-Based Tracking Function Detection and Blocking</title>
+      <link>https://doi.org/10.1145/3847192.3847354</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847354</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Romain Fouquet</dc:creator>
+      <dc:creator>Pierre Laperdrix</dc:creator>
+      <dc:creator>Romain Rouvoy</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Romain Fouquet, Pierre Laperdrix, Romain Rouvoy
+ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Romain Fouquet, Pierre Laperdrix, Romain Rouvoy<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3847192.3847354">DOI 10.1145/3847192.3847354</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3847192.3847354</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>It's Not Just a Phase: Understanding Function Dependence in MPC Preprocessing</title>
+      <link>https://doi.org/10.1145/3847192.3847357</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847357</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Andreas Brüggemann</dc:creator>
+      <dc:creator>Kasra Edalatnejad</dc:creator>
+      <dc:creator>Jan Filipp</dc:creator>
+      <dc:creator>Philipp Kusterer</dc:creator>
+      <dc:creator>Thomas Schneider</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Andreas Brüggemann, Kasra Edalatnejad, Jan Filipp, Philipp Kusterer, Thomas Schneider
+ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Andreas Brüggemann, Kasra Edalatnejad, Jan Filipp, Philipp Kusterer, Thomas Schneider<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3847192.3847357">DOI 10.1145/3847192.3847357</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3847192.3847357</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Homomorphic Functional Encryption: Trustless Key Derivation for Functional Encryption</title>
+      <link>https://doi.org/10.1145/3847192.3847377</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847377</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Camille Nuoskala</dc:creator>
+      <dc:creator>Hossein Abdinasibfar</dc:creator>
+      <dc:creator>Mélina Hadjeres</dc:creator>
+      <dc:creator>Antonis Michalas</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Camille Nuoskala, Hossein Abdinasibfar, Mélina Hadjeres, Antonis Michalas
+ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Camille Nuoskala, Hossein Abdinasibfar, Mélina Hadjeres, Antonis Michalas<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3847192.3847377">DOI 10.1145/3847192.3847377</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3847192.3847377</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Going Faster: Privacy-Preserving Shortest Paths from Start to End</title>
+      <link>https://doi.org/10.1145/3847192.3847373</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847373</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Vincent Ehrmanntraut</dc:creator>
+      <dc:creator>Ulrike Meyer</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Vincent Ehrmanntraut, Ulrike Meyer
+ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Vincent Ehrmanntraut, Ulrike Meyer<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3847192.3847373">DOI 10.1145/3847192.3847373</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3847192.3847373</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>GAZE leak: Passcode Inference Against Eye-tracking XR Devices Through External Observation</title>
+      <link>https://doi.org/10.1145/3847192.3847361</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847361</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Hwanjo Heo</dc:creator>
+      <dc:creator>Junhee Lee</dc:creator>
+      <dc:creator>Jinwoo Kim</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Hwanjo Heo, Junhee Lee, Jinwoo Kim
+ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hwanjo Heo, Junhee Lee, Jinwoo Kim<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3847192.3847361">DOI 10.1145/3847192.3847361</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3847192.3847361</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>From Permissionless to Permission-Based Fingerprinting: Quantifying the Impact of Android Permissions on Device Fingerprinting</title>
+      <link>https://doi.org/10.1145/3847192.3847378</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847378</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Sihem Bouhenniche</dc:creator>
+      <dc:creator>Pierre Laperdrix</dc:creator>
+      <dc:creator>Walter Rudametkin</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Sihem Bouhenniche, Pierre Laperdrix, Walter Rudametkin
+ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sihem Bouhenniche, Pierre Laperdrix, Walter Rudametkin<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3847192.3847378">DOI 10.1145/3847192.3847378</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3847192.3847378</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Comparing Privacy-Preserving Revocation for the EUDI Wallet</title>
+      <link>https://doi.org/10.1145/3847192.3847376</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847376</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Andrea Flamini</dc:creator>
+      <dc:creator>Anja Lehmann</dc:creator>
+      <dc:creator>Giada Sciarretta</dc:creator>
+      <dc:creator>Mario Scuro</dc:creator>
+      <dc:creator>Nicola Smaniotto</dc:creator>
+      <dc:creator>Alessandro Tomasi</dc:creator>
+      <dc:creator>Silvio Ranise</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Andrea Flamini, Anja Lehmann, Giada Sciarretta, Mario Scuro, Nicola Smaniotto, Alessandro Tomasi, Silvio Ranise
+ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Andrea Flamini, Anja Lehmann, Giada Sciarretta, Mario Scuro, Nicola Smaniotto, Alessandro Tomasi, Silvio Ranise<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3847192.3847376">DOI 10.1145/3847192.3847376</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3847192.3847376</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Cache to the Future: A Distributed Webpage Archive for Internet Blackouts</title>
+      <link>https://doi.org/10.1145/3847192.3847367</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847367</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Ross Evans</dc:creator>
+      <dc:creator>Diogo Barradas</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Ross Evans, Diogo Barradas
+ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ross Evans, Diogo Barradas<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3847192.3847367">DOI 10.1145/3847192.3847367</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3847192.3847367</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A Large-Scale Privacy Analysis of Android Education Apps</title>
+      <link>https://doi.org/10.1145/3847192.3847380</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847380</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Rakibul Hasan</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Rakibul Hasan
+ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Rakibul Hasan<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3847192.3847380">DOI 10.1145/3847192.3847380</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3847192.3847380</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Unveiling Usability Challenges in Web Privacy Controls</title>
+      <link>https://doi.org/10.1145/3733802.3764046</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3733802.3764046</guid>
+      <pubDate>Mon, 13 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-13</dc:date>
+      <dc:creator>Rahat Masood</dc:creator>
+      <dc:creator>Sunday Oyinlola Ogundoyin</dc:creator>
+      <dc:creator>Muhammad Ikram</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Rahat Masood, Sunday Oyinlola Ogundoyin, Muhammad Ikram
+ACM Workshop on Privacy in the Electronic Society — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Rahat Masood, Sunday Oyinlola Ogundoyin, Muhammad Ikram<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3733802.3764046">DOI 10.1145/3733802.3764046</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3733802.3764046</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Unsafe by Design? A First Look at Security and Privacy Risks in OpenAI’s Custom GPT Ecosystem</title>
+      <link>https://doi.org/10.1145/3733802.3764054</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3733802.3764054</guid>
+      <pubDate>Mon, 13 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-13</dc:date>
+      <dc:creator>Sunday Oyinlola Ogundoyin</dc:creator>
+      <dc:creator>Muhammad Ikram</dc:creator>
+      <dc:creator>Hassan Jameel Asghar</dc:creator>
+      <dc:creator>Benjamin Zi Hao Zhao</dc:creator>
+      <dc:creator>Dali Kaafar</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Sunday Oyinlola Ogundoyin, Muhammad Ikram, Hassan Jameel Asghar, Benjamin Zi Hao Zhao, Dali Kaafar
+ACM Workshop on Privacy in the Electronic Society — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sunday Oyinlola Ogundoyin, Muhammad Ikram, Hassan Jameel Asghar, Benjamin Zi Hao Zhao, Dali Kaafar<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3733802.3764054">DOI 10.1145/3733802.3764054</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3733802.3764054</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Understanding User Acceptance of Privacy Labels: Barriers and Enhancements</title>
+      <link>https://doi.org/10.1145/3733802.3764055</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3733802.3764055</guid>
+      <pubDate>Mon, 13 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-13</dc:date>
+      <dc:creator>Jingwen Yan</dc:creator>
+      <dc:creator>Mohammed Aldeen</dc:creator>
+      <dc:creator>Jalil Harris</dc:creator>
+      <dc:creator>Kellen Grossenbacher</dc:creator>
+      <dc:creator>Song Liao</dc:creator>
+      <dc:creator>Feng Luo</dc:creator>
+      <dc:creator>Long Cheng</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Jingwen Yan, Mohammed Aldeen, Jalil Harris, Kellen Grossenbacher, Song Liao, Feng Luo, Long Cheng
+ACM Workshop on Privacy in the Electronic Society — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jingwen Yan, Mohammed Aldeen, Jalil Harris, Kellen Grossenbacher, Song Liao, Feng Luo, Long Cheng<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3733802.3764055">DOI 10.1145/3733802.3764055</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3733802.3764055</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Double-edged Sword of LLM-based Data Reconstruction: Understanding and Mitigating Contextual Vulnerability in Word-level Differential Privacy Text Sanitization</title>
+      <link>https://doi.org/10.1145/3733802.3764058</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3733802.3764058</guid>
+      <pubDate>Mon, 13 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-13</dc:date>
+      <dc:creator>Stephen Meisenbacher</dc:creator>
+      <dc:creator>Alexandra Klymenko</dc:creator>
+      <dc:creator>Andreea-Elena Bodea</dc:creator>
+      <dc:creator>Florian Matthes</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Stephen Meisenbacher, Alexandra Klymenko, Andreea-Elena Bodea, Florian Matthes
+ACM Workshop on Privacy in the Electronic Society — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Stephen Meisenbacher, Alexandra Klymenko, Andreea-Elena Bodea, Florian Matthes<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3733802.3764058">DOI 10.1145/3733802.3764058</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3733802.3764058</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Temporally-limited blind-regroup of anonymous credentials</title>
+      <link>https://doi.org/10.1145/3733802.3764056</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3733802.3764056</guid>
+      <pubDate>Mon, 13 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-13</dc:date>
+      <dc:creator>Liqun Chen</dc:creator>
+      <dc:creator>Chin Hei Ho</dc:creator>
+      <dc:creator>Mark Ryan</dc:creator>
+      <dc:creator>Christopher Williamson</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Liqun Chen, Chin Hei Ho, Mark Ryan, Christopher Williamson
+ACM Workshop on Privacy in the Electronic Society — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Liqun Chen, Chin Hei Ho, Mark Ryan, Christopher Williamson<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3733802.3764056">DOI 10.1145/3733802.3764056</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3733802.3764056</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Privacy-Aware Visual Memorability in Traffic Surveillance</title>
+      <link>https://doi.org/10.1145/3733802.3764060</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3733802.3764060</guid>
+      <pubDate>Mon, 13 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-13</dc:date>
+      <dc:creator>Yuxin Gao</dc:creator>
+      <dc:creator>Arani Bhattacharya</dc:creator>
+      <dc:creator>SouYoung Jin</dc:creator>
+      <dc:creator>Shinyoung Cho</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Yuxin Gao, Arani Bhattacharya, SouYoung Jin, Shinyoung Cho
+ACM Workshop on Privacy in the Electronic Society — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yuxin Gao, Arani Bhattacharya, SouYoung Jin, Shinyoung Cho<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3733802.3764060">DOI 10.1145/3733802.3764060</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3733802.3764060</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Outfox: a Postquantum Packet Format for Layered Mixnets</title>
+      <link>https://doi.org/10.1145/3733802.3764062</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3733802.3764062</guid>
+      <pubDate>Mon, 13 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-13</dc:date>
+      <dc:creator>Alfredo Rial</dc:creator>
+      <dc:creator>Ania Piotrowska</dc:creator>
+      <dc:creator>Harry Halpin</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Alfredo Rial, Ania Piotrowska, Harry Halpin
+ACM Workshop on Privacy in the Electronic Society — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Alfredo Rial, Ania Piotrowska, Harry Halpin<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3733802.3764062">DOI 10.1145/3733802.3764062</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3733802.3764062</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MSA: A Cross-MCP Privacy Attack via Memory Exfiltration of Large Language Models</title>
+      <link>https://doi.org/10.1145/3733802.3764057</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3733802.3764057</guid>
+      <pubDate>Mon, 13 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-13</dc:date>
+      <dc:creator>Yiheng Sun</dc:creator>
+      <dc:creator>Linkang Du</dc:creator>
+      <dc:creator>Zhou Su</dc:creator>
+      <dc:creator>Yuntao Wang</dc:creator>
+      <dc:creator>Han Liu</dc:creator>
+      <dc:creator>Quan Zhao</dc:creator>
+      <dc:creator>Xiaolin Niu</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Yiheng Sun, Linkang Du, Zhou Su, Yuntao Wang, Han Liu, Quan Zhao, Xiaolin Niu
+ACM Workshop on Privacy in the Electronic Society — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yiheng Sun, Linkang Du, Zhou Su, Yuntao Wang, Han Liu, Quan Zhao, Xiaolin Niu<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3733802.3764057">DOI 10.1145/3733802.3764057</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3733802.3764057</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>LLUAD: Low-Latency User-Anonymized DNS</title>
+      <link>https://doi.org/10.1145/3733802.3764053</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3733802.3764053</guid>
+      <pubDate>Mon, 13 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-13</dc:date>
+      <dc:creator>Philip Sjösvärd</dc:creator>
+      <dc:creator>Hongyu Jin</dc:creator>
+      <dc:creator>Panos Papadimitratos</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Philip Sjösvärd, Hongyu Jin, Panos Papadimitratos
+ACM Workshop on Privacy in the Electronic Society — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Philip Sjösvärd, Hongyu Jin, Panos Papadimitratos<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3733802.3764053">DOI 10.1145/3733802.3764053</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3733802.3764053</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>HE-SecureNet: An Efficient and Usable Framework for Model Training via Homomorphic Encryption</title>
+      <link>https://doi.org/10.1145/3733802.3764063</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3733802.3764063</guid>
+      <pubDate>Mon, 13 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-13</dc:date>
+      <dc:creator>Thomas Schneider</dc:creator>
+      <dc:creator>Huan-Chih Wang</dc:creator>
+      <dc:creator>Hossein Yalame</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Thomas Schneider, Huan-Chih Wang, Hossein Yalame
+ACM Workshop on Privacy in the Electronic Society — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Thomas Schneider, Huan-Chih Wang, Hossein Yalame<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3733802.3764063">DOI 10.1145/3733802.3764063</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3733802.3764063</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>FunshadeRS: Rust Implementation of the Privacy-Preserving Funshade Framework for Distributed Systems</title>
+      <link>https://doi.org/10.1145/3733802.3764061</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3733802.3764061</guid>
+      <pubDate>Mon, 13 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-13</dc:date>
+      <dc:creator>Cintia Maja Bódi</dc:creator>
+      <dc:creator>Rene Mayrhofer</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Cintia Maja Bódi, Rene Mayrhofer
+ACM Workshop on Privacy in the Electronic Society — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Cintia Maja Bódi, Rene Mayrhofer<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3733802.3764061">DOI 10.1145/3733802.3764061</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3733802.3764061</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>From Privacy Chains to ChainShield: Structured Privacy Risks and Defense in Vision-Language Models</title>
+      <link>https://doi.org/10.1145/3733802.3764048</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3733802.3764048</guid>
+      <pubDate>Mon, 13 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-13</dc:date>
+      <dc:creator>Minxing Liu</dc:creator>
+      <dc:creator>Minh-Ha Le</dc:creator>
+      <dc:creator>Niklas Carlsson</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Minxing Liu, Minh-Ha Le, Niklas Carlsson
+ACM Workshop on Privacy in the Electronic Society — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Minxing Liu, Minh-Ha Le, Niklas Carlsson<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3733802.3764048">DOI 10.1145/3733802.3764048</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3733802.3764048</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Exploring the Enforcement of Cookie Notices across Continents: An Empirical Study</title>
+      <link>https://doi.org/10.1145/3733802.3764052</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3733802.3764052</guid>
+      <pubDate>Mon, 13 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-13</dc:date>
+      <dc:creator>Jean Luc Intumwayase</dc:creator>
+      <dc:creator>Imane Fouad</dc:creator>
+      <dc:creator>Pierre Laperdrix</dc:creator>
+      <dc:creator>Romain Rouvoy</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Jean Luc Intumwayase, Imane Fouad, Pierre Laperdrix, Romain Rouvoy
+ACM Workshop on Privacy in the Electronic Society — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jean Luc Intumwayase, Imane Fouad, Pierre Laperdrix, Romain Rouvoy<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3733802.3764052">DOI 10.1145/3733802.3764052</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3733802.3764052</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Evaluating Ascon in Secure Multi-Party Computation using Reverse Multiplication-Friendly Embeddings</title>
+      <link>https://doi.org/10.1145/3733802.3764050</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3733802.3764050</guid>
+      <pubDate>Mon, 13 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-13</dc:date>
+      <dc:creator>Peter Schwarz</dc:creator>
+      <dc:creator>Erik Pohle</dc:creator>
+      <dc:creator>Aysajan Abidin</dc:creator>
+      <dc:creator>Bart Preneel</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Peter Schwarz, Erik Pohle, Aysajan Abidin, Bart Preneel
+ACM Workshop on Privacy in the Electronic Society — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Peter Schwarz, Erik Pohle, Aysajan Abidin, Bart Preneel<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3733802.3764050">DOI 10.1145/3733802.3764050</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3733802.3764050</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>CryptoFilter: Privacy-Preserving Traffic Analysis of Weak Transport Layer Encryption at Internet Gateways</title>
+      <link>https://doi.org/10.1145/3733802.3764059</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3733802.3764059</guid>
+      <pubDate>Mon, 13 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-13</dc:date>
+      <dc:creator>Benjamin Mixon-Baca</dc:creator>
+      <dc:creator>Diwen Xue</dc:creator>
+      <dc:creator>Roya Ensafi</dc:creator>
+      <dc:creator>Jedidiah R. Crandall</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Benjamin Mixon-Baca, Diwen Xue, Roya Ensafi, Jedidiah R. Crandall
+ACM Workshop on Privacy in the Electronic Society — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Benjamin Mixon-Baca, Diwen Xue, Roya Ensafi, Jedidiah R. Crandall<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3733802.3764059">DOI 10.1145/3733802.3764059</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3733802.3764059</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Compliance by Design or by Disguise? GDPR's Reshaping of Universities' Privacy Policies</title>
+      <link>https://doi.org/10.1145/3733802.3764047</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3733802.3764047</guid>
+      <pubDate>Mon, 13 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-13</dc:date>
+      <dc:creator>Simran Munot</dc:creator>
+      <dc:creator>Tobias Fiebig</dc:creator>
+      <dc:creator>Mannat Kaur</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Simran Munot, Tobias Fiebig, Mannat Kaur
+ACM Workshop on Privacy in the Electronic Society — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Simran Munot, Tobias Fiebig, Mannat Kaur<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3733802.3764047">DOI 10.1145/3733802.3764047</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3733802.3764047</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>CI-PDP: A Framework for LLM-Based Privacy Policy Evaluation under Contextual Integrity and Indonesia’s PDP Law</title>
+      <link>https://doi.org/10.1145/3733802.3764051</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3733802.3764051</guid>
+      <pubDate>Mon, 13 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-13</dc:date>
+      <dc:creator>Vero Arneal Octora</dc:creator>
+      <dc:creator>Yudhistira Nugraha</dc:creator>
+      <dc:creator>Muhamad Erza Aminanto</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Vero Arneal Octora, Yudhistira Nugraha, Muhamad Erza Aminanto
+ACM Workshop on Privacy in the Electronic Society — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Vero Arneal Octora, Yudhistira Nugraha, Muhamad Erza Aminanto<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3733802.3764051">DOI 10.1145/3733802.3764051</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3733802.3764051</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A Network-Level Comparison of Privacy Risks for Children vs. Adults in Virtual Reality</title>
+      <link>https://doi.org/10.1145/3733802.3764049</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3733802.3764049</guid>
+      <pubDate>Mon, 13 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-13</dc:date>
+      <dc:creator>Eleanor Brunskog</dc:creator>
+      <dc:creator>Sofia Knutas</dc:creator>
+      <dc:creator>Sheyda Mirzakhani</dc:creator>
+      <dc:creator>Niklas Carlsson</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Eleanor Brunskog, Sofia Knutas, Sheyda Mirzakhani, Niklas Carlsson
+ACM Workshop on Privacy in the Electronic Society — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Eleanor Brunskog, Sofia Knutas, Sheyda Mirzakhani, Niklas Carlsson<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3733802.3764049">DOI 10.1145/3733802.3764049</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3733802.3764049</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Zef: Low-latency, Scalable, Private Payments</title>
+      <link>https://doi.org/10.1145/3603216.3624952</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3603216.3624952</guid>
+      <pubDate>Sun, 26 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-26</dc:date>
+      <dc:creator>Mathieu Baudet</dc:creator>
+      <dc:creator>Alberto Sonnino</dc:creator>
+      <dc:creator>Mahimna Kelkar</dc:creator>
+      <dc:creator>George Danezis</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Mathieu Baudet, Alberto Sonnino, Mahimna Kelkar, George Danezis
+ACM Workshop on Privacy in the Electronic Society — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mathieu Baudet, Alberto Sonnino, Mahimna Kelkar, George Danezis<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3603216.3624952">DOI 10.1145/3603216.3624952</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3603216.3624952</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Unveiling the Impact of User-Agent Reduction and Client Hints: A Measurement Study</title>
+      <link>https://doi.org/10.1145/3603216.3624965</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3603216.3624965</guid>
+      <pubDate>Sun, 26 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-26</dc:date>
+      <dc:creator>Asuman Senol</dc:creator>
+      <dc:creator>Gunes Acar</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Asuman Senol, Gunes Acar
+ACM Workshop on Privacy in the Electronic Society — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Asuman Senol, Gunes Acar<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3603216.3624965">DOI 10.1145/3603216.3624965</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3603216.3624965</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>UA-Radar: Exploring the Impact of User Agents on the Web</title>
+      <link>https://doi.org/10.1145/3603216.3624958</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3603216.3624958</guid>
+      <pubDate>Sun, 26 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-26</dc:date>
+      <dc:creator>Jean Luc Intumwayase</dc:creator>
+      <dc:creator>Imane Fouad</dc:creator>
+      <dc:creator>Pierre Laperdrix</dc:creator>
+      <dc:creator>Romain Rouvoy</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Jean Luc Intumwayase, Imane Fouad, Pierre Laperdrix, Romain Rouvoy
+ACM Workshop on Privacy in the Electronic Society — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jean Luc Intumwayase, Imane Fouad, Pierre Laperdrix, Romain Rouvoy<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3603216.3624958">DOI 10.1145/3603216.3624958</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3603216.3624958</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Trends in Privacy Dialog Design after the GDPR: The Impact of Industry and Government Actions</title>
+      <link>https://doi.org/10.1145/3603216.3624963</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3603216.3624963</guid>
+      <pubDate>Sun, 26 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-26</dc:date>
+      <dc:creator>Logan Warberg</dc:creator>
+      <dc:creator>Vincent Lefrere</dc:creator>
+      <dc:creator>Cristobal Cheyre</dc:creator>
+      <dc:creator>Alessandro Acquisti</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Logan Warberg, Vincent Lefrere, Cristobal Cheyre, Alessandro Acquisti
+ACM Workshop on Privacy in the Electronic Society — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Logan Warberg, Vincent Lefrere, Cristobal Cheyre, Alessandro Acquisti<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3603216.3624963">DOI 10.1145/3603216.3624963</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3603216.3624963</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TIGER: Tor Traffic Generator for Realistic Experiments</title>
+      <link>https://doi.org/10.1145/3603216.3624960</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3603216.3624960</guid>
+      <pubDate>Sun, 26 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-26</dc:date>
+      <dc:creator>Daniela Lopes</dc:creator>
+      <dc:creator>Daniel Castro</dc:creator>
+      <dc:creator>Diogo Barradas</dc:creator>
+      <dc:creator>Nuno Santos</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Daniela Lopes, Daniel Castro, Diogo Barradas, Nuno Santos
+ACM Workshop on Privacy in the Electronic Society — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Daniela Lopes, Daniel Castro, Diogo Barradas, Nuno Santos<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3603216.3624960">DOI 10.1145/3603216.3624960</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3603216.3624960</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The HandyTech's Coming Between 1 and 4: Privacy Opportunities and Challenges for the IoT Handyperson</title>
+      <link>https://doi.org/10.1145/3603216.3624956</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3603216.3624956</guid>
+      <pubDate>Sun, 26 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-26</dc:date>
+      <dc:creator>Denise Anthony</dc:creator>
+      <dc:creator>Carl A. Gunter</dc:creator>
+      <dc:creator>Weijia He</dc:creator>
+      <dc:creator>Mounib Khanafer</dc:creator>
+      <dc:creator>Susan Landau</dc:creator>
+      <dc:creator>Ravindra Mangar</dc:creator>
+      <dc:creator>Nathan Reitinger</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Denise Anthony, Carl A. Gunter, Weijia He, Mounib Khanafer, Susan Landau, Ravindra Mangar, Nathan Reitinger
+ACM Workshop on Privacy in the Electronic Society — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Denise Anthony, Carl A. Gunter, Weijia He, Mounib Khanafer, Susan Landau, Ravindra Mangar, Nathan Reitinger<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3603216.3624956">DOI 10.1145/3603216.3624956</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3603216.3624956</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Maybenot: A Framework for Traffic Analysis Defenses</title>
+      <link>https://doi.org/10.1145/3603216.3624953</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3603216.3624953</guid>
+      <pubDate>Sun, 26 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-26</dc:date>
+      <dc:creator>Tobias Pulls</dc:creator>
+      <dc:creator>Ethan Witwer</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Tobias Pulls, Ethan Witwer
+ACM Workshop on Privacy in the Electronic Society — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tobias Pulls, Ethan Witwer<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3603216.3624953">DOI 10.1145/3603216.3624953</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3603216.3624953</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Legitimate Interest is the New Consent - Large-Scale Measurement and Legal Compliance of IAB Europe TCF Paywalls</title>
+      <link>https://doi.org/10.1145/3603216.3624966</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3603216.3624966</guid>
+      <pubDate>Sun, 26 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-26</dc:date>
+      <dc:creator>Victor Morel</dc:creator>
+      <dc:creator>Cristiana Santos</dc:creator>
+      <dc:creator>Viktor Fredholm</dc:creator>
+      <dc:creator>Adam Thunberg</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Victor Morel, Cristiana Santos, Viktor Fredholm, Adam Thunberg
+ACM Workshop on Privacy in the Electronic Society — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Victor Morel, Cristiana Santos, Viktor Fredholm, Adam Thunberg<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3603216.3624966">DOI 10.1145/3603216.3624966</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3603216.3624966</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Impact Analysis of Organizational Structure of Group Companies on Privacy Policies</title>
+      <link>https://doi.org/10.1145/3603216.3624954</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3603216.3624954</guid>
+      <pubDate>Sun, 26 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-26</dc:date>
+      <dc:creator>Keika Mori</dc:creator>
+      <dc:creator>Yuta Takata</dc:creator>
+      <dc:creator>Daiki Ito</dc:creator>
+      <dc:creator>Masaki Kamizono</dc:creator>
+      <dc:creator>Tatsuya Mori</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Keika Mori, Yuta Takata, Daiki Ito, Masaki Kamizono, Tatsuya Mori
+ACM Workshop on Privacy in the Electronic Society — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Keika Mori, Yuta Takata, Daiki Ito, Masaki Kamizono, Tatsuya Mori<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3603216.3624954">DOI 10.1145/3603216.3624954</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3603216.3624954</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>From Privacy Policies to Privacy Threats: A Case Study in Policy-Based Threat Modeling</title>
+      <link>https://doi.org/10.1145/3603216.3624962</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3603216.3624962</guid>
+      <pubDate>Sun, 26 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-26</dc:date>
+      <dc:creator>Yana Dimova</dc:creator>
+      <dc:creator>Mrunmayee Kode</dc:creator>
+      <dc:creator>Shirin Kalantari</dc:creator>
+      <dc:creator>Kim Wuyts</dc:creator>
+      <dc:creator>Wouter Joosen</dc:creator>
+      <dc:creator>Jan Tobias Mühlberg</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Yana Dimova, Mrunmayee Kode, Shirin Kalantari, Kim Wuyts, Wouter Joosen, Jan Tobias Mühlberg
+ACM Workshop on Privacy in the Electronic Society — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yana Dimova, Mrunmayee Kode, Shirin Kalantari, Kim Wuyts, Wouter Joosen, Jan Tobias Mühlberg<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3603216.3624962">DOI 10.1145/3603216.3624962</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3603216.3624962</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Extending Browser Extension Fingerprinting to Mobile Devices</title>
+      <link>https://doi.org/10.1145/3603216.3624955</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3603216.3624955</guid>
+      <pubDate>Sun, 26 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-26</dc:date>
+      <dc:creator>Brian Hyeongseok Kim</dc:creator>
+      <dc:creator>Shujaat Mirza</dc:creator>
+      <dc:creator>Christina Pöpper</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Brian Hyeongseok Kim, Shujaat Mirza, Christina Pöpper
+ACM Workshop on Privacy in the Electronic Society — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Brian Hyeongseok Kim, Shujaat Mirza, Christina Pöpper<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3603216.3624955">DOI 10.1145/3603216.3624955</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3603216.3624955</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Comparing Privacy Labels of Applications in Android and iOS</title>
+      <link>https://doi.org/10.1145/3603216.3624967</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3603216.3624967</guid>
+      <pubDate>Sun, 26 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-26</dc:date>
+      <dc:creator>Rishabh Khandelwal</dc:creator>
+      <dc:creator>Asmit Nayak</dc:creator>
+      <dc:creator>Paul Chung</dc:creator>
+      <dc:creator>Kassem Fawaz</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Rishabh Khandelwal, Asmit Nayak, Paul Chung, Kassem Fawaz
+ACM Workshop on Privacy in the Electronic Society — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Rishabh Khandelwal, Asmit Nayak, Paul Chung, Kassem Fawaz<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3603216.3624967">DOI 10.1145/3603216.3624967</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3603216.3624967</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Client-specific Property Inference against Secure Aggregation in Federated Learning</title>
+      <link>https://doi.org/10.1145/3603216.3624964</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3603216.3624964</guid>
+      <pubDate>Sun, 26 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-26</dc:date>
+      <dc:creator>Raouf Kerkouche</dc:creator>
+      <dc:creator>Gergely Ács</dc:creator>
+      <dc:creator>Mario Fritz</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Raouf Kerkouche, Gergely Ács, Mario Fritz
+ACM Workshop on Privacy in the Electronic Society — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Raouf Kerkouche, Gergely Ács, Mario Fritz<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3603216.3624964">DOI 10.1145/3603216.3624964</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3603216.3624964</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>BAZAAR: Anonymous Resource Sharing</title>
+      <link>https://doi.org/10.1145/3603216.3624957</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3603216.3624957</guid>
+      <pubDate>Sun, 26 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-26</dc:date>
+      <dc:creator>Christoph Coijanovic</dc:creator>
+      <dc:creator>Daniel Schadt</dc:creator>
+      <dc:creator>Christiane Weis</dc:creator>
+      <dc:creator>Thorsten Strufe</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Christoph Coijanovic, Daniel Schadt, Christiane Weis, Thorsten Strufe
+ACM Workshop on Privacy in the Electronic Society — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Christoph Coijanovic, Daniel Schadt, Christiane Weis, Thorsten Strufe<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3603216.3624957">DOI 10.1145/3603216.3624957</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3603216.3624957</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Analysis of Google Ads Settings Over Time: Updated, Individualized, Accurate, and Filtered</title>
+      <link>https://doi.org/10.1145/3603216.3624968</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3603216.3624968</guid>
+      <pubDate>Sun, 26 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-26</dc:date>
+      <dc:creator>Nathan Reitinger</dc:creator>
+      <dc:creator>Bruce Wen</dc:creator>
+      <dc:creator>Michelle L. Mazurek</dc:creator>
+      <dc:creator>Blase Ur</dc:creator>
+      <category>ACM Workshop on Privacy in the Electronic Society</category>
+      <description>Authors: Nathan Reitinger, Bruce Wen, Michelle L. Mazurek, Blase Ur
+ACM Workshop on Privacy in the Electronic Society — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Nathan Reitinger, Bruce Wen, Michelle L. Mazurek, Blase Ur<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3603216.3624968">DOI 10.1145/3603216.3624968</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3603216.3624968</prism:doi>
+      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
+      <sec:acronym>WPES</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,458 @@
+{
+  "generated_at": "2026-12-24T17:05:38Z",
+  "base_url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/",
+  "main_feed": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/main.xml",
+  "opml": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds.opml",
+  "feeds": [
+    {
+      "id": "main",
+      "name": "All venues — comprehensive feed",
+      "acronym": "ALL",
+      "kind": "main",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/main.xml",
+      "paper_count": 39498,
+      "cap": 300
+    },
+    {
+      "id": "sp",
+      "name": "IEEE Symposium on Security and Privacy",
+      "acronym": "IEEE S&P",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/sp.xml",
+      "paper_count": 1364,
+      "cap": 60
+    },
+    {
+      "id": "usenix-security",
+      "name": "USENIX Security Symposium",
+      "acronym": "USENIX Security",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/usenix-security.xml",
+      "paper_count": 2347,
+      "cap": 60
+    },
+    {
+      "id": "ccs",
+      "name": "ACM Conference on Computer and Communications Security",
+      "acronym": "ACM CCS",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/ccs.xml",
+      "paper_count": 2443,
+      "cap": 60
+    },
+    {
+      "id": "ndss",
+      "name": "Network and Distributed System Security Symposium",
+      "acronym": "NDSS",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/ndss.xml",
+      "paper_count": 974,
+      "cap": 60
+    },
+    {
+      "id": "asiaccs",
+      "name": "ACM Asia Conference on Computer and Communications Security",
+      "acronym": "AsiaCCS",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/asiaccs.xml",
+      "paper_count": 1081,
+      "cap": 60
+    },
+    {
+      "id": "esorics",
+      "name": "European Symposium on Research in Computer Security",
+      "acronym": "ESORICS",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/esorics.xml",
+      "paper_count": 859,
+      "cap": 60
+    },
+    {
+      "id": "codaspy",
+      "name": "ACM Conference on Data and Application Security and Privacy",
+      "acronym": "CODASPY",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/codaspy.xml",
+      "paper_count": 535,
+      "cap": 60
+    },
+    {
+      "id": "acsac",
+      "name": "Annual Computer Security Applications Conference",
+      "acronym": "ACSAC",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/acsac.xml",
+      "paper_count": 768,
+      "cap": 60
+    },
+    {
+      "id": "raid",
+      "name": "International Symposium on Research in Attacks, Intrusions and Defenses",
+      "acronym": "RAID",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/raid.xml",
+      "paper_count": 233,
+      "cap": 60
+    },
+    {
+      "id": "pets",
+      "name": "Privacy Enhancing Technologies Symposium",
+      "acronym": "PETS",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/pets.xml",
+      "paper_count": 944,
+      "cap": 60
+    },
+    {
+      "id": "eurosp",
+      "name": "IEEE European Symposium on Security and Privacy",
+      "acronym": "EuroS&P",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/eurosp.xml",
+      "paper_count": 1096,
+      "cap": 60
+    },
+    {
+      "id": "dimva",
+      "name": "Conference on Detection of Intrusions and Malware, and Vulnerability Assessment",
+      "acronym": "DIMVA",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/dimva.xml",
+      "paper_count": 221,
+      "cap": 60
+    },
+    {
+      "id": "soups",
+      "name": "Symposium on Usable Privacy and Security",
+      "acronym": "SOUPS",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/soups.xml",
+      "paper_count": 100,
+      "cap": 60
+    },
+    {
+      "id": "sacmat",
+      "name": "ACM Symposium on Access Control Models and Technologies",
+      "acronym": "SACMAT",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/sacmat.xml",
+      "paper_count": 311,
+      "cap": 60
+    },
+    {
+      "id": "wisec",
+      "name": "ACM Conference on Security and Privacy in Wireless and Mobile Networks",
+      "acronym": "WiSec",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/wisec.xml",
+      "paper_count": 565,
+      "cap": 60
+    },
+    {
+      "id": "securecomm",
+      "name": "International Conference on Security and Privacy in Communication Networks",
+      "acronym": "SecureComm",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/securecomm.xml",
+      "paper_count": 821,
+      "cap": 60
+    },
+    {
+      "id": "trustcom",
+      "name": "IEEE International Conference on Trust, Security and Privacy in Computing and Communications",
+      "acronym": "TrustCom",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/trustcom.xml",
+      "paper_count": 1962,
+      "cap": 60
+    },
+    {
+      "id": "icics",
+      "name": "International Conference on Information and Communications Security",
+      "acronym": "ICICS",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/icics.xml",
+      "paper_count": 664,
+      "cap": 60
+    },
+    {
+      "id": "isc",
+      "name": "Information Security Conference",
+      "acronym": "ISC",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/isc.xml",
+      "paper_count": 549,
+      "cap": 60
+    },
+    {
+      "id": "ifip-sec",
+      "name": "IFIP International Information Security Conference",
+      "acronym": "IFIP SEC",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/ifip-sec.xml",
+      "paper_count": 381,
+      "cap": 60
+    },
+    {
+      "id": "sosp",
+      "name": "ACM Symposium on Operating Systems Principles",
+      "acronym": "SOSP",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/sosp.xml",
+      "paper_count": 351,
+      "cap": 60
+    },
+    {
+      "id": "osdi",
+      "name": "USENIX Symposium on Operating Systems Design and Implementation",
+      "acronym": "OSDI",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/osdi.xml",
+      "paper_count": 453,
+      "cap": 60
+    },
+    {
+      "id": "usenix-atc",
+      "name": "USENIX Annual Technical Conference",
+      "acronym": "USENIX ATC",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/usenix-atc.xml",
+      "paper_count": 447,
+      "cap": 60
+    },
+    {
+      "id": "eurosys",
+      "name": "European Conference on Computer Systems",
+      "acronym": "EuroSys",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/eurosys.xml",
+      "paper_count": 431,
+      "cap": 60
+    },
+    {
+      "id": "asplos",
+      "name": "ACM International Conference on Architectural Support for Programming Languages and Operating Systems",
+      "acronym": "ASPLOS",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/asplos.xml",
+      "paper_count": 1302,
+      "cap": 60
+    },
+    {
+      "id": "isca",
+      "name": "International Symposium on Computer Architecture",
+      "acronym": "ISCA",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/isca.xml",
+      "paper_count": 1562,
+      "cap": 60
+    },
+    {
+      "id": "micro",
+      "name": "IEEE/ACM International Symposium on Microarchitecture",
+      "acronym": "MICRO",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/micro.xml",
+      "paper_count": 962,
+      "cap": 60
+    },
+    {
+      "id": "pldi",
+      "name": "ACM SIGPLAN Conference on Programming Language Design and Implementation",
+      "acronym": "PLDI",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/pldi.xml",
+      "paper_count": 837,
+      "cap": 60
+    },
+    {
+      "id": "popl",
+      "name": "ACM SIGPLAN Symposium on Principles of Programming Languages",
+      "acronym": "POPL",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/popl.xml",
+      "paper_count": 812,
+      "cap": 60
+    },
+    {
+      "id": "oopsla",
+      "name": "ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications",
+      "acronym": "OOPSLA",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/oopsla.xml",
+      "paper_count": 758,
+      "cap": 60
+    },
+    {
+      "id": "icse",
+      "name": "International Conference on Software Engineering",
+      "acronym": "ICSE",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/icse.xml",
+      "paper_count": 5910,
+      "cap": 60
+    },
+    {
+      "id": "fse",
+      "name": "ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)",
+      "acronym": "FSE",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/fse.xml",
+      "paper_count": 989,
+      "cap": 60
+    },
+    {
+      "id": "ase",
+      "name": "International Conference on Automated Software Engineering",
+      "acronym": "ASE",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/ase.xml",
+      "paper_count": 2420,
+      "cap": 60
+    },
+    {
+      "id": "issta",
+      "name": "ACM SIGSOFT International Symposium on Software Testing and Analysis",
+      "acronym": "ISSTA",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/issta.xml",
+      "paper_count": 692,
+      "cap": 60
+    },
+    {
+      "id": "saner",
+      "name": "International Conference on Software Analysis, Evolution and Reengineering",
+      "acronym": "SANER",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/saner.xml",
+      "paper_count": 1029,
+      "cap": 60
+    },
+    {
+      "id": "msr",
+      "name": "International Conference on Mining Software Repositories",
+      "acronym": "MSR",
+      "kind": "conference",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/msr.xml",
+      "paper_count": 1047,
+      "cap": 60
+    },
+    {
+      "id": "woot",
+      "name": "USENIX Workshop on Offensive Technologies",
+      "acronym": "WOOT",
+      "kind": "workshop",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/woot.xml",
+      "paper_count": 67,
+      "cap": 60
+    },
+    {
+      "id": "eurosec",
+      "name": "European Workshop on Systems Security",
+      "acronym": "EuroSec",
+      "kind": "workshop",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/eurosec.xml",
+      "paper_count": 11,
+      "cap": 60
+    },
+    {
+      "id": "foci",
+      "name": "Workshop on Free and Open Communications on the Internet",
+      "acronym": "FOCI",
+      "kind": "workshop",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/foci.xml",
+      "paper_count": 52,
+      "cap": 60
+    },
+    {
+      "id": "cset",
+      "name": "Workshop on Cyber Security Experimentation and Test",
+      "acronym": "CSET",
+      "kind": "workshop",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/cset.xml",
+      "paper_count": 33,
+      "cap": 60
+    },
+    {
+      "id": "ndss-bar",
+      "name": "NDSS Workshop on Binary Analysis Research",
+      "acronym": "BAR",
+      "kind": "workshop",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/ndss-bar.xml",
+      "paper_count": 28,
+      "cap": 60
+    },
+    {
+      "id": "ndss-madweb",
+      "name": "NDSS Workshop on Measurements, Attacks, and Defenses for the Web",
+      "acronym": "MADWeb",
+      "kind": "workshop",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/ndss-madweb.xml",
+      "paper_count": 34,
+      "cap": 60
+    },
+    {
+      "id": "aisec",
+      "name": "ACM Workshop on Artificial Intelligence and Security",
+      "acronym": "AISec",
+      "kind": "workshop",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/aisec.xml",
+      "paper_count": 221,
+      "cap": 60
+    },
+    {
+      "id": "wpes",
+      "name": "ACM Workshop on Privacy in the Electronic Society",
+      "acronym": "WPES",
+      "kind": "workshop",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/wpes.xml",
+      "paper_count": 216,
+      "cap": 60
+    },
+    {
+      "id": "spma",
+      "name": "ACM Workshop on Security and Privacy Analytics",
+      "acronym": "SPMA",
+      "kind": "workshop",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/spma.xml",
+      "paper_count": 133,
+      "cap": 60
+    },
+    {
+      "id": "mtd",
+      "name": "ACM Workshop on Moving Target Defense",
+      "acronym": "MTD",
+      "kind": "workshop",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/mtd.xml",
+      "paper_count": 105,
+      "cap": 60
+    },
+    {
+      "id": "fmse",
+      "name": "ACM Workshop on Formal Methods in Security Engineering",
+      "acronym": "FMSE",
+      "kind": "workshop",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/fmse.xml",
+      "paper_count": 0,
+      "cap": 60
+    },
+    {
+      "id": "hotos",
+      "name": "Workshop on Hot Topics in Operating Systems",
+      "acronym": "HotOS",
+      "kind": "workshop",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/hotos.xml",
+      "paper_count": 148,
+      "cap": 60
+    },
+    {
+      "id": "vusec",
+      "name": "VUSec — Systems and Network Security Group (VU Amsterdam)",
+      "acronym": "VUSec",
+      "kind": "group",
+      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/vusec.xml",
+      "paper_count": 230,
+      "cap": 60
+    }
+  ]
+}

@@ -1,0 +1,1432 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ACM Symposium on Access Control Models and Technologies (SACMAT) — Research Papers</title>
+    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <description>Individual research papers from ACM Symposium on Access Control Models and Technologies (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/sacmat.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>User Authentication: A Yet Unresolved Problem from the Users' Perspective</title>
+      <link>https://doi.org/10.1145/3750555.3815160</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3750555.3815160</guid>
+      <pubDate>Wed, 08 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-08</dc:date>
+      <dc:creator>Sonia Chiasson</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Sonia Chiasson
+ACM Symposium on Access Control Models and Technologies — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sonia Chiasson<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3750555.3815160">DOI 10.1145/3750555.3815160</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3750555.3815160</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Tracking for Good: Finding Behavioral Biometrics on the Web using Static Taint Analysis</title>
+      <link>https://doi.org/10.1145/3750555.3811893</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3750555.3811893</guid>
+      <pubDate>Wed, 08 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-08</dc:date>
+      <dc:creator>Aswad Tariq</dc:creator>
+      <dc:creator>Alexandru Bara</dc:creator>
+      <dc:creator>Urs Hengartner</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Aswad Tariq, Alexandru Bara, Urs Hengartner
+ACM Symposium on Access Control Models and Technologies — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Aswad Tariq, Alexandru Bara, Urs Hengartner<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3750555.3811893">DOI 10.1145/3750555.3811893</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3750555.3811893</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Agentic AI for Access Control in Cyber-infrastructures: Exploring the Security and Human Factors: [BlueSky Paper]</title>
+      <link>https://doi.org/10.1145/3750555.3811881</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3750555.3811881</guid>
+      <pubDate>Wed, 08 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-08</dc:date>
+      <dc:creator>Carlos Rubio-Medrano</dc:creator>
+      <dc:creator>Souradip Nath</dc:creator>
+      <dc:creator>Ananta Soneji</dc:creator>
+      <dc:creator>Jennifer Mondragon</dc:creator>
+      <dc:creator>Jaejong Baek</dc:creator>
+      <dc:creator>Gail-Joon Ahn</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Carlos Rubio-Medrano, Souradip Nath, Ananta Soneji, Jennifer Mondragon, Jaejong Baek, Gail-Joon Ahn
+ACM Symposium on Access Control Models and Technologies — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Carlos Rubio-Medrano, Souradip Nath, Ananta Soneji, Jennifer Mondragon, Jaejong Baek, Gail-Joon Ahn<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3750555.3811881">DOI 10.1145/3750555.3811881</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3750555.3811881</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Treacherous Envoy Problem: Trust, Collusion, and Accountability in Multi-Agent Workflows [Blue Sky Paper]</title>
+      <link>https://doi.org/10.1145/3750555.3811883</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3750555.3811883</guid>
+      <pubDate>Wed, 08 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-08</dc:date>
+      <dc:creator>Zhiqiang Lin</dc:creator>
+      <dc:creator>Shuo Chen</dc:creator>
+      <dc:creator>Huan Sun</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Zhiqiang Lin, Shuo Chen, Huan Sun
+ACM Symposium on Access Control Models and Technologies — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhiqiang Lin, Shuo Chen, Huan Sun<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3750555.3811883">DOI 10.1145/3750555.3811883</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3750555.3811883</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Memory Substrate of Tomorrow: Resilient DRAM for Secure and Intelligent Computing</title>
+      <link>https://doi.org/10.1145/3750555.3815161</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3750555.3815161</guid>
+      <pubDate>Wed, 08 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-08</dc:date>
+      <dc:creator>Prashant J. Nair</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Prashant J. Nair
+ACM Symposium on Access Control Models and Technologies — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Prashant J. Nair<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3750555.3815161">DOI 10.1145/3750555.3815161</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3750555.3815161</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Strobilus: Enriching Cedar with Stateful Policies</title>
+      <link>https://doi.org/10.1145/3750555.3811892</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3750555.3811892</guid>
+      <pubDate>Wed, 08 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-08</dc:date>
+      <dc:creator>Massimiliano Baldo</dc:creator>
+      <dc:creator>Pietro Di Gianantonio</dc:creator>
+      <dc:creator>Matteo Paier</dc:creator>
+      <dc:creator>Marino Miculan</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Massimiliano Baldo, Pietro Di Gianantonio, Matteo Paier, Marino Miculan
+ACM Symposium on Access Control Models and Technologies — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Massimiliano Baldo, Pietro Di Gianantonio, Matteo Paier, Marino Miculan<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3750555.3811892">DOI 10.1145/3750555.3811892</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3750555.3811892</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SoK: Self-Sovereign Digital Identities [Systematization of Knowledge Paper]</title>
+      <link>https://doi.org/10.1145/3750555.3811903</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3750555.3811903</guid>
+      <pubDate>Wed, 08 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-08</dc:date>
+      <dc:creator>Sushanth Ambati</dc:creator>
+      <dc:creator>Kainat Adeel</dc:creator>
+      <dc:creator>Jack Myers</dc:creator>
+      <dc:creator>Nikolay Ivanov</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Sushanth Ambati, Kainat Adeel, Jack Myers, Nikolay Ivanov
+ACM Symposium on Access Control Models and Technologies — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sushanth Ambati, Kainat Adeel, Jack Myers, Nikolay Ivanov<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3750555.3811903">DOI 10.1145/3750555.3811903</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3750555.3811903</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SoK: Evolution, Security, and Fundamental Properties of Transactional Systems: [Systematization of Knowledge Paper]</title>
+      <link>https://doi.org/10.1145/3750555.3811904</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3750555.3811904</guid>
+      <pubDate>Wed, 08 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-08</dc:date>
+      <dc:creator>Sky Pelletier Waterpeace</dc:creator>
+      <dc:creator>Nikolay Ivanov</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Sky Pelletier Waterpeace, Nikolay Ivanov
+ACM Symposium on Access Control Models and Technologies — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sky Pelletier Waterpeace, Nikolay Ivanov<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3750555.3811904">DOI 10.1145/3750555.3811904</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3750555.3811904</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Rethinking Access-Control Policy Authoring as a Multimodal Challenge [BlueSky Paper]</title>
+      <link>https://doi.org/10.1145/3750555.3811882</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3750555.3811882</guid>
+      <pubDate>Wed, 08 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-08</dc:date>
+      <dc:creator>Sherifdeen Lawal</dc:creator>
+      <dc:creator>Xingmeng Zhao</dc:creator>
+      <dc:creator>Enrique Navarro</dc:creator>
+      <dc:creator>Anthony Rios</dc:creator>
+      <dc:creator>Ram Krishnan</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Sherifdeen Lawal, Xingmeng Zhao, Enrique Navarro, Anthony Rios, Ram Krishnan
+ACM Symposium on Access Control Models and Technologies — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sherifdeen Lawal, Xingmeng Zhao, Enrique Navarro, Anthony Rios, Ram Krishnan<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3750555.3811882">DOI 10.1145/3750555.3811882</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3750555.3811882</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Practical Poisoning Attacks against Retrieval-Augmented Generation</title>
+      <link>https://doi.org/10.1145/3750555.3811900</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3750555.3811900</guid>
+      <pubDate>Wed, 08 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-08</dc:date>
+      <dc:creator>Baolei Zhang</dc:creator>
+      <dc:creator>Yuxi Chen</dc:creator>
+      <dc:creator>Zhuqing Liu</dc:creator>
+      <dc:creator>Lihai Nie</dc:creator>
+      <dc:creator>Tong Li</dc:creator>
+      <dc:creator>Zheli Liu</dc:creator>
+      <dc:creator>Minghong Fang</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Baolei Zhang, Yuxi Chen, Zhuqing Liu, Lihai Nie, Tong Li, Zheli Liu, Minghong Fang
+ACM Symposium on Access Control Models and Technologies — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Baolei Zhang, Yuxi Chen, Zhuqing Liu, Lihai Nie, Tong Li, Zheli Liu, Minghong Fang<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3750555.3811900">DOI 10.1145/3750555.3811900</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3750555.3811900</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>New Algorithms for Role Hierarchy Construction and Evaluation on Mined Roles</title>
+      <link>https://doi.org/10.1145/3750555.3811899</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3750555.3811899</guid>
+      <pubDate>Wed, 08 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-08</dc:date>
+      <dc:creator>Puneet Gill</dc:creator>
+      <dc:creator>Mahesh Tripunitara</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Puneet Gill, Mahesh Tripunitara
+ACM Symposium on Access Control Models and Technologies — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Puneet Gill, Mahesh Tripunitara<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3750555.3811899">DOI 10.1145/3750555.3811899</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3750555.3811899</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Mining Domain-Based Policies from Massive and Noisy Access Logs</title>
+      <link>https://doi.org/10.1145/3750555.3811887</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3750555.3811887</guid>
+      <pubDate>Wed, 08 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-08</dc:date>
+      <dc:creator>Si Zhang</dc:creator>
+      <dc:creator>Philip W. L. Fong</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Si Zhang, Philip W. L. Fong
+ACM Symposium on Access Control Models and Technologies — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Si Zhang, Philip W. L. Fong<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3750555.3811887">DOI 10.1145/3750555.3811887</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3750555.3811887</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Mining Attribute-Based Access Control Policies with Large Language Models [Work in Progress Paper]</title>
+      <link>https://doi.org/10.1145/3750555.3811907</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3750555.3811907</guid>
+      <pubDate>Wed, 08 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-08</dc:date>
+      <dc:creator>Thang Bui</dc:creator>
+      <dc:creator>Esteban Martinez Mota</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Thang Bui, Esteban Martinez Mota
+ACM Symposium on Access Control Models and Technologies — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Thang Bui, Esteban Martinez Mota<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3750555.3811907">DOI 10.1145/3750555.3811907</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3750555.3811907</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>LLMs as PDPs Within a Smart-Home Environment: Accuracy, Ambiguity, and Latency [Work in Progress Paper]</title>
+      <link>https://doi.org/10.1145/3750555.3811905</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3750555.3811905</guid>
+      <pubDate>Wed, 08 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-08</dc:date>
+      <dc:creator>Zachary Edwards</dc:creator>
+      <dc:creator>Charles Morisset</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Zachary Edwards, Charles Morisset
+ACM Symposium on Access Control Models and Technologies — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zachary Edwards, Charles Morisset<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3750555.3811905">DOI 10.1145/3750555.3811905</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3750555.3811905</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>L ambada: Autoscaling Confidential Function Chains without Centralized Trust</title>
+      <link>https://doi.org/10.1145/3750555.3811894</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3750555.3811894</guid>
+      <pubDate>Wed, 08 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-08</dc:date>
+      <dc:creator>Aashutosh Poudel</dc:creator>
+      <dc:creator>Matthew Berthoud</dc:creator>
+      <dc:creator>Stephen Herwig</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Aashutosh Poudel, Matthew Berthoud, Stephen Herwig
+ACM Symposium on Access Control Models and Technologies — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Aashutosh Poudel, Matthew Berthoud, Stephen Herwig<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3750555.3811894">DOI 10.1145/3750555.3811894</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3750555.3811894</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Fingerprinting the VPN Web: A Validated, Reproducible Benchmark of Website Identification over Commercial VPNs</title>
+      <link>https://doi.org/10.1145/3750555.3811895</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3750555.3811895</guid>
+      <pubDate>Wed, 08 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-08</dc:date>
+      <dc:creator>Chase Brown</dc:creator>
+      <dc:creator>J. Haadi Jafarian</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Chase Brown, J. Haadi Jafarian
+ACM Symposium on Access Control Models and Technologies — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Chase Brown, J. Haadi Jafarian<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3750555.3811895">DOI 10.1145/3750555.3811895</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3750555.3811895</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>DVAS: Dynamic Vulnerability-Aware Scheduling for HPC Clusters using Splunk-Driven Access Control</title>
+      <link>https://doi.org/10.1145/3750555.3811898</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3750555.3811898</guid>
+      <pubDate>Wed, 08 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-08</dc:date>
+      <dc:creator>Abhimanyu Chawla</dc:creator>
+      <dc:creator>Indrakshi Ray</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Abhimanyu Chawla, Indrakshi Ray
+ACM Symposium on Access Control Models and Technologies — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Abhimanyu Chawla, Indrakshi Ray<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3750555.3811898">DOI 10.1145/3750555.3811898</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3750555.3811898</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Composition of Access Control Schemes via Co-Existence: Three Case-Studies [Work in Progress Paper]</title>
+      <link>https://doi.org/10.1145/3750555.3811908</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3750555.3811908</guid>
+      <pubDate>Wed, 08 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-08</dc:date>
+      <dc:creator>Indrani Ray</dc:creator>
+      <dc:creator>Mahesh Tripunitara</dc:creator>
+      <dc:creator>Kami Vaniea</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Indrani Ray, Mahesh Tripunitara, Kami Vaniea
+ACM Symposium on Access Control Models and Technologies — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Indrani Ray, Mahesh Tripunitara, Kami Vaniea<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3750555.3811908">DOI 10.1145/3750555.3811908</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3750555.3811908</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Coercion-Resistant Voting via Anamorphic Encryption</title>
+      <link>https://doi.org/10.1145/3750555.3811888</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3750555.3811888</guid>
+      <pubDate>Wed, 08 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-08</dc:date>
+      <dc:creator>Antonis Michalas</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Antonis Michalas
+ACM Symposium on Access Control Models and Technologies — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Antonis Michalas<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3750555.3811888">DOI 10.1145/3750555.3811888</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3750555.3811888</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Classifying Implementations of Cryptographic Primitives and Protocols that Use Post-Quantum Algorithms</title>
+      <link>https://doi.org/10.1145/3750555.3811889</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3750555.3811889</guid>
+      <pubDate>Wed, 08 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-08</dc:date>
+      <dc:creator>Tushin Mallick</dc:creator>
+      <dc:creator>Ashish Kundu</dc:creator>
+      <dc:creator>Ramana Kompella</dc:creator>
+      <dc:creator>Cristina Nita-Rotaru</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Tushin Mallick, Ashish Kundu, Ramana Kompella, Cristina Nita-Rotaru
+ACM Symposium on Access Control Models and Technologies — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tushin Mallick, Ashish Kundu, Ramana Kompella, Cristina Nita-Rotaru<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3750555.3811889">DOI 10.1145/3750555.3811889</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3750555.3811889</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>CARPOOL: Secure And Reliable Proof of Location</title>
+      <link>https://doi.org/10.1145/3750555.3811885</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3750555.3811885</guid>
+      <pubDate>Wed, 08 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-08</dc:date>
+      <dc:creator>Sayon Duttagupta</dc:creator>
+      <dc:creator>Dave Singelée</dc:creator>
+      <dc:creator>Xavier Carpent</dc:creator>
+      <dc:creator>Takahito Yoshizawa</dc:creator>
+      <dc:creator>Farhad Aghili</dc:creator>
+      <dc:creator>Aysajan Abidin</dc:creator>
+      <dc:creator>Bart Preneel</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Sayon Duttagupta, Dave Singelée, Xavier Carpent, Takahito Yoshizawa, Farhad Aghili, Aysajan Abidin, Bart Preneel
+ACM Symposium on Access Control Models and Technologies — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sayon Duttagupta, Dave Singelée, Xavier Carpent, Takahito Yoshizawa, Farhad Aghili, Aysajan Abidin, Bart Preneel<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3750555.3811885">DOI 10.1145/3750555.3811885</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3750555.3811885</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Calypso: Fine-Grained Access Control for Zero-Trust Cloud Service Discovery</title>
+      <link>https://doi.org/10.1145/3750555.3811897</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3750555.3811897</guid>
+      <pubDate>Wed, 08 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-08</dc:date>
+      <dc:creator>Pankaj Niroula</dc:creator>
+      <dc:creator>Peyton Boggs</dc:creator>
+      <dc:creator>Aashutosh Poudel</dc:creator>
+      <dc:creator>Stephen Herwig</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Pankaj Niroula, Peyton Boggs, Aashutosh Poudel, Stephen Herwig
+ACM Symposium on Access Control Models and Technologies — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Pankaj Niroula, Peyton Boggs, Aashutosh Poudel, Stephen Herwig<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3750555.3811897">DOI 10.1145/3750555.3811897</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3750555.3811897</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>An Adaptive Image Reversible Data Hiding Scheme based on Differential Evolution</title>
+      <link>https://doi.org/10.1145/3750555.3811886</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3750555.3811886</guid>
+      <pubDate>Wed, 08 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-08</dc:date>
+      <dc:creator>Yuling Luo</dc:creator>
+      <dc:creator>Yeqing Xiong</dc:creator>
+      <dc:creator>Qiang Fu</dc:creator>
+      <dc:creator>Junxiu Liu</dc:creator>
+      <dc:creator>Sheng Qin</dc:creator>
+      <dc:creator>Xue Ouyang</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Yuling Luo, Yeqing Xiong, Qiang Fu, Junxiu Liu, Sheng Qin, Xue Ouyang
+ACM Symposium on Access Control Models and Technologies — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yuling Luo, Yeqing Xiong, Qiang Fu, Junxiu Liu, Sheng Qin, Xue Ouyang<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3750555.3811886">DOI 10.1145/3750555.3811886</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3750555.3811886</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Adversarial Attacks on Differentially Private Factorization Machines in Recommendation Systems</title>
+      <link>https://doi.org/10.1145/3750555.3811891</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3750555.3811891</guid>
+      <pubDate>Wed, 08 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-08</dc:date>
+      <dc:creator>Felix Sarpong</dc:creator>
+      <dc:creator>Song Liao</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Felix Sarpong, Song Liao
+ACM Symposium on Access Control Models and Technologies — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Felix Sarpong, Song Liao<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3750555.3811891">DOI 10.1145/3750555.3811891</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3750555.3811891</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Access Control in Interpersonal Abuse Contexts</title>
+      <link>https://doi.org/10.1145/3750555.3811901</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3750555.3811901</guid>
+      <pubDate>Wed, 08 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-08</dc:date>
+      <dc:creator>Thomas Ristenpart</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Thomas Ristenpart
+ACM Symposium on Access Control Models and Technologies — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Thomas Ristenpart<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3750555.3811901">DOI 10.1145/3750555.3811901</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3750555.3811901</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A Secure and Efficient Handover Authentication and Key Agreement Protocol in Fog Computing</title>
+      <link>https://doi.org/10.1145/3750555.3811890</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3750555.3811890</guid>
+      <pubDate>Wed, 08 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-08</dc:date>
+      <dc:creator>Yiran Han</dc:creator>
+      <dc:creator>Jianwei Liu</dc:creator>
+      <dc:creator>Hua Guo</dc:creator>
+      <dc:creator>Sijia Li</dc:creator>
+      <dc:creator>Yang Sun</dc:creator>
+      <dc:creator>Zongxiao Li</dc:creator>
+      <dc:creator>Shanyao Ren</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Yiran Han, Jianwei Liu, Hua Guo, Sijia Li, Yang Sun, Zongxiao Li, Shanyao Ren
+ACM Symposium on Access Control Models and Technologies — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yiran Han, Jianwei Liu, Hua Guo, Sijia Li, Yang Sun, Zongxiao Li, Shanyao Ren<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3750555.3811890">DOI 10.1145/3750555.3811890</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3750555.3811890</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A Critical Evaluation of Defenses against Prompt Injection Attacks: [Dataset/Tool Paper]</title>
+      <link>https://doi.org/10.1145/3750555.3811884</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3750555.3811884</guid>
+      <pubDate>Wed, 08 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-08</dc:date>
+      <dc:creator>Yuqi Jia</dc:creator>
+      <dc:creator>Zedian Shao</dc:creator>
+      <dc:creator>Yupei Liu</dc:creator>
+      <dc:creator>Jinyuan Jia</dc:creator>
+      <dc:creator>Dawn Song</dc:creator>
+      <dc:creator>Neil Gong</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Yuqi Jia, Zedian Shao, Yupei Liu, Jinyuan Jia, Dawn Song, Neil Gong
+ACM Symposium on Access Control Models and Technologies — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yuqi Jia, Zedian Shao, Yupei Liu, Jinyuan Jia, Dawn Song, Neil Gong<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3750555.3811884">DOI 10.1145/3750555.3811884</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3750555.3811884</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A Causal Framework for Explainable Access Control: [Work in Progress Paper]</title>
+      <link>https://doi.org/10.1145/3750555.3811906</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3750555.3811906</guid>
+      <pubDate>Wed, 08 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-08</dc:date>
+      <dc:creator>Gelareh Hasel Mehri</dc:creator>
+      <dc:creator>Clemens Dubslaff</dc:creator>
+      <dc:creator>Tim A. C. Willemse</dc:creator>
+      <dc:creator>Nicola Zannone</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Gelareh Hasel Mehri, Clemens Dubslaff, Tim A. C. Willemse, Nicola Zannone
+ACM Symposium on Access Control Models and Technologies — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Gelareh Hasel Mehri, Clemens Dubslaff, Tim A. C. Willemse, Nicola Zannone<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3750555.3811906">DOI 10.1145/3750555.3811906</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3750555.3811906</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ZeroTouch: Reinforcing RSS for Secure Geofencing</title>
+      <link>https://doi.org/10.1145/3734436.3734448</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3734436.3734448</guid>
+      <pubDate>Mon, 07 Jul 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-07-07</dc:date>
+      <dc:creator>Nikola Antonijević</dc:creator>
+      <dc:creator>Sayon Duttagupta</dc:creator>
+      <dc:creator>Dave Singelée</dc:creator>
+      <dc:creator>Enrique Argones Rúa</dc:creator>
+      <dc:creator>Bart Preneel</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Nikola Antonijević, Sayon Duttagupta, Dave Singelée, Enrique Argones Rúa, Bart Preneel
+ACM Symposium on Access Control Models and Technologies — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Nikola Antonijević, Sayon Duttagupta, Dave Singelée, Enrique Argones Rúa, Bart Preneel<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3734436.3734448">DOI 10.1145/3734436.3734448</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3734436.3734448</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Explainable Access Control [BlueSky Paper]</title>
+      <link>https://doi.org/10.1145/3734436.3734439</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3734436.3734439</guid>
+      <pubDate>Mon, 07 Jul 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-07-07</dc:date>
+      <dc:creator>Gelareh Hasel Mehri</dc:creator>
+      <dc:creator>Charles Morisset</dc:creator>
+      <dc:creator>Nicola Zannone</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Gelareh Hasel Mehri, Charles Morisset, Nicola Zannone
+ACM Symposium on Access Control Models and Technologies — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Gelareh Hasel Mehri, Charles Morisset, Nicola Zannone<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3734436.3734439">DOI 10.1145/3734436.3734439</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3734436.3734439</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SPEAR: Security Posture Evaluation using AI Planner-Reasoning on Attack-Connectivity Hypergraphs</title>
+      <link>https://doi.org/10.1145/3734436.3734451</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3734436.3734451</guid>
+      <pubDate>Mon, 07 Jul 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-07-07</dc:date>
+      <dc:creator>Rakesh Podder</dc:creator>
+      <dc:creator>Turgay Caglar</dc:creator>
+      <dc:creator>Shadaab Kawnain Bashir</dc:creator>
+      <dc:creator>Sarath Sreedharan</dc:creator>
+      <dc:creator>Indrajit Ray</dc:creator>
+      <dc:creator>Indrakshi Ray</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Rakesh Podder, Turgay Caglar, Shadaab Kawnain Bashir, Sarath Sreedharan, Indrajit Ray, Indrakshi Ray
+ACM Symposium on Access Control Models and Technologies — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Rakesh Podder, Turgay Caglar, Shadaab Kawnain Bashir, Sarath Sreedharan, Indrajit Ray, Indrakshi Ray<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3734436.3734451">DOI 10.1145/3734436.3734451</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3734436.3734451</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Safety Analysis in the NGAC Model</title>
+      <link>https://doi.org/10.1145/3734436.3734444</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3734436.3734444</guid>
+      <pubDate>Mon, 07 Jul 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-07-07</dc:date>
+      <dc:creator>Brian Tan</dc:creator>
+      <dc:creator>Ewan S. D. Davies</dc:creator>
+      <dc:creator>Indrakshi Ray</dc:creator>
+      <dc:creator>Mahmoud A. Abdelgawad</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Brian Tan, Ewan S. D. Davies, Indrakshi Ray, Mahmoud A. Abdelgawad
+ACM Symposium on Access Control Models and Technologies — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Brian Tan, Ewan S. D. Davies, Indrakshi Ray, Mahmoud A. Abdelgawad<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3734436.3734444">DOI 10.1145/3734436.3734444</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3734436.3734444</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Relying on Trust to Balance Protection and Performance in Cryptographic Access Control</title>
+      <link>https://doi.org/10.1145/3734436.3734452</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3734436.3734452</guid>
+      <pubDate>Mon, 07 Jul 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-07-07</dc:date>
+      <dc:creator>Simone Brunello</dc:creator>
+      <dc:creator>Stefano Berlato</dc:creator>
+      <dc:creator>Roberto Carbone</dc:creator>
+      <dc:creator>Adam J. Lee</dc:creator>
+      <dc:creator>Silvio Ranise</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Simone Brunello, Stefano Berlato, Roberto Carbone, Adam J. Lee, Silvio Ranise
+ACM Symposium on Access Control Models and Technologies — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Simone Brunello, Stefano Berlato, Roberto Carbone, Adam J. Lee, Silvio Ranise<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3734436.3734452">DOI 10.1145/3734436.3734452</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3734436.3734452</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>RAN Tester UE: An Automated Declarative UE Centric Security Testing Platform [Dataset/Tool Paper]</title>
+      <link>https://doi.org/10.1145/3734436.3734440</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3734436.3734440</guid>
+      <pubDate>Mon, 07 Jul 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-07-07</dc:date>
+      <dc:creator>Charles Marion Ueltschey</dc:creator>
+      <dc:creator>Joshua Moore</dc:creator>
+      <dc:creator>Aly Sabri Abdalla</dc:creator>
+      <dc:creator>Vuk Marojevic</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Charles Marion Ueltschey, Joshua Moore, Aly Sabri Abdalla, Vuk Marojevic
+ACM Symposium on Access Control Models and Technologies — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Charles Marion Ueltschey, Joshua Moore, Aly Sabri Abdalla, Vuk Marojevic<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3734436.3734440">DOI 10.1145/3734436.3734440</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3734436.3734440</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ProfessorX: Detecting Silent Vulnerabilities in Policy Engine Implementations</title>
+      <link>https://doi.org/10.1145/3734436.3734446</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3734436.3734446</guid>
+      <pubDate>Mon, 07 Jul 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-07-07</dc:date>
+      <dc:creator>Ben Weintraub</dc:creator>
+      <dc:creator>Chanyuan Liu</dc:creator>
+      <dc:creator>William Enck</dc:creator>
+      <dc:creator>Cristina Nita-Rotaru</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Ben Weintraub, Chanyuan Liu, William Enck, Cristina Nita-Rotaru
+ACM Symposium on Access Control Models and Technologies — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ben Weintraub, Chanyuan Liu, William Enck, Cristina Nita-Rotaru<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3734436.3734446">DOI 10.1145/3734436.3734446</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3734436.3734446</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Predictive Enhancement of ABAC Policies Using Access Log Analytics [Work In Progress Paper]</title>
+      <link>https://doi.org/10.1145/3734436.3734455</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3734436.3734455</guid>
+      <pubDate>Mon, 07 Jul 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-07-07</dc:date>
+      <dc:creator>Shmuel Amour</dc:creator>
+      <dc:creator>Ehud Gudes</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Shmuel Amour, Ehud Gudes
+ACM Symposium on Access Control Models and Technologies — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shmuel Amour, Ehud Gudes<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3734436.3734455">DOI 10.1145/3734436.3734455</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3734436.3734455</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Policy Mining: Putting LLMs to Work [Keynote Abstract]</title>
+      <link>https://doi.org/10.1145/3734436.3734438</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3734436.3734438</guid>
+      <pubDate>Mon, 07 Jul 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-07-07</dc:date>
+      <dc:creator>Vijayalakshmi Atluri</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Vijayalakshmi Atluri
+ACM Symposium on Access Control Models and Technologies — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Vijayalakshmi Atluri<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3734436.3734438">DOI 10.1145/3734436.3734438</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3734436.3734438</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>New Algorithms for Minimizing the Number of Edges in Bottom-Up Role Mining</title>
+      <link>https://doi.org/10.1145/3734436.3734443</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3734436.3734443</guid>
+      <pubDate>Mon, 07 Jul 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-07-07</dc:date>
+      <dc:creator>Puneet Gill</dc:creator>
+      <dc:creator>Mahesh Tripunitara</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Puneet Gill, Mahesh Tripunitara
+ACM Symposium on Access Control Models and Technologies — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Puneet Gill, Mahesh Tripunitara<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3734436.3734443">DOI 10.1145/3734436.3734443</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3734436.3734443</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MUBox: A Critical Evaluation Framework of Deep Machine Unlearning [Systematization of Knowledge Paper]</title>
+      <link>https://doi.org/10.1145/3734436.3734454</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3734436.3734454</guid>
+      <pubDate>Mon, 07 Jul 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-07-07</dc:date>
+      <dc:creator>Xiang Li</dc:creator>
+      <dc:creator>Wenqi Wei</dc:creator>
+      <dc:creator>Bhavani Thuraisingham</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Xiang Li, Wenqi Wei, Bhavani Thuraisingham
+ACM Symposium on Access Control Models and Technologies — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiang Li, Wenqi Wei, Bhavani Thuraisingham<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3734436.3734454">DOI 10.1145/3734436.3734454</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3734436.3734454</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Minimizing the Number of Roles in Bottom-Up Role-Mining using Maximal Biclique Enumeration</title>
+      <link>https://doi.org/10.1145/3734436.3734442</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3734436.3734442</guid>
+      <pubDate>Mon, 07 Jul 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-07-07</dc:date>
+      <dc:creator>Mahesh Tripunitara</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Mahesh Tripunitara
+ACM Symposium on Access Control Models and Technologies — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mahesh Tripunitara<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3734436.3734442">DOI 10.1145/3734436.3734442</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3734436.3734442</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Machine Learning in Access Control: A Taxonomy [Systematization of Knowledge Paper]</title>
+      <link>https://doi.org/10.1145/3734436.3734453</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3734436.3734453</guid>
+      <pubDate>Mon, 07 Jul 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-07-07</dc:date>
+      <dc:creator>Mohammad Nur Nobi</dc:creator>
+      <dc:creator>Maanak Gupta</dc:creator>
+      <dc:creator>Ram Krishnan</dc:creator>
+      <dc:creator>Md Shohel Rana</dc:creator>
+      <dc:creator>Lopamudra Praharaj</dc:creator>
+      <dc:creator>Mahmoud Abdelsalam</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Mohammad Nur Nobi, Maanak Gupta, Ram Krishnan, Md Shohel Rana, Lopamudra Praharaj, Mahmoud Abdelsalam
+ACM Symposium on Access Control Models and Technologies — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mohammad Nur Nobi, Maanak Gupta, Ram Krishnan, Md Shohel Rana, Lopamudra Praharaj, Mahmoud Abdelsalam<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3734436.3734453">DOI 10.1145/3734436.3734453</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3734436.3734453</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Leakage-Resilient Easily Deployable and Efficiently Searchable Encryption (EDESE)</title>
+      <link>https://doi.org/10.1145/3734436.3734445</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3734436.3734445</guid>
+      <pubDate>Mon, 07 Jul 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-07-07</dc:date>
+      <dc:creator>Jiaming Yuan</dc:creator>
+      <dc:creator>Yingjiu Li</dc:creator>
+      <dc:creator>Jun Li</dc:creator>
+      <dc:creator>Daoyuan Wu</dc:creator>
+      <dc:creator>Jianting Ning</dc:creator>
+      <dc:creator>Yangguang Tian</dc:creator>
+      <dc:creator>Robert H. Deng</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Jiaming Yuan, Yingjiu Li, Jun Li, Daoyuan Wu, Jianting Ning, Yangguang Tian, Robert H. Deng
+ACM Symposium on Access Control Models and Technologies — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jiaming Yuan, Yingjiu Li, Jun Li, Daoyuan Wu, Jianting Ning, Yangguang Tian, Robert H. Deng<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3734436.3734445">DOI 10.1145/3734436.3734445</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3734436.3734445</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>In-Context Vulnerability Propagation in LLMs [Work In Progress Paper]</title>
+      <link>https://doi.org/10.1145/3734436.3734459</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3734436.3734459</guid>
+      <pubDate>Mon, 07 Jul 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-07-07</dc:date>
+      <dc:creator>Aditya Nangia</dc:creator>
+      <dc:creator>Sriya Ayachitula</dc:creator>
+      <dc:creator>Chinmay Kundu</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Aditya Nangia, Sriya Ayachitula, Chinmay Kundu
+ACM Symposium on Access Control Models and Technologies — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Aditya Nangia, Sriya Ayachitula, Chinmay Kundu<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3734436.3734459">DOI 10.1145/3734436.3734459</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3734436.3734459</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Extraction of Machine Enforceable ABAC Policies from Natural Language Text using LLM Knowledge Distillation</title>
+      <link>https://doi.org/10.1145/3734436.3734447</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3734436.3734447</guid>
+      <pubDate>Mon, 07 Jul 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-07-07</dc:date>
+      <dc:creator>Mian Yang</dc:creator>
+      <dc:creator>Vijayalakshmi Atluri</dc:creator>
+      <dc:creator>Shamik Sural</dc:creator>
+      <dc:creator>Ashish Kundu</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Mian Yang, Vijayalakshmi Atluri, Shamik Sural, Ashish Kundu
+ACM Symposium on Access Control Models and Technologies — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mian Yang, Vijayalakshmi Atluri, Shamik Sural, Ashish Kundu<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3734436.3734447">DOI 10.1145/3734436.3734447</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3734436.3734447</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Coordinated Enforcement of Obligations in Distributed Usage Control Systems [Work In Progress Paper]</title>
+      <link>https://doi.org/10.1145/3734436.3734457</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3734436.3734457</guid>
+      <pubDate>Mon, 07 Jul 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-07-07</dc:date>
+      <dc:creator>Hussein Joumaa</dc:creator>
+      <dc:creator>Ali Hariri</dc:creator>
+      <dc:creator>Theo Dimitrakos</dc:creator>
+      <dc:creator>Bruno Crispo</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Hussein Joumaa, Ali Hariri, Theo Dimitrakos, Bruno Crispo
+ACM Symposium on Access Control Models and Technologies — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hussein Joumaa, Ali Hariri, Theo Dimitrakos, Bruno Crispo<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3734436.3734457">DOI 10.1145/3734436.3734457</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3734436.3734457</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Cedar: An Expressive, Fast, Safe, and Analyzable Authorization Language for Modern Distributed Systems [Keynote Abstract]</title>
+      <link>https://doi.org/10.1145/3734436.3734437</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3734436.3734437</guid>
+      <pubDate>Mon, 07 Jul 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-07-07</dc:date>
+      <dc:creator>John Kastner</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: John Kastner
+ACM Symposium on Access Control Models and Technologies — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> John Kastner<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3734436.3734437">DOI 10.1145/3734436.3734437</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3734436.3734437</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Caplification: Bridging Capability-Aware and Capability-Oblivious Software</title>
+      <link>https://doi.org/10.1145/3734436.3734449</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3734436.3734449</guid>
+      <pubDate>Mon, 07 Jul 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-07-07</dc:date>
+      <dc:creator>Jason Zhijingcheng Yu</dc:creator>
+      <dc:creator>Mingkai Li</dc:creator>
+      <dc:creator>Aditya Badole</dc:creator>
+      <dc:creator>Trevor E. Carlson</dc:creator>
+      <dc:creator>Michael Swift</dc:creator>
+      <dc:creator>Prateek Saxena</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Jason Zhijingcheng Yu, Mingkai Li, Aditya Badole, Trevor E. Carlson, Michael Swift, Prateek Saxena
+ACM Symposium on Access Control Models and Technologies — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jason Zhijingcheng Yu, Mingkai Li, Aditya Badole, Trevor E. Carlson, Michael Swift, Prateek Saxena<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3734436.3734449">DOI 10.1145/3734436.3734449</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3734436.3734449</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>"Bring your own device!": Adaptive IoT Device-type Fingerprinting using Automatic Behavior Extraction [Work In Progress Paper]</title>
+      <link>https://doi.org/10.1145/3734436.3734456</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3734436.3734456</guid>
+      <pubDate>Mon, 07 Jul 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-07-07</dc:date>
+      <dc:creator>Maxwel Bar-on</dc:creator>
+      <dc:creator>Katherine Patterson</dc:creator>
+      <dc:creator>Bruhadeshwar Bezawada</dc:creator>
+      <dc:creator>Indrakshi Ray</dc:creator>
+      <dc:creator>Indrajit Ray</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Maxwel Bar-on, Katherine Patterson, Bruhadeshwar Bezawada, Indrakshi Ray, Indrajit Ray
+ACM Symposium on Access Control Models and Technologies — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Maxwel Bar-on, Katherine Patterson, Bruhadeshwar Bezawada, Indrakshi Ray, Indrajit Ray<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3734436.3734456">DOI 10.1145/3734436.3734456</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3734436.3734456</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ACGuard5GC: Privacy-Preserving Prevention of Access Control Attacks within 5G Core Networks</title>
+      <link>https://doi.org/10.1145/3734436.3734450</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3734436.3734450</guid>
+      <pubDate>Mon, 07 Jul 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-07-07</dc:date>
+      <dc:creator>Harsh Sanjay Pacherkar</dc:creator>
+      <dc:creator>Guanhua Yan</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Harsh Sanjay Pacherkar, Guanhua Yan
+ACM Symposium on Access Control Models and Technologies — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Harsh Sanjay Pacherkar, Guanhua Yan<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3734436.3734450">DOI 10.1145/3734436.3734450</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3734436.3734450</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ABAC Lab: An Interactive Platform for Attribute-based Access Control Policy Analysis, Tools, and Datasets [Dataset/Tool Paper]</title>
+      <link>https://doi.org/10.1145/3734436.3734441</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3734436.3734441</guid>
+      <pubDate>Mon, 07 Jul 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-07-07</dc:date>
+      <dc:creator>Thang Bui</dc:creator>
+      <dc:creator>Anthony Matricia</dc:creator>
+      <dc:creator>Emily Contreras</dc:creator>
+      <dc:creator>Ryan Mauvais</dc:creator>
+      <dc:creator>Luis Medina</dc:creator>
+      <dc:creator>Israel Serrano</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Thang Bui, Anthony Matricia, Emily Contreras, Ryan Mauvais, Luis Medina, Israel Serrano
+ACM Symposium on Access Control Models and Technologies — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Thang Bui, Anthony Matricia, Emily Contreras, Ryan Mauvais, Luis Medina, Israel Serrano<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3734436.3734441">DOI 10.1145/3734436.3734441</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3734436.3734441</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A Policy-Based Mitigation of Transaction Exclusion in Ethereum [Work in Progress Paper]</title>
+      <link>https://doi.org/10.1145/3734436.3734458</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3734436.3734458</guid>
+      <pubDate>Mon, 07 Jul 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-07-07</dc:date>
+      <dc:creator>Patrick Spiesberger</dc:creator>
+      <dc:creator>Jan Droll</dc:creator>
+      <dc:creator>Hannes Hartenstein</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Patrick Spiesberger, Jan Droll, Hannes Hartenstein
+ACM Symposium on Access Control Models and Technologies — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Patrick Spiesberger, Jan Droll, Hannes Hartenstein<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3734436.3734458">DOI 10.1145/3734436.3734458</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3734436.3734458</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>WiP: Enhancing the Comprehension of XACML Policies</title>
+      <link>https://doi.org/10.1145/3649158.3657052</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3649158.3657052</guid>
+      <pubDate>Mon, 24 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-24</dc:date>
+      <dc:creator>Gelareh Hasel Mehri</dc:creator>
+      <dc:creator>Tien Dung Le</dc:creator>
+      <dc:creator>Bram Cappers</dc:creator>
+      <dc:creator>Jerry Den Hartog</dc:creator>
+      <dc:creator>Nicola Zannone</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Gelareh Hasel Mehri, Tien Dung Le, Bram Cappers, Jerry Den Hartog, Nicola Zannone
+ACM Symposium on Access Control Models and Technologies — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Gelareh Hasel Mehri, Tien Dung Le, Bram Cappers, Jerry Den Hartog, Nicola Zannone<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3649158.3657052">DOI 10.1145/3649158.3657052</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3649158.3657052</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Utilizing Threat Partitioning for More Practical Network Anomaly Detection</title>
+      <link>https://doi.org/10.1145/3649158.3657046</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3649158.3657046</guid>
+      <pubDate>Mon, 24 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-24</dc:date>
+      <dc:creator>Brian Ricks</dc:creator>
+      <dc:creator>Patrick Tague</dc:creator>
+      <dc:creator>Bhavani Thuraisingham</dc:creator>
+      <dc:creator>Sriraam Natarajan</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Brian Ricks, Patrick Tague, Bhavani Thuraisingham, Sriraam Natarajan
+ACM Symposium on Access Control Models and Technologies — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Brian Ricks, Patrick Tague, Bhavani Thuraisingham, Sriraam Natarajan<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3649158.3657046">DOI 10.1145/3649158.3657046</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3649158.3657046</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Trustworthy Artificial Intelligence for Securing Transportation Systems</title>
+      <link>https://doi.org/10.1145/3649158.3657041</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3649158.3657041</guid>
+      <pubDate>Mon, 24 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-24</dc:date>
+      <dc:creator>Bhavani Thuraisingham</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Bhavani Thuraisingham
+ACM Symposium on Access Control Models and Technologies — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Bhavani Thuraisingham<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3649158.3657041">DOI 10.1145/3649158.3657041</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3649158.3657041</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ToneCheck: Unveiling the Impact of Dialects in Privacy Policy</title>
+      <link>https://doi.org/10.1145/3649158.3657035</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3649158.3657035</guid>
+      <pubDate>Mon, 24 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-24</dc:date>
+      <dc:creator>Jay Barot</dc:creator>
+      <dc:creator>Ali Allami</dc:creator>
+      <dc:creator>Ming Yin</dc:creator>
+      <dc:creator>Dan Lin</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Jay Barot, Ali Allami, Ming Yin, Dan Lin
+ACM Symposium on Access Control Models and Technologies — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jay Barot, Ali Allami, Ming Yin, Dan Lin<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3649158.3657035">DOI 10.1145/3649158.3657035</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3649158.3657035</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Static and Dynamic Analysis of a Usage Control System</title>
+      <link>https://doi.org/10.1145/3649158.3657038</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3649158.3657038</guid>
+      <pubDate>Mon, 24 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-24</dc:date>
+      <dc:creator>Ulrich Schöpp</dc:creator>
+      <dc:creator>Fathiyeh Faghih</dc:creator>
+      <dc:creator>Subhajit Bandopadhyay</dc:creator>
+      <dc:creator>Hussein Joumaa</dc:creator>
+      <dc:creator>Amjad Ibrahim</dc:creator>
+      <dc:creator>Chuangjie Xu</dc:creator>
+      <dc:creator>Xin Ye</dc:creator>
+      <dc:creator>Theo Dimitrakos</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Ulrich Schöpp, Fathiyeh Faghih, Subhajit Bandopadhyay, Hussein Joumaa, Amjad Ibrahim, Chuangjie Xu, Xin Ye, Theo Dimitrakos
+ACM Symposium on Access Control Models and Technologies — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ulrich Schöpp, Fathiyeh Faghih, Subhajit Bandopadhyay, Hussein Joumaa, Amjad Ibrahim, Chuangjie Xu, Xin Ye, Theo Dimitrakos<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3649158.3657038">DOI 10.1145/3649158.3657038</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3649158.3657038</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SPRT: Automatically Adjusting SELinux Policy for Vulnerability Mitigation</title>
+      <link>https://doi.org/10.1145/3649158.3657306</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3649158.3657306</guid>
+      <pubDate>Mon, 24 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-24</dc:date>
+      <dc:creator>Hanyu Wang</dc:creator>
+      <dc:creator>Aimin Yu</dc:creator>
+      <dc:creator>Lifang Xiao</dc:creator>
+      <dc:creator>Jin Li</dc:creator>
+      <dc:creator>Xu Cao</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Hanyu Wang, Aimin Yu, Lifang Xiao, Jin Li, Xu Cao
+ACM Symposium on Access Control Models and Technologies — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hanyu Wang, Aimin Yu, Lifang Xiao, Jin Li, Xu Cao<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3649158.3657306">DOI 10.1145/3649158.3657306</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3649158.3657306</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SecureCheck: User-Centric and Geolocation-Aware Access Mediation Contracts for Sharing Private Data</title>
+      <link>https://doi.org/10.1145/3649158.3657050</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3649158.3657050</guid>
+      <pubDate>Mon, 24 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-24</dc:date>
+      <dc:creator>Jacob Hopkins</dc:creator>
+      <dc:creator>Carlos Rubio-Medrano</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Jacob Hopkins, Carlos Rubio-Medrano
+ACM Symposium on Access Control Models and Technologies — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jacob Hopkins, Carlos Rubio-Medrano<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3649158.3657050">DOI 10.1145/3649158.3657050</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3649158.3657050</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Prompting LLM to Enforce and Validate CIS Critical Security Control</title>
+      <link>https://doi.org/10.1145/3649158.3657036</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3649158.3657036</guid>
+      <pubDate>Mon, 24 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-24</dc:date>
+      <dc:creator>Mohiuddin Ahmed</dc:creator>
+      <dc:creator>Jinpeng Wei</dc:creator>
+      <dc:creator>Ehab Al-Shaer</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Mohiuddin Ahmed, Jinpeng Wei, Ehab Al-Shaer
+ACM Symposium on Access Control Models and Technologies — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mohiuddin Ahmed, Jinpeng Wei, Ehab Al-Shaer<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3649158.3657036">DOI 10.1145/3649158.3657036</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3649158.3657036</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Pairing Human and Artificial Intelligence: Enforcing Access Control Policies with LLMs and Formal Specifications</title>
+      <link>https://doi.org/10.1145/3649158.3657032</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3649158.3657032</guid>
+      <pubDate>Mon, 24 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-24</dc:date>
+      <dc:creator>Carlos E. Rubio-Medrano</dc:creator>
+      <dc:creator>Akash Kotak</dc:creator>
+      <dc:creator>Wenlu Wang</dc:creator>
+      <dc:creator>Karsten Sohr</dc:creator>
+      <category>ACM Symposium on Access Control Models and Technologies</category>
+      <description>Authors: Carlos E. Rubio-Medrano, Akash Kotak, Wenlu Wang, Karsten Sohr
+ACM Symposium on Access Control Models and Technologies — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Carlos E. Rubio-Medrano, Akash Kotak, Wenlu Wang, Karsten Sohr<br/><strong>Venue:</strong> ACM Symposium on Access Control Models and Technologies (SACMAT), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3649158.3657032">DOI 10.1145/3649158.3657032</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3649158.3657032</prism:doi>
+      <sec:venue>ACM Symposium on Access Control Models and Technologies</sec:venue>
+      <sec:acronym>SACMAT</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+  </channel>
+</rss>

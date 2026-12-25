@@ -1,0 +1,1463 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — Research Papers</title>
+    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <description>Individual research papers from ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/fse.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>xASTNN: Improved Code Representations for Industrial Practice</title>
+      <link>https://doi.org/10.1145/3611643.3613869</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3613869</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Zhiwei Xu</dc:creator>
+      <dc:creator>Min Zhou</dc:creator>
+      <dc:creator>Xibin Zhao</dc:creator>
+      <dc:creator>Yang Chen</dc:creator>
+      <dc:creator>Xi Cheng</dc:creator>
+      <dc:creator>Hongyu Zhang</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Zhiwei Xu, Min Zhou, Xibin Zhao, Yang Chen, Xi Cheng, Hongyu Zhang
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhiwei Xu, Min Zhou, Xibin Zhao, Yang Chen, Xi Cheng, Hongyu Zhang<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3613869">DOI 10.1145/3611643.3613869</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3613869</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>When Function Inlining Meets WebAssembly: Counterintuitive Impacts on Runtime Performance</title>
+      <link>https://doi.org/10.1145/3611643.3616311</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616311</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Alan Romano</dc:creator>
+      <dc:creator>Weihang Wang</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Alan Romano, Weihang Wang
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Alan Romano, Weihang Wang<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616311">DOI 10.1145/3611643.3616311</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616311</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>“We Feel Like We’re Winging It:” A Study on Navigating Open-Source Dependency Abandonment</title>
+      <link>https://doi.org/10.1145/3611643.3616293</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616293</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Courtney Miller</dc:creator>
+      <dc:creator>Christian Kästner</dc:creator>
+      <dc:creator>Bogdan Vasilescu</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Courtney Miller, Christian Kästner, Bogdan Vasilescu
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Courtney Miller, Christian Kästner, Bogdan Vasilescu<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616293">DOI 10.1145/3611643.3616293</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616293</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ViaLin: Path-Aware Dynamic Taint Analysis for Android</title>
+      <link>https://doi.org/10.1145/3611643.3616330</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616330</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Khaled Ahmed</dc:creator>
+      <dc:creator>Yingying Wang</dc:creator>
+      <dc:creator>Mieszko Lis</dc:creator>
+      <dc:creator>Julia Rubin</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Khaled Ahmed, Yingying Wang, Mieszko Lis, Julia Rubin
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Khaled Ahmed, Yingying Wang, Mieszko Lis, Julia Rubin<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616330">DOI 10.1145/3611643.3616330</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616330</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Understanding the Topics and Challenges of GPU Programming by Classifying and Analyzing Stack Overflow Posts</title>
+      <link>https://doi.org/10.1145/3611643.3616365</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616365</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Wenhua Yang</dc:creator>
+      <dc:creator>Chong Zhang</dc:creator>
+      <dc:creator>Minxue Pan</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Wenhua Yang, Chong Zhang, Minxue Pan
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wenhua Yang, Chong Zhang, Minxue Pan<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616365">DOI 10.1145/3611643.3616365</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616365</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Understanding the Bug Characteristics and Fix Strategies of Federated Learning Systems</title>
+      <link>https://doi.org/10.1145/3611643.3616347</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616347</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Xiaohu Du</dc:creator>
+      <dc:creator>Xiao Chen</dc:creator>
+      <dc:creator>Jialun Cao</dc:creator>
+      <dc:creator>Ming Wen</dc:creator>
+      <dc:creator>Shing-Chi Cheung</dc:creator>
+      <dc:creator>Hai Jin</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Xiaohu Du, Xiao Chen, Jialun Cao, Ming Wen, Shing-Chi Cheung, Hai Jin
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiaohu Du, Xiao Chen, Jialun Cao, Ming Wen, Shing-Chi Cheung, Hai Jin<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616347">DOI 10.1145/3611643.3616347</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616347</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Understanding Solidity Event Logging Practices in the Wild</title>
+      <link>https://doi.org/10.1145/3611643.3616342</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616342</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Lantian Li</dc:creator>
+      <dc:creator>Yejian Liang</dc:creator>
+      <dc:creator>Zhihao Liu</dc:creator>
+      <dc:creator>Zhongxing Yu</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Lantian Li, Yejian Liang, Zhihao Liu, Zhongxing Yu
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Lantian Li, Yejian Liang, Zhihao Liu, Zhongxing Yu<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616342">DOI 10.1145/3611643.3616342</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616342</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Understanding Hackers’ Work: An Empirical Study of Offensive Security Practitioners</title>
+      <link>https://doi.org/10.1145/3611643.3613900</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3613900</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Andreas Happe</dc:creator>
+      <dc:creator>Jürgen Cito</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Andreas Happe, Jürgen Cito
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Andreas Happe, Jürgen Cito<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3613900">DOI 10.1145/3611643.3613900</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3613900</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Tritor: Detecting Semantic Code Clones by Building Social Network-Based Triads Model</title>
+      <link>https://doi.org/10.1145/3611643.3616354</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616354</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Deqing Zou</dc:creator>
+      <dc:creator>Siyue Feng</dc:creator>
+      <dc:creator>Yueming Wu</dc:creator>
+      <dc:creator>Wenqi Suo</dc:creator>
+      <dc:creator>Hai Jin</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Deqing Zou, Siyue Feng, Yueming Wu, Wenqi Suo, Hai Jin
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Deqing Zou, Siyue Feng, Yueming Wu, Wenqi Suo, Hai Jin<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616354">DOI 10.1145/3611643.3616354</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616354</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Triggering Modes in Spectrum-Based Multi-location Fault Localization</title>
+      <link>https://doi.org/10.1145/3611643.3613884</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3613884</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Tung Dao</dc:creator>
+      <dc:creator>Na Meng</dc:creator>
+      <dc:creator>ThanhVu Nguyen</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Tung Dao, Na Meng, ThanhVu Nguyen
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tung Dao, Na Meng, ThanhVu Nguyen<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3613884">DOI 10.1145/3611643.3613884</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3613884</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TransRacer: Function Dependence-Guided Transaction Race Detection for Smart Contracts</title>
+      <link>https://doi.org/10.1145/3611643.3616281</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616281</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Chenyang Ma</dc:creator>
+      <dc:creator>Wei Song</dc:creator>
+      <dc:creator>Jeff Huang</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Chenyang Ma, Wei Song, Jeff Huang
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Chenyang Ma, Wei Song, Jeff Huang<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616281">DOI 10.1145/3611643.3616281</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616281</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TransMap: Pinpointing Mistakes in Neural Code Translation</title>
+      <link>https://doi.org/10.1145/3611643.3616322</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616322</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Bo Wang</dc:creator>
+      <dc:creator>Ruishi Li</dc:creator>
+      <dc:creator>Mingkai Li</dc:creator>
+      <dc:creator>Prateek Saxena</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Bo Wang, Ruishi Li, Mingkai Li, Prateek Saxena
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Bo Wang, Ruishi Li, Mingkai Li, Prateek Saxena<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616322">DOI 10.1145/3611643.3616322</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616322</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TraceDiag: Adaptive, Interpretable, and Efficient Root Cause Analysis on Large-Scale Microservice Systems</title>
+      <link>https://doi.org/10.1145/3611643.3613864</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3613864</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Ruomeng Ding</dc:creator>
+      <dc:creator>Chaoyun Zhang</dc:creator>
+      <dc:creator>Lu Wang</dc:creator>
+      <dc:creator>Yong Xu</dc:creator>
+      <dc:creator>Minghua Ma</dc:creator>
+      <dc:creator>Xiaomin Wu</dc:creator>
+      <dc:creator>Meng Zhang</dc:creator>
+      <dc:creator>Qingjun Chen</dc:creator>
+      <dc:creator>Xin Gao</dc:creator>
+      <dc:creator>Xuedong Gao</dc:creator>
+      <dc:creator>Hao Fan</dc:creator>
+      <dc:creator>Saravan Rajmohan</dc:creator>
+      <dc:creator>Qingwei Lin</dc:creator>
+      <dc:creator>Dongmei Zhang</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Ruomeng Ding, Chaoyun Zhang, Lu Wang, Yong Xu, Minghua Ma, Xiaomin Wu, Meng Zhang, Qingjun Chen, Xin Gao, Xuedong Gao, Hao Fan, Saravan Rajmohan
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ruomeng Ding, Chaoyun Zhang, Lu Wang, Yong Xu, Minghua Ma, Xiaomin Wu, Meng Zhang, Qingjun Chen, Xin Gao, Xuedong Gao, Hao Fan, Saravan Rajmohan, Qingwei Lin, Dongmei Zhang<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3613864">DOI 10.1145/3611643.3613864</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3613864</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Understanding Emotions in Informal Developer Interactions: A Gitter Chat Study</title>
+      <link>https://doi.org/10.1145/3611643.3613084</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3613084</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Amirali Sajadi</dc:creator>
+      <dc:creator>Kostadin Damevski</dc:creator>
+      <dc:creator>Preetha Chatterjee</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Amirali Sajadi, Kostadin Damevski, Preetha Chatterjee
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Amirali Sajadi, Kostadin Damevski, Preetha Chatterjee<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3613084">DOI 10.1145/3611643.3613084</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3613084</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Top-Down Automated Development in Limited Scopes: A Neuro-Symbolic Framework from Expressibles to Executables</title>
+      <link>https://doi.org/10.1145/3611643.3613076</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3613076</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Jian Gu</dc:creator>
+      <dc:creator>Harald C. Gall</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Jian Gu, Harald C. Gall
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jian Gu, Harald C. Gall<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3613076">DOI 10.1145/3611643.3613076</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3613076</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Strengthening Formal Specifications with Mutation Model Checking</title>
+      <link>https://doi.org/10.1145/3611643.3613080</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3613080</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Maxime Cordy</dc:creator>
+      <dc:creator>Sami Lazreg</dc:creator>
+      <dc:creator>Axel Legay</dc:creator>
+      <dc:creator>Pierre Yves Schobbens</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Maxime Cordy, Sami Lazreg, Axel Legay, Pierre Yves Schobbens
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Maxime Cordy, Sami Lazreg, Axel Legay, Pierre Yves Schobbens<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3613080">DOI 10.1145/3611643.3613080</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3613080</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Greener Yet Powerful Code Generation via Quantization: An Empirical Study</title>
+      <link>https://doi.org/10.1145/3611643.3616302</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616302</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Xiaokai Wei</dc:creator>
+      <dc:creator>Sujan Kumar Gonugondla</dc:creator>
+      <dc:creator>Shiqi Wang</dc:creator>
+      <dc:creator>Wasi Ahmad</dc:creator>
+      <dc:creator>Baishakhi Ray</dc:creator>
+      <dc:creator>Haifeng Qian</dc:creator>
+      <dc:creator>Xiaopeng Li</dc:creator>
+      <dc:creator>Varun Kumar</dc:creator>
+      <dc:creator>Zijian Wang</dc:creator>
+      <dc:creator>Yuchen Tian</dc:creator>
+      <dc:creator>Qing Sun</dc:creator>
+      <dc:creator>Ben Athiwaratkun</dc:creator>
+      <dc:creator>Mingyue Shang</dc:creator>
+      <dc:creator>Murali Krishna Ramanathan</dc:creator>
+      <dc:creator>Parminder Bhatia</dc:creator>
+      <dc:creator>Bing Xiang</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Xiaokai Wei, Sujan Kumar Gonugondla, Shiqi Wang, Wasi Ahmad, Baishakhi Ray, Haifeng Qian, Xiaopeng Li, Varun Kumar, Zijian Wang, Yuchen Tian, Qing Sun, Ben Athiwaratkun
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiaokai Wei, Sujan Kumar Gonugondla, Shiqi Wang, Wasi Ahmad, Baishakhi Ray, Haifeng Qian, Xiaopeng Li, Varun Kumar, Zijian Wang, Yuchen Tian, Qing Sun, Ben Athiwaratkun, Mingyue Shang, Murali Krishna Ramanathan, Parminder Bhatia, Bing Xiang<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616302">DOI 10.1145/3611643.3616302</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616302</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Feature-Based Analysis of the Machine Learning Development Lifecycle</title>
+      <link>https://doi.org/10.1145/3611643.3613082</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3613082</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Boyue Caroline Hu</dc:creator>
+      <dc:creator>Marsha Chechik</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Boyue Caroline Hu, Marsha Chechik
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Boyue Caroline Hu, Marsha Chechik<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3613082">DOI 10.1145/3611643.3613082</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3613082</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Efficient Record and Replay: A Case Study in WeChat</title>
+      <link>https://doi.org/10.1145/3611643.3613880</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3613880</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Sidong Feng</dc:creator>
+      <dc:creator>Haochuan Lu</dc:creator>
+      <dc:creator>Ting Xiong</dc:creator>
+      <dc:creator>Yuetang Deng</dc:creator>
+      <dc:creator>Chunyang Chen</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Sidong Feng, Haochuan Lu, Ting Xiong, Yuetang Deng, Chunyang Chen
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sidong Feng, Haochuan Lu, Ting Xiong, Yuetang Deng, Chunyang Chen<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3613880">DOI 10.1145/3611643.3613880</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3613880</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Automated Detection of Unethical Behavior in Open-Source Software Projects</title>
+      <link>https://doi.org/10.1145/3611643.3616314</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616314</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Hsu Myat Win</dc:creator>
+      <dc:creator>Haibo Wang</dc:creator>
+      <dc:creator>Shin Hwei Tan</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Hsu Myat Win, Haibo Wang, Shin Hwei Tan
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hsu Myat Win, Haibo Wang, Shin Hwei Tan<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616314">DOI 10.1145/3611643.3616314</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616314</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards AI-Driven Software Development: Challenges and Lessons from the Field (Keynote)</title>
+      <link>https://doi.org/10.1145/3611643.3633451</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3633451</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Eran Yahav</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Eran Yahav
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Eran Yahav<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3633451">DOI 10.1145/3611643.3633451</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3633451</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The State of Survival in OSS: The Impact of Diversity</title>
+      <link>https://doi.org/10.1145/3611643.3617848</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3617848</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Zixuan Feng</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Zixuan Feng
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zixuan Feng<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3617848">DOI 10.1145/3611643.3617848</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3617848</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Most Agile Teams Are the Most Disciplined: On Scaling out Agile Development</title>
+      <link>https://doi.org/10.1145/3611643.3613886</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3613886</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Zheng Li</dc:creator>
+      <dc:creator>Austen Rainer</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Zheng Li, Austen Rainer
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zheng Li, Austen Rainer<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3613886">DOI 10.1145/3611643.3613886</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3613886</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The EarlyBIRD Catches the Bug: On Exploiting Early Layers of Encoder Models for More Efficient Code Classification</title>
+      <link>https://doi.org/10.1145/3611643.3616304</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616304</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Anastasiia Grishina</dc:creator>
+      <dc:creator>Max Hort</dc:creator>
+      <dc:creator>Leon Moonen</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Anastasiia Grishina, Max Hort, Leon Moonen
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Anastasiia Grishina, Max Hort, Leon Moonen<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616304">DOI 10.1145/3611643.3616304</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616304</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Call Graph Chronicles: Unleashing the Power Within</title>
+      <link>https://doi.org/10.1145/3611643.3617854</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3617854</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Masudul Hasan Masud Bhuiyan</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Masudul Hasan Masud Bhuiyan
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Masudul Hasan Masud Bhuiyan<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3617854">DOI 10.1145/3611643.3617854</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3617854</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Testing Real-World Healthcare IoT Application: Experiences and Lessons Learned</title>
+      <link>https://doi.org/10.1145/3611643.3613888</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3613888</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Hassan Sartaj</dc:creator>
+      <dc:creator>Shaukat Ali</dc:creator>
+      <dc:creator>Tao Yue</dc:creator>
+      <dc:creator>Kjetil Moberg</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Hassan Sartaj, Shaukat Ali, Tao Yue, Kjetil Moberg
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hassan Sartaj, Shaukat Ali, Tao Yue, Kjetil Moberg<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3613888">DOI 10.1145/3611643.3613888</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3613888</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Testing Coreference Resolution Systems without Labeled Test Sets</title>
+      <link>https://doi.org/10.1145/3611643.3616258</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616258</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Jialun Cao</dc:creator>
+      <dc:creator>Yaojie Lu</dc:creator>
+      <dc:creator>Ming Wen</dc:creator>
+      <dc:creator>Shing-Chi Cheung</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Jialun Cao, Yaojie Lu, Ming Wen, Shing-Chi Cheung
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jialun Cao, Yaojie Lu, Ming Wen, Shing-Chi Cheung<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616258">DOI 10.1145/3611643.3616258</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616258</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Test Case Generation for Drivability Requirements of an Automotive Cruise Controller: An Experience with an Industrial Simulator</title>
+      <link>https://doi.org/10.1145/3611643.3613894</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3613894</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Federico Formica</dc:creator>
+      <dc:creator>Nicholas Petrunti</dc:creator>
+      <dc:creator>Lucas Bruck</dc:creator>
+      <dc:creator>Vera Pantelic</dc:creator>
+      <dc:creator>Mark Lawford</dc:creator>
+      <dc:creator>Claudio Menghi</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Federico Formica, Nicholas Petrunti, Lucas Bruck, Vera Pantelic, Mark Lawford, Claudio Menghi
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Federico Formica, Nicholas Petrunti, Lucas Bruck, Vera Pantelic, Mark Lawford, Claudio Menghi<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3613894">DOI 10.1145/3611643.3613894</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3613894</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>STraceBERT: Source Code Retrieval using Semantic Application Traces</title>
+      <link>https://doi.org/10.1145/3611643.3617852</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3617852</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Claudio Spiess</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Claudio Spiess
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Claudio Spiess<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3617852">DOI 10.1145/3611643.3617852</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3617852</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>STEAM: Observability-Preserving Trace Sampling</title>
+      <link>https://doi.org/10.1145/3611643.3613881</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3613881</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Shilin He</dc:creator>
+      <dc:creator>Botao Feng</dc:creator>
+      <dc:creator>Liqun Li</dc:creator>
+      <dc:creator>Xu Zhang</dc:creator>
+      <dc:creator>Yu Kang</dc:creator>
+      <dc:creator>Qingwei Lin</dc:creator>
+      <dc:creator>Saravan Rajmohan</dc:creator>
+      <dc:creator>Dongmei Zhang</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Shilin He, Botao Feng, Liqun Li, Xu Zhang, Yu Kang, Qingwei Lin, Saravan Rajmohan, Dongmei Zhang
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shilin He, Botao Feng, Liqun Li, Xu Zhang, Yu Kang, Qingwei Lin, Saravan Rajmohan, Dongmei Zhang<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3613881">DOI 10.1145/3611643.3613881</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3613881</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Statistical Type Inference for Incomplete Programs</title>
+      <link>https://doi.org/10.1145/3611643.3616283</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616283</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Yaohui Peng</dc:creator>
+      <dc:creator>Jing Xie</dc:creator>
+      <dc:creator>Qiongling Yang</dc:creator>
+      <dc:creator>Hanwen Guo</dc:creator>
+      <dc:creator>Qingan Li</dc:creator>
+      <dc:creator>Jingling Xue</dc:creator>
+      <dc:creator>Mengting Yuan</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Yaohui Peng, Jing Xie, Qiongling Yang, Hanwen Guo, Qingan Li, Jingling Xue, Mengting Yuan
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yaohui Peng, Jing Xie, Qiongling Yang, Hanwen Guo, Qingan Li, Jingling Xue, Mengting Yuan<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616283">DOI 10.1145/3611643.3616283</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616283</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Statistical Reachability Analysis</title>
+      <link>https://doi.org/10.1145/3611643.3616268</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616268</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Seongmin Lee</dc:creator>
+      <dc:creator>Marcel Böhme</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Seongmin Lee, Marcel Böhme
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Seongmin Lee, Marcel Böhme<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616268">DOI 10.1145/3611643.3616268</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616268</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Statfier: Automated Testing of Static Analyzers via Semantic-Preserving Program Transformations</title>
+      <link>https://doi.org/10.1145/3611643.3616272</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616272</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Huaien Zhang</dc:creator>
+      <dc:creator>Yu Pei</dc:creator>
+      <dc:creator>Junjie Chen</dc:creator>
+      <dc:creator>Shin Hwei Tan</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Huaien Zhang, Yu Pei, Junjie Chen, Shin Hwei Tan
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Huaien Zhang, Yu Pei, Junjie Chen, Shin Hwei Tan<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616272">DOI 10.1145/3611643.3616272</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616272</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>State Merging with Quantifiers in Symbolic Execution</title>
+      <link>https://doi.org/10.1145/3611643.3616287</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616287</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>David Trabish</dc:creator>
+      <dc:creator>Noam Rinetzky</dc:creator>
+      <dc:creator>Sharon Shoham</dc:creator>
+      <dc:creator>Vaibhav Sharma</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: David Trabish, Noam Rinetzky, Sharon Shoham, Vaibhav Sharma
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> David Trabish, Noam Rinetzky, Sharon Shoham, Vaibhav Sharma<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616287">DOI 10.1145/3611643.3616287</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616287</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Speeding up SMT Solving via Compiler Optimization</title>
+      <link>https://doi.org/10.1145/3611643.3616357</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616357</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Benjamin Mikek</dc:creator>
+      <dc:creator>Qirun Zhang</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Benjamin Mikek, Qirun Zhang
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Benjamin Mikek, Qirun Zhang<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616357">DOI 10.1145/3611643.3616357</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616357</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Software Composition Analysis for Vulnerability Detection: An Empirical Study on Java Projects</title>
+      <link>https://doi.org/10.1145/3611643.3616299</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616299</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Lida Zhao</dc:creator>
+      <dc:creator>Sen Chen</dc:creator>
+      <dc:creator>Zhengzi Xu</dc:creator>
+      <dc:creator>Chengwei Liu</dc:creator>
+      <dc:creator>Lyuye Zhang</dc:creator>
+      <dc:creator>Jiahui Wu</dc:creator>
+      <dc:creator>Jun Sun</dc:creator>
+      <dc:creator>Yang Liu</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Lida Zhao, Sen Chen, Zhengzi Xu, Chengwei Liu, Lyuye Zhang, Jiahui Wu, Jun Sun, Yang Liu
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Lida Zhao, Sen Chen, Zhengzi Xu, Chengwei Liu, Lyuye Zhang, Jiahui Wu, Jun Sun, Yang Liu<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616299">DOI 10.1145/3611643.3616299</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616299</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Software Architecture Recovery with Information Fusion</title>
+      <link>https://doi.org/10.1145/3611643.3616285</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616285</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Yiran Zhang</dc:creator>
+      <dc:creator>Zhengzi Xu</dc:creator>
+      <dc:creator>Chengwei Liu</dc:creator>
+      <dc:creator>Hongxu Chen</dc:creator>
+      <dc:creator>Jianwen Sun</dc:creator>
+      <dc:creator>Dong Qiu</dc:creator>
+      <dc:creator>Yang Liu</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Yiran Zhang, Zhengzi Xu, Chengwei Liu, Hongxu Chen, Jianwen Sun, Dong Qiu, Yang Liu
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yiran Zhang, Zhengzi Xu, Chengwei Liu, Hongxu Chen, Jianwen Sun, Dong Qiu, Yang Liu<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616285">DOI 10.1145/3611643.3616285</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616285</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Software Architecture in Practice: Challenges and Opportunities</title>
+      <link>https://doi.org/10.1145/3611643.3616367</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616367</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Zhiyuan Wan</dc:creator>
+      <dc:creator>Yun Zhang</dc:creator>
+      <dc:creator>Xin Xia</dc:creator>
+      <dc:creator>Yi Jiang</dc:creator>
+      <dc:creator>David Lo</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Zhiyuan Wan, Yun Zhang, Xin Xia, Yi Jiang, David Lo
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhiyuan Wan, Yun Zhang, Xin Xia, Yi Jiang, David Lo<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616367">DOI 10.1145/3611643.3616367</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616367</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SmartFix: Fixing Vulnerable Smart Contracts by Accelerating Generate-and-Verify Repair using Statistical Models</title>
+      <link>https://doi.org/10.1145/3611643.3616341</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616341</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Sunbeom So</dc:creator>
+      <dc:creator>Hakjoo Oh</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Sunbeom So, Hakjoo Oh
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sunbeom So, Hakjoo Oh<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616341">DOI 10.1145/3611643.3616341</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616341</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SJFuzz: Seed and Mutator Scheduling for JVM Fuzzing</title>
+      <link>https://doi.org/10.1145/3611643.3616277</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616277</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Mingyuan Wu</dc:creator>
+      <dc:creator>Yicheng Ouyang</dc:creator>
+      <dc:creator>Minghai Lu</dc:creator>
+      <dc:creator>Junjie Chen</dc:creator>
+      <dc:creator>Yingquan Zhao</dc:creator>
+      <dc:creator>Heming Cui</dc:creator>
+      <dc:creator>Guowei Yang</dc:creator>
+      <dc:creator>Yuqun Zhang</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Mingyuan Wu, Yicheng Ouyang, Minghai Lu, Junjie Chen, Yingquan Zhao, Heming Cui, Guowei Yang, Yuqun Zhang
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mingyuan Wu, Yicheng Ouyang, Minghai Lu, Junjie Chen, Yingquan Zhao, Heming Cui, Guowei Yang, Yuqun Zhang<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616277">DOI 10.1145/3611643.3616277</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616277</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Semantic Test Repair for Web Applications</title>
+      <link>https://doi.org/10.1145/3611643.3616324</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616324</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Xiaofang Qi</dc:creator>
+      <dc:creator>Xiang Qian</dc:creator>
+      <dc:creator>Yanhui Li</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Xiaofang Qi, Xiang Qian, Yanhui Li
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiaofang Qi, Xiang Qian, Yanhui Li<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616324">DOI 10.1145/3611643.3616324</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616324</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Semantic Debugging</title>
+      <link>https://doi.org/10.1145/3611643.3616296</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616296</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Martin Eberlein</dc:creator>
+      <dc:creator>Marius Smytzek</dc:creator>
+      <dc:creator>Dominic Steinhöfel</dc:creator>
+      <dc:creator>Lars Grunske</dc:creator>
+      <dc:creator>Andreas Zeller</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Martin Eberlein, Marius Smytzek, Dominic Steinhöfel, Lars Grunske, Andreas Zeller
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Martin Eberlein, Marius Smytzek, Dominic Steinhöfel, Lars Grunske, Andreas Zeller<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616296">DOI 10.1145/3611643.3616296</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616296</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Self-Supervised Query Reformulation for Code Search</title>
+      <link>https://doi.org/10.1145/3611643.3616306</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616306</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Yuetian Mao</dc:creator>
+      <dc:creator>Chengcheng Wan</dc:creator>
+      <dc:creator>Yuze Jiang</dc:creator>
+      <dc:creator>Xiaodong Gu</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Yuetian Mao, Chengcheng Wan, Yuze Jiang, Xiaodong Gu
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yuetian Mao, Chengcheng Wan, Yuze Jiang, Xiaodong Gu<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616306">DOI 10.1145/3611643.3616306</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616306</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Scalable Program Clone Search through Spectral Analysis</title>
+      <link>https://doi.org/10.1145/3611643.3616279</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616279</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Tristan Benoit</dc:creator>
+      <dc:creator>Jean-Yves Marion</dc:creator>
+      <dc:creator>Sébastien Bardin</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Tristan Benoit, Jean-Yves Marion, Sébastien Bardin
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tristan Benoit, Jean-Yves Marion, Sébastien Bardin<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616279">DOI 10.1145/3611643.3616279</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616279</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Rotten Green Tests in Google Test</title>
+      <link>https://doi.org/10.1145/3611643.3613865</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3613865</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Paul T. Robinson</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Paul T. Robinson
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Paul T. Robinson<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3613865">DOI 10.1145/3611643.3613865</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3613865</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Revisiting Neural Program Smoothing for Fuzzing</title>
+      <link>https://doi.org/10.1145/3611643.3616308</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616308</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Maria-Irina Nicolae</dc:creator>
+      <dc:creator>Max Eisele</dc:creator>
+      <dc:creator>Andreas Zeller</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Maria-Irina Nicolae, Max Eisele, Andreas Zeller
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Maria-Irina Nicolae, Max Eisele, Andreas Zeller<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616308">DOI 10.1145/3611643.3616308</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616308</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Reflecting on the Use of the Policy-Process-Product Theory in Empirical Software Engineering</title>
+      <link>https://doi.org/10.1145/3611643.3613075</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3613075</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Kelechi G. Kalu</dc:creator>
+      <dc:creator>Taylor R. Schorlemmer</dc:creator>
+      <dc:creator>Sophie Chen</dc:creator>
+      <dc:creator>Kyle A. Robinson</dc:creator>
+      <dc:creator>Erik Kocinare</dc:creator>
+      <dc:creator>James C. Davis</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Kelechi G. Kalu, Taylor R. Schorlemmer, Sophie Chen, Kyle A. Robinson, Erik Kocinare, James C. Davis
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kelechi G. Kalu, Taylor R. Schorlemmer, Sophie Chen, Kyle A. Robinson, Erik Kocinare, James C. Davis<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3613075">DOI 10.1145/3611643.3613075</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3613075</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Recommending Analogical APIs via Knowledge Graph Embedding</title>
+      <link>https://doi.org/10.1145/3611643.3616305</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616305</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Mingwei Liu</dc:creator>
+      <dc:creator>Yanjun Yang</dc:creator>
+      <dc:creator>Yiling Lou</dc:creator>
+      <dc:creator>Xin Peng</dc:creator>
+      <dc:creator>Zhong Zhou</dc:creator>
+      <dc:creator>Xueying Du</dc:creator>
+      <dc:creator>Tianyong Yang</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Mingwei Liu, Yanjun Yang, Yiling Lou, Xin Peng, Zhong Zhou, Xueying Du, Tianyong Yang
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mingwei Liu, Yanjun Yang, Yiling Lou, Xin Peng, Zhong Zhou, Xueying Du, Tianyong Yang<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616305">DOI 10.1145/3611643.3616305</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616305</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>RAP-Gen: Retrieval-Augmented Patch Generation with CodeT5 for Automatic Program Repair</title>
+      <link>https://doi.org/10.1145/3611643.3616256</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616256</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Weishi Wang</dc:creator>
+      <dc:creator>Yue Wang</dc:creator>
+      <dc:creator>Shafiq Joty</dc:creator>
+      <dc:creator>Steven C.H. Hoi</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Weishi Wang, Yue Wang, Shafiq Joty, Steven C.H. Hoi
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Weishi Wang, Yue Wang, Shafiq Joty, Steven C.H. Hoi<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616256">DOI 10.1145/3611643.3616256</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616256</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>PropProof: Free Model-Checking Harnesses from PBT</title>
+      <link>https://doi.org/10.1145/3611643.3613863</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3613863</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Yoshiki Takashima</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Yoshiki Takashima
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yoshiki Takashima<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3613863">DOI 10.1145/3611643.3613863</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3613863</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Property-Based Fuzzing for Finding Data Manipulation Errors in Android Apps</title>
+      <link>https://doi.org/10.1145/3611643.3616286</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616286</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Jingling Sun</dc:creator>
+      <dc:creator>Ting Su</dc:creator>
+      <dc:creator>Jiayi Jiang</dc:creator>
+      <dc:creator>Jue Wang</dc:creator>
+      <dc:creator>Geguang Pu</dc:creator>
+      <dc:creator>Zhendong Su</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Jingling Sun, Ting Su, Jiayi Jiang, Jue Wang, Geguang Pu, Zhendong Su
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jingling Sun, Ting Su, Jiayi Jiang, Jue Wang, Geguang Pu, Zhendong Su<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616286">DOI 10.1145/3611643.3616286</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616286</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Program Repair Guided by Datalog-Defined Static Analysis</title>
+      <link>https://doi.org/10.1145/3611643.3616363</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616363</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Yu Liu</dc:creator>
+      <dc:creator>Sergey Mechtaev</dc:creator>
+      <dc:creator>Pavle Subotić</dc:creator>
+      <dc:creator>Abhik Roychoudhury</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Yu Liu, Sergey Mechtaev, Pavle Subotić, Abhik Roychoudhury
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yu Liu, Sergey Mechtaev, Pavle Subotić, Abhik Roychoudhury<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616363">DOI 10.1145/3611643.3616363</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616363</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Privacy-Centric Log Parsing for Timely, Proactive Personal Data Protection</title>
+      <link>https://doi.org/10.1145/3611643.3617847</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3617847</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Issam Sedki</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Issam Sedki
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Issam Sedki<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3617847">DOI 10.1145/3611643.3617847</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3617847</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Prioritizing Natural Language Test Cases Based on Highly-Used Game Features</title>
+      <link>https://doi.org/10.1145/3611643.3613872</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3613872</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Markos Viggiato</dc:creator>
+      <dc:creator>Dale Paas</dc:creator>
+      <dc:creator>Cor-Paul Bezemer</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Markos Viggiato, Dale Paas, Cor-Paul Bezemer
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Markos Viggiato, Dale Paas, Cor-Paul Bezemer<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3613872">DOI 10.1145/3611643.3613872</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3613872</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Predicting Software Performance with Divide-and-Learn</title>
+      <link>https://doi.org/10.1145/3611643.3616334</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616334</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Jingzhi Gong</dc:creator>
+      <dc:creator>Tao Chen</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Jingzhi Gong, Tao Chen
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jingzhi Gong, Tao Chen<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616334">DOI 10.1145/3611643.3616334</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616334</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Pre-training Code Representation with Semantic Flow Graph for Effective Bug Localization</title>
+      <link>https://doi.org/10.1145/3611643.3616338</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616338</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Yali Du</dc:creator>
+      <dc:creator>Zhongxing Yu</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Yali Du, Zhongxing Yu
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yali Du, Zhongxing Yu<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616338">DOI 10.1145/3611643.3616338</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616338</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Practical Inference of Nullability Types</title>
+      <link>https://doi.org/10.1145/3611643.3616326</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616326</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Nima Karimipour</dc:creator>
+      <dc:creator>Justin Pham</dc:creator>
+      <dc:creator>Lazaro Clapp</dc:creator>
+      <dc:creator>Manu Sridharan</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Nima Karimipour, Justin Pham, Lazaro Clapp, Manu Sridharan
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Nima Karimipour, Justin Pham, Lazaro Clapp, Manu Sridharan<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616326">DOI 10.1145/3611643.3616326</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616326</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>PPR: Pairwise Program Reduction</title>
+      <link>https://doi.org/10.1145/3611643.3616275</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616275</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Mengxiao Zhang</dc:creator>
+      <dc:creator>Zhenyang Xu</dc:creator>
+      <dc:creator>Yongqiang Tian</dc:creator>
+      <dc:creator>Yu Jiang</dc:creator>
+      <dc:creator>Chengnian Sun</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Mengxiao Zhang, Zhenyang Xu, Yongqiang Tian, Yu Jiang, Chengnian Sun
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mengxiao Zhang, Zhenyang Xu, Yongqiang Tian, Yu Jiang, Chengnian Sun<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616275">DOI 10.1145/3611643.3616275</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616275</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Pitfalls in Experiments with DNN4SE: An Analysis of the State of the Practice</title>
+      <link>https://doi.org/10.1145/3611643.3616320</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616320</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Sira Vegas</dc:creator>
+      <dc:creator>Sebastian Elbaum</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Sira Vegas, Sebastian Elbaum
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sira Vegas, Sebastian Elbaum<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616320">DOI 10.1145/3611643.3616320</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616320</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>PEM: Representing Binary Program Semantics for Similarity Analysis via a Probabilistic Execution Model</title>
+      <link>https://doi.org/10.1145/3611643.3616301</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3611643.3616301</guid>
+      <pubDate>Thu, 30 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-30</dc:date>
+      <dc:creator>Xiangzhe Xu</dc:creator>
+      <dc:creator>Zhou Xuan</dc:creator>
+      <dc:creator>Shiwei Feng</dc:creator>
+      <dc:creator>Siyuan Cheng</dc:creator>
+      <dc:creator>Yapeng Ye</dc:creator>
+      <dc:creator>Qingkai Shi</dc:creator>
+      <dc:creator>Guanhong Tao</dc:creator>
+      <dc:creator>Le Yu</dc:creator>
+      <dc:creator>Zhuo Zhang</dc:creator>
+      <dc:creator>Xiangyu Zhang</dc:creator>
+      <category>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</category>
+      <description>Authors: Xiangzhe Xu, Zhou Xuan, Shiwei Feng, Siyuan Cheng, Yapeng Ye, Qingkai Shi, Guanhong Tao, Le Yu, Zhuo Zhang, Xiangyu Zhang
+ACM International Conference on the Foundations of Software Engineering (ESEC/FSE) — 2023 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiangzhe Xu, Zhou Xuan, Shiwei Feng, Siyuan Cheng, Yapeng Ye, Qingkai Shi, Guanhong Tao, Le Yu, Zhuo Zhang, Xiangyu Zhang<br/><strong>Venue:</strong> ACM International Conference on the Foundations of Software Engineering (ESEC/FSE), 2023, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3611643.3616301">DOI 10.1145/3611643.3616301</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3611643.3616301</prism:doi>
+      <sec:venue>ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)</sec:venue>
+      <sec:acronym>FSE</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+  </channel>
+</rss>

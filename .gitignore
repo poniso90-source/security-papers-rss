@@ -1,0 +1,15 @@
+# local runtime artifacts
+.cache/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+run.log
+*.log
+
+# generated output is committed (docs/, data/), only scratch files are ignored
+docs/*.tmp
+data/**/*.tmp
+state/*.tmp

@@ -1,0 +1,1510 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA) — Research Papers</title>
+    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <description>Individual research papers from ACM SIGSOFT International Symposium on Software Testing and Analysis (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/issta.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>XAVIER: Grammar-Based Testing for XML Injection Attacks</title>
+      <link>https://doi.org/10.1145/3713081.3731736</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731736</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Paul Kalbitzer</dc:creator>
+      <dc:creator>Jose Antonio Zamudio Amaya</dc:creator>
+      <dc:creator>Andreas Zeller</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Paul Kalbitzer, Jose Antonio Zamudio Amaya, Andreas Zeller
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Paul Kalbitzer, Jose Antonio Zamudio Amaya, Andreas Zeller<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731736">DOI 10.1145/3713081.3731736</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731736</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>When Performance Failure Occurs in Low-Latency Storage Systems: Observation, Prediction, and Solutions</title>
+      <link>https://doi.org/10.1145/3713081.3731744</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731744</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Linxiao Bai</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Linxiao Bai
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Linxiao Bai<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731744">DOI 10.1145/3713081.3731744</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731744</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Trailblazer: Practical End-to-end Web API Fuzzing (Registered Report)</title>
+      <link>https://doi.org/10.1145/3713081.3731717</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731717</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Lianglu Pan</dc:creator>
+      <dc:creator>Shaanan Cohney</dc:creator>
+      <dc:creator>Toby Murray</dc:creator>
+      <dc:creator>Van-Thuan Pham</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Lianglu Pan, Shaanan Cohney, Toby Murray, Van-Thuan Pham
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Lianglu Pan, Shaanan Cohney, Toby Murray, Van-Thuan Pham<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731717">DOI 10.1145/3713081.3731717</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731717</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Source Mapping for Zero-Knowledge Smart Contracts: Design and Preliminary Evaluation</title>
+      <link>https://doi.org/10.1145/3713081.3732932</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3732932</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Pei Xu</dc:creator>
+      <dc:creator>Yulei Sui</dc:creator>
+      <dc:creator>Mark Staples</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Pei Xu, Yulei Sui, Mark Staples
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Pei Xu, Yulei Sui, Mark Staples<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3732932">DOI 10.1145/3713081.3732932</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3732932</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Fuzzing Zero-Knowledge Proof Circuits (Short Paper)</title>
+      <link>https://doi.org/10.1145/3713081.3731718</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731718</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Stefanos Chaliasos</dc:creator>
+      <dc:creator>Imam Al-Fath</dc:creator>
+      <dc:creator>Alastair Donaldson</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Stefanos Chaliasos, Imam Al-Fath, Alastair Donaldson
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Stefanos Chaliasos, Imam Al-Fath, Alastair Donaldson<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731718">DOI 10.1145/3713081.3731718</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731718</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TestFlow: Advancing Mobile UI Testing through Multi-Step Reinforcement Learning</title>
+      <link>https://doi.org/10.1145/3713081.3732930</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3732930</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Xiaoxuan Tang</dc:creator>
+      <dc:creator>Xinfang Chen</dc:creator>
+      <dc:creator>Dajun Chen</dc:creator>
+      <dc:creator>Sheng Zhou</dc:creator>
+      <dc:creator>Wei Jiang</dc:creator>
+      <dc:creator>Yong Li</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Xiaoxuan Tang, Xinfang Chen, Dajun Chen, Sheng Zhou, Wei Jiang, Yong Li
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiaoxuan Tang, Xinfang Chen, Dajun Chen, Sheng Zhou, Wei Jiang, Yong Li<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3732930">DOI 10.1145/3713081.3732930</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3732930</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Teaching Software Testing and Debugging with the Serious Game Sojourner under Sabotage</title>
+      <link>https://doi.org/10.1145/3713081.3731730</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731730</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Philipp Straubinger</dc:creator>
+      <dc:creator>Tim Greller</dc:creator>
+      <dc:creator>Gordon Fraser</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Philipp Straubinger, Tim Greller, Gordon Fraser
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Philipp Straubinger, Tim Greller, Gordon Fraser<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731730">DOI 10.1145/3713081.3731730</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731730</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Shepherd: High-Precision Coverage Inference for Response-guided Blackbox Fuzzing (Registered Report)</title>
+      <link>https://doi.org/10.1145/3713081.3731719</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731719</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Takuya Shimizu</dc:creator>
+      <dc:creator>Ryuichi Yoshizawa</dc:creator>
+      <dc:creator>Kaoru Otsuka</dc:creator>
+      <dc:creator>Yudai Fujiwara</dc:creator>
+      <dc:creator>Yuichi Sugiyama</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Takuya Shimizu, Ryuichi Yoshizawa, Kaoru Otsuka, Yudai Fujiwara, Yuichi Sugiyama
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Takuya Shimizu, Ryuichi Yoshizawa, Kaoru Otsuka, Yudai Fujiwara, Yuichi Sugiyama<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731719">DOI 10.1145/3713081.3731719</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731719</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Revisiting the Combination of Static Analysis Error Traces and Dynamic Symbolic Execution: A Potential Approach for True Positive Confirmation (Registered Report)</title>
+      <link>https://doi.org/10.1145/3713081.3731720</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731720</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Yihua Xu</dc:creator>
+      <dc:creator>Chengyu Zhang</dc:creator>
+      <dc:creator>Geguang Pu</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Yihua Xu, Chengyu Zhang, Geguang Pu
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yihua Xu, Chengyu Zhang, Geguang Pu<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731720">DOI 10.1145/3713081.3731720</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731720</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Reversing Programs for Error Reachability Analysis</title>
+      <link>https://doi.org/10.1145/3713081.3731743</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731743</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Adéla Štěpková</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Adéla Štěpková
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Adéla Štěpková<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731743">DOI 10.1145/3713081.3731743</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731743</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ReGraph: A Tool for Binary Similarity Identification</title>
+      <link>https://doi.org/10.1145/3713081.3731728</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731728</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Li Zhou</dc:creator>
+      <dc:creator>Marc Dacier</dc:creator>
+      <dc:creator>Charalambos Konstantinou</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Li Zhou, Marc Dacier, Charalambos Konstantinou
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Li Zhou, Marc Dacier, Charalambos Konstantinou<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731728">DOI 10.1145/3713081.3731728</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731728</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Personalized Fuzzing: A Case Study with the FANDANGO Fuzzer on a GNSS Module (Short Paper)</title>
+      <link>https://doi.org/10.1145/3713081.3731722</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731722</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Stephan Neuhaus</dc:creator>
+      <dc:creator>Jose Antonio Zamudio Amaya</dc:creator>
+      <dc:creator>Andreas Zeller</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Stephan Neuhaus, Jose Antonio Zamudio Amaya, Andreas Zeller
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Stephan Neuhaus, Jose Antonio Zamudio Amaya, Andreas Zeller<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731722">DOI 10.1145/3713081.3731722</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731722</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>PatchScope – A Modular Tool for Annotating and Analyzing Contributions</title>
+      <link>https://doi.org/10.1145/3713081.3731727</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731727</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Jakub Narębski</dc:creator>
+      <dc:creator>Mikołaj Fejzer</dc:creator>
+      <dc:creator>Krzysztof Stencel</dc:creator>
+      <dc:creator>Piotr Przymus</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Jakub Narębski, Mikołaj Fejzer, Krzysztof Stencel, Piotr Przymus
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jakub Narębski, Mikołaj Fejzer, Krzysztof Stencel, Piotr Przymus<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731727">DOI 10.1145/3713081.3731727</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731727</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Patch the Leak: Strengthening CodeLLMs Against Privacy Extraction Threats</title>
+      <link>https://doi.org/10.1145/3713081.3732931</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3732931</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Yongjian Guo</dc:creator>
+      <dc:creator>Wanlun Ma</dc:creator>
+      <dc:creator>Xi Xiao</dc:creator>
+      <dc:creator>Sheng Wen</dc:creator>
+      <dc:creator>Peng Di</dc:creator>
+      <dc:creator>Xiaogang Zhu</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Yongjian Guo, Wanlun Ma, Xi Xiao, Sheng Wen, Peng Di, Xiaogang Zhu
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yongjian Guo, Wanlun Ma, Xi Xiao, Sheng Wen, Peng Di, Xiaogang Zhu<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3732931">DOI 10.1145/3713081.3732931</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3732931</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>On the Brittleness of Legacy Web UI Testing: A Pragmatic Perspective</title>
+      <link>https://doi.org/10.1145/3713081.3731742</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731742</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Haonan Zhang</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Haonan Zhang
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Haonan Zhang<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731742">DOI 10.1145/3713081.3731742</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731742</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>On the Applicability of Benford’s Law to Detect Saturation in Fuzzing (Registered Report)</title>
+      <link>https://doi.org/10.1145/3713081.3731723</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731723</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Jungwoo Lee</dc:creator>
+      <dc:creator>Haeun Lee</dc:creator>
+      <dc:creator>Sangjun Park</dc:creator>
+      <dc:creator>Sang Kil Cha</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Jungwoo Lee, Haeun Lee, Sangjun Park, Sang Kil Cha
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jungwoo Lee, Haeun Lee, Sangjun Park, Sang Kil Cha<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731723">DOI 10.1145/3713081.3731723</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731723</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>On Benchmarking Code LLMs for Android Malware Analysis</title>
+      <link>https://doi.org/10.1145/3713081.3731745</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731745</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Yiling He</dc:creator>
+      <dc:creator>Hongyu She</dc:creator>
+      <dc:creator>Xingzhi Qian</dc:creator>
+      <dc:creator>Xinran Zheng</dc:creator>
+      <dc:creator>Zhuo Chen</dc:creator>
+      <dc:creator>Zhan Qin</dc:creator>
+      <dc:creator>Lorenzo Cavallaro</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Yiling He, Hongyu She, Xingzhi Qian, Xinran Zheng, Zhuo Chen, Zhan Qin, Lorenzo Cavallaro
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yiling He, Hongyu She, Xingzhi Qian, Xinran Zheng, Zhuo Chen, Zhan Qin, Lorenzo Cavallaro<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731745">DOI 10.1145/3713081.3731745</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731745</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MQueez: Specification-Driven Fuzzing for MQTT Broker (Registered Report)</title>
+      <link>https://doi.org/10.1145/3713081.3731724</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731724</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Xinpeng Liu</dc:creator>
+      <dc:creator>Qinying Wang</dc:creator>
+      <dc:creator>Peiyu Liu</dc:creator>
+      <dc:creator>Wenhai Wang</dc:creator>
+      <dc:creator>Shouling Ji</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Xinpeng Liu, Qinying Wang, Peiyu Liu, Wenhai Wang, Shouling Ji
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xinpeng Liu, Qinying Wang, Peiyu Liu, Wenhai Wang, Shouling Ji<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731724">DOI 10.1145/3713081.3731724</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731724</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>LiPSBOMaker: A Prototype of Multi-Stage Linux Distribution Package SBOM Generator</title>
+      <link>https://doi.org/10.1145/3713081.3731738</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731738</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Tong Qiu</dc:creator>
+      <dc:creator>Jiaxin Zhu</dc:creator>
+      <dc:creator>Wei Chen</dc:creator>
+      <dc:creator>Jun Wei</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Tong Qiu, Jiaxin Zhu, Wei Chen, Jun Wei
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tong Qiu, Jiaxin Zhu, Wei Chen, Jun Wei<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731738">DOI 10.1145/3713081.3731738</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731738</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Large Language Model Supply Chain: Open Problems From the Security Perspective</title>
+      <link>https://doi.org/10.1145/3713081.3731747</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731747</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Qiang Hu</dc:creator>
+      <dc:creator>Xiaofei Xie</dc:creator>
+      <dc:creator>Sen Chen</dc:creator>
+      <dc:creator>Lili Quan</dc:creator>
+      <dc:creator>Lei Ma</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Qiang Hu, Xiaofei Xie, Sen Chen, Lili Quan, Lei Ma
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Qiang Hu, Xiaofei Xie, Sen Chen, Lili Quan, Lei Ma<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731747">DOI 10.1145/3713081.3731747</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731747</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Kitten: A Simple Yet Effective Baseline for Evaluating LLM-Based Compiler Testing Techniques</title>
+      <link>https://doi.org/10.1145/3713081.3731731</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731731</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Yuanmin Xie</dc:creator>
+      <dc:creator>Zhenyang Xu</dc:creator>
+      <dc:creator>Yongqiang Tian</dc:creator>
+      <dc:creator>Min Zhou</dc:creator>
+      <dc:creator>Xintong Zhou</dc:creator>
+      <dc:creator>Chengnian Sun</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Yuanmin Xie, Zhenyang Xu, Yongqiang Tian, Min Zhou, Xintong Zhou, Chengnian Sun
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yuanmin Xie, Zhenyang Xu, Yongqiang Tian, Min Zhou, Xintong Zhou, Chengnian Sun<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731731">DOI 10.1145/3713081.3731731</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731731</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>InfraFix: Technology-Agnostic Repair of Infrastructure as Code</title>
+      <link>https://doi.org/10.1145/3713081.3731735</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731735</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Nuno Saavedra</dc:creator>
+      <dc:creator>João F. Ferreira</dc:creator>
+      <dc:creator>Alexandra Mendes</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Nuno Saavedra, João F. Ferreira, Alexandra Mendes
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Nuno Saavedra, João F. Ferreira, Alexandra Mendes<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731735">DOI 10.1145/3713081.3731735</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731735</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Hybrid Fuzzing of Infrastructure as Code Programs (Short Paper)</title>
+      <link>https://doi.org/10.1145/3713081.3731721</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731721</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Emilio Coppa</dc:creator>
+      <dc:creator>Daniel Sokolowski</dc:creator>
+      <dc:creator>Guido Salvaneschi</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Emilio Coppa, Daniel Sokolowski, Guido Salvaneschi
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Emilio Coppa, Daniel Sokolowski, Guido Salvaneschi<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731721">DOI 10.1145/3713081.3731721</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731721</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>GoPV: A Static Analyzer for Finding Blocking Concurrency Bugs Due to Misuse of Shared-Memory Synchronization in Go</title>
+      <link>https://doi.org/10.1145/3713081.3731734</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731734</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Xiaofan Xu</dc:creator>
+      <dc:creator>Wei Song</dc:creator>
+      <dc:creator>Jeff Huang</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Xiaofan Xu, Wei Song, Jeff Huang
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiaofan Xu, Wei Song, Jeff Huang<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731734">DOI 10.1145/3713081.3731734</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731734</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>FuseApplyBench: Multilingual Benchmark for Trustworthy Code Edit Applying Task</title>
+      <link>https://doi.org/10.1145/3713081.3732929</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3732929</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Ming Liang</dc:creator>
+      <dc:creator>Qingyu Zhang</dc:creator>
+      <dc:creator>Zhipeng Zuo</dc:creator>
+      <dc:creator>Shaoqiang Zheng</dc:creator>
+      <dc:creator>Dajun Chen</dc:creator>
+      <dc:creator>Wei Jiang</dc:creator>
+      <dc:creator>Yong Li</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Ming Liang, Qingyu Zhang, Zhipeng Zuo, Shaoqiang Zheng, Dajun Chen, Wei Jiang, Yong Li
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ming Liang, Qingyu Zhang, Zhipeng Zuo, Shaoqiang Zheng, Dajun Chen, Wei Jiang, Yong Li<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3732929">DOI 10.1145/3713081.3732929</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3732929</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>From Large Language Models to Adversarial Malware: How far are we</title>
+      <link>https://doi.org/10.1145/3713081.3732928</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3732928</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Shuai He</dc:creator>
+      <dc:creator>Hao Yan</dc:creator>
+      <dc:creator>Wenke Li</dc:creator>
+      <dc:creator>Sheng Hong</dc:creator>
+      <dc:creator>Xiaowei Guo</dc:creator>
+      <dc:creator>Xiaofan Liu</dc:creator>
+      <dc:creator>Cai Fu</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Shuai He, Hao Yan, Wenke Li, Sheng Hong, Xiaowei Guo, Xiaofan Liu, Cai Fu
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shuai He, Hao Yan, Wenke Li, Sheng Hong, Xiaowei Guo, Xiaofan Liu, Cai Fu<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3732928">DOI 10.1145/3713081.3732928</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3732928</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>COOLer: A Language Support Extension for COOL in VS Code</title>
+      <link>https://doi.org/10.1145/3713081.3731729</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731729</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Linhan Li</dc:creator>
+      <dc:creator>ThanhVu (Vu) Nguyen</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Linhan Li, ThanhVu (Vu) Nguyen
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Linhan Li, ThanhVu (Vu) Nguyen<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731729">DOI 10.1145/3713081.3731729</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731729</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>BugsInDLLs: A Database of Reproducible Bugs in Deep Learning Libraries to Enable Systematic Evaluation of Testing Techniques</title>
+      <link>https://doi.org/10.1145/3713081.3731739</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731739</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>M M Abid Naziri</dc:creator>
+      <dc:creator>Aman Kumar Singh</dc:creator>
+      <dc:creator>Benjamin Wu</dc:creator>
+      <dc:creator>Feiran (Alex) Qin</dc:creator>
+      <dc:creator>Saikat Dutta</dc:creator>
+      <dc:creator>Marcelo d'Amorim</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: M M Abid Naziri, Aman Kumar Singh, Benjamin Wu, Feiran (Alex) Qin, Saikat Dutta, Marcelo d'Amorim
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> M M Abid Naziri, Aman Kumar Singh, Benjamin Wu, Feiran (Alex) Qin, Saikat Dutta, Marcelo d'Amorim<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731739">DOI 10.1145/3713081.3731739</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731739</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Bringing Invariant Analysis to modern IDEs: The DIG+ Extension for VS Code</title>
+      <link>https://doi.org/10.1145/3713081.3731737</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731737</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Stefania Piciorea</dc:creator>
+      <dc:creator>ThanhVu Nguyen</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Stefania Piciorea, ThanhVu Nguyen
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Stefania Piciorea, ThanhVu Nguyen<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731737">DOI 10.1145/3713081.3731737</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731737</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Best practice for supply chain in LLM-assisted medical applications</title>
+      <link>https://doi.org/10.1145/3713081.3731748</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731748</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Shengming Zhao</dc:creator>
+      <dc:creator>Jiawei Wang</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Shengming Zhao, Jiawei Wang
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shengming Zhao, Jiawei Wang<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731748">DOI 10.1145/3713081.3731748</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731748</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ASTRAL: A Tool for the Automated Safety Testing of Large Language Models</title>
+      <link>https://doi.org/10.1145/3713081.3731733</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731733</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Miriam Ugarte</dc:creator>
+      <dc:creator>Pablo Valle</dc:creator>
+      <dc:creator>José Antonio Parejo</dc:creator>
+      <dc:creator>Sergio Segura</dc:creator>
+      <dc:creator>Aitor Arrieta</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Miriam Ugarte, Pablo Valle, José Antonio Parejo, Sergio Segura, Aitor Arrieta
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Miriam Ugarte, Pablo Valle, José Antonio Parejo, Sergio Segura, Aitor Arrieta<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731733">DOI 10.1145/3713081.3731733</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731733</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A Preliminary Study of Large Language Models for Multilingual Vulnerability Detection</title>
+      <link>https://doi.org/10.1145/3713081.3731746</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731746</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Junji Yu</dc:creator>
+      <dc:creator>Honglin Shu</dc:creator>
+      <dc:creator>Michael Fu</dc:creator>
+      <dc:creator>Dong Wang</dc:creator>
+      <dc:creator>Chakkrit Tantithamthavorn</dc:creator>
+      <dc:creator>Yasutaka Kamei</dc:creator>
+      <dc:creator>Junjie Chen</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Junji Yu, Honglin Shu, Michael Fu, Dong Wang, Chakkrit Tantithamthavorn, Yasutaka Kamei, Junjie Chen
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Junji Yu, Honglin Shu, Michael Fu, Dong Wang, Chakkrit Tantithamthavorn, Yasutaka Kamei, Junjie Chen<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731746">DOI 10.1145/3713081.3731746</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731746</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A Cloud Native Tool for Testing Automation in Kubernetes</title>
+      <link>https://doi.org/10.1145/3713081.3731732</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731732</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Suqiong Zhang</dc:creator>
+      <dc:creator>Dongyi Fan</dc:creator>
+      <dc:creator>Lili He</dc:creator>
+      <dc:creator>Wang Lin</dc:creator>
+      <dc:creator>Zuohua Ding</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Suqiong Zhang, Dongyi Fan, Lili He, Wang Lin, Zuohua Ding
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Suqiong Zhang, Dongyi Fan, Lili He, Wang Lin, Zuohua Ding<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731732">DOI 10.1145/3713081.3731732</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731732</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Your “Notice” Is Missing: Detecting and Fixing Violations of Modification Terms in Open Source Licenses during Forking</title>
+      <link>https://doi.org/10.1145/3650212.3680339</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3680339</guid>
+      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09-11</dc:date>
+      <dc:creator>Kaifeng Huang</dc:creator>
+      <dc:creator>Yingfeng Xia</dc:creator>
+      <dc:creator>Bihuan Chen</dc:creator>
+      <dc:creator>Siyang He</dc:creator>
+      <dc:creator>Huazheng Zeng</dc:creator>
+      <dc:creator>Zhuotong Zhou</dc:creator>
+      <dc:creator>Jin Guo</dc:creator>
+      <dc:creator>Xin Peng</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Kaifeng Huang, Yingfeng Xia, Bihuan Chen, Siyang He, Huazheng Zeng, Zhuotong Zhou, Jin Guo, Xin Peng
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kaifeng Huang, Yingfeng Xia, Bihuan Chen, Siyang He, Huazheng Zeng, Zhuotong Zhou, Jin Guo, Xin Peng<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3650212.3680339">DOI 10.1145/3650212.3680339</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3650212.3680339</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>When to Stop? Towards Efficient Code Generation in LLMs with Excess Token Prevention</title>
+      <link>https://doi.org/10.1145/3650212.3680343</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3680343</guid>
+      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09-11</dc:date>
+      <dc:creator>Lianghong Guo</dc:creator>
+      <dc:creator>Yanlin Wang</dc:creator>
+      <dc:creator>Ensheng Shi</dc:creator>
+      <dc:creator>Wanjun Zhong</dc:creator>
+      <dc:creator>Hongyu Zhang</dc:creator>
+      <dc:creator>Jiachi Chen</dc:creator>
+      <dc:creator>Ruikai Zhang</dc:creator>
+      <dc:creator>Yuchi Ma</dc:creator>
+      <dc:creator>Zibin Zheng</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Lianghong Guo, Yanlin Wang, Ensheng Shi, Wanjun Zhong, Hongyu Zhang, Jiachi Chen, Ruikai Zhang, Yuchi Ma, Zibin Zheng
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Lianghong Guo, Yanlin Wang, Ensheng Shi, Wanjun Zhong, Hongyu Zhang, Jiachi Chen, Ruikai Zhang, Yuchi Ma, Zibin Zheng<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3650212.3680343">DOI 10.1145/3650212.3680343</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3650212.3680343</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>WASMaker: Differential Testing of WebAssembly Runtimes via Semantic-Aware Binary Generation</title>
+      <link>https://doi.org/10.1145/3650212.3680358</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3680358</guid>
+      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09-11</dc:date>
+      <dc:creator>Shangtong Cao</dc:creator>
+      <dc:creator>Ningyu He</dc:creator>
+      <dc:creator>Xinyu She</dc:creator>
+      <dc:creator>Yixuan Zhang</dc:creator>
+      <dc:creator>Mu Zhang</dc:creator>
+      <dc:creator>Haoyu Wang</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Shangtong Cao, Ningyu He, Xinyu She, Yixuan Zhang, Mu Zhang, Haoyu Wang
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shangtong Cao, Ningyu He, Xinyu She, Yixuan Zhang, Mu Zhang, Haoyu Wang<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3650212.3680358">DOI 10.1145/3650212.3680358</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3650212.3680358</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Wapplique: Testing WebAssembly Runtime via Execution Context-Aware Bytecode Mutation</title>
+      <link>https://doi.org/10.1145/3650212.3680340</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3680340</guid>
+      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09-11</dc:date>
+      <dc:creator>Wenxuan Zhao</dc:creator>
+      <dc:creator>Ruiying Zeng</dc:creator>
+      <dc:creator>Yangfan Zhou</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Wenxuan Zhao, Ruiying Zeng, Yangfan Zhou
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wenxuan Zhao, Ruiying Zeng, Yangfan Zhou<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3650212.3680340">DOI 10.1145/3650212.3680340</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3650212.3680340</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>VRDSynth: Synthesizing Programs for Multilingual Visually Rich Document Information Extraction</title>
+      <link>https://doi.org/10.1145/3650212.3680314</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3680314</guid>
+      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09-11</dc:date>
+      <dc:creator>Thanh-Dat Nguyen</dc:creator>
+      <dc:creator>Tung Do-Viet</dc:creator>
+      <dc:creator>Hung Nguyen-Duy</dc:creator>
+      <dc:creator>Tuan-Hai Luu</dc:creator>
+      <dc:creator>Hung Le</dc:creator>
+      <dc:creator>Bach Le</dc:creator>
+      <dc:creator>Patanamon Thongtanunam</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Thanh-Dat Nguyen, Tung Do-Viet, Hung Nguyen-Duy, Tuan-Hai Luu, Hung Le, Bach Le, Patanamon Thongtanunam
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Thanh-Dat Nguyen, Tung Do-Viet, Hung Nguyen-Duy, Tuan-Hai Luu, Hung Le, Bach Le, Patanamon Thongtanunam<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3650212.3680314">DOI 10.1145/3650212.3680314</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3650212.3680314</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>VioHawk: Detecting Traffic Violations of Autonomous Driving Systems through Criticality-Guided Simulation Testing</title>
+      <link>https://doi.org/10.1145/3650212.3680325</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3680325</guid>
+      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09-11</dc:date>
+      <dc:creator>Zhongrui Li</dc:creator>
+      <dc:creator>Jiarun Dai</dc:creator>
+      <dc:creator>Zongan Huang</dc:creator>
+      <dc:creator>Nianhao You</dc:creator>
+      <dc:creator>Yuan Zhang</dc:creator>
+      <dc:creator>Min Yang</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Zhongrui Li, Jiarun Dai, Zongan Huang, Nianhao You, Yuan Zhang, Min Yang
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhongrui Li, Jiarun Dai, Zongan Huang, Nianhao You, Yuan Zhang, Min Yang<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3650212.3680325">DOI 10.1145/3650212.3680325</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3650212.3680325</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>UPBEAT: Test Input Checks of Q# Quantum Libraries</title>
+      <link>https://doi.org/10.1145/3650212.3652120</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3652120</guid>
+      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09-11</dc:date>
+      <dc:creator>Tianmin Hu</dc:creator>
+      <dc:creator>Guixin Ye</dc:creator>
+      <dc:creator>Zhanyong Tang</dc:creator>
+      <dc:creator>Shin Hwei Tan</dc:creator>
+      <dc:creator>Huanting Wang</dc:creator>
+      <dc:creator>Meng Li</dc:creator>
+      <dc:creator>Zheng Wang</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Tianmin Hu, Guixin Ye, Zhanyong Tang, Shin Hwei Tan, Huanting Wang, Meng Li, Zheng Wang
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tianmin Hu, Guixin Ye, Zhanyong Tang, Shin Hwei Tan, Huanting Wang, Meng Li, Zheng Wang<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3650212.3652120">DOI 10.1145/3650212.3652120</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3650212.3652120</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>UniTSyn: A Large-Scale Dataset Capable of Enhancing the Prowess of Large Language Models for Program Testing</title>
+      <link>https://doi.org/10.1145/3650212.3680342</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3680342</guid>
+      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09-11</dc:date>
+      <dc:creator>Yifeng He</dc:creator>
+      <dc:creator>Jiabo Huang</dc:creator>
+      <dc:creator>Yuyang Rong</dc:creator>
+      <dc:creator>Yiwen Guo</dc:creator>
+      <dc:creator>Ethan Wang</dc:creator>
+      <dc:creator>Hao Chen</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Yifeng He, Jiabo Huang, Yuyang Rong, Yiwen Guo, Ethan Wang, Hao Chen
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yifeng He, Jiabo Huang, Yuyang Rong, Yiwen Guo, Ethan Wang, Hao Chen<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3650212.3680342">DOI 10.1145/3650212.3680342</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3650212.3680342</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Unimocg: Modular Call-Graph Algorithms for Consistent Handling of Language Features</title>
+      <link>https://doi.org/10.1145/3650212.3652109</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3652109</guid>
+      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09-11</dc:date>
+      <dc:creator>Dominik Helm</dc:creator>
+      <dc:creator>Tobias Roth</dc:creator>
+      <dc:creator>Sven Keidel</dc:creator>
+      <dc:creator>Michael Reif</dc:creator>
+      <dc:creator>Mira Mezini</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Dominik Helm, Tobias Roth, Sven Keidel, Michael Reif, Mira Mezini
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Dominik Helm, Tobias Roth, Sven Keidel, Michael Reif, Mira Mezini<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3650212.3652109">DOI 10.1145/3650212.3652109</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3650212.3652109</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Understanding Misconfigurations in ROS: An Empirical Study and Current Approaches</title>
+      <link>https://doi.org/10.1145/3650212.3680350</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3680350</guid>
+      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09-11</dc:date>
+      <dc:creator>Paulo Canelas</dc:creator>
+      <dc:creator>Bradley Schmerl</dc:creator>
+      <dc:creator>Alcides Fonseca</dc:creator>
+      <dc:creator>Christopher S. Timperley</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Paulo Canelas, Bradley Schmerl, Alcides Fonseca, Christopher S. Timperley
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Paulo Canelas, Bradley Schmerl, Alcides Fonseca, Christopher S. Timperley<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3650212.3680350">DOI 10.1145/3650212.3680350</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3650212.3680350</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Uncovering and Mitigating the Impact of Code Obfuscation on Dataset Annotation with Antivirus Engines</title>
+      <link>https://doi.org/10.1145/3650212.3680302</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3680302</guid>
+      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09-11</dc:date>
+      <dc:creator>Gao Cuiying</dc:creator>
+      <dc:creator>Yueming Wu</dc:creator>
+      <dc:creator>Heng Li</dc:creator>
+      <dc:creator>Wei Yuan</dc:creator>
+      <dc:creator>Haoyu Jiang</dc:creator>
+      <dc:creator>Qidan He</dc:creator>
+      <dc:creator>Yang Liu</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Gao Cuiying, Yueming Wu, Heng Li, Wei Yuan, Haoyu Jiang, Qidan He, Yang Liu
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Gao Cuiying, Yueming Wu, Heng Li, Wei Yuan, Haoyu Jiang, Qidan He, Yang Liu<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3650212.3680302">DOI 10.1145/3650212.3680302</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3650212.3680302</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Traceback: A Fault Localization Technique for Molecular Programs</title>
+      <link>https://doi.org/10.1145/3650212.3652138</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3652138</guid>
+      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09-11</dc:date>
+      <dc:creator>Michael C. Gerten</dc:creator>
+      <dc:creator>James I. Lathrop</dc:creator>
+      <dc:creator>Myra B. Cohen</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Michael C. Gerten, James I. Lathrop, Myra B. Cohen
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Michael C. Gerten, James I. Lathrop, Myra B. Cohen<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3650212.3652138">DOI 10.1145/3650212.3652138</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3650212.3652138</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Understanding the Bugs in Solidity Compiler</title>
+      <link>https://doi.org/10.1145/3650212.3680362</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3680362</guid>
+      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09-11</dc:date>
+      <dc:creator>Haoyang Ma</dc:creator>
+      <dc:creator>Wuqi Zhang</dc:creator>
+      <dc:creator>Qingchao Shen</dc:creator>
+      <dc:creator>Yongqiang Tian</dc:creator>
+      <dc:creator>Junjie Chen</dc:creator>
+      <dc:creator>Shing-Chi Cheung</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Haoyang Ma, Wuqi Zhang, Qingchao Shen, Yongqiang Tian, Junjie Chen, Shing-Chi Cheung
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Haoyang Ma, Wuqi Zhang, Qingchao Shen, Yongqiang Tian, Junjie Chen, Shing-Chi Cheung<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3650212.3680362">DOI 10.1145/3650212.3680362</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3650212.3680362</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards More Complete Constraints for Deep Learning Library Testing via Complementary Set Guided Refinement</title>
+      <link>https://doi.org/10.1145/3650212.3680364</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3680364</guid>
+      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09-11</dc:date>
+      <dc:creator>Gwihwan Go</dc:creator>
+      <dc:creator>Chijin Zhou</dc:creator>
+      <dc:creator>Quan Zhang</dc:creator>
+      <dc:creator>Xiazijian Zou</dc:creator>
+      <dc:creator>Heyuan Shi</dc:creator>
+      <dc:creator>Yu Jiang</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Gwihwan Go, Chijin Zhou, Quan Zhang, Xiazijian Zou, Heyuan Shi, Yu Jiang
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Gwihwan Go, Chijin Zhou, Quan Zhang, Xiazijian Zou, Heyuan Shi, Yu Jiang<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3650212.3680364">DOI 10.1145/3650212.3680364</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3650212.3680364</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Toward the Automated Localization of Buggy Mobile App UIs from Bug Descriptions</title>
+      <link>https://doi.org/10.1145/3650212.3680357</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3680357</guid>
+      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09-11</dc:date>
+      <dc:creator>Antu Saha</dc:creator>
+      <dc:creator>Yang Song</dc:creator>
+      <dc:creator>Junayed Mahmud</dc:creator>
+      <dc:creator>Ying Zhou</dc:creator>
+      <dc:creator>Kevin Moran</dc:creator>
+      <dc:creator>Oscar Chaparro</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Antu Saha, Yang Song, Junayed Mahmud, Ying Zhou, Kevin Moran, Oscar Chaparro
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Antu Saha, Yang Song, Junayed Mahmud, Ying Zhou, Kevin Moran, Oscar Chaparro<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3650212.3680357">DOI 10.1145/3650212.3680357</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3650212.3680357</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Total Recall? How Good Are Static Call Graphs Really?</title>
+      <link>https://doi.org/10.1145/3650212.3652114</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3652114</guid>
+      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09-11</dc:date>
+      <dc:creator>Dominik Helm</dc:creator>
+      <dc:creator>Sven Keidel</dc:creator>
+      <dc:creator>Anemone Kampkötter</dc:creator>
+      <dc:creator>Johannes Düsing</dc:creator>
+      <dc:creator>Tobias Roth</dc:creator>
+      <dc:creator>Ben Hermann</dc:creator>
+      <dc:creator>Mira Mezini</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Dominik Helm, Sven Keidel, Anemone Kampkötter, Johannes Düsing, Tobias Roth, Ben Hermann, Mira Mezini
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Dominik Helm, Sven Keidel, Anemone Kampkötter, Johannes Düsing, Tobias Roth, Ben Hermann, Mira Mezini<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3650212.3652114">DOI 10.1145/3650212.3652114</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3650212.3652114</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ThinkRepair: Self-Directed Automated Program Repair</title>
+      <link>https://doi.org/10.1145/3650212.3680359</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3680359</guid>
+      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09-11</dc:date>
+      <dc:creator>Xin Yin</dc:creator>
+      <dc:creator>Chao Ni</dc:creator>
+      <dc:creator>Shaohua Wang</dc:creator>
+      <dc:creator>Zhenhao Li</dc:creator>
+      <dc:creator>Limin Zeng</dc:creator>
+      <dc:creator>Xiaohu Yang</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Xin Yin, Chao Ni, Shaohua Wang, Zhenhao Li, Limin Zeng, Xiaohu Yang
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xin Yin, Chao Ni, Shaohua Wang, Zhenhao Li, Limin Zeng, Xiaohu Yang<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3650212.3680359">DOI 10.1145/3650212.3680359</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3650212.3680359</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Flexcrash Platform for Testing Autonomous Vehicles in Mixed-Traffic Scenarios</title>
+      <link>https://doi.org/10.1145/3650212.3685299</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3685299</guid>
+      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09-11</dc:date>
+      <dc:creator>Alessio Gambi</dc:creator>
+      <dc:creator>Shreya Mathews</dc:creator>
+      <dc:creator>Benedikt Steininger</dc:creator>
+      <dc:creator>Mykhailo Poienko</dc:creator>
+      <dc:creator>David Bobek</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Alessio Gambi, Shreya Mathews, Benedikt Steininger, Mykhailo Poienko, David Bobek
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Alessio Gambi, Shreya Mathews, Benedikt Steininger, Mykhailo Poienko, David Bobek<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3650212.3685299">DOI 10.1145/3650212.3685299</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3650212.3685299</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Testing Gremlin-Based Graph Database Systems via Query Disassembling</title>
+      <link>https://doi.org/10.1145/3650212.3680392</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3680392</guid>
+      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09-11</dc:date>
+      <dc:creator>Yingying Zheng</dc:creator>
+      <dc:creator>Wensheng Dou</dc:creator>
+      <dc:creator>Lei Tang</dc:creator>
+      <dc:creator>Ziyu Cui</dc:creator>
+      <dc:creator>Yu Gao</dc:creator>
+      <dc:creator>Jiansen Song</dc:creator>
+      <dc:creator>Liang Xu</dc:creator>
+      <dc:creator>Jiaxin Zhu</dc:creator>
+      <dc:creator>Wei Wang</dc:creator>
+      <dc:creator>Jun Wei</dc:creator>
+      <dc:creator>Hua Zhong</dc:creator>
+      <dc:creator>Tao Huang</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Yingying Zheng, Wensheng Dou, Lei Tang, Ziyu Cui, Yu Gao, Jiansen Song, Liang Xu, Jiaxin Zhu, Wei Wang, Jun Wei, Hua Zhong, Tao Huang
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yingying Zheng, Wensheng Dou, Lei Tang, Ziyu Cui, Yu Gao, Jiansen Song, Liang Xu, Jiaxin Zhu, Wei Wang, Jun Wei, Hua Zhong, Tao Huang<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3650212.3680392">DOI 10.1145/3650212.3680392</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3650212.3680392</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Testing Graph Database Systems with Graph-State Persistence Oracle</title>
+      <link>https://doi.org/10.1145/3650212.3680311</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3680311</guid>
+      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09-11</dc:date>
+      <dc:creator>Shuang Liu</dc:creator>
+      <dc:creator>Junhao Lan</dc:creator>
+      <dc:creator>Xiaoning Du</dc:creator>
+      <dc:creator>Jiyuan Li</dc:creator>
+      <dc:creator>Wei Lu</dc:creator>
+      <dc:creator>Jiajun Jiang</dc:creator>
+      <dc:creator>Xiaoyong Du</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Shuang Liu, Junhao Lan, Xiaoning Du, Jiyuan Li, Wei Lu, Jiajun Jiang, Xiaoyong Du
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shuang Liu, Junhao Lan, Xiaoning Du, Jiyuan Li, Wei Lu, Jiajun Jiang, Xiaoyong Du<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3650212.3680311">DOI 10.1145/3650212.3680311</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3650212.3680311</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Testing Concurrent Algorithms on JVM with Lincheck and IntelliJ IDEA</title>
+      <link>https://doi.org/10.1145/3650212.3685301</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3685301</guid>
+      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09-11</dc:date>
+      <dc:creator>Aleksandr Potapov</dc:creator>
+      <dc:creator>Maksim Zuev</dc:creator>
+      <dc:creator>Evgenii Moiseenko</dc:creator>
+      <dc:creator>Nikita Koval</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Aleksandr Potapov, Maksim Zuev, Evgenii Moiseenko, Nikita Koval
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Aleksandr Potapov, Maksim Zuev, Evgenii Moiseenko, Nikita Koval<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3650212.3685301">DOI 10.1145/3650212.3685301</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3650212.3685301</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Test Selection for Deep Neural Networks using Meta-Models with Uncertainty Metrics</title>
+      <link>https://doi.org/10.1145/3650212.3680312</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3680312</guid>
+      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09-11</dc:date>
+      <dc:creator>Demet Demir</dc:creator>
+      <dc:creator>Aysu Betin Can</dc:creator>
+      <dc:creator>Elif Surer</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Demet Demir, Aysu Betin Can, Elif Surer
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Demet Demir, Aysu Betin Can, Elif Surer<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3650212.3680312">DOI 10.1145/3650212.3680312</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3650212.3680312</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TeDA: A Testing Framework for Data Usage Auditing in Deep Learning Model Development</title>
+      <link>https://doi.org/10.1145/3650212.3680375</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3680375</guid>
+      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09-11</dc:date>
+      <dc:creator>Xiangshan Gao</dc:creator>
+      <dc:creator>Jialuo Chen</dc:creator>
+      <dc:creator>Jingyi Wang</dc:creator>
+      <dc:creator>Jie Shi</dc:creator>
+      <dc:creator>Peng Cheng</dc:creator>
+      <dc:creator>Jiming Chen</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Xiangshan Gao, Jialuo Chen, Jingyi Wang, Jie Shi, Peng Cheng, Jiming Chen
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiangshan Gao, Jialuo Chen, Jingyi Wang, Jie Shi, Peng Cheng, Jiming Chen<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3650212.3680375">DOI 10.1145/3650212.3680375</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3650212.3680375</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Tacoma: Enhanced Browser Fuzzing with Fine-Grained Semantic Alignment</title>
+      <link>https://doi.org/10.1145/3650212.3680351</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3680351</guid>
+      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09-11</dc:date>
+      <dc:creator>Jiashui Wang</dc:creator>
+      <dc:creator>Peng Qian</dc:creator>
+      <dc:creator>Xilin Huang</dc:creator>
+      <dc:creator>Xinlei Ying</dc:creator>
+      <dc:creator>Yan Chen</dc:creator>
+      <dc:creator>Shouling Ji</dc:creator>
+      <dc:creator>Jianhai Chen</dc:creator>
+      <dc:creator>Jundong Xie</dc:creator>
+      <dc:creator>Long Liu</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Jiashui Wang, Peng Qian, Xilin Huang, Xinlei Ying, Yan Chen, Shouling Ji, Jianhai Chen, Jundong Xie, Long Liu
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jiashui Wang, Peng Qian, Xilin Huang, Xinlei Ying, Yan Chen, Shouling Ji, Jianhai Chen, Jundong Xie, Long Liu<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3650212.3680351">DOI 10.1145/3650212.3680351</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3650212.3680351</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Synthesizing Boxes Preconditions for Deep Neural Networks</title>
+      <link>https://doi.org/10.1145/3650212.3680393</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3680393</guid>
+      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09-11</dc:date>
+      <dc:creator>Zengyu Liu</dc:creator>
+      <dc:creator>Liqian Chen</dc:creator>
+      <dc:creator>Wanwei Liu</dc:creator>
+      <dc:creator>Ji Wang</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Zengyu Liu, Liqian Chen, Wanwei Liu, Ji Wang
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zengyu Liu, Liqian Chen, Wanwei Liu, Ji Wang<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3650212.3680393">DOI 10.1145/3650212.3680393</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3650212.3680393</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Synthesis of Sound and Precise Storage Cost Bounds via Unsound Resource Analysis and Max-SMT</title>
+      <link>https://doi.org/10.1145/3650212.3680352</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3680352</guid>
+      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09-11</dc:date>
+      <dc:creator>Elvira Albert</dc:creator>
+      <dc:creator>Jesús Correas</dc:creator>
+      <dc:creator>Pablo Gordillo</dc:creator>
+      <dc:creator>Guillermo Román-Díez</dc:creator>
+      <dc:creator>Albert Rubio</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Elvira Albert, Jesús Correas, Pablo Gordillo, Guillermo Román-Díez, Albert Rubio
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Elvira Albert, Jesús Correas, Pablo Gordillo, Guillermo Román-Díez, Albert Rubio<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3650212.3680352">DOI 10.1145/3650212.3680352</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3650212.3680352</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Synthesis-Based Enhancement for GUI Test Case Migration</title>
+      <link>https://doi.org/10.1145/3650212.3680327</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3680327</guid>
+      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09-11</dc:date>
+      <dc:creator>Yakun Zhang</dc:creator>
+      <dc:creator>Qihao Zhu</dc:creator>
+      <dc:creator>Jiwei Yan</dc:creator>
+      <dc:creator>Chen Liu</dc:creator>
+      <dc:creator>Wenjie Zhang</dc:creator>
+      <dc:creator>Yifan Zhao</dc:creator>
+      <dc:creator>Dan Hao</dc:creator>
+      <dc:creator>Lu Zhang</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Yakun Zhang, Qihao Zhu, Jiwei Yan, Chen Liu, Wenjie Zhang, Yifan Zhao, Dan Hao, Lu Zhang
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yakun Zhang, Qihao Zhu, Jiwei Yan, Chen Liu, Wenjie Zhang, Yifan Zhao, Dan Hao, Lu Zhang<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3650212.3680327">DOI 10.1145/3650212.3680327</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3650212.3680327</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+  </channel>
+</rss>

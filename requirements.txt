@@ -1,0 +1,6 @@
+requests>=2.31
+PyYAML>=6.0
+beautifulsoup4>=4.12
+lxml>=4.9
+rapidfuzz>=3.0
+pytest>=8.0

@@ -1,0 +1,1179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Workshop on Free and Open Communications on the Internet (FOCI) — Research Papers</title>
+    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <description>Individual research papers from Workshop on Free and Open Communications on the Internet (a security/systems/software research workshop), aggregated by the Security Research Papers aggregator.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/foci.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Who Decides What Stays and Why? Participation, Authority, and Rationales in Chinese Wikipedia’s Deletion Discussions</title>
+      <link>https://petsymposium.org/foci/2026/foci-2026-0017.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2026/foci-2026-0017.php</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Tianyu Gao</dc:creator>
+      <dc:creator>Ping Ji</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Tianyu Gao, Ping Ji
+Workshop on Free and Open Communications on the Internet — 2026 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tianyu Gao, Ping Ji<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2026, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2026/foci-2026-0017.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2026/foci-2026-0017.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2026/foci-2026-0017.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Who Carries Tor? Measuring Bandwidth-Weighted Transit Concentration</title>
+      <link>https://petsymposium.org/foci/2026/foci-2026-0014.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2026/foci-2026-0014.php</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Isabelle Wang</dc:creator>
+      <dc:creator>Shinyoung Cho</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Isabelle Wang, Shinyoung Cho
+Workshop on Free and Open Communications on the Internet — 2026 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Isabelle Wang, Shinyoung Cho<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2026, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2026/foci-2026-0014.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2026/foci-2026-0014.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2026/foci-2026-0014.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Towards Automated DNS Censorship Circumvention</title>
+      <link>https://petsymposium.org/foci/2026/foci-2026-0001.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2026/foci-2026-0001.php</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Felix Lange</dc:creator>
+      <dc:creator>Niklas Niere</dc:creator>
+      <dc:creator>Juraj Somorovsky</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Felix Lange, Niklas Niere, Juraj Somorovsky
+Workshop on Free and Open Communications on the Internet — 2026 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Felix Lange, Niklas Niere, Juraj Somorovsky<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2026, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2026/foci-2026-0001.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2026/foci-2026-0001.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2026/foci-2026-0001.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>The Game Has Changed: Revisiting proxy distribution and game theory</title>
+      <link>https://petsymposium.org/foci/2026/foci-2026-0003.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2026/foci-2026-0003.php</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Hassan Fares</dc:creator>
+      <dc:creator>Omkar Fulsundar</dc:creator>
+      <dc:creator>Nicholas Hopper</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Hassan Fares, Omkar Fulsundar, Nicholas Hopper
+Workshop on Free and Open Communications on the Internet — 2026 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hassan Fares, Omkar Fulsundar, Nicholas Hopper<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2026, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2026/foci-2026-0003.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2026/foci-2026-0003.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2026/foci-2026-0003.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Server, Client, or Relay? Dual-Role Detection of Circumvention Relays</title>
+      <link>https://petsymposium.org/foci/2026/foci-2026-0008.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2026/foci-2026-0008.php</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Sultan Almutairi</dc:creator>
+      <dc:creator>Khaled Harfoush</dc:creator>
+      <dc:creator>Yannis Viniotis</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Sultan Almutairi, Khaled Harfoush, Yannis Viniotis
+Workshop on Free and Open Communications on the Internet — 2026 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sultan Almutairi, Khaled Harfoush, Yannis Viniotis<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2026, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2026/foci-2026-0008.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2026/foci-2026-0008.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2026/foci-2026-0008.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>On Russia’s Early Introduction of QUIC SNI Censorship</title>
+      <link>https://petsymposium.org/foci/2026/foci-2026-0010.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2026/foci-2026-0010.php</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Nico Heitmann</dc:creator>
+      <dc:creator>Niklas Niere</dc:creator>
+      <dc:creator>Felix Graf Lange</dc:creator>
+      <dc:creator>Juraj Somorovsky</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Nico Heitmann, Niklas Niere, Felix Graf Lange, Juraj Somorovsky
+Workshop on Free and Open Communications on the Internet — 2026 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Nico Heitmann, Niklas Niere, Felix Graf Lange, Juraj Somorovsky<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2026, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2026/foci-2026-0010.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2026/foci-2026-0010.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2026/foci-2026-0010.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Insights into an Iranian Internet Shutdown</title>
+      <link>https://petsymposium.org/foci/2026/foci-2026-0016.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2026/foci-2026-0016.php</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Anonymous</dc:creator>
+      <dc:creator>Niklas Niere</dc:creator>
+      <dc:creator>Felix Graf Lange</dc:creator>
+      <dc:creator>Juraj Somorovsky</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Anonymous, Niklas Niere, Felix Graf Lange, Juraj Somorovsky
+Workshop on Free and Open Communications on the Internet — 2026 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Anonymous, Niklas Niere, Felix Graf Lange, Juraj Somorovsky<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2026, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2026/foci-2026-0016.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2026/foci-2026-0016.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2026/foci-2026-0016.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Geedge Cases: Censorship Measurement Insights from the Geedge Networks Leak</title>
+      <link>https://petsymposium.org/foci/2026/foci-2026-0006.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2026/foci-2026-0006.php</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Jade Sheffey</dc:creator>
+      <dc:creator>Ali Zohaib</dc:creator>
+      <dc:creator>Mingshi Wu</dc:creator>
+      <dc:creator>Amir Houmansadr</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Jade Sheffey, Ali Zohaib, Mingshi Wu, Amir Houmansadr
+Workshop on Free and Open Communications on the Internet — 2026 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jade Sheffey, Ali Zohaib, Mingshi Wu, Amir Houmansadr<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2026, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2026/foci-2026-0006.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2026/foci-2026-0006.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2026/foci-2026-0006.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Gaps in the Record: On the Observability and Documentation of Internet Shutdowns</title>
+      <link>https://petsymposium.org/foci/2026/foci-2026-0015.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2026/foci-2026-0015.php</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Simon Cheek</dc:creator>
+      <dc:creator>Zachary S. Bischof</dc:creator>
+      <dc:creator>Amanda Meng</dc:creator>
+      <dc:creator>Alberto Dainotti</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Simon Cheek, Zachary S. Bischof, Amanda Meng, Alberto Dainotti
+Workshop on Free and Open Communications on the Internet — 2026 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Simon Cheek, Zachary S. Bischof, Amanda Meng, Alberto Dainotti<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2026, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2026/foci-2026-0015.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2026/foci-2026-0015.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2026/foci-2026-0015.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Fountain codes in censorship circumvention rendezvous</title>
+      <link>https://petsymposium.org/foci/2026/foci-2026-0011.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2026/foci-2026-0011.php</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Eleanor Cawthon</dc:creator>
+      <dc:creator>David Fifield</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Eleanor Cawthon, David Fifield
+Workshop on Free and Open Communications on the Internet — 2026 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Eleanor Cawthon, David Fifield<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2026, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2026/foci-2026-0011.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2026/foci-2026-0011.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2026/foci-2026-0011.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Extended Abstract: CensorAlert – Leveraging LLM Agents for Automated Censorship Report Aggregation and Analysis</title>
+      <link>https://petsymposium.org/foci/2026/foci-2026-0002.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2026/foci-2026-0002.php</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Ali Zohaib</dc:creator>
+      <dc:creator>Jade Sheffey</dc:creator>
+      <dc:creator>Mingshi Wu</dc:creator>
+      <dc:creator>Amir Houmansadr</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Ali Zohaib, Jade Sheffey, Mingshi Wu, Amir Houmansadr
+Workshop on Free and Open Communications on the Internet — 2026 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ali Zohaib, Jade Sheffey, Mingshi Wu, Amir Houmansadr<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2026, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2026/foci-2026-0002.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2026/foci-2026-0002.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2026/foci-2026-0002.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Dual Standards: Examining Content Moderation Disparities Between API and WebUI Interfaces in Large Language Models</title>
+      <link>https://petsymposium.org/foci/2026/foci-2026-0004.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2026/foci-2026-0004.php</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Friedemann Lipphardt</dc:creator>
+      <dc:creator>Moonis Ali</dc:creator>
+      <dc:creator>Anja Feldmann</dc:creator>
+      <dc:creator>Devashish Gosain</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Friedemann Lipphardt, Moonis Ali, Anja Feldmann, Devashish Gosain
+Workshop on Free and Open Communications on the Internet — 2026 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Friedemann Lipphardt, Moonis Ali, Anja Feldmann, Devashish Gosain<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2026, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2026/foci-2026-0004.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2026/foci-2026-0004.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2026/foci-2026-0004.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Defending Messaging Apps Against Spyware Using Data Diodes</title>
+      <link>https://petsymposium.org/foci/2026/foci-2026-0009.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2026/foci-2026-0009.php</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Peter Story</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Peter Story
+Workshop on Free and Open Communications on the Internet — 2026 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Peter Story<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2026, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2026/foci-2026-0009.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2026/foci-2026-0009.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2026/foci-2026-0009.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Beyond OS Trust Stores: TLS Trust in Russia’s Android Ecosystem</title>
+      <link>https://petsymposium.org/foci/2026/foci-2026-0012.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2026/foci-2026-0012.php</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>William J. Tolley</dc:creator>
+      <dc:creator>Everett Morse</dc:creator>
+      <dc:creator>Jedidiah R. Crandall</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: William J. Tolley, Everett Morse, Jedidiah R. Crandall
+Workshop on Free and Open Communications on the Internet — 2026 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> William J. Tolley, Everett Morse, Jedidiah R. Crandall<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2026, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2026/foci-2026-0012.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2026/foci-2026-0012.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2026/foci-2026-0012.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Assemblage: Chipping Away at Censorship with Generative Steganography</title>
+      <link>https://petsymposium.org/foci/2026/foci-2026-0005.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2026/foci-2026-0005.php</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Tushar M. Jois</dc:creator>
+      <dc:creator>Cora Rowena Ruiz</dc:creator>
+      <dc:creator>Gabriel Kaptchuk</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Tushar M. Jois, Cora Rowena Ruiz, Gabriel Kaptchuk
+Workshop on Free and Open Communications on the Internet — 2026 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tushar M. Jois, Cora Rowena Ruiz, Gabriel Kaptchuk<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2026, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2026/foci-2026-0005.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2026/foci-2026-0005.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2026/foci-2026-0005.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Architectural VPN Vulnerabilities, Disclosure Fatigue, and Structural Failures</title>
+      <link>https://petsymposium.org/foci/2026/foci-2026-0007.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2026/foci-2026-0007.php</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>William J. Tolley</dc:creator>
+      <dc:creator>Everett Morse</dc:creator>
+      <dc:creator>Gabriel Hogan</dc:creator>
+      <dc:creator>Jeffrey Knockel</dc:creator>
+      <dc:creator>Jedidiah R. Crandall</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: William J. Tolley, Everett Morse, Gabriel Hogan, Jeffrey Knockel, Jedidiah R. Crandall
+Workshop on Free and Open Communications on the Internet — 2026 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> William J. Tolley, Everett Morse, Gabriel Hogan, Jeffrey Knockel, Jedidiah R. Crandall<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2026, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2026/foci-2026-0007.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2026/foci-2026-0007.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2026/foci-2026-0007.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>An Empirical Study of Backend Infrastructure in Leading Pakistani Mobile Apps</title>
+      <link>https://petsymposium.org/foci/2026/foci-2026-0013.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2026/foci-2026-0013.php</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Sana Habib</dc:creator>
+      <dc:creator>Mohammad Taha Khan</dc:creator>
+      <dc:creator>Jedidiah R. Crandall</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Sana Habib, Mohammad Taha Khan, Jedidiah R. Crandall
+Workshop on Free and Open Communications on the Internet — 2026 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sana Habib, Mohammad Taha Khan, Jedidiah R. Crandall<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2026, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2026/foci-2026-0013.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2026/foci-2026-0013.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2026/foci-2026-0013.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Revisiting BAT Browsers: Protecting At-Risk Populations from Surveillance, Censorship, and Targeted Attacks</title>
+      <link>https://petsymposium.org/foci/2025/foci-2025-0004.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2025/foci-2025-0004.php</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Esther Rodriguez</dc:creator>
+      <dc:creator>Lobsang Gyatso</dc:creator>
+      <dc:creator>Tenzin Thayai</dc:creator>
+      <dc:creator>Jedidiah R. Crandall</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Esther Rodriguez, Lobsang Gyatso, Tenzin Thayai, Jedidiah R. Crandall
+Workshop on Free and Open Communications on the Internet — 2025 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Esther Rodriguez, Lobsang Gyatso, Tenzin Thayai, Jedidiah R. Crandall<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2025, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2025/foci-2025-0004.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2025/foci-2025-0004.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2025/foci-2025-0004.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Probing the third-party infrastructure of digital news on the Web</title>
+      <link>https://petsymposium.org/foci/2025/foci-2025-0017.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2025/foci-2025-0017.php</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Ido Sivan-Sevilla</dc:creator>
+      <dc:creator>Parthav Poudel</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Ido Sivan-Sevilla, Parthav Poudel
+Workshop on Free and Open Communications on the Internet — 2025 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ido Sivan-Sevilla, Parthav Poudel<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2025, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2025/foci-2025-0017.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2025/foci-2025-0017.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2025/foci-2025-0017.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Position Paper: A Case for Machine-Checked Verification of Circumvention Systems</title>
+      <link>https://petsymposium.org/foci/2025/foci-2025-0013.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2025/foci-2025-0013.php</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Vitor Pereira</dc:creator>
+      <dc:creator>Ahmed Irfan</dc:creator>
+      <dc:creator>Vinod Yegneswaran</dc:creator>
+      <dc:creator>Nick Feamster</dc:creator>
+      <dc:creator>Prateek Mittal</dc:creator>
+      <dc:creator>Vitaly Shmatikov</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Vitor Pereira, Ahmed Irfan, Vinod Yegneswaran, Nick Feamster, Prateek Mittal, Vitaly Shmatikov
+Workshop on Free and Open Communications on the Internet — 2025 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Vitor Pereira, Ahmed Irfan, Vinod Yegneswaran, Nick Feamster, Prateek Mittal, Vitaly Shmatikov<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2025, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2025/foci-2025-0013.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2025/foci-2025-0013.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2025/foci-2025-0013.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Is Custom Congestion Control a Bad Idea for Circumvention Tools?</title>
+      <link>https://petsymposium.org/foci/2025/foci-2025-0001.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2025/foci-2025-0001.php</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Wayne Wang</dc:creator>
+      <dc:creator>Diwen Xue</dc:creator>
+      <dc:creator>Piyush Kumar</dc:creator>
+      <dc:creator>Ayush Mishra</dc:creator>
+      <dc:creator>Anonymous</dc:creator>
+      <dc:creator>Roya Ensafi</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Wayne Wang, Diwen Xue, Piyush Kumar, Ayush Mishra, Anonymous, Roya Ensafi
+Workshop on Free and Open Communications on the Internet — 2025 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wayne Wang, Diwen Xue, Piyush Kumar, Ayush Mishra, Anonymous, Roya Ensafi<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2025, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2025/foci-2025-0001.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2025/foci-2025-0001.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2025/foci-2025-0001.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>I(ra)nconsistencies: Novel Insights into Iran’s Censorship</title>
+      <link>https://petsymposium.org/foci/2025/foci-2025-0002.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2025/foci-2025-0002.php</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Felix Lange</dc:creator>
+      <dc:creator>Niklas Niere</dc:creator>
+      <dc:creator>Jonathan von Niessen</dc:creator>
+      <dc:creator>Dennis Suermann</dc:creator>
+      <dc:creator>Nico Heitmann</dc:creator>
+      <dc:creator>Juraj Somorovsky</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Felix Lange, Niklas Niere, Jonathan von Niessen, Dennis Suermann, Nico Heitmann, Juraj Somorovsky
+Workshop on Free and Open Communications on the Internet — 2025 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Felix Lange, Niklas Niere, Jonathan von Niessen, Dennis Suermann, Nico Heitmann, Juraj Somorovsky<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2025, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2025/foci-2025-0002.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2025/foci-2025-0002.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2025/foci-2025-0002.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Hidden Links: Analyzing Secret Families of VPN Apps</title>
+      <link>https://petsymposium.org/foci/2025/foci-2025-0008.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2025/foci-2025-0008.php</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Benjamin Mixon-Baca</dc:creator>
+      <dc:creator>Jeffrey Knockel</dc:creator>
+      <dc:creator>Jedidiah R. Crandall</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Benjamin Mixon-Baca, Jeffrey Knockel, Jedidiah R. Crandall
+Workshop on Free and Open Communications on the Internet — 2025 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Benjamin Mixon-Baca, Jeffrey Knockel, Jedidiah R. Crandall<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2025, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2025/foci-2025-0008.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2025/foci-2025-0008.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2025/foci-2025-0008.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Fingerprint-resistant DTLS for usage in Snowflake</title>
+      <link>https://petsymposium.org/foci/2025/foci-2025-0006.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2025/foci-2025-0006.php</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Theodor Signebøen Midtlien</dc:creator>
+      <dc:creator>David Palma</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Theodor Signebøen Midtlien, David Palma
+Workshop on Free and Open Communications on the Internet — 2025 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Theodor Signebøen Midtlien, David Palma<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2025, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2025/foci-2025-0006.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2025/foci-2025-0006.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2025/foci-2025-0006.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Extended Abstract: Using TURN Servers for Censorship Evasion</title>
+      <link>https://petsymposium.org/foci/2025/foci-2025-0003.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2025/foci-2025-0003.php</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Afonso Vilalonga</dc:creator>
+      <dc:creator>Kevin Gallagher</dc:creator>
+      <dc:creator>Osman Yaǧan</dc:creator>
+      <dc:creator>João S. Resende</dc:creator>
+      <dc:creator>Henrique Domingos</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Afonso Vilalonga, Kevin Gallagher, Osman Yaǧan, João S. Resende, Henrique Domingos
+Workshop on Free and Open Communications on the Internet — 2025 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Afonso Vilalonga, Kevin Gallagher, Osman Yaǧan, João S. Resende, Henrique Domingos<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2025, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2025/foci-2025-0003.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2025/foci-2025-0003.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2025/foci-2025-0003.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Extended Abstract: Traffic Shaping for Network Protocols: A Modular and Developer-Friendly Framework</title>
+      <link>https://petsymposium.org/foci/2025/foci-2025-0011.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2025/foci-2025-0011.php</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Hugo Santos Pereira</dc:creator>
+      <dc:creator>Afonso Vilalonga</dc:creator>
+      <dc:creator>Kevin Gallagher</dc:creator>
+      <dc:creator>Henrique Domingos</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Hugo Santos Pereira, Afonso Vilalonga, Kevin Gallagher, Henrique Domingos
+Workshop on Free and Open Communications on the Internet — 2025 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hugo Santos Pereira, Afonso Vilalonga, Kevin Gallagher, Henrique Domingos<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2025, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2025/foci-2025-0011.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2025/foci-2025-0011.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2025/foci-2025-0011.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Extended Abstract: Shaperd: Easily Adoptable Real-Time Traffic Shaper for Fully Encrypted Protocols</title>
+      <link>https://petsymposium.org/foci/2025/foci-2025-0010.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2025/foci-2025-0010.php</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Sarah Wilson</dc:creator>
+      <dc:creator>Stella Tian</dc:creator>
+      <dc:creator>Sina Kamali</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Sarah Wilson, Stella Tian, Sina Kamali
+Workshop on Free and Open Communications on the Internet — 2025 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sarah Wilson, Stella Tian, Sina Kamali<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2025, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2025/foci-2025-0010.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2025/foci-2025-0010.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2025/foci-2025-0010.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Extended Abstract: Nobody’s Fault but Mine: Using Unauthenticated Unidirectional Pushes for Client Update</title>
+      <link>https://petsymposium.org/foci/2025/foci-2025-0012.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2025/foci-2025-0012.php</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Paul Vines</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Paul Vines
+Workshop on Free and Open Communications on the Internet — 2025 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Paul Vines<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2025, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2025/foci-2025-0012.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2025/foci-2025-0012.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2025/foci-2025-0012.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Extended Abstract: I’ll Shake Your Hand: What Happens After DNS Poisoning</title>
+      <link>https://petsymposium.org/foci/2025/foci-2025-0015.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2025/foci-2025-0015.php</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Jade Sheffey</dc:creator>
+      <dc:creator>Ali Zohaib</dc:creator>
+      <dc:creator>Dayeon Kang</dc:creator>
+      <dc:creator>Zakir Durumeric</dc:creator>
+      <dc:creator>Amir Houmansadr</dc:creator>
+      <dc:creator>Qiang Wu</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Jade Sheffey, Ali Zohaib, Dayeon Kang, Zakir Durumeric, Amir Houmansadr, Qiang Wu
+Workshop on Free and Open Communications on the Internet — 2025 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jade Sheffey, Ali Zohaib, Dayeon Kang, Zakir Durumeric, Amir Houmansadr, Qiang Wu<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2025, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2025/foci-2025-0015.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2025/foci-2025-0015.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2025/foci-2025-0015.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Examining Leading Pakistani Mobile Apps</title>
+      <link>https://petsymposium.org/foci/2025/foci-2025-0005.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2025/foci-2025-0005.php</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Sana Habib</dc:creator>
+      <dc:creator>Mohammad Taha Khan</dc:creator>
+      <dc:creator>Jedidiah R. Crandall</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Sana Habib, Mohammad Taha Khan, Jedidiah R. Crandall
+Workshop on Free and Open Communications on the Internet — 2025 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sana Habib, Mohammad Taha Khan, Jedidiah R. Crandall<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2025, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2025/foci-2025-0005.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2025/foci-2025-0005.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2025/foci-2025-0005.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Evaluating Onion Address Collection Methods</title>
+      <link>https://petsymposium.org/foci/2025/foci-2025-0009.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2025/foci-2025-0009.php</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Tobias Höller</dc:creator>
+      <dc:creator>René Mayrhofer</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Tobias Höller, René Mayrhofer
+Workshop on Free and Open Communications on the Internet — 2025 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tobias Höller, René Mayrhofer<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2025, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2025/foci-2025-0009.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2025/foci-2025-0009.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2025/foci-2025-0009.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Encrypted Client Hello (ECH) in Censorship Circumvention</title>
+      <link>https://petsymposium.org/foci/2025/foci-2025-0016.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2025/foci-2025-0016.php</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Niklas Niere</dc:creator>
+      <dc:creator>Felix Lange</dc:creator>
+      <dc:creator>Nico Heitmann</dc:creator>
+      <dc:creator>Juraj Somorovsky</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Niklas Niere, Felix Lange, Nico Heitmann, Juraj Somorovsky
+Workshop on Free and Open Communications on the Internet — 2025 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Niklas Niere, Felix Lange, Nico Heitmann, Juraj Somorovsky<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2025, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2025/foci-2025-0016.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2025/foci-2025-0016.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2025/foci-2025-0016.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>An Improved BGP Internet Graph for Optimizing Refraction Proxy Placement</title>
+      <link>https://petsymposium.org/foci/2025/foci-2025-0014.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2025/foci-2025-0014.php</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Harshith Umesh</dc:creator>
+      <dc:creator>Alden W. Jackson</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Harshith Umesh, Alden W. Jackson
+Workshop on Free and Open Communications on the Internet — 2025 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Harshith Umesh, Alden W. Jackson<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2025, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2025/foci-2025-0014.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2025/foci-2025-0014.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2025/foci-2025-0014.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>1-800-Censorship: Analyzing internet censorship data using the Internet Yellow Pages</title>
+      <link>https://petsymposium.org/foci/2025/foci-2025-0007.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2025/foci-2025-0007.php</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Friedemann Lipphardt</dc:creator>
+      <dc:creator>Malte Tashiro</dc:creator>
+      <dc:creator>Romain Fontugne</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Friedemann Lipphardt, Malte Tashiro, Romain Fontugne
+Workshop on Free and Open Communications on the Internet — 2025 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Friedemann Lipphardt, Malte Tashiro, Romain Fontugne<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2025, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2025/foci-2025-0007.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2025/foci-2025-0007.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2025/foci-2025-0007.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Turning Attacks into Advantages: Evading HTTP Censorship with HTTP Request Smuggling</title>
+      <link>https://petsymposium.org/foci/2024/foci-2024-0012.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2024/foci-2024-0012.php</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Philipp Müller</dc:creator>
+      <dc:creator>Niklas Niere</dc:creator>
+      <dc:creator>Felix Lange</dc:creator>
+      <dc:creator>Juraj Somorovsky</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Philipp Müller, Niklas Niere, Felix Lange, Juraj Somorovsky
+Workshop on Free and Open Communications on the Internet — 2024 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Philipp Müller, Niklas Niere, Felix Lange, Juraj Somorovsky<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2024, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2024/foci-2024-0012.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2024/foci-2024-0012.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2024/foci-2024-0012.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Toward Automated DNS Tampering Detection Using Machine Learning</title>
+      <link>https://petsymposium.org/foci/2024/foci-2024-0008.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2024/foci-2024-0008.php</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Paola Calle</dc:creator>
+      <dc:creator>Larissa Savitsky</dc:creator>
+      <dc:creator>Arjun Nitin Bhagoji</dc:creator>
+      <dc:creator>Nguyen Phong Hoang</dc:creator>
+      <dc:creator>Shinyoung Cho</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Paola Calle, Larissa Savitsky, Arjun Nitin Bhagoji, Nguyen Phong Hoang, Shinyoung Cho
+Workshop on Free and Open Communications on the Internet — 2024 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Paola Calle, Larissa Savitsky, Arjun Nitin Bhagoji, Nguyen Phong Hoang, Shinyoung Cho<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2024, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2024/foci-2024-0008.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2024/foci-2024-0008.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2024/foci-2024-0008.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Ten Years Gone: Revisiting Cloud Storage Transports to Reduce Censored User Burdens</title>
+      <link>https://petsymposium.org/foci/2024/foci-2024-0011.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2024/foci-2024-0011.php</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Paul Vines</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Paul Vines
+Workshop on Free and Open Communications on the Internet — 2024 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Paul Vines<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2024, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2024/foci-2024-0011.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2024/foci-2024-0011.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2024/foci-2024-0011.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>RecoCoDe: Recover From Data Corruption in Deniable Storage</title>
+      <link>https://petsymposium.org/foci/2024/foci-2024-0013.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2024/foci-2024-0013.php</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Vero Estrada-Galiñanes</dc:creator>
+      <dc:creator>Andrej Milicevic</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Vero Estrada-Galiñanes, Andrej Milicevic
+Workshop on Free and Open Communications on the Internet — 2024 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Vero Estrada-Galiñanes, Andrej Milicevic<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2024, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2024/foci-2024-0013.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2024/foci-2024-0013.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2024/foci-2024-0013.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>(P)KT-IEE: Secure Key Transparency Protocols for Interoperable End-to-End Encrypted Message Systems</title>
+      <link>https://petsymposium.org/foci/2024/foci-2024-0015.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2024/foci-2024-0015.php</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Neenu Garg</dc:creator>
+      <dc:creator>Tariq Elahi</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Neenu Garg, Tariq Elahi
+Workshop on Free and Open Communications on the Internet — 2024 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Neenu Garg, Tariq Elahi<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2024, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2024/foci-2024-0015.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2024/foci-2024-0015.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2024/foci-2024-0015.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Lost in Translation: Characterizing Automated Censorship in Online Translation Services</title>
+      <link>https://petsymposium.org/foci/2024/foci-2024-0018.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2024/foci-2024-0018.php</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Samuel Ruo</dc:creator>
+      <dc:creator>Jeffrey Knockel</dc:creator>
+      <dc:creator>Zoë Reichert</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Samuel Ruo, Jeffrey Knockel, Zoë Reichert
+Workshop on Free and Open Communications on the Internet — 2024 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Samuel Ruo, Jeffrey Knockel, Zoë Reichert<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2024, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2024/foci-2024-0018.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2024/foci-2024-0018.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2024/foci-2024-0018.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Looking at the Clouds: Leveraging Pub/Sub Cloud Services for Censorship-Resistant Rendezvous Channels</title>
+      <link>https://petsymposium.org/foci/2024/foci-2024-0010.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2024/foci-2024-0010.php</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Afonso Vilalonga</dc:creator>
+      <dc:creator>João S. Resende</dc:creator>
+      <dc:creator>Henrique Domingos</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Afonso Vilalonga, João S. Resende, Henrique Domingos
+Workshop on Free and Open Communications on the Internet — 2024 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Afonso Vilalonga, João S. Resende, Henrique Domingos<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2024, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2024/foci-2024-0010.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2024/foci-2024-0010.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2024/foci-2024-0010.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Just add WATER: WebAssembly-based Circumvention Transports</title>
+      <link>https://petsymposium.org/foci/2024/foci-2024-0003.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2024/foci-2024-0003.php</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Erik Chi</dc:creator>
+      <dc:creator>Gaukas Wang</dc:creator>
+      <dc:creator>J. Alex Halderman</dc:creator>
+      <dc:creator>Eric Wustrow</dc:creator>
+      <dc:creator>Jack Wampler</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Erik Chi, Gaukas Wang, J. Alex Halderman, Eric Wustrow, Jack Wampler
+Workshop on Free and Open Communications on the Internet — 2024 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Erik Chi, Gaukas Wang, J. Alex Halderman, Eric Wustrow, Jack Wampler<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2024, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2024/foci-2024-0003.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2024/foci-2024-0003.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2024/foci-2024-0003.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Internet Sanctions on Russian Media: Actions and Effects</title>
+      <link>https://petsymposium.org/foci/2024/foci-2024-0001.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2024/foci-2024-0001.php</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>John Kristoff</dc:creator>
+      <dc:creator>Moritz Müller</dc:creator>
+      <dc:creator>Arturo Filastò</dc:creator>
+      <dc:creator>Max Resing</dc:creator>
+      <dc:creator>Chris Kanich</dc:creator>
+      <dc:creator>Niels ten Oever</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: John Kristoff, Moritz Müller, Arturo Filastò, Max Resing, Chris Kanich, Niels ten Oever
+Workshop on Free and Open Communications on the Internet — 2024 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> John Kristoff, Moritz Müller, Arturo Filastò, Max Resing, Chris Kanich, Niels ten Oever<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2024, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2024/foci-2024-0001.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2024/foci-2024-0001.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2024/foci-2024-0001.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Extended Abstract: Traffic Splitting for Pluggable Transports</title>
+      <link>https://petsymposium.org/foci/2024/foci-2024-0004.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2024/foci-2024-0004.php</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Anna Harbluk Lorimer</dc:creator>
+      <dc:creator>Rob Jansen</dc:creator>
+      <dc:creator>Nick Feamster</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Anna Harbluk Lorimer, Rob Jansen, Nick Feamster
+Workshop on Free and Open Communications on the Internet — 2024 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Anna Harbluk Lorimer, Rob Jansen, Nick Feamster<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2024, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2024/foci-2024-0004.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2024/foci-2024-0004.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2024/foci-2024-0004.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Extended Abstract: The Impact of Online Censorship on LLMs</title>
+      <link>https://petsymposium.org/foci/2024/foci-2024-0006.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2024/foci-2024-0006.php</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Mohamed Ahmed</dc:creator>
+      <dc:creator>Jeffrey Knockel</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Mohamed Ahmed, Jeffrey Knockel
+Workshop on Free and Open Communications on the Internet — 2024 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mohamed Ahmed, Jeffrey Knockel<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2024, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2024/foci-2024-0006.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2024/foci-2024-0006.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2024/foci-2024-0006.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Extended Abstract: Oscur0: One-Shot Circumvention without Registration</title>
+      <link>https://petsymposium.org/foci/2024/foci-2024-0005.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2024/foci-2024-0005.php</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Mingye Chen</dc:creator>
+      <dc:creator>Jack Wampler</dc:creator>
+      <dc:creator>Abdulrahman Alaraj</dc:creator>
+      <dc:creator>Gaukas Wang</dc:creator>
+      <dc:creator>Eric Wustrow</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Mingye Chen, Jack Wampler, Abdulrahman Alaraj, Gaukas Wang, Eric Wustrow
+Workshop on Free and Open Communications on the Internet — 2024 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mingye Chen, Jack Wampler, Abdulrahman Alaraj, Gaukas Wang, Eric Wustrow<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2024, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2024/foci-2024-0005.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2024/foci-2024-0005.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2024/foci-2024-0005.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Extended Abstract: Leveraging Large Language Models to Identify Internet Censorship through Network Data</title>
+      <link>https://petsymposium.org/foci/2024/foci-2024-0007.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2024/foci-2024-0007.php</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Tianyu Gao</dc:creator>
+      <dc:creator>Ping Ji</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Tianyu Gao, Ping Ji
+Workshop on Free and Open Communications on the Internet — 2024 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tianyu Gao, Ping Ji<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2024, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2024/foci-2024-0007.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2024/foci-2024-0007.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2024/foci-2024-0007.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Exploring Amazon Simple Queue Service (SQS) for Censorship Circumvention</title>
+      <link>https://petsymposium.org/foci/2024/foci-2024-0009.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2024/foci-2024-0009.php</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Michael Pu</dc:creator>
+      <dc:creator>Andrew Wang</dc:creator>
+      <dc:creator>Anthony Chang</dc:creator>
+      <dc:creator>Kieran Quan</dc:creator>
+      <dc:creator>Yi Wei Zhou</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Michael Pu, Andrew Wang, Anthony Chang, Kieran Quan, Yi Wei Zhou
+Workshop on Free and Open Communications on the Internet — 2024 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Michael Pu, Andrew Wang, Anthony Chang, Kieran Quan, Yi Wei Zhou<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2024, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2024/foci-2024-0009.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2024/foci-2024-0009.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2024/foci-2024-0009.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Detecting VPN Traffic through Encapsulated TCP Behavior</title>
+      <link>https://petsymposium.org/foci/2024/foci-2024-0016.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2024/foci-2024-0016.php</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Michelina Hanlon</dc:creator>
+      <dc:creator>Gerry Wan</dc:creator>
+      <dc:creator>Anna Ascheman</dc:creator>
+      <dc:creator>Zakir Durumeric</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Michelina Hanlon, Gerry Wan, Anna Ascheman, Zakir Durumeric
+Workshop on Free and Open Communications on the Internet — 2024 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Michelina Hanlon, Gerry Wan, Anna Ascheman, Zakir Durumeric<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2024, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2024/foci-2024-0016.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2024/foci-2024-0016.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2024/foci-2024-0016.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Bleeding Wall: A Hematologic Examination on the Great Firewall</title>
+      <link>https://petsymposium.org/foci/2024/foci-2024-0002.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2024/foci-2024-0002.php</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Sakamoto</dc:creator>
+      <dc:creator>Elson Wedwards</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Sakamoto, Elson Wedwards
+Workshop on Free and Open Communications on the Internet — 2024 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sakamoto, Elson Wedwards<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2024, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2024/foci-2024-0002.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2024/foci-2024-0002.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2024/foci-2024-0002.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>Analyzing Prominent Mobile Apps in Latin America</title>
+      <link>https://petsymposium.org/foci/2024/foci-2024-0017.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2024/foci-2024-0017.php</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Beau Kujath</dc:creator>
+      <dc:creator>Jeffrey Knockel</dc:creator>
+      <dc:creator>Paul Aguilar</dc:creator>
+      <dc:creator>Diego Morabito</dc:creator>
+      <dc:creator>Masashi Crete-Nishihata</dc:creator>
+      <dc:creator>Jedidiah R. Crandall</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Beau Kujath, Jeffrey Knockel, Paul Aguilar, Diego Morabito, Masashi Crete-Nishihata, Jedidiah R. Crandall
+Workshop on Free and Open Communications on the Internet — 2024 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Beau Kujath, Jeffrey Knockel, Paul Aguilar, Diego Morabito, Masashi Crete-Nishihata, Jedidiah R. Crandall<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2024, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2024/foci-2024-0017.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2024/foci-2024-0017.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2024/foci-2024-0017.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+    <item>
+      <title>A case study on DDoS attacks against Tor relays</title>
+      <link>https://petsymposium.org/foci/2024/foci-2024-0014.php</link>
+      <guid isPermaLink="true">https://petsymposium.org/foci/2024/foci-2024-0014.php</guid>
+      <dc:date>2024</dc:date>
+      <dc:creator>Tobias Höller</dc:creator>
+      <dc:creator>René Mayrhofer</dc:creator>
+      <category>Workshop on Free and Open Communications on the Internet</category>
+      <description>Authors: Tobias Höller, René Mayrhofer
+Workshop on Free and Open Communications on the Internet — 2024 — Workshop paper — Privacy Enhancing Technologies Symposium
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tobias Höller, René Mayrhofer<br/><strong>Venue:</strong> Workshop on Free and Open Communications on the Internet (FOCI), 2024, Workshop paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium</p>
+<p><a href="https://petsymposium.org/foci/2024/foci-2024-0014.php">Publisher page</a> &#183; <a href="https://petsymposium.org/foci/2024/foci-2024-0014.pdf">PDF</a></p>]]></content:encoded>
+      <sec:venue>Workshop on Free and Open Communications on the Internet</sec:venue>
+      <sec:acronym>FOCI</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium</sec:publisher>
+      <sec:pdf>https://petsymposium.org/foci/2024/foci-2024-0014.pdf</sec:pdf>
+      <sec:source>generic</sec:source>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,1475 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>International Symposium on Research in Attacks, Intrusions and Defenses (RAID) — Research Papers</title>
+    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <description>Individual research papers from International Symposium on Research in Attacks, Intrusions and Defenses (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/raid.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Zebrafix: Mitigating Memory-Centric Side-Channel Leakage via Interleaving</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00063</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00063</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Anna Pätschke</dc:creator>
+      <dc:creator>Jan Wichelmann</dc:creator>
+      <dc:creator>Thomas Eisenbarth</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Anna Pätschke, Jan Wichelmann, Thomas Eisenbarth
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Anna Pätschke, Jan Wichelmann, Thomas Eisenbarth<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00063">DOI 10.1109/raid67961.2025.00063</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00063</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>When (Inter)actions Speak Louder Than (Pass)words: Task-Based Evaluation of Implicit Authentication in Virtual Reality</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00069</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00069</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Woojin Jeon</dc:creator>
+      <dc:creator>Chaejin Lim</dc:creator>
+      <dc:creator>Hyoungshick Kim</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Woojin Jeon, Chaejin Lim, Hyoungshick Kim
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Woojin Jeon, Chaejin Lim, Hyoungshick Kim<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00069">DOI 10.1109/raid67961.2025.00069</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00069</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>VulCodeMark: Adaptive Watermarking for Vulnerability Datasets Protection</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00024</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00024</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Di Cao</dc:creator>
+      <dc:creator>Shigang Liu</dc:creator>
+      <dc:creator>Jun Zhang</dc:creator>
+      <dc:creator>Yang Xiang</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Di Cao, Shigang Liu, Jun Zhang, Yang Xiang
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Di Cao, Shigang Liu, Jun Zhang, Yang Xiang<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00024">DOI 10.1109/raid67961.2025.00024</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00024</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ViDToken: A Video-Transformer-Based Latent Token Defense for Adversarial Video Detection</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00012</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00012</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Wei Song</dc:creator>
+      <dc:creator>Yulei Sui</dc:creator>
+      <dc:creator>Zhenchang Xing</dc:creator>
+      <dc:creator>Liming Zhu</dc:creator>
+      <dc:creator>Jingling Xue</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Wei Song, Yulei Sui, Zhenchang Xing, Liming Zhu, Jingling Xue
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wei Song, Yulei Sui, Zhenchang Xing, Liming Zhu, Jingling Xue<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00012">DOI 10.1109/raid67961.2025.00012</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00012</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Unsupervised Backdoor Detection and Mitigation for Spiking Neural Networks</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00025</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00025</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Jiachen Li</dc:creator>
+      <dc:creator>Bang Wu</dc:creator>
+      <dc:creator>Xiaoyu Xia</dc:creator>
+      <dc:creator>Xiaoning Liu</dc:creator>
+      <dc:creator>Xun Yi</dc:creator>
+      <dc:creator>Xiuzhen Zhang</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Jiachen Li, Bang Wu, Xiaoyu Xia, Xiaoning Liu, Xun Yi, Xiuzhen Zhang
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jiachen Li, Bang Wu, Xiaoyu Xia, Xiaoning Liu, Xun Yi, Xiuzhen Zhang<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00025">DOI 10.1109/raid67961.2025.00025</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00025</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Uncontained Danger: Quantifying Remote Dependencies in Containerized Applications</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00071</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00071</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Chris Tsoukaladelis</dc:creator>
+      <dc:creator>Roberto Perdisci</dc:creator>
+      <dc:creator>Nick Nikiforakis</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Chris Tsoukaladelis, Roberto Perdisci, Nick Nikiforakis
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Chris Tsoukaladelis, Roberto Perdisci, Nick Nikiforakis<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00071">DOI 10.1109/raid67961.2025.00071</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00071</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TypeFlexer: Type Directed Flexible Program Partitioning</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00036</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00036</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Arunkumar Bhattar</dc:creator>
+      <dc:creator>Liyi Li</dc:creator>
+      <dc:creator>Mingwei Zhu</dc:creator>
+      <dc:creator>Le Chang</dc:creator>
+      <dc:creator>Aravind Machiry</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Arunkumar Bhattar, Liyi Li, Mingwei Zhu, Le Chang, Aravind Machiry
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Arunkumar Bhattar, Liyi Li, Mingwei Zhu, Le Chang, Aravind Machiry<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00036">DOI 10.1109/raid67961.2025.00036</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00036</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Persistent Threat of DGA-Domains Used by Botnets</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00042</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00042</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Arthur Drichel</dc:creator>
+      <dc:creator>Ulrike Meyer</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Arthur Drichel, Ulrike Meyer
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Arthur Drichel, Ulrike Meyer<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00042">DOI 10.1109/raid67961.2025.00042</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00042</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Adaptive Arms Race: Redefining Robustness in AI Security</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00015</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00015</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Ilias Tsingenopoulos</dc:creator>
+      <dc:creator>Vera Rimmer</dc:creator>
+      <dc:creator>Davy Preuveneers</dc:creator>
+      <dc:creator>Fabio Pierazzi</dc:creator>
+      <dc:creator>Lorenzo Cavallaro</dc:creator>
+      <dc:creator>Wouter Joosen</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Ilias Tsingenopoulos, Vera Rimmer, Davy Preuveneers, Fabio Pierazzi, Lorenzo Cavallaro, Wouter Joosen
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ilias Tsingenopoulos, Vera Rimmer, Davy Preuveneers, Fabio Pierazzi, Lorenzo Cavallaro, Wouter Joosen<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00015">DOI 10.1109/raid67961.2025.00015</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00015</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TAPPecker: TAP Logic Inference and Violation Detection in Heterogeneous Smart Home Systems</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00067</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00067</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Qixiao Lin</dc:creator>
+      <dc:creator>Jian Mao</dc:creator>
+      <dc:creator>Ziwen Liu</dc:creator>
+      <dc:creator>Zhenkai Liang</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Qixiao Lin, Jian Mao, Ziwen Liu, Zhenkai Liang
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Qixiao Lin, Jian Mao, Ziwen Liu, Zhenkai Liang<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00067">DOI 10.1109/raid67961.2025.00067</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00067</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SyzRetrospector: A Large-Scale Retrospective Study of Syzbot</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00033</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00033</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Joseph Bursey</dc:creator>
+      <dc:creator>Ardalan Amiri Sani</dc:creator>
+      <dc:creator>Zhiyun Qian</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Joseph Bursey, Ardalan Amiri Sani, Zhiyun Qian
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Joseph Bursey, Ardalan Amiri Sani, Zhiyun Qian<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00033">DOI 10.1109/raid67961.2025.00033</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00033</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SyzGrapher: Resource-Centric Graph-Based Kernel Fuzzing</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00034</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00034</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Marius Fleischer</dc:creator>
+      <dc:creator>Harrison Green</dc:creator>
+      <dc:creator>Ilya Grishchenko</dc:creator>
+      <dc:creator>Christopher Kruegel</dc:creator>
+      <dc:creator>Giovanni Vigna</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Marius Fleischer, Harrison Green, Ilya Grishchenko, Christopher Kruegel, Giovanni Vigna
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Marius Fleischer, Harrison Green, Ilya Grishchenko, Christopher Kruegel, Giovanni Vigna<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00034">DOI 10.1109/raid67961.2025.00034</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00034</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>STGraph: Spatio-Temporal Graph Mining for Anomaly Detection in Distributed System Logs</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00051</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00051</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Teng Li</dc:creator>
+      <dc:creator>Shengkai Zhang</dc:creator>
+      <dc:creator>Yebo Feng</dc:creator>
+      <dc:creator>Jiahua Xu</dc:creator>
+      <dc:creator>Zexu Dang</dc:creator>
+      <dc:creator>Yang Liu</dc:creator>
+      <dc:creator>Jianfeng Ma</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Teng Li, Shengkai Zhang, Yebo Feng, Jiahua Xu, Zexu Dang, Yang Liu, Jianfeng Ma
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Teng Li, Shengkai Zhang, Yebo Feng, Jiahua Xu, Zexu Dang, Yang Liu, Jianfeng Ma<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00051">DOI 10.1109/raid67961.2025.00051</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00051</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Steering Committee</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00009</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00009</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00009">DOI 10.1109/raid67961.2025.00009</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00009</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Sponsors</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00011</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00011</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00011">DOI 10.1109/raid67961.2025.00011</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00011</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ShuffleV: A Microarchitectural Defense Strategy against Electromagnetic Side-Channel Attacks in Microprocessors</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00065</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00065</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Nuntipat Narkthong</dc:creator>
+      <dc:creator>Yukui Luo</dc:creator>
+      <dc:creator>Xiaolin Xu</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Nuntipat Narkthong, Yukui Luo, Xiaolin Xu
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Nuntipat Narkthong, Yukui Luo, Xiaolin Xu<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00065">DOI 10.1109/raid67961.2025.00065</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00065</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SH3ARS: Privilege Reduction for ARMv8.0-A Secure Monitors</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00035</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00035</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Jonas Röckl</dc:creator>
+      <dc:creator>Julian Funk</dc:creator>
+      <dc:creator>Matti Schulze</dc:creator>
+      <dc:creator>Tilo Müller</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Jonas Röckl, Julian Funk, Matti Schulze, Tilo Müller
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jonas Röckl, Julian Funk, Matti Schulze, Tilo Müller<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00035">DOI 10.1109/raid67961.2025.00035</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00035</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Semantic Heat Guided Relational Privacy Inference Based on Panoptic Scene Graph</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00031</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00031</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Qi Hao</dc:creator>
+      <dc:creator>Jie Huang</dc:creator>
+      <dc:creator>Changhao Ding</dc:creator>
+      <dc:creator>Zeping Zhang</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Qi Hao, Jie Huang, Changhao Ding, Zeping Zhang
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Qi Hao, Jie Huang, Changhao Ding, Zeping Zhang<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00031">DOI 10.1109/raid67961.2025.00031</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00031</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Scalable and Generalizable RL Agents for Attack Path Discovery via Continuous Invariant Spaces</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00029</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00029</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Franco Terranova</dc:creator>
+      <dc:creator>Abdelkader Lahmadi</dc:creator>
+      <dc:creator>Isabelle Chrisment</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Franco Terranova, Abdelkader Lahmadi, Isabelle Chrisment
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Franco Terranova, Abdelkader Lahmadi, Isabelle Chrisment<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00029">DOI 10.1109/raid67961.2025.00029</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00029</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Scalable Active Directory Defense with α-Metagraph</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00073</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00073</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Nhu Long Nguyen</dc:creator>
+      <dc:creator>Nickolas Falkner</dc:creator>
+      <dc:creator>Hung Nguyen</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Nhu Long Nguyen, Nickolas Falkner, Hung Nguyen
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Nhu Long Nguyen, Nickolas Falkner, Hung Nguyen<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00073">DOI 10.1109/raid67961.2025.00073</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00073</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Robust Cross-Modal Deepfake Detection via Facial UV Maps and Momentum Contrastive Learning</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00013</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00013</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Yuesen Tang</dc:creator>
+      <dc:creator>Yuanyang Zhang</dc:creator>
+      <dc:creator>Wangxiao Mao</dc:creator>
+      <dc:creator>Li Yao</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Yuesen Tang, Yuanyang Zhang, Wangxiao Mao, Li Yao
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yuesen Tang, Yuanyang Zhang, Wangxiao Mao, Li Yao<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00013">DOI 10.1109/raid67961.2025.00013</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00013</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>RF-Eye-D: Probing Feasibility of CMOS Camera Watermarking with Radio-Frequency Injection</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00064</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00064</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Hui Zhuang</dc:creator>
+      <dc:creator>Yan Long</dc:creator>
+      <dc:creator>Kevin Fu</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Hui Zhuang, Yan Long, Kevin Fu
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hui Zhuang, Yan Long, Kevin Fu<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00064">DOI 10.1109/raid67961.2025.00064</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00064</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Revealing Informed Scanners by Colocating Reactive and Passive Telescopes</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00056</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00056</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Dario Ferrero</dc:creator>
+      <dc:creator>George Smaragdakis</dc:creator>
+      <dc:creator>Harm Griffioen</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Dario Ferrero, George Smaragdakis, Harm Griffioen
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Dario Ferrero, George Smaragdakis, Harm Griffioen<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00056">DOI 10.1109/raid67961.2025.00056</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00056</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Red-Teaming LLMs with Token Control Score: Efficient, Universal, and Transferable Jailbreaks</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00016</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00016</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Leo Hyun Park</dc:creator>
+      <dc:creator>Taekyoung Kwon</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Leo Hyun Park, Taekyoung Kwon
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Leo Hyun Park, Taekyoung Kwon<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00016">DOI 10.1109/raid67961.2025.00016</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00016</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Reconstruction of Differentially Private Text Sanitization via Large Language Models</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00022</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00022</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Shuchao Pang</dc:creator>
+      <dc:creator>Zhigang Lu</dc:creator>
+      <dc:creator>Haichen Wang</dc:creator>
+      <dc:creator>Peng Fu</dc:creator>
+      <dc:creator>Yongbin Zhou</dc:creator>
+      <dc:creator>Minhui Xue</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Shuchao Pang, Zhigang Lu, Haichen Wang, Peng Fu, Yongbin Zhou, Minhui Xue
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shuchao Pang, Zhigang Lu, Haichen Wang, Peng Fu, Yongbin Zhou, Minhui Xue<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00022">DOI 10.1109/raid67961.2025.00022</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00022</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Re-examine Federated Rank Learning: Analyzing Its Robustness Against Poisoning Attacks</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00019</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00019</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Xiaofei Huang</dc:creator>
+      <dc:creator>Xiaojie Zhu</dc:creator>
+      <dc:creator>Chi Chen</dc:creator>
+      <dc:creator>Paulo Esteves-Verüssimo</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Xiaofei Huang, Xiaojie Zhu, Chi Chen, Paulo Esteves-Verüssimo
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiaofei Huang, Xiaojie Zhu, Chi Chen, Paulo Esteves-Verüssimo<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00019">DOI 10.1109/raid67961.2025.00019</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00019</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>RBAClock: Contain RBAC Permissions through Secure Scheduling</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00072</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00072</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Qingwang Chen</dc:creator>
+      <dc:creator>Ru Tan</dc:creator>
+      <dc:creator>Xinyu Liu</dc:creator>
+      <dc:creator>Yuqi Shu</dc:creator>
+      <dc:creator>Zhou Tong</dc:creator>
+      <dc:creator>Haoqiang Wang</dc:creator>
+      <dc:creator>Ze Jin</dc:creator>
+      <dc:creator>Qixu Liu</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Qingwang Chen, Ru Tan, Xinyu Liu, Yuqi Shu, Zhou Tong, Haoqiang Wang, Ze Jin, Qixu Liu
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Qingwang Chen, Ru Tan, Xinyu Liu, Yuqi Shu, Zhou Tong, Haoqiang Wang, Ze Jin, Qixu Liu<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00072">DOI 10.1109/raid67961.2025.00072</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00072</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>PRIV-HFL: Privacy-Preserving and Robust Federated Learning for Heterogeneous Clients Against Data Reconstruction Attacks</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00017</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00017</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Mohammadreza Najafi</dc:creator>
+      <dc:creator>Hooman Alavizadeh</dc:creator>
+      <dc:creator>Ahmad Salehi Shahraki</dc:creator>
+      <dc:creator>A.S. M Kayes</dc:creator>
+      <dc:creator>Wenny Rahayu</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Mohammadreza Najafi, Hooman Alavizadeh, Ahmad Salehi Shahraki, A.S. M Kayes, Wenny Rahayu
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mohammadreza Najafi, Hooman Alavizadeh, Ahmad Salehi Shahraki, A.S. M Kayes, Wenny Rahayu<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00017">DOI 10.1109/raid67961.2025.00017</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00017</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Portal: Enabling Accurate Siemens PLC Rehosting via Peripheral Proxying and Proactive Interrupt Synchronization</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00061</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00061</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Haoran Li</dc:creator>
+      <dc:creator>Dakun Shen</dc:creator>
+      <dc:creator>Wenbo Shen</dc:creator>
+      <dc:creator>Zhen Zhu</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Haoran Li, Dakun Shen, Wenbo Shen, Zhen Zhu
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Haoran Li, Dakun Shen, Wenbo Shen, Zhen Zhu<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00061">DOI 10.1109/raid67961.2025.00061</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00061</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Perry: A High-level Framework for Accelerating Cyber Deception Experimentation</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00049</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00049</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Brian Singer</dc:creator>
+      <dc:creator>Yusuf Saquib</dc:creator>
+      <dc:creator>Lujo Bauer</dc:creator>
+      <dc:creator>Vyas Sekar</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Brian Singer, Yusuf Saquib, Lujo Bauer, Vyas Sekar
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Brian Singer, Yusuf Saquib, Lujo Bauer, Vyas Sekar<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00049">DOI 10.1109/raid67961.2025.00049</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00049</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Overlapping IPv4, IPv6, and TCP data: exploring errors, test case context, and multiple overlaps inside network stacks and NIDSes with Pyrolyse</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00054</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00054</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Lucas Aubard</dc:creator>
+      <dc:creator>Johan Mazel</dc:creator>
+      <dc:creator>Gilles Guette</dc:creator>
+      <dc:creator>Pierre Chifflier</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Lucas Aubard, Johan Mazel, Gilles Guette, Pierre Chifflier
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Lucas Aubard, Johan Mazel, Gilles Guette, Pierre Chifflier<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00054">DOI 10.1109/raid67961.2025.00054</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00054</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>On the Effectiveness of Custom Transformers for Binary Analysis</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00027</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00027</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Xuezixiang Li</dc:creator>
+      <dc:creator>Lian Gao</dc:creator>
+      <dc:creator>Sheng Yu</dc:creator>
+      <dc:creator>Yu Qu</dc:creator>
+      <dc:creator>Heng Yin</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Xuezixiang Li, Lian Gao, Sheng Yu, Yu Qu, Heng Yin
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xuezixiang Li, Lian Gao, Sheng Yu, Yu Qu, Heng Yin<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00027">DOI 10.1109/raid67961.2025.00027</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00027</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>NIDP: Solving Feature Distribution Shifts in Network Intrusion Detection via Neural Pruning</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00053</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00053</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Jiangtao Ding</dc:creator>
+      <dc:creator>Junli Zheng</dc:creator>
+      <dc:creator>Chengyang Mo</dc:creator>
+      <dc:creator>Zhicheng Xu</dc:creator>
+      <dc:creator>Hongbing Cheng</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Jiangtao Ding, Junli Zheng, Chengyang Mo, Zhicheng Xu, Hongbing Cheng
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jiangtao Ding, Junli Zheng, Chengyang Mo, Zhicheng Xu, Hongbing Cheng<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00053">DOI 10.1109/raid67961.2025.00053</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00053</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MuSAR: Multi-Step Attack Reconstruction from Lightweight Security Logs via Event-Level Semantic Association in Multi-Host Environments</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00038</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00038</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Yang Liu</dc:creator>
+      <dc:creator>Zisen Xu</dc:creator>
+      <dc:creator>Zian Luo</dc:creator>
+      <dc:creator>Jin’Ao Shang</dc:creator>
+      <dc:creator>Shilong Zhang</dc:creator>
+      <dc:creator>Haichuan Zhang</dc:creator>
+      <dc:creator>Ting Liu</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Yang Liu, Zisen Xu, Zian Luo, Jin’Ao Shang, Shilong Zhang, Haichuan Zhang, Ting Liu
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yang Liu, Zisen Xu, Zian Luo, Jin’Ao Shang, Shilong Zhang, Haichuan Zhang, Ting Liu<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00038">DOI 10.1109/raid67961.2025.00038</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00038</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MotionDecipher: General Video-assisted Passcode Inference In Virtual Reality</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00070</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00070</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Guanchong Huang</dc:creator>
+      <dc:creator>Yan He</dc:creator>
+      <dc:creator>Shangqing Zhao</dc:creator>
+      <dc:creator>Yi Wu</dc:creator>
+      <dc:creator>Song Fang</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Guanchong Huang, Yan He, Shangqing Zhao, Yi Wu, Song Fang
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Guanchong Huang, Yan He, Shangqing Zhao, Yi Wu, Song Fang<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00070">DOI 10.1109/raid67961.2025.00070</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00070</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Message from the Program Co-Chairs</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00006</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00006</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00006">DOI 10.1109/raid67961.2025.00006</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00006</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Message from the General Chairs</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00005</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00005</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00005">DOI 10.1109/raid67961.2025.00005</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00005</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Malware and Vulnerability Analysis using Graph-synchronized Language Model</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00046</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00046</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Paventhan Vivekanandan</dc:creator>
+      <dc:creator>Alexander Shroyer</dc:creator>
+      <dc:creator>Martin Swany</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Paventhan Vivekanandan, Alexander Shroyer, Martin Swany
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Paventhan Vivekanandan, Alexander Shroyer, Martin Swany<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00046">DOI 10.1109/raid67961.2025.00046</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00046</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>H2Fuzz: Guided, Black-box, Differential Fuzzing for HTTP/2-to-HTTP/1 Conversion Anomalies</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00059</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00059</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Anthony Gavazzi</dc:creator>
+      <dc:creator>Weixin Kong</dc:creator>
+      <dc:creator>Engin Kirda</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Anthony Gavazzi, Weixin Kong, Engin Kirda
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Anthony Gavazzi, Weixin Kong, Engin Kirda<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00059">DOI 10.1109/raid67961.2025.00059</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00059</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Guard-GBDT: Efficient Privacy-Preserving Approximated GBDT Training on Vertical Dataset</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00018</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00018</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Anxiao Song</dc:creator>
+      <dc:creator>Shujie Cui</dc:creator>
+      <dc:creator>Jianli Bai</dc:creator>
+      <dc:creator>Ke Cheng</dc:creator>
+      <dc:creator>Yulong Shen</dc:creator>
+      <dc:creator>Giovanni Russello</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Anxiao Song, Shujie Cui, Jianli Bai, Ke Cheng, Yulong Shen, Giovanni Russello
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Anxiao Song, Shujie Cui, Jianli Bai, Ke Cheng, Yulong Shen, Giovanni Russello<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00018">DOI 10.1109/raid67961.2025.00018</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00018</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Functional Encryption in Secure Neural Network Training: Data Leakage and Practical Mitigations</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00026</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00026</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Alexandru Ionită</dc:creator>
+      <dc:creator>Andreea Ionită</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Alexandru Ionită, Andreea Ionită
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Alexandru Ionită, Andreea Ionită<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00026">DOI 10.1109/raid67961.2025.00026</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00026</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>From Text to Actionable Intelligence: Automating STIX Entity and Relationship Extraction</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00030</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00030</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Ahmed Lekssays</dc:creator>
+      <dc:creator>Husrev Taha Sencar</dc:creator>
+      <dc:creator>Ting Yu</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Ahmed Lekssays, Husrev Taha Sencar, Ting Yu
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ahmed Lekssays, Husrev Taha Sencar, Ting Yu<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00030">DOI 10.1109/raid67961.2025.00030</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00030</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>From Concealment to Exposure: Understanding the Lifecycle and Infrastructure of APT Domains</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00041</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00041</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Athanasios Avgetidis</dc:creator>
+      <dc:creator>Aaron Faulkenberry</dc:creator>
+      <dc:creator>Vinny Adjibi</dc:creator>
+      <dc:creator>Tillson Galloway</dc:creator>
+      <dc:creator>Panagiotis Kintis</dc:creator>
+      <dc:creator>Omar Alrawi</dc:creator>
+      <dc:creator>Zane Ma</dc:creator>
+      <dc:creator>Fabian Monrose</dc:creator>
+      <dc:creator>Angelos D. Keromytis</dc:creator>
+      <dc:creator>Roberto Perdisci</dc:creator>
+      <dc:creator>Manos Antonakakis</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Athanasios Avgetidis, Aaron Faulkenberry, Vinny Adjibi, Tillson Galloway, Panagiotis Kintis, Omar Alrawi, Zane Ma, Fabian Monrose, Angelos D. Keromytis, Roberto Perdisci, Manos Antonakakis
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Athanasios Avgetidis, Aaron Faulkenberry, Vinny Adjibi, Tillson Galloway, Panagiotis Kintis, Omar Alrawi, Zane Ma, Fabian Monrose, Angelos D. Keromytis, Roberto Perdisci, Manos Antonakakis<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00041">DOI 10.1109/raid67961.2025.00041</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00041</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>FedSIG: Privacy-Preserving Federated Recommendation via Synthetic Interaction Generation</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00021</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00021</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Thirasara Ariyarathna</dc:creator>
+      <dc:creator>Salil Kanhere</dc:creator>
+      <dc:creator>Meisam Mohammady</dc:creator>
+      <dc:creator>Hye-Young Helen Paik</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Thirasara Ariyarathna, Salil Kanhere, Meisam Mohammady, Hye-Young Helen Paik
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Thirasara Ariyarathna, Salil Kanhere, Meisam Mohammady, Hye-Young Helen Paik<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00021">DOI 10.1109/raid67961.2025.00021</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00021</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Exploring Runtime Evolution in Android: A Cross-Version Analysis and Its Implications for Memory Forensics</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00040</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00040</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Babangida Bappah</dc:creator>
+      <dc:creator>Lauren G Bristol</dc:creator>
+      <dc:creator>Lamine Noureddine</dc:creator>
+      <dc:creator>Sideeq Bello</dc:creator>
+      <dc:creator>Umar Farooq</dc:creator>
+      <dc:creator>Aisha Ali-Gombe</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Babangida Bappah, Lauren G Bristol, Lamine Noureddine, Sideeq Bello, Umar Farooq, Aisha Ali-Gombe
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Babangida Bappah, Lauren G Bristol, Lamine Noureddine, Sideeq Bello, Umar Farooq, Aisha Ali-Gombe<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00040">DOI 10.1109/raid67961.2025.00040</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00040</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>EventHunter: Dynamic Clustering and Ranking of Security Events from Hacker Forum Discussions</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00044</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00044</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Yasir Ech-Chammakhy</dc:creator>
+      <dc:creator>Anas Motii</dc:creator>
+      <dc:creator>Anass Rabii</dc:creator>
+      <dc:creator>Jaafar Chbili</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Yasir Ech-Chammakhy, Anas Motii, Anass Rabii, Jaafar Chbili
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yasir Ech-Chammakhy, Anas Motii, Anass Rabii, Jaafar Chbili<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00044">DOI 10.1109/raid67961.2025.00044</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00044</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Evaluating LLM-Based Detection of Malicious Package Updates in npm</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00047</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00047</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Elizabeth Wyss</dc:creator>
+      <dc:creator>Dominic Tassio</dc:creator>
+      <dc:creator>Lorenzo De Carli</dc:creator>
+      <dc:creator>Drew Davidson</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Elizabeth Wyss, Dominic Tassio, Lorenzo De Carli, Drew Davidson
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Elizabeth Wyss, Dominic Tassio, Lorenzo De Carli, Drew Davidson<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00047">DOI 10.1109/raid67961.2025.00047</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00047</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Developing a Strong CPS Defender: An Evolutionary Approach</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00028</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00028</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Qingyuan Hu</dc:creator>
+      <dc:creator>Christopher M. Poskitt</dc:creator>
+      <dc:creator>Jun Sun</dc:creator>
+      <dc:creator>Yuqi Chen</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Qingyuan Hu, Christopher M. Poskitt, Jun Sun, Yuqi Chen
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Qingyuan Hu, Christopher M. Poskitt, Jun Sun, Yuqi Chen<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00028">DOI 10.1109/raid67961.2025.00028</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00028</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Detecting and Adapting to Stealthy Label-Inversion Drifts via Conditional Distribution Inference</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00052</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00052</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Xiaoli Zhang</dc:creator>
+      <dc:creator>Yue Xiao</dc:creator>
+      <dc:creator>Qilei Yin</dc:creator>
+      <dc:creator>Zhengyang Li</dc:creator>
+      <dc:creator>Xinyan Wang</dc:creator>
+      <dc:creator>Jianrong Zhang</dc:creator>
+      <dc:creator>Ke Xu</dc:creator>
+      <dc:creator>Qi Li</dc:creator>
+      <dc:creator>Xu-Cheng Yin</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Xiaoli Zhang, Yue Xiao, Qilei Yin, Zhengyang Li, Xinyan Wang, Jianrong Zhang, Ke Xu, Qi Li, Xu-Cheng Yin
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiaoli Zhang, Yue Xiao, Qilei Yin, Zhengyang Li, Xinyan Wang, Jianrong Zhang, Ke Xu, Qi Li, Xu-Cheng Yin<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00052">DOI 10.1109/raid67961.2025.00052</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00052</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>DEPHP: A Source Code Recovery Method for PHP Bytecode with Improved Structural Analysis</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00032</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00032</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Shiwu Zhao</dc:creator>
+      <dc:creator>Ningjun Zheng</dc:creator>
+      <dc:creator>Haoyu Li</dc:creator>
+      <dc:creator>Ruizhi Feng</dc:creator>
+      <dc:creator>Xingchen Chen</dc:creator>
+      <dc:creator>Ru Tan</dc:creator>
+      <dc:creator>Qixu Liu</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Shiwu Zhao, Ningjun Zheng, Haoyu Li, Ruizhi Feng, Xingchen Chen, Ru Tan, Qixu Liu
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shiwu Zhao, Ningjun Zheng, Haoyu Li, Ruizhi Feng, Xingchen Chen, Ru Tan, Qixu Liu<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00032">DOI 10.1109/raid67961.2025.00032</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00032</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Demystifying Feature Engineering in Malware Analysis of API Call Sequences</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00045</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00045</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Tianheng Qu</dc:creator>
+      <dc:creator>Hongsong Zhu</dc:creator>
+      <dc:creator>Limin Sun</dc:creator>
+      <dc:creator>Haining Wang</dc:creator>
+      <dc:creator>Haiqiang Fei</dc:creator>
+      <dc:creator>Zheng He</dc:creator>
+      <dc:creator>Zhi Li</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Tianheng Qu, Hongsong Zhu, Limin Sun, Haining Wang, Haiqiang Fei, Zheng He, Zhi Li
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tianheng Qu, Hongsong Zhu, Limin Sun, Haining Wang, Haiqiang Fei, Zheng He, Zhi Li<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00045">DOI 10.1109/raid67961.2025.00045</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00045</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>DeepFW: A DNN-Based Firmware Version Identification Framework for Online IoT Devices</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00066</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00066</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Zhen Lei</dc:creator>
+      <dc:creator>Nian Xue</dc:creator>
+      <dc:creator>Zhen Li</dc:creator>
+      <dc:creator>Dan Yu</dc:creator>
+      <dc:creator>Xin Huang</dc:creator>
+      <dc:creator>Yongle Chen</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Zhen Lei, Nian Xue, Zhen Li, Dan Yu, Xin Huang, Yongle Chen
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhen Lei, Nian Xue, Zhen Li, Dan Yu, Xin Huang, Yongle Chen<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00066">DOI 10.1109/raid67961.2025.00066</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00066</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Deep Learning-Based Attacks on Traditional Watermarking Systems in Real-Time Live Video Streams</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00058</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00058</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Huixin Wang</dc:creator>
+      <dc:creator>Amin Sakzad</dc:creator>
+      <dc:creator>Stuart Hall</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Huixin Wang, Amin Sakzad, Stuart Hall
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Huixin Wang, Amin Sakzad, Stuart Hall<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00058">DOI 10.1109/raid67961.2025.00058</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00058</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Deception Meets Diagnostics: Deception-based Real-Time Threat Detection in Healthcare Web Systems</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00060</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00060</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Zeeshan Zulkifl Shah</dc:creator>
+      <dc:creator>Muhammad Ikram</dc:creator>
+      <dc:creator>Hassan Jameel Asghar</dc:creator>
+      <dc:creator>Mohamed Ali Kaafar</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Zeeshan Zulkifl Shah, Muhammad Ikram, Hassan Jameel Asghar, Mohamed Ali Kaafar
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zeeshan Zulkifl Shah, Muhammad Ikram, Hassan Jameel Asghar, Mohamed Ali Kaafar<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00060">DOI 10.1109/raid67961.2025.00060</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00060</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>CasinoLimit: An Offensive Dataset Labeled with MITRE ATT&amp;CK Techniques</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00039</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00039</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Sébastien Kilian</dc:creator>
+      <dc:creator>Valérie Viet Triem Tong</dc:creator>
+      <dc:creator>Jean-François Lalande</dc:creator>
+      <dc:creator>Frédéric Majorczyk</dc:creator>
+      <dc:creator>Alexandre Sanchez</dc:creator>
+      <dc:creator>Natan Talon</dc:creator>
+      <dc:creator>Pierre-Victor Besson</dc:creator>
+      <dc:creator>Hélène Orsini</dc:creator>
+      <dc:creator>Pierre Lledo</dc:creator>
+      <dc:creator>Pierre-François Gimenez</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Sébastien Kilian, Valérie Viet Triem Tong, Jean-François Lalande, Frédéric Majorczyk, Alexandre Sanchez, Natan Talon, Pierre-Victor Besson, Hélène Orsini, Pierre Lledo, Pierre-François Gimenez
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sébastien Kilian, Valérie Viet Triem Tong, Jean-François Lalande, Frédéric Majorczyk, Alexandre Sanchez, Natan Talon, Pierre-Victor Besson, Hélène Orsini, Pierre Lledo, Pierre-François Gimenez<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00039">DOI 10.1109/raid67961.2025.00039</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00039</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Careless Whisper: Exploiting Silent Delivery Receipts to Monitor Users on Mobile Instant Messengers</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00068</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00068</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Gabriel K. Gegenhuber</dc:creator>
+      <dc:creator>Maximilian Günther</dc:creator>
+      <dc:creator>Markus Maier</dc:creator>
+      <dc:creator>Aljosha Judmayer</dc:creator>
+      <dc:creator>Florian Holzbauer</dc:creator>
+      <dc:creator>Philipp É. Frenzel</dc:creator>
+      <dc:creator>Johanna Ullrich</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Gabriel K. Gegenhuber, Maximilian Günther, Markus Maier, Aljosha Judmayer, Florian Holzbauer, Philipp É. Frenzel, Johanna Ullrich
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Gabriel K. Gegenhuber, Maximilian Günther, Markus Maier, Aljosha Judmayer, Florian Holzbauer, Philipp É. Frenzel, Johanna Ullrich<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00068">DOI 10.1109/raid67961.2025.00068</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00068</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Carbon Filter: Scalable, Efficient, and Secure Alert Triage for Endpoint Detection &amp; Response</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00050</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00050</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Muhammad Adil Inam</dc:creator>
+      <dc:creator>Jonathan Oliver</dc:creator>
+      <dc:creator>Raghav Batta</dc:creator>
+      <dc:creator>Adam Bates</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Muhammad Adil Inam, Jonathan Oliver, Raghav Batta, Adam Bates
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Muhammad Adil Inam, Jonathan Oliver, Raghav Batta, Adam Bates<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00050">DOI 10.1109/raid67961.2025.00050</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00050</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>BadLogo: A Physically Realizable Adversarial Sticker for Evaluating the Robustness of Face Recognition Models</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00014</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00014</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Fuqi Qi</dc:creator>
+      <dc:creator>Haichang Gao</dc:creator>
+      <dc:creator>Boling Li</dc:creator>
+      <dc:creator>Shiping Guo</dc:creator>
+      <dc:creator>Yuming Zheng</dc:creator>
+      <dc:creator>Bingqian Zhou</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Fuqi Qi, Haichang Gao, Boling Li, Shiping Guo, Yuming Zheng, Bingqian Zhou
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Fuqi Qi, Haichang Gao, Boling Li, Shiping Guo, Yuming Zheng, Bingqian Zhou<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00014">DOI 10.1109/raid67961.2025.00014</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00014</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>BadFU: Backdoor Federated Learning through Adversarial Machine Unlearning</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00020</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00020</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Bingguang Lu</dc:creator>
+      <dc:creator>Hongsheng Hu</dc:creator>
+      <dc:creator>Yuantian Miao</dc:creator>
+      <dc:creator>Shaleeza Sohail</dc:creator>
+      <dc:creator>Chaoxiang He</dc:creator>
+      <dc:creator>Shuo Wang</dc:creator>
+      <dc:creator>Xiao Chen</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Bingguang Lu, Hongsheng Hu, Yuantian Miao, Shaleeza Sohail, Chaoxiang He, Shuo Wang, Xiao Chen
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Bingguang Lu, Hongsheng Hu, Yuantian Miao, Shaleeza Sohail, Chaoxiang He, Shuo Wang, Xiao Chen<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00020">DOI 10.1109/raid67961.2025.00020</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00020</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>An In-model Spy in Edge Intelligence</title>
+      <link>https://doi.org/10.1109/raid67961.2025.00023</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/raid67961.2025.00023</guid>
+      <pubDate>Sun, 19 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-19</dc:date>
+      <dc:creator>Fengxu Yang</dc:creator>
+      <dc:creator>Paizhuo Chen</dc:creator>
+      <dc:creator>Yihui Yan</dc:creator>
+      <dc:creator>Zhice Yang</dc:creator>
+      <category>International Symposium on Research in Attacks, Intrusions and Defenses</category>
+      <description>Authors: Fengxu Yang, Paizhuo Chen, Yihui Yan, Zhice Yang
+International Symposium on Research in Attacks, Intrusions and Defenses — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Fengxu Yang, Paizhuo Chen, Yihui Yan, Zhice Yang<br/><strong>Venue:</strong> International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/raid67961.2025.00023">DOI 10.1109/raid67961.2025.00023</a></p>]]></content:encoded>
+      <prism:doi>10.1109/raid67961.2025.00023</prism:doi>
+      <sec:venue>International Symposium on Research in Attacks, Intrusions and Defenses</sec:venue>
+      <sec:acronym>RAID</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,1242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>VUSec — Systems and Network Security Group (VU Amsterdam) — Research Papers</title>
+    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <description>Individual research papers from VUSec — Systems and Network Security Group (VU Amsterdam) (a security/systems/software research research group), aggregated by the Security Research Papers aggregator.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/vusec.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>MIGraine: Practical Side-channel Attacks on NVIDIA Multi-Instance GPUs via Page Fault Contention</title>
+      <link>https://download.vusec.net/papers/migraine_uasc27.pdf</link>
+      <guid isPermaLink="true">https://download.vusec.net/papers/migraine_uasc27.pdf</guid>
+      <pubDate>Mon, 01 Feb 2027 12:00:00 +0000</pubDate>
+      <dc:date>2027-02</dc:date>
+      <dc:creator>Di Santi, Giovanni</dc:creator>
+      <dc:creator>Di Dio, Andrea</dc:creator>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Di Santi, Giovanni, Di Dio, Andrea, Giuffrida, Cristiano
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2027 — Conference paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Di Santi, Giovanni, Di Dio, Andrea, Giuffrida, Cristiano<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2027, Conference paper<br/><strong>Published in:</strong> uASC</p>
+<p><a href="https://download.vusec.net/papers/migraine_uasc27.pdf">PDF</a> &#183; <a href="https://download.vusec.net/papers/migraine_uasc27.pdf">Paper page</a></p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2027</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:pdf>https://download.vusec.net/papers/migraine_uasc27.pdf</sec:pdf>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>The War on Bugs</title>
+      <link>urn:secrss:t:980699a314c25419</link>
+      <guid isPermaLink="false">urn:secrss:t:980699a314c25419</guid>
+      <pubDate>Sun, 01 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11</dc:date>
+      <dc:creator>Gorter, Floris</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Gorter, Floris
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2026 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Gorter, Floris<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2026, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>BTR Vulnerability</title>
+      <link>urn:secrss:t:2e0b55a3c5ac566c</link>
+      <guid isPermaLink="false">urn:secrss:t:2e0b55a3c5ac566c</guid>
+      <pubDate>Tue, 01 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09</dc:date>
+      <dc:creator>Wiebing, Sander</dc:creator>
+      <dc:creator>Zhu, Yuhui</dc:creator>
+      <dc:creator>Biondi, Alessandro</dc:creator>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Wiebing, Sander, Zhu, Yuhui, Biondi, Alessandro, Giuffrida, Cristiano
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2026 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wiebing, Sander, Zhu, Yuhui, Biondi, Alessandro, Giuffrida, Cristiano<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2026, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Digital Hole: Bypassing Commercial Audio DRM Solutions with DReaMcatcher</title>
+      <link>https://download.vusec.net/papers/dreamcatcher_eurosys26.pdf</link>
+      <guid isPermaLink="true">https://download.vusec.net/papers/dreamcatcher_eurosys26.pdf</guid>
+      <pubDate>Wed, 01 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04</dc:date>
+      <dc:creator>Ruytenberg, Björn</dc:creator>
+      <dc:creator>Karvandi, Mohammad Sina</dc:creator>
+      <dc:creator>Bos, Herbert</dc:creator>
+      <dc:creator>Van Der Kouwe, Erik</dc:creator>
+      <dc:creator>Slowinska, Asia</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Ruytenberg, Björn, Karvandi, Mohammad Sina, Bos, Herbert, Van Der Kouwe, Erik, Slowinska, Asia
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2026 — Conference paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ruytenberg, Björn, Karvandi, Mohammad Sina, Bos, Herbert, Van Der Kouwe, Erik, Slowinska, Asia<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2026, Conference paper<br/><strong>Published in:</strong> Proceedings of the 21st European Conference on Computer Systems (EuroSys)</p>
+<p><a href="https://doi.org/10.1145/3767295.3803583">DOI 10.1145/3767295.3803583</a> &#183; <a href="https://download.vusec.net/papers/dreamcatcher_eurosys26.pdf">PDF</a> &#183; <a href="https://download.vusec.net/papers/dreamcatcher_eurosys26.pdf">Paper page</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3803583</prism:doi>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:pdf>https://download.vusec.net/papers/dreamcatcher_eurosys26.pdf</sec:pdf>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Uncovering Transient Execution Vulnerabilities: Catalysts For Exploitation On Modern Processors</title>
+      <link>urn:secrss:t:8c96732bdad11dbf</link>
+      <guid isPermaLink="false">urn:secrss:t:8c96732bdad11dbf</guid>
+      <pubDate>Sun, 01 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03</dc:date>
+      <dc:creator>Ragab, Hany</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Ragab, Hany
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2026 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ragab, Hany<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2026, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>MicroSpark: Testing Voltage Glitches on Intel Microcode</title>
+      <link>https://download.vusec.net/papers/microspark_uasc26.pdf</link>
+      <guid isPermaLink="true">https://download.vusec.net/papers/microspark_uasc26.pdf</guid>
+      <pubDate>Sun, 01 Feb 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-02</dc:date>
+      <dc:creator>Cerutti, Federico</dc:creator>
+      <dc:creator>de Faveri Tron, Alvise</dc:creator>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Cerutti, Federico, de Faveri Tron, Alvise, Giuffrida, Cristiano
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2026 — Conference paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Cerutti, Federico, de Faveri Tron, Alvise, Giuffrida, Cristiano<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2026, Conference paper<br/><strong>Published in:</strong> uASC</p>
+<p><a href="https://download.vusec.net/papers/microspark_uasc26.pdf">PDF</a> &#183; <a href="https://download.vusec.net/papers/microspark_uasc26.pdf">Paper page</a></p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:pdf>https://download.vusec.net/papers/microspark_uasc26.pdf</sec:pdf>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>MIGraine Vulnerability</title>
+      <link>https://download.vusec.net/papers/migraine_uasc27.pdf</link>
+      <guid isPermaLink="true">https://download.vusec.net/papers/migraine_uasc27.pdf</guid>
+      <pubDate>Thu, 01 Jan 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-01</dc:date>
+      <dc:creator>Di Santi, Giovanni</dc:creator>
+      <dc:creator>Di Dio, Andrea</dc:creator>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Di Santi, Giovanni, Di Dio, Andrea, Giuffrida, Cristiano
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2026 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Di Santi, Giovanni, Di Dio, Andrea, Giuffrida, Cristiano<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2026, Research paper</p>
+<p><a href="https://download.vusec.net/papers/migraine_uasc27.pdf">PDF</a> &#183; <a href="https://download.vusec.net/papers/migraine_uasc27.pdf">Paper page</a></p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:pdf>https://download.vusec.net/papers/migraine_uasc27.pdf</sec:pdf>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Information Flow-Based Vulnerability Modeling</title>
+      <link>urn:secrss:t:919f31f44b9668d6</link>
+      <guid isPermaLink="false">urn:secrss:t:919f31f44b9668d6</guid>
+      <pubDate>Thu, 01 Jan 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-01</dc:date>
+      <dc:creator>Johannesmeyer, Brian</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Johannesmeyer, Brian
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2026 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Johannesmeyer, Brian<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2026, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Canon Pointers: Conditional Delta Tagging for Compatible Buffer Overflow Protection</title>
+      <link>https://download.vusec.net/papers/canonptr_plas25.pdf</link>
+      <guid isPermaLink="true">https://download.vusec.net/papers/canonptr_plas25.pdf</guid>
+      <pubDate>Wed, 01 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10</dc:date>
+      <dc:creator>Gorter, Floris</dc:creator>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Gorter, Floris, Giuffrida, Cristiano
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2025 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Gorter, Floris, Giuffrida, Cristiano<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2025, Research paper<br/><strong>Published in:</strong> PLAS</p>
+<p><a href="https://download.vusec.net/papers/canonptr_plas25.pdf">PDF</a> &#183; <a href="https://download.vusec.net/papers/canonptr_plas25.pdf">Paper page</a></p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:pdf>https://download.vusec.net/papers/canonptr_plas25.pdf</sec:pdf>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Lion Cove Vulnerability</title>
+      <link>urn:secrss:t:da572a42fcf2c775</link>
+      <guid isPermaLink="false">urn:secrss:t:da572a42fcf2c775</guid>
+      <pubDate>Thu, 01 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05</dc:date>
+      <dc:creator>Wiebing, Sander</dc:creator>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Wiebing, Sander, Giuffrida, Cristiano
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2025 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wiebing, Sander, Giuffrida, Cristiano<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2025, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Know thy Neighbor: DRAM Addressing and System Security</title>
+      <link>urn:secrss:t:d8a4234396b94498</link>
+      <guid isPermaLink="false">urn:secrss:t:d8a4234396b94498</guid>
+      <pubDate>Thu, 01 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05</dc:date>
+      <dc:creator>Tatar, Andrei</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Tatar, Andrei
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2025 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tatar, Andrei<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2025, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>ITS Vulnerability</title>
+      <link>urn:secrss:t:3f8c1655d70c9bea</link>
+      <guid isPermaLink="false">urn:secrss:t:3f8c1655d70c9bea</guid>
+      <pubDate>Thu, 01 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05</dc:date>
+      <dc:creator>Wiebing, Sander</dc:creator>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Wiebing, Sander, Giuffrida, Cristiano
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2025 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wiebing, Sander, Giuffrida, Cristiano<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2025, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Fast Automatic Software Survivability</title>
+      <link>urn:secrss:t:295794d8fb9c3788</link>
+      <guid isPermaLink="false">urn:secrss:t:295794d8fb9c3788</guid>
+      <pubDate>Thu, 01 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05</dc:date>
+      <dc:creator>Bhat, Koustubha</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Bhat, Koustubha
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2025 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Bhat, Koustubha<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2025, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Accelerating Modern Greybox Fuzzers</title>
+      <link>urn:secrss:t:e97a7d56f688aa8d</link>
+      <guid isPermaLink="false">urn:secrss:t:e97a7d56f688aa8d</guid>
+      <pubDate>Thu, 01 May 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-05</dc:date>
+      <dc:creator>Geretto, Elia</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Geretto, Elia
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2025 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Geretto, Elia<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2025, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Unveiling Microarchitectural Secrets: The Security Impact Of CPU Implementations</title>
+      <link>urn:secrss:t:c202bb48b0224d3a</link>
+      <guid isPermaLink="false">urn:secrss:t:c202bb48b0224d3a</guid>
+      <pubDate>Sat, 01 Mar 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-03</dc:date>
+      <dc:creator>Barberis, Enrico</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Barberis, Enrico
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2025 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Barberis, Enrico<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2025, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>From Hardware to Software: An End-to-End Side-Channel Attack Surface Analysis</title>
+      <link>urn:secrss:t:aab420c4170c7cdf</link>
+      <guid isPermaLink="false">urn:secrss:t:aab420c4170c7cdf</guid>
+      <pubDate>Sat, 01 Feb 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-02</dc:date>
+      <dc:creator>Milburn, Alyssa</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Milburn, Alyssa
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2025 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Milburn, Alyssa<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2025, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Uncovering New Classes of Kernel Vulnerabilities</title>
+      <link>urn:secrss:t:303807af95d13099</link>
+      <guid isPermaLink="false">urn:secrss:t:303807af95d13099</guid>
+      <pubDate>Wed, 01 Jan 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-01</dc:date>
+      <dc:creator>Koschel, Jakob</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Koschel, Jakob
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2025 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Koschel, Jakob<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2025, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Lessons Learned from Five Years of Artifact Evaluations at EuroSys</title>
+      <link>https://download.vusec.net/papers/eurosys_rep25.pdf</link>
+      <guid isPermaLink="true">https://download.vusec.net/papers/eurosys_rep25.pdf</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>D'Elia, Daniele Cono</dc:creator>
+      <dc:creator>Doudali, Thaleia Dimitra</dc:creator>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <dc:creator>Matos, Miguel</dc:creator>
+      <dc:creator>Payer, Mathias</dc:creator>
+      <dc:creator>Pirelli, Solal</dc:creator>
+      <dc:creator>Portokalidis, Georgios</dc:creator>
+      <dc:creator>Schiavoni, Valerio</dc:creator>
+      <dc:creator>Signorello, Salvatore</dc:creator>
+      <dc:creator>Vahldiek-Oberwagner, Anjo</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Artifact Evaluation (“AE”) is now an accepted practice in the systems community. However, AE processes are inconsistent across venues and even across different editions of the same venue. AE processes regularly encounter the same problems across venues and years. Based on our collective experience in chairing various and heterogeneous AE committees for five consecutive editions of EuroSys, a large systems conference, we present the challenges we believe most pressing. We propose concrete steps to address these challenges in future AEs, serving as guidelines for future chairs and AE committees.</description>
+      <content:encoded><![CDATA[<p>Artifact Evaluation (“AE”) is now an accepted practice in the systems community. However, AE processes are inconsistent across venues and even across different editions of the same venue. AE processes regularly encounter the same problems across venues and years. Based on our collective experience in chairing various and heterogeneous AE committees for five consecutive editions of EuroSys, a large systems conference, we present the challenges we believe most pressing. We propose concrete steps to address these challenges in future AEs, serving as guidelines for future chairs and AE committees.</p>
+<p><strong>Authors:</strong> D'Elia, Daniele Cono, Doudali, Thaleia Dimitra, Giuffrida, Cristiano, Matos, Miguel, Payer, Mathias, Pirelli, Solal, Portokalidis, Georgios, Schiavoni, Valerio, Signorello, Salvatore, Vahldiek-Oberwagner, Anjo<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2025, Conference paper<br/><strong>Published in:</strong> ACM REP</p>
+<p><a href="https://download.vusec.net/papers/eurosys_rep25.pdf">PDF</a> &#183; <a href="https://download.vusec.net/papers/eurosys_rep25.pdf">Paper page</a></p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:pdf>https://download.vusec.net/papers/eurosys_rep25.pdf</sec:pdf>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Attacker-defined Abstractions: Programming Benign Functionality For Malicious Purposes</title>
+      <link>urn:secrss:t:79b65cdd8aa1c669</link>
+      <guid isPermaLink="false">urn:secrss:t:79b65cdd8aa1c669</guid>
+      <pubDate>Fri, 01 Nov 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-11</dc:date>
+      <dc:creator>Bosman, Erik</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Bosman, Erik
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2024 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Bosman, Erik<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2024, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Securing Modern Storage Stacks</title>
+      <link>urn:secrss:t:ad13ed27f08c5a20</link>
+      <guid isPermaLink="false">urn:secrss:t:ad13ed27f08c5a20</guid>
+      <pubDate>Sun, 01 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09</dc:date>
+      <dc:creator>Bacs, Andrei</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Bacs, Andrei
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2024 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Bacs, Andrei<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2024, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Bitmap-Based Security Monitoring for Deeply Embedded Systems</title>
+      <link>https://dl.acm.org/doi/pdf/10.1145/3672460</link>
+      <guid isPermaLink="true">https://dl.acm.org/doi/pdf/10.1145/3672460</guid>
+      <pubDate>Sun, 01 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09</dc:date>
+      <dc:creator>Peng, Anni</dc:creator>
+      <dc:creator>Fang, Dongliang</dc:creator>
+      <dc:creator>Guan, Le</dc:creator>
+      <dc:creator>Van Der Kouwe, Erik</dc:creator>
+      <dc:creator>Li, Yin</dc:creator>
+      <dc:creator>Wang, Wenwen</dc:creator>
+      <dc:creator>Sun, Limin</dc:creator>
+      <dc:creator>Zhang, Yuqing</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Peng, Anni, Fang, Dongliang, Guan, Le, Van Der Kouwe, Erik, Li, Yin, Wang, Wenwen, Sun, Limin, Zhang, Yuqing
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2024 — Journal paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Peng, Anni, Fang, Dongliang, Guan, Le, Van Der Kouwe, Erik, Li, Yin, Wang, Wenwen, Sun, Limin, Zhang, Yuqing<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2024, Journal paper<br/><strong>Published in:</strong> ACM Transactions on Software Engineering and Methodology</p>
+<p><a href="https://doi.org/10.1145/3672460">DOI 10.1145/3672460</a> &#183; <a href="https://dl.acm.org/doi/pdf/10.1145/3672460">Publisher page</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3672460</prism:doi>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Journal paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Data-Only Attacks Are Easier than You Think</title>
+      <link>https://www.usenix.org/publications/loginonline/data-only-attacks-are-easier-you-think</link>
+      <guid isPermaLink="true">https://www.usenix.org/publications/loginonline/data-only-attacks-are-easier-you-think</guid>
+      <pubDate>Mon, 01 Jul 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-07</dc:date>
+      <dc:creator>Johannesmeyer, Brian</dc:creator>
+      <dc:creator>Bos, Herbert</dc:creator>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <dc:creator>Slowinska, Asia</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Johannesmeyer, Brian, Bos, Herbert, Giuffrida, Cristiano, Slowinska, Asia
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2024 — Magazine article
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Johannesmeyer, Brian, Bos, Herbert, Giuffrida, Cristiano, Slowinska, Asia<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2024, Magazine article<br/><strong>Published in:</strong> ;login:</p>
+<p><a href="https://www.usenix.org/publications/loginonline/data-only-attacks-are-easier-you-think">Publisher page</a></p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Magazine article</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>InvisiGuard: Data Integrity for Microcontroller-Based Devices via Hardware-Triggered Write Monitoring</title>
+      <link>https://doi.org/10.1109/tdsc.2024.3399068</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/tdsc.2024.3399068</guid>
+      <pubDate>Wed, 01 May 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-05</dc:date>
+      <dc:creator>Fang, Dongliang</dc:creator>
+      <dc:creator>Peng, Anni</dc:creator>
+      <dc:creator>Van Der Kouwe, Erik</dc:creator>
+      <dc:creator>V. Gleissenthal, Klaus</dc:creator>
+      <dc:creator>Wang, Wenwen</dc:creator>
+      <dc:creator>Zhang, Yuqing</dc:creator>
+      <dc:creator>Sun, Limin</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Fang, Dongliang, Peng, Anni, Van Der Kouwe, Erik, V. Gleissenthal, Klaus, Wang, Wenwen, Zhang, Yuqing, Sun, Limin
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2024 — Journal paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Fang, Dongliang, Peng, Anni, Van Der Kouwe, Erik, V. Gleissenthal, Klaus, Wang, Wenwen, Zhang, Yuqing, Sun, Limin<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2024, Journal paper<br/><strong>Published in:</strong> IEEE Transactions on Dependable and Secure Computing</p>
+<p><a href="https://doi.org/10.1109/tdsc.2024.3399068">DOI 10.1109/tdsc.2024.3399068</a></p>]]></content:encoded>
+      <prism:doi>10.1109/tdsc.2024.3399068</prism:doi>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Journal paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Native BHI Vulnerability</title>
+      <link>urn:secrss:t:692502c41d65eccb</link>
+      <guid isPermaLink="false">urn:secrss:t:692502c41d65eccb</guid>
+      <pubDate>Mon, 01 Apr 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-04</dc:date>
+      <dc:creator>Wiebing, Sander</dc:creator>
+      <dc:creator>de Faveri Tron, Alvise</dc:creator>
+      <dc:creator>Bos, Herbert</dc:creator>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Wiebing, Sander, de Faveri Tron, Alvise, Bos, Herbert, Giuffrida, Cristiano
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2024 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wiebing, Sander, de Faveri Tron, Alvise, Bos, Herbert, Giuffrida, Cristiano<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2024, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>GhostRace Vulnerability</title>
+      <link>urn:secrss:t:a2ce241c5cead286</link>
+      <guid isPermaLink="false">urn:secrss:t:a2ce241c5cead286</guid>
+      <pubDate>Fri, 01 Mar 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-03</dc:date>
+      <dc:creator>Ragab, Hany</dc:creator>
+      <dc:creator>Mambretti, Andrea</dc:creator>
+      <dc:creator>Kurmus, Anil</dc:creator>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Ragab, Hany, Mambretti, Andrea, Kurmus, Anil, Giuffrida, Cristiano
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2024 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ragab, Hany, Mambretti, Andrea, Kurmus, Anil, Giuffrida, Cristiano<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2024, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Exploiting Hardware from Software: An Attack Surface Analysis</title>
+      <link>urn:secrss:t:1a7115282ab2ecc7</link>
+      <guid isPermaLink="false">urn:secrss:t:1a7115282ab2ecc7</guid>
+      <pubDate>Fri, 01 Dec 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-12</dc:date>
+      <dc:creator>Frigo, Pietro</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Frigo, Pietro
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2023 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Frigo, Pietro<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2023, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>FloatZone: How Floating Point Additions can Detect Memory Errors</title>
+      <link>https://www.usenix.org/publications/loginonline/floatzone-how-floating-point-additions-can-detect-memory-errors</link>
+      <guid isPermaLink="true">https://www.usenix.org/publications/loginonline/floatzone-how-floating-point-additions-can-detect-memory-errors</guid>
+      <pubDate>Wed, 01 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11</dc:date>
+      <dc:creator>Gorter, Floris</dc:creator>
+      <dc:creator>Barberis, Enrico</dc:creator>
+      <dc:creator>Isemann, Raphael</dc:creator>
+      <dc:creator>van der Kouwe, Erik</dc:creator>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <dc:creator>Bos, Herbert</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Gorter, Floris, Barberis, Enrico, Isemann, Raphael, van der Kouwe, Erik, Giuffrida, Cristiano, Bos, Herbert
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2023 — Magazine article
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Gorter, Floris, Barberis, Enrico, Isemann, Raphael, van der Kouwe, Erik, Giuffrida, Cristiano, Bos, Herbert<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2023, Magazine article<br/><strong>Published in:</strong> ;login:</p>
+<p><a href="https://www.usenix.org/publications/loginonline/floatzone-how-floating-point-additions-can-detect-memory-errors">Publisher page</a></p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Magazine article</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Uncontained Vulnerabilities</title>
+      <link>urn:secrss:t:cecff55aa0609848</link>
+      <guid isPermaLink="false">urn:secrss:t:cecff55aa0609848</guid>
+      <pubDate>Thu, 01 Jun 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-06</dc:date>
+      <dc:creator>Koschel, Jakob</dc:creator>
+      <dc:creator>Borrello, Pietro</dc:creator>
+      <dc:creator>D'Elia, Daniele Cono</dc:creator>
+      <dc:creator>Bos, Herbert</dc:creator>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <category domain="keywords">research uncontained</category>
+      <description>Authors: Koschel, Jakob, Borrello, Pietro, D'Elia, Daniele Cono, Bos, Herbert, Giuffrida, Cristiano
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2023 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Koschel, Jakob, Borrello, Pietro, D'Elia, Daniele Cono, Bos, Herbert, Giuffrida, Cristiano<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2023, Research paper<br/><strong>Keywords:</strong> research uncontained</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>CHOP Vulnerability</title>
+      <link>urn:secrss:t:9947d01c04a0b96b</link>
+      <guid isPermaLink="false">urn:secrss:t:9947d01c04a0b96b</guid>
+      <pubDate>Sun, 01 Jan 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-01</dc:date>
+      <dc:creator>Duta, Victor</dc:creator>
+      <dc:creator>Freyer, Fabian</dc:creator>
+      <dc:creator>Pagani, Fabio</dc:creator>
+      <dc:creator>Muench, Marius</dc:creator>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Duta, Victor, Freyer, Fabian, Pagani, Fabio, Muench, Marius, Giuffrida, Cristiano
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2023 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Duta, Victor, Freyer, Fabian, Pagani, Fabio, Muench, Marius, Giuffrida, Cristiano<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2023, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>RESCALE: Revolutionised Enhanced Supply Chain Automation with Limited Threats Exposure</title>
+      <link>urn:secrss:t:a37021913aea744f</link>
+      <guid isPermaLink="false">urn:secrss:t:a37021913aea744f</guid>
+      <dc:date>2023</dc:date>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <category domain="keywords">prop cephalus</category>
+      <description>VUSec — Systems and Network Security Group (VU Amsterdam) — 2023 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2023, Research paper<br/><strong>Keywords:</strong> prop cephalus</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>P6: Prioritization for Prompt Patching of Programs with Pernicious Problems</title>
+      <link>urn:secrss:t:703b68f115406edd</link>
+      <guid isPermaLink="false">urn:secrss:t:703b68f115406edd</guid>
+      <dc:date>2023</dc:date>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>VUSec — Systems and Network Security Group (VU Amsterdam) — 2023 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2023, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Dutch Prize for ICT research</title>
+      <link>urn:secrss:t:b745057e36ef98da</link>
+      <guid isPermaLink="false">urn:secrss:t:b745057e36ef98da</guid>
+      <dc:date>2023</dc:date>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <category domain="keywords">prop cephalus</category>
+      <description>Authors: Giuffrida, Cristiano
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2023 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Giuffrida, Cristiano<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2023, Research paper<br/><strong>Keywords:</strong> prop cephalus</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Allocamelus: Secure Allocators and Hardware Fuzzers</title>
+      <link>urn:secrss:t:0446390f4442e225</link>
+      <guid isPermaLink="false">urn:secrss:t:0446390f4442e225</guid>
+      <dc:date>2023</dc:date>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <category domain="keywords">prop cephalus</category>
+      <description>VUSec — Systems and Network Security Group (VU Amsterdam) — 2023 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2023, Research paper<br/><strong>Keywords:</strong> prop cephalus</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Unwinding the Stack for Fun and Profit</title>
+      <link>urn:secrss:t:3060f86339c42933</link>
+      <guid isPermaLink="false">urn:secrss:t:3060f86339c42933</guid>
+      <pubDate>Thu, 01 Dec 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-12</dc:date>
+      <dc:creator>Duta, Victor</dc:creator>
+      <dc:creator>Freyer, Fabian</dc:creator>
+      <dc:creator>Pagani, Fabio</dc:creator>
+      <dc:creator>Muench, Marius</dc:creator>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Duta, Victor, Freyer, Fabian, Pagani, Fabio, Muench, Marius, Giuffrida, Cristiano
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2022 — Conference paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Duta, Victor, Freyer, Fabian, Pagani, Fabio, Muench, Marius, Giuffrida, Cristiano<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2022, Conference paper<br/><strong>Published in:</strong> Black Hat Europe</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Side Channel Security Risks In Commodity Microarchitectures</title>
+      <link>urn:secrss:t:16e43bb666f12a34</link>
+      <guid isPermaLink="false">urn:secrss:t:16e43bb666f12a34</guid>
+      <pubDate>Wed, 01 Jun 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-06</dc:date>
+      <dc:creator>Gras, Ben</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Gras, Ben
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2022 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Gras, Ben<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2022, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>BugsBunny: Hopping to RTL Targets with a Directed Hardware-Design Fuzzer</title>
+      <link>https://download.vusec.net/papers/bugsbunny_silm22.pdf</link>
+      <guid isPermaLink="true">https://download.vusec.net/papers/bugsbunny_silm22.pdf</guid>
+      <pubDate>Wed, 01 Jun 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-06</dc:date>
+      <dc:creator>Ragab, Hany</dc:creator>
+      <dc:creator>Koning, Koen</dc:creator>
+      <dc:creator>Bos, Herbert</dc:creator>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Ragab, Hany, Koning, Koen, Bos, Herbert, Giuffrida, Cristiano
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2022 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ragab, Hany, Koning, Koen, Bos, Herbert, Giuffrida, Cristiano<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2022, Research paper<br/><strong>Published in:</strong> SILM</p>
+<p><a href="https://download.vusec.net/papers/bugsbunny_silm22.pdf">PDF</a> &#183; <a href="https://download.vusec.net/papers/bugsbunny_silm22.pdf">Paper page</a></p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:pdf>https://download.vusec.net/papers/bugsbunny_silm22.pdf</sec:pdf>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>cISP: A Speed-of-Light Internet Service Provider</title>
+      <link>urn:secrss:t:56cee42031c54603</link>
+      <guid isPermaLink="false">urn:secrss:t:56cee42031c54603</guid>
+      <pubDate>Fri, 01 Apr 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-04</dc:date>
+      <dc:creator>Bhattacherjee, Debopam</dc:creator>
+      <dc:creator>Aqeel, Waqar</dc:creator>
+      <dc:creator>Jyothi, Sangeetha A.</dc:creator>
+      <dc:creator>Bozkurt, Ilker N.</dc:creator>
+      <dc:creator>Sentosa, William</dc:creator>
+      <dc:creator>Tirmazi, Muhammad</dc:creator>
+      <dc:creator>Aguirre, Anthony</dc:creator>
+      <dc:creator>Chandrasekaran, Balakrishnan</dc:creator>
+      <dc:creator>Godfrey, Brighten</dc:creator>
+      <dc:creator>Laughlin, Gregory</dc:creator>
+      <dc:creator>Maggs, Bruce M.</dc:creator>
+      <dc:creator>Singla, Ankit</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Bhattacherjee, Debopam, Aqeel, Waqar, Jyothi, Sangeetha A., Bozkurt, Ilker N., Sentosa, William, Tirmazi, Muhammad, Aguirre, Anthony, Chandrasekaran, Balakrishnan, Godfrey, Brighten, Laughlin, Gregory, Maggs, Bruce M., Singla, Ankit
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2022 — Conference paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Bhattacherjee, Debopam, Aqeel, Waqar, Jyothi, Sangeetha A., Bozkurt, Ilker N., Sentosa, William, Tirmazi, Muhammad, Aguirre, Anthony, Chandrasekaran, Balakrishnan, Godfrey, Brighten, Laughlin, Gregory, Maggs, Bruce M., Singla, Ankit<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2022, Conference paper<br/><strong>Published in:</strong> NSDI</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>BHI (or Spectre-BHB) Vulnerability</title>
+      <link>urn:secrss:t:f99c6cd49ec2be13</link>
+      <guid isPermaLink="false">urn:secrss:t:f99c6cd49ec2be13</guid>
+      <pubDate>Tue, 01 Mar 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-03</dc:date>
+      <dc:creator>Barberis, Enrico</dc:creator>
+      <dc:creator>Frigo, Pietro</dc:creator>
+      <dc:creator>Muench, Marius</dc:creator>
+      <dc:creator>Bos, Herbert</dc:creator>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Barberis, Enrico, Frigo, Pietro, Muench, Marius, Bos, Herbert, Giuffrida, Cristiano
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2022 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Barberis, Enrico, Frigo, Pietro, Muench, Marius, Bos, Herbert, Giuffrida, Cristiano<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2022, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>DupeFS: Leaking Data Over the Network With Filesystem Deduplication Side Channels</title>
+      <link>https://download.vusec.net/papers/dupefs_fast22.pdf</link>
+      <guid isPermaLink="true">https://download.vusec.net/papers/dupefs_fast22.pdf</guid>
+      <pubDate>Tue, 01 Feb 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-02</dc:date>
+      <dc:creator>Bacs, Andrei</dc:creator>
+      <dc:creator>Musaev, Saidgani</dc:creator>
+      <dc:creator>Razavi, Kaveh</dc:creator>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <dc:creator>Bos, Herbert</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Bacs, Andrei, Musaev, Saidgani, Razavi, Kaveh, Giuffrida, Cristiano, Bos, Herbert
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2022 — Conference paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Bacs, Andrei, Musaev, Saidgani, Razavi, Kaveh, Giuffrida, Cristiano, Bos, Herbert<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2022, Conference paper<br/><strong>Published in:</strong> FAST</p>
+<p><a href="https://download.vusec.net/papers/dupefs_fast22.pdf">PDF</a> &#183; <a href="https://download.vusec.net/papers/dupefs_fast22.pdf">Paper page</a></p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:pdf>https://download.vusec.net/papers/dupefs_fast22.pdf</sec:pdf>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>VeriPatch: Safe and Automatic Patch Generation</title>
+      <link>urn:secrss:t:f4d923ee3d35cb52</link>
+      <guid isPermaLink="false">urn:secrss:t:f4d923ee3d35cb52</guid>
+      <dc:date>2022</dc:date>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>VUSec — Systems and Network Security Group (VU Amsterdam) — 2022 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2022, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Memo: Efficient Fuzzing Through Memoization</title>
+      <link>urn:secrss:t:b428621ab8222fe3</link>
+      <guid isPermaLink="false">urn:secrss:t:b428621ab8222fe3</guid>
+      <dc:date>2022</dc:date>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>VUSec — Systems and Network Security Group (VU Amsterdam) — 2022 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2022, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>EuroSys Jochen Liedtke Young Researcher Award</title>
+      <link>urn:secrss:t:9257afe52912c57e</link>
+      <guid isPermaLink="false">urn:secrss:t:9257afe52912c57e</guid>
+      <dc:date>2022</dc:date>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Giuffrida, Cristiano
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2022 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Giuffrida, Cristiano<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2022, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Tardis: A fault-tolerant design for network control planes</title>
+      <link>urn:secrss:t:2a0b5ae3de4a82da</link>
+      <guid isPermaLink="false">urn:secrss:t:2a0b5ae3de4a82da</guid>
+      <pubDate>Wed, 01 Dec 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-12</dc:date>
+      <dc:creator>Zhou, Zhenyu</dc:creator>
+      <dc:creator>Benson, Theophilus A.</dc:creator>
+      <dc:creator>Canini, Marco</dc:creator>
+      <dc:creator>Chandrasekaran, Balakrishnan</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Zhou, Zhenyu, Benson, Theophilus A., Canini, Marco, Chandrasekaran, Balakrishnan
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2021 — Conference paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhou, Zhenyu, Benson, Theophilus A., Canini, Marco, Chandrasekaran, Balakrishnan<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2021, Conference paper<br/><strong>Published in:</strong> SOSR</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Selfish &amp; Opaque Transaction Ordering in the Bitcoin Blockchain: The Case for Chain Neutrality</title>
+      <link>urn:secrss:t:5e797be02bb18d87</link>
+      <guid isPermaLink="false">urn:secrss:t:5e797be02bb18d87</guid>
+      <pubDate>Mon, 01 Nov 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-11</dc:date>
+      <dc:creator>Messias, Johnnatan</dc:creator>
+      <dc:creator>Alzayat, Mohamed</dc:creator>
+      <dc:creator>Chandrasekaran, Balakrishnan</dc:creator>
+      <dc:creator>Gummadi, Krishna P.</dc:creator>
+      <dc:creator>Loiseau, Patrick</dc:creator>
+      <dc:creator>Mislove, Alan</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Messias, Johnnatan, Alzayat, Mohamed, Chandrasekaran, Balakrishnan, Gummadi, Krishna P., Loiseau, Patrick, Mislove, Alan
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2021 — Conference paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Messias, Johnnatan, Alzayat, Mohamed, Chandrasekaran, Balakrishnan, Gummadi, Krishna P., Loiseau, Patrick, Mislove, Alan<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2021, Conference paper<br/><strong>Published in:</strong> IMC</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>High-Fidelity Provenance: Exploring the Intersection of Provenance and Security</title>
+      <link>urn:secrss:t:e034907ab2d4eeed</link>
+      <guid isPermaLink="false">urn:secrss:t:e034907ab2d4eeed</guid>
+      <pubDate>Fri, 01 Oct 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-10</dc:date>
+      <dc:creator>Stamatogiannakis, Manolis</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Stamatogiannakis, Manolis
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2021 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Stamatogiannakis, Manolis<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2021, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Understanding the Security Implications of Kubernetes Networking</title>
+      <link>urn:secrss:t:19d43bfa58ed917c</link>
+      <guid isPermaLink="false">urn:secrss:t:19d43bfa58ed917c</guid>
+      <pubDate>Wed, 01 Sep 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-09</dc:date>
+      <dc:creator>Minna, Francesco</dc:creator>
+      <dc:creator>Blaise, Agathe</dc:creator>
+      <dc:creator>Rebecchi, Filippo</dc:creator>
+      <dc:creator>Chandrasekaran, Balakrishnan</dc:creator>
+      <dc:creator>Massacci, Fabio</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Minna, Francesco, Blaise, Agathe, Rebecchi, Filippo, Chandrasekaran, Balakrishnan, Massacci, Fabio
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2021 — Journal paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Minna, Francesco, Blaise, Agathe, Rebecchi, Filippo, Chandrasekaran, Balakrishnan, Massacci, Fabio<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2021, Journal paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Journal paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Fault Injection as an Oscilloscope: Fault Correlation Analysis</title>
+      <link>https://repository.ubn.ru.nl/bitstream/handle/2066/230663/230663.pdf</link>
+      <guid isPermaLink="true">https://repository.ubn.ru.nl/bitstream/handle/2066/230663/230663.pdf</guid>
+      <pubDate>Wed, 01 Sep 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-09</dc:date>
+      <dc:creator>Spruyt, Albert</dc:creator>
+      <dc:creator>Milburn, Alyssa</dc:creator>
+      <dc:creator>Chmielewski, Lukasz</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Spruyt, Albert, Milburn, Alyssa, Chmielewski, Lukasz
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2021 — Conference paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Spruyt, Albert, Milburn, Alyssa, Chmielewski, Lukasz<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2021, Conference paper<br/><strong>Published in:</strong> CHES</p>
+<p><a href="https://repository.ubn.ru.nl/bitstream/handle/2066/230663/230663.pdf">PDF</a> &#183; <a href="https://repository.ubn.ru.nl/bitstream/handle/2066/230663/230663.pdf">Paper page</a></p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:pdf>https://repository.ubn.ru.nl/bitstream/handle/2066/230663/230663.pdf</sec:pdf>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Puncturable Pseudorandom Sets and Private Information Retrieval with Near-Optimal Online Bandwidth and Time</title>
+      <link>https://balakrishnanc.github.io/papers/shi-crypto2021.pdf</link>
+      <guid isPermaLink="true">https://balakrishnanc.github.io/papers/shi-crypto2021.pdf</guid>
+      <pubDate>Sun, 01 Aug 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-08</dc:date>
+      <dc:creator>Shi, Elaine</dc:creator>
+      <dc:creator>Aqeel, Waqar</dc:creator>
+      <dc:creator>Chandrasekaran, Balakrishnan</dc:creator>
+      <dc:creator>Maggs, Bruce M.</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Shi, Elaine, Aqeel, Waqar, Chandrasekaran, Balakrishnan, Maggs, Bruce M.
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2021 — Conference paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shi, Elaine, Aqeel, Waqar, Chandrasekaran, Balakrishnan, Maggs, Bruce M.<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2021, Conference paper<br/><strong>Published in:</strong> CRYPTO</p>
+<p><a href="https://balakrishnanc.github.io/papers/shi-crypto2021.pdf">PDF</a> &#183; <a href="https://balakrishnanc.github.io/papers/shi-crypto2021.pdf">Paper page</a></p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:pdf>https://balakrishnanc.github.io/papers/shi-crypto2021.pdf</sec:pdf>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>AnyOpt: Predicting and Optimizing IP Anycast Performance</title>
+      <link>https://balakrishnanc.github.io/papers/zhang-sigcomm2021.pdf</link>
+      <guid isPermaLink="true">https://balakrishnanc.github.io/papers/zhang-sigcomm2021.pdf</guid>
+      <pubDate>Sun, 01 Aug 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-08</dc:date>
+      <dc:creator>Zhang, Xiao</dc:creator>
+      <dc:creator>Sen, Tanmoy</dc:creator>
+      <dc:creator>Zhang, Zheyuan</dc:creator>
+      <dc:creator>April, Tim</dc:creator>
+      <dc:creator>Chandrasekaran, Balakrishnan</dc:creator>
+      <dc:creator>Choffnes, David</dc:creator>
+      <dc:creator>Maggs, Bruce M.</dc:creator>
+      <dc:creator>Shen, Haiying</dc:creator>
+      <dc:creator>Sitaraman, Ramesh K.</dc:creator>
+      <dc:creator>Yang, Xiaowei</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Zhang, Xiao, Sen, Tanmoy, Zhang, Zheyuan, April, Tim, Chandrasekaran, Balakrishnan, Choffnes, David, Maggs, Bruce M., Shen, Haiying, Sitaraman, Ramesh K., Yang, Xiaowei
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2021 — Conference paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhang, Xiao, Sen, Tanmoy, Zhang, Zheyuan, April, Tim, Chandrasekaran, Balakrishnan, Choffnes, David, Maggs, Bruce M., Shen, Haiying, Sitaraman, Ramesh K., Yang, Xiaowei<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2021, Conference paper<br/><strong>Published in:</strong> SIGCOMM</p>
+<p><a href="https://balakrishnanc.github.io/papers/zhang-sigcomm2021.pdf">PDF</a> &#183; <a href="https://balakrishnanc.github.io/papers/zhang-sigcomm2021.pdf">Paper page</a></p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:pdf>https://balakrishnanc.github.io/papers/zhang-sigcomm2021.pdf</sec:pdf>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>SCSB Vulnerability</title>
+      <link>urn:secrss:t:87314d8f2a17b43e</link>
+      <guid isPermaLink="false">urn:secrss:t:87314d8f2a17b43e</guid>
+      <pubDate>Tue, 01 Jun 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-06</dc:date>
+      <dc:creator>Ragab, Hany</dc:creator>
+      <dc:creator>Barberis, Enrico</dc:creator>
+      <dc:creator>Bos, Herbert</dc:creator>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Ragab, Hany, Barberis, Enrico, Bos, Herbert, Giuffrida, Cristiano
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2021 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ragab, Hany, Barberis, Enrico, Bos, Herbert, Giuffrida, Cristiano<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2021, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>MAD: Memory Allocation meets Software Diversity</title>
+      <link>https://dramsec.ethz.ch/papers/mad.pdf</link>
+      <guid isPermaLink="true">https://dramsec.ethz.ch/papers/mad.pdf</guid>
+      <pubDate>Tue, 01 Jun 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-06</dc:date>
+      <dc:creator>Wiesinger, Manuel</dc:creator>
+      <dc:creator>Daniel, Dorfmeister</dc:creator>
+      <dc:creator>Stefan, Brunthaler</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Wiesinger, Manuel, Daniel, Dorfmeister, Stefan, Brunthaler
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2021 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wiesinger, Manuel, Daniel, Dorfmeister, Stefan, Brunthaler<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2021, Research paper</p>
+<p><a href="https://dramsec.ethz.ch/papers/mad.pdf">PDF</a> &#183; <a href="https://dramsec.ethz.ch/papers/mad.pdf">Paper page</a></p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:pdf>https://dramsec.ethz.ch/papers/mad.pdf</sec:pdf>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>FPVI Vulnerability</title>
+      <link>urn:secrss:t:f6ad0d721d5c08a4</link>
+      <guid isPermaLink="false">urn:secrss:t:f6ad0d721d5c08a4</guid>
+      <pubDate>Tue, 01 Jun 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-06</dc:date>
+      <dc:creator>Ragab, Hany</dc:creator>
+      <dc:creator>Barberis, Enrico</dc:creator>
+      <dc:creator>Bos, Herbert</dc:creator>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Ragab, Hany, Barberis, Enrico, Bos, Herbert, Giuffrida, Cristiano
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2021 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ragab, Hany, Barberis, Enrico, Bos, Herbert, Giuffrida, Cristiano<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2021, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>FIRestarter: Practical Software Crash Recovery with Targeted Library-level Fault Injection</title>
+      <link>https://download.vusec.net/papers/firestarter_dsn21.pdf</link>
+      <guid isPermaLink="true">https://download.vusec.net/papers/firestarter_dsn21.pdf</guid>
+      <pubDate>Tue, 01 Jun 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-06</dc:date>
+      <dc:creator>Bhat, Koustubha</dc:creator>
+      <dc:creator>van der Kouwe, Erik</dc:creator>
+      <dc:creator>Bos, Herbert</dc:creator>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Bhat, Koustubha, van der Kouwe, Erik, Bos, Herbert, Giuffrida, Cristiano
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2021 — Conference paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Bhat, Koustubha, van der Kouwe, Erik, Bos, Herbert, Giuffrida, Cristiano<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2021, Conference paper<br/><strong>Published in:</strong> DSN</p>
+<p><a href="https://download.vusec.net/papers/firestarter_dsn21.pdf">PDF</a> &#183; <a href="https://download.vusec.net/papers/firestarter_dsn21.pdf">Paper page</a></p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:pdf>https://download.vusec.net/papers/firestarter_dsn21.pdf</sec:pdf>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>SoC Security Evaluation: Reflections on Methodology and Tooling</title>
+      <link>https://www.eurecom.fr/publication/6307/download/sec-publi-6307.pdf</link>
+      <guid isPermaLink="true">https://www.eurecom.fr/publication/6307/download/sec-publi-6307.pdf</guid>
+      <pubDate>Mon, 01 Feb 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-02</dc:date>
+      <dc:creator>Corteggiani, Nassim</dc:creator>
+      <dc:creator>Camurati, Giovanni</dc:creator>
+      <dc:creator>Muench, Marius</dc:creator>
+      <dc:creator>Poeplau, Sebastian</dc:creator>
+      <dc:creator>Francillon, Aurelien</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Corteggiani, Nassim, Camurati, Giovanni, Muench, Marius, Poeplau, Sebastian, Francillon, Aurelien
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2021 — Journal paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Corteggiani, Nassim, Camurati, Giovanni, Muench, Marius, Poeplau, Sebastian, Francillon, Aurelien<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2021, Journal paper<br/><strong>Published in:</strong> IEEE Design &amp; Test</p>
+<p><a href="https://doi.org/10.1109/mdat.2020.3013827">DOI 10.1109/mdat.2020.3013827</a> &#183; <a href="https://www.eurecom.fr/publication/6307/download/sec-publi-6307.pdf">PDF</a> &#183; <a href="https://www.eurecom.fr/publication/6307/download/sec-publi-6307.pdf">Paper page</a></p>]]></content:encoded>
+      <prism:doi>10.1109/mdat.2020.3013827</prism:doi>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Journal paper</sec:type>
+      <sec:pdf>https://www.eurecom.fr/publication/6307/download/sec-publi-6307.pdf</sec:pdf>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Tricking Hardware into Efficiently Securing Software</title>
+      <link>urn:secrss:t:66b0b53d2002797e</link>
+      <guid isPermaLink="false">urn:secrss:t:66b0b53d2002797e</guid>
+      <pubDate>Fri, 01 Jan 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-01</dc:date>
+      <dc:creator>Koning, Koen</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Koning, Koen
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2021 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Koning, Koen<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2021, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Vulcan: Forging Vulnerable Code to Fight Fire with Fire</title>
+      <link>urn:secrss:t:7dcc05cf914dc75c</link>
+      <guid isPermaLink="false">urn:secrss:t:7dcc05cf914dc75c</guid>
+      <dc:date>2021</dc:date>
+      <dc:creator>van der Kouwe, Erik</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: van der Kouwe, Erik
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2021 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> van der Kouwe, Erik<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2021, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Theseus: Making Patching Happen</title>
+      <link>https://www.vusec.net/funding/theseus</link>
+      <guid isPermaLink="true">https://www.vusec.net/funding/theseus</guid>
+      <dc:date>2021</dc:date>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>VUSec — Systems and Network Security Group (VU Amsterdam) — 2021 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2021, Research paper</p>
+<p><a href="https://www.vusec.net/funding/theseus">Publisher page</a></p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>How to Keep Your Memory Safe and Your Software Fast</title>
+      <link>urn:secrss:t:e470a396d466027a</link>
+      <guid isPermaLink="false">urn:secrss:t:e470a396d466027a</guid>
+      <pubDate>Tue, 01 Sep 2020 12:00:00 +0000</pubDate>
+      <dc:date>2020-09</dc:date>
+      <dc:creator>Kroes, Taddeus</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Kroes, Taddeus
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2020 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kroes, Taddeus<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2020, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2020</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Vulnerable by Design: Mitigating Design Flaws in Hardware and Software</title>
+      <link>urn:secrss:t:072e17d45648fcda</link>
+      <guid isPermaLink="false">urn:secrss:t:072e17d45648fcda</guid>
+      <pubDate>Wed, 01 Jul 2020 12:00:00 +0000</pubDate>
+      <dc:date>2020-07</dc:date>
+      <dc:creator>Konoth, Radhesh Krishnan</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Konoth, Radhesh Krishnan
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2020 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Konoth, Radhesh Krishnan<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2020, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2020</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>SRBDS (CrossTalk) Vulnerability</title>
+      <link>urn:secrss:t:0fda9a2d7578dcb1</link>
+      <guid isPermaLink="false">urn:secrss:t:0fda9a2d7578dcb1</guid>
+      <pubDate>Mon, 01 Jun 2020 12:00:00 +0000</pubDate>
+      <dc:date>2020-06</dc:date>
+      <dc:creator>Ragab, Hany</dc:creator>
+      <dc:creator>Milburn, Alyssa</dc:creator>
+      <dc:creator>Razavi, Kaveh</dc:creator>
+      <dc:creator>Bos, Herbert</dc:creator>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <category>VUSec — Systems and Network Security Group (VU Amsterdam)</category>
+      <description>Authors: Ragab, Hany, Milburn, Alyssa, Razavi, Kaveh, Bos, Herbert, Giuffrida, Cristiano
+VUSec — Systems and Network Security Group (VU Amsterdam) — 2020 — Research paper
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ragab, Hany, Milburn, Alyssa, Razavi, Kaveh, Bos, Herbert, Giuffrida, Cristiano<br/><strong>Venue:</strong> VUSec — Systems and Network Security Group (VU Amsterdam), 2020, Research paper</p>]]></content:encoded>
+      <sec:venue>VUSec — Systems and Network Security Group (VU Amsterdam)</sec:venue>
+      <sec:acronym>VUSec</sec:acronym>
+      <sec:year>2020</sec:year>
+      <sec:type>Research paper</sec:type>
+      <sec:source>vusec</sec:source>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,1388 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ACM Workshop on Moving Target Defense (MTD) — Research Papers</title>
+    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <description>Individual research papers from ACM Workshop on Moving Target Defense (a security/systems/software research workshop), aggregated by the Security Research Papers aggregator.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/mtd.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Software and Behavior Diversification for Swarm Robotics Systems</title>
+      <link>https://doi.org/10.1145/3605760.3623765</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3605760.3623765</guid>
+      <pubDate>Sun, 26 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-26</dc:date>
+      <dc:creator>Ao Li</dc:creator>
+      <dc:creator>Sinyin Chang</dc:creator>
+      <dc:creator>Guorui Li</dc:creator>
+      <dc:creator>Yuanhaur Chang</dc:creator>
+      <dc:creator>Nathan Fisher</dc:creator>
+      <dc:creator>Thidapat (Tam) Chantem</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Ao Li, Sinyin Chang, Guorui Li, Yuanhaur Chang, Nathan Fisher, Thidapat (Tam) Chantem
+ACM Workshop on Moving Target Defense — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ao Li, Sinyin Chang, Guorui Li, Yuanhaur Chang, Nathan Fisher, Thidapat (Tam) Chantem<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3605760.3623765">DOI 10.1145/3605760.3623765</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3605760.3623765</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Rethinking Single Sign-On: A Reliable and Privacy-Preserving Alternative with Verifiable Credentials</title>
+      <link>https://doi.org/10.1145/3605760.3623767</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3605760.3623767</guid>
+      <pubDate>Sun, 26 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-26</dc:date>
+      <dc:creator>Athan D. Johnson</dc:creator>
+      <dc:creator>Ifteher Alom</dc:creator>
+      <dc:creator>Yang Xiao</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Athan D. Johnson, Ifteher Alom, Yang Xiao
+ACM Workshop on Moving Target Defense — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Athan D. Johnson, Ifteher Alom, Yang Xiao<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3605760.3623767">DOI 10.1145/3605760.3623767</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3605760.3623767</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>RanABD: MTD-Based Technique for Detection of Advanced Session-Replay Web Bots</title>
+      <link>https://doi.org/10.1145/3605760.3623763</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3605760.3623763</guid>
+      <pubDate>Sun, 26 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-26</dc:date>
+      <dc:creator>Shadi Sadeghpour</dc:creator>
+      <dc:creator>Natalija Vlajic</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Shadi Sadeghpour, Natalija Vlajic
+ACM Workshop on Moving Target Defense — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shadi Sadeghpour, Natalija Vlajic<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3605760.3623763">DOI 10.1145/3605760.3623763</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3605760.3623763</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MMP: A Dynamic Routing Protocol Design to Proactively Defend against Wireless Network Inference Attacks</title>
+      <link>https://doi.org/10.1145/3605760.3623766</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3605760.3623766</guid>
+      <pubDate>Sun, 26 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-26</dc:date>
+      <dc:creator>Jinmiao Chen</dc:creator>
+      <dc:creator>Zhengping Jay Luo</dc:creator>
+      <dc:creator>Yuchen Liu</dc:creator>
+      <dc:creator>Shangqing Zhao</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Jinmiao Chen, Zhengping Jay Luo, Yuchen Liu, Shangqing Zhao
+ACM Workshop on Moving Target Defense — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jinmiao Chen, Zhengping Jay Luo, Yuchen Liu, Shangqing Zhao<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3605760.3623766">DOI 10.1145/3605760.3623766</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3605760.3623766</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Jailbreaker in Jail: Moving Target Defense for Large Language Models</title>
+      <link>https://doi.org/10.1145/3605760.3623764</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3605760.3623764</guid>
+      <pubDate>Sun, 26 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-26</dc:date>
+      <dc:creator>Bocheng Chen</dc:creator>
+      <dc:creator>Advait Paliwal</dc:creator>
+      <dc:creator>Qiben Yan</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Bocheng Chen, Advait Paliwal, Qiben Yan
+ACM Workshop on Moving Target Defense — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Bocheng Chen, Advait Paliwal, Qiben Yan<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3605760.3623764">DOI 10.1145/3605760.3623764</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3605760.3623764</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>BlueShift: Probing Adaptive Frequency Hopping in Bluetooth</title>
+      <link>https://doi.org/10.1145/3605760.3623768</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3605760.3623768</guid>
+      <pubDate>Sun, 26 Nov 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-11-26</dc:date>
+      <dc:creator>Tommy Chin</dc:creator>
+      <dc:creator>Noah Korzak</dc:creator>
+      <dc:creator>Kun Sun</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Tommy Chin, Noah Korzak, Kun Sun
+ACM Workshop on Moving Target Defense — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tommy Chin, Noah Korzak, Kun Sun<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3605760.3623768">DOI 10.1145/3605760.3623768</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3605760.3623768</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Role of Randomization in Trustworthy Machine Learning</title>
+      <link>https://doi.org/10.1145/3560828.3564001</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3560828.3564001</guid>
+      <pubDate>Mon, 07 Nov 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-11-07</dc:date>
+      <dc:creator>Nicolas Papernot</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Nicolas Papernot
+ACM Workshop on Moving Target Defense — 2022 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Nicolas Papernot<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2022, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3560828.3564001">DOI 10.1145/3560828.3564001</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3560828.3564001</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Reasoning about Moving Target Defense in Attack Modeling Formalisms</title>
+      <link>https://doi.org/10.1145/3560828.3564009</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3560828.3564009</guid>
+      <pubDate>Mon, 07 Nov 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-11-07</dc:date>
+      <dc:creator>Gabriel Ballot</dc:creator>
+      <dc:creator>Vadim Malvone</dc:creator>
+      <dc:creator>Jean Leneutre</dc:creator>
+      <dc:creator>Etienne Borde</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Gabriel Ballot, Vadim Malvone, Jean Leneutre, Etienne Borde
+ACM Workshop on Moving Target Defense — 2022 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Gabriel Ballot, Vadim Malvone, Jean Leneutre, Etienne Borde<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2022, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3560828.3564009">DOI 10.1145/3560828.3564009</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3560828.3564009</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Rave: A Modular and Extensible Framework for Program State Re-Randomization</title>
+      <link>https://doi.org/10.1145/3560828.3564008</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3560828.3564008</guid>
+      <pubDate>Mon, 07 Nov 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-11-07</dc:date>
+      <dc:creator>Christopher Blackburn</dc:creator>
+      <dc:creator>Xiaoguang Wang</dc:creator>
+      <dc:creator>Binoy Ravindran</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Christopher Blackburn, Xiaoguang Wang, Binoy Ravindran
+ACM Workshop on Moving Target Defense — 2022 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Christopher Blackburn, Xiaoguang Wang, Binoy Ravindran<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2022, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3560828.3564008">DOI 10.1145/3560828.3564008</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3560828.3564008</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>On Randomization in MTD Systems</title>
+      <link>https://doi.org/10.1145/3560828.3564016</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3560828.3564016</guid>
+      <pubDate>Mon, 07 Nov 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-11-07</dc:date>
+      <dc:creator>Majid Ghaderi</dc:creator>
+      <dc:creator>Samuel Jero</dc:creator>
+      <dc:creator>Cristina Nita-Rotaru</dc:creator>
+      <dc:creator>Reihaneh Safavi-Naini</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Majid Ghaderi, Samuel Jero, Cristina Nita-Rotaru, Reihaneh Safavi-Naini
+ACM Workshop on Moving Target Defense — 2022 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Majid Ghaderi, Samuel Jero, Cristina Nita-Rotaru, Reihaneh Safavi-Naini<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2022, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3560828.3564016">DOI 10.1145/3560828.3564016</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3560828.3564016</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Multi-variant Execution at the Edge</title>
+      <link>https://doi.org/10.1145/3560828.3564007</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3560828.3564007</guid>
+      <pubDate>Mon, 07 Nov 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-11-07</dc:date>
+      <dc:creator>Javier Cabrera Arteaga</dc:creator>
+      <dc:creator>Pierre Laperdrix</dc:creator>
+      <dc:creator>Martin Monperrus</dc:creator>
+      <dc:creator>Benoit Baudry</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Javier Cabrera Arteaga, Pierre Laperdrix, Martin Monperrus, Benoit Baudry
+ACM Workshop on Moving Target Defense — 2022 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Javier Cabrera Arteaga, Pierre Laperdrix, Martin Monperrus, Benoit Baudry<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2022, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3560828.3564007">DOI 10.1145/3560828.3564007</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3560828.3564007</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Hardware Moving Target Defenses against Physical Attacks</title>
+      <link>https://doi.org/10.1145/3560828.3564010</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3560828.3564010</guid>
+      <pubDate>Mon, 07 Nov 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-11-07</dc:date>
+      <dc:creator>David S. Koblah</dc:creator>
+      <dc:creator>Fatemeh Ganji</dc:creator>
+      <dc:creator>Domenic Forte</dc:creator>
+      <dc:creator>Shahin Tajik</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: David S. Koblah, Fatemeh Ganji, Domenic Forte, Shahin Tajik
+ACM Workshop on Moving Target Defense — 2022 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> David S. Koblah, Fatemeh Ganji, Domenic Forte, Shahin Tajik<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2022, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3560828.3564010">DOI 10.1145/3560828.3564010</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3560828.3564010</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Game Theory Approaches for Evaluating the Deception-based Moving Target Defense</title>
+      <link>https://doi.org/10.1145/3560828.3563995</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3560828.3563995</guid>
+      <pubDate>Mon, 07 Nov 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-11-07</dc:date>
+      <dc:creator>Duohe Ma</dc:creator>
+      <dc:creator>Zhimin Tang</dc:creator>
+      <dc:creator>Xiaoyan Sun</dc:creator>
+      <dc:creator>Lu Guo</dc:creator>
+      <dc:creator>Liming Wang</dc:creator>
+      <dc:creator>Kai Chen</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Duohe Ma, Zhimin Tang, Xiaoyan Sun, Lu Guo, Liming Wang, Kai Chen
+ACM Workshop on Moving Target Defense — 2022 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Duohe Ma, Zhimin Tang, Xiaoyan Sun, Lu Guo, Liming Wang, Kai Chen<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2022, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3560828.3563995">DOI 10.1145/3560828.3563995</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3560828.3563995</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Evaluating Deception and Moving Target Defense with Network Attack Simulation</title>
+      <link>https://doi.org/10.1145/3560828.3564006</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3560828.3564006</guid>
+      <pubDate>Mon, 07 Nov 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-11-07</dc:date>
+      <dc:creator>Daniel Reti</dc:creator>
+      <dc:creator>Daniel Fraunholz</dc:creator>
+      <dc:creator>Karina Elzer</dc:creator>
+      <dc:creator>Daniel Schneider</dc:creator>
+      <dc:creator>Hans Dieter Schotten</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Daniel Reti, Daniel Fraunholz, Karina Elzer, Daniel Schneider, Hans Dieter Schotten
+ACM Workshop on Moving Target Defense — 2022 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Daniel Reti, Daniel Fraunholz, Karina Elzer, Daniel Schneider, Hans Dieter Schotten<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2022, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3560828.3564006">DOI 10.1145/3560828.3564006</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3560828.3564006</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Dynamic Security with SDN: Opportunities, Challenges, and Lessons Learned</title>
+      <link>https://doi.org/10.1145/3560828.3564002</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3560828.3564002</guid>
+      <pubDate>Mon, 07 Nov 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-11-07</dc:date>
+      <dc:creator>Cristina Nita-Rotaru</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Cristina Nita-Rotaru
+ACM Workshop on Moving Target Defense — 2022 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Cristina Nita-Rotaru<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2022, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3560828.3564002">DOI 10.1145/3560828.3564002</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3560828.3564002</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>What's in the box</title>
+      <link>https://doi.org/10.1145/3474370.3485659</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3474370.3485659</guid>
+      <pubDate>Mon, 15 Nov 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-11-15</dc:date>
+      <dc:creator>Sahar Abdelnabi</dc:creator>
+      <dc:creator>Mario Fritz</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Sahar Abdelnabi, Mario Fritz
+ACM Workshop on Moving Target Defense — 2021 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sahar Abdelnabi, Mario Fritz<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2021, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3474370.3485659">DOI 10.1145/3474370.3485659</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3474370.3485659</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Using Honeypots to Catch Adversarial Attacks on Neural Networks</title>
+      <link>https://doi.org/10.1145/3474370.3485655</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3474370.3485655</guid>
+      <pubDate>Mon, 15 Nov 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-11-15</dc:date>
+      <dc:creator>Shawn Shan</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Shawn Shan
+ACM Workshop on Moving Target Defense — 2021 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shawn Shan<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2021, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3474370.3485655">DOI 10.1145/3474370.3485655</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3474370.3485655</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Themis</title>
+      <link>https://doi.org/10.1145/3474370.3485669</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3474370.3485669</guid>
+      <pubDate>Mon, 15 Nov 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-11-15</dc:date>
+      <dc:creator>Zhongjie Wang</dc:creator>
+      <dc:creator>Shitong Zhu</dc:creator>
+      <dc:creator>Keyu Man</dc:creator>
+      <dc:creator>Pengxiong Zhu</dc:creator>
+      <dc:creator>Yu Hao</dc:creator>
+      <dc:creator>Zhiyun Qian</dc:creator>
+      <dc:creator>Srikanth V. Krishnamurthy</dc:creator>
+      <dc:creator>Tom La Porta</dc:creator>
+      <dc:creator>Michael J. De Lucia</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Zhongjie Wang, Shitong Zhu, Keyu Man, Pengxiong Zhu, Yu Hao, Zhiyun Qian, Srikanth V. Krishnamurthy, Tom La Porta, Michael J. De Lucia
+ACM Workshop on Moving Target Defense — 2021 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhongjie Wang, Shitong Zhu, Keyu Man, Pengxiong Zhu, Yu Hao, Zhiyun Qian, Srikanth V. Krishnamurthy, Tom La Porta, Michael J. De Lucia<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2021, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3474370.3485669">DOI 10.1145/3474370.3485669</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3474370.3485669</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Research Frontiers for Moving Target Defenses</title>
+      <link>https://doi.org/10.1145/3474370.3485658</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3474370.3485658</guid>
+      <pubDate>Mon, 15 Nov 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-11-15</dc:date>
+      <dc:creator>Nathan Burow</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Nathan Burow
+ACM Workshop on Moving Target Defense — 2021 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Nathan Burow<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2021, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3474370.3485658">DOI 10.1145/3474370.3485658</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3474370.3485658</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Randomization-based Defenses against Data-Oriented Attacks</title>
+      <link>https://doi.org/10.1145/3474370.3485657</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3474370.3485657</guid>
+      <pubDate>Mon, 15 Nov 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-11-15</dc:date>
+      <dc:creator>Stijn Volckaert</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Stijn Volckaert
+ACM Workshop on Moving Target Defense — 2021 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Stijn Volckaert<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2021, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3474370.3485657">DOI 10.1145/3474370.3485657</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3474370.3485657</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Moving Target Defense against Adversarial Machine Learning</title>
+      <link>https://doi.org/10.1145/3474370.3485662</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3474370.3485662</guid>
+      <pubDate>Mon, 15 Nov 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-11-15</dc:date>
+      <dc:creator>Anshuman Chhabra</dc:creator>
+      <dc:creator>Prasant Mohapatra</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Anshuman Chhabra, Prasant Mohapatra
+ACM Workshop on Moving Target Defense — 2021 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Anshuman Chhabra, Prasant Mohapatra<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2021, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3474370.3485662">DOI 10.1145/3474370.3485662</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3474370.3485662</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Game Theoretic Models for Cyber Deception</title>
+      <link>https://doi.org/10.1145/3474370.3485656</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3474370.3485656</guid>
+      <pubDate>Mon, 15 Nov 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-11-15</dc:date>
+      <dc:creator>Fei Fang</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Fei Fang
+ACM Workshop on Moving Target Defense — 2021 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Fei Fang<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2021, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3474370.3485656">DOI 10.1145/3474370.3485656</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3474370.3485656</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Concolic Execution of NMap Scripts for Honeyfarm Generation</title>
+      <link>https://doi.org/10.1145/3474370.3485660</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3474370.3485660</guid>
+      <pubDate>Mon, 15 Nov 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-11-15</dc:date>
+      <dc:creator>Zhe Li</dc:creator>
+      <dc:creator>Bo Chen</dc:creator>
+      <dc:creator>Wu-chang Feng</dc:creator>
+      <dc:creator>Fei Xie</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Zhe Li, Bo Chen, Wu-chang Feng, Fei Xie
+ACM Workshop on Moving Target Defense — 2021 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhe Li, Bo Chen, Wu-chang Feng, Fei Xie<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2021, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3474370.3485660">DOI 10.1145/3474370.3485660</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3474370.3485660</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Combinatorial Boosting of Classifiers for Moving Target Defense Against Adversarial Evasion Attacks</title>
+      <link>https://doi.org/10.1145/3474370.3485661</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3474370.3485661</guid>
+      <pubDate>Mon, 15 Nov 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-11-15</dc:date>
+      <dc:creator>Rauf Izmailov</dc:creator>
+      <dc:creator>Peter Lin</dc:creator>
+      <dc:creator>Sridhar Venkatesan</dc:creator>
+      <dc:creator>Shridatt Sugrim</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Rauf Izmailov, Peter Lin, Sridhar Venkatesan, Shridatt Sugrim
+ACM Workshop on Moving Target Defense — 2021 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Rauf Izmailov, Peter Lin, Sridhar Venkatesan, Shridatt Sugrim<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2021, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3474370.3485661">DOI 10.1145/3474370.3485661</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3474370.3485661</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Cybersecurity Dynamics Way of Thinking and Landscape</title>
+      <link>https://doi.org/10.1145/3411496.3421225</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3411496.3421225</guid>
+      <pubDate>Mon, 09 Nov 2020 12:00:00 +0000</pubDate>
+      <dc:date>2020-11-09</dc:date>
+      <dc:creator>Shouhuai Xu</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Shouhuai Xu
+ACM Workshop on Moving Target Defense — 2020 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shouhuai Xu<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2020, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3411496.3421225">DOI 10.1145/3411496.3421225</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3411496.3421225</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2020</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Static Analysis Opportunities for Improving Agile and Moving Target Defenses</title>
+      <link>https://doi.org/10.1145/3411496.3421230</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3411496.3421230</guid>
+      <pubDate>Mon, 09 Nov 2020 12:00:00 +0000</pubDate>
+      <dc:date>2020-11-09</dc:date>
+      <dc:creator>Trent Jaeger</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Trent Jaeger
+ACM Workshop on Moving Target Defense — 2020 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Trent Jaeger<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2020, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3411496.3421230">DOI 10.1145/3411496.3421230</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3411496.3421230</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2020</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Session details: Session 3: Systematization of MTD 2</title>
+      <link>https://doi.org/10.1145/3433235</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3433235</guid>
+      <pubDate>Mon, 09 Nov 2020 12:00:00 +0000</pubDate>
+      <dc:date>2020-11-09</dc:date>
+      <dc:creator>Hamed Okhravi</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Hamed Okhravi
+ACM Workshop on Moving Target Defense — 2020 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hamed Okhravi<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2020, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3433235">DOI 10.1145/3433235</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3433235</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2020</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Session details: Session 2: Systematization of MTD 1</title>
+      <link>https://doi.org/10.1145/3433234</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3433234</guid>
+      <pubDate>Mon, 09 Nov 2020 12:00:00 +0000</pubDate>
+      <dc:date>2020-11-09</dc:date>
+      <dc:creator>Hamed Okhravi</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Hamed Okhravi
+ACM Workshop on Moving Target Defense — 2020 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hamed Okhravi<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2020, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3433234">DOI 10.1145/3433234</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3433234</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2020</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Session details: Session 1: New Techniques, Models, and Evaluation</title>
+      <link>https://doi.org/10.1145/3433232</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3433232</guid>
+      <pubDate>Mon, 09 Nov 2020 12:00:00 +0000</pubDate>
+      <dc:date>2020-11-09</dc:date>
+      <dc:creator>Cliff Wang</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Cliff Wang
+ACM Workshop on Moving Target Defense — 2020 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Cliff Wang<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2020, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3433232">DOI 10.1145/3433232</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3433232</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2020</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Session details: Keynote 2</title>
+      <link>https://doi.org/10.1145/3433233</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3433233</guid>
+      <pubDate>Mon, 09 Nov 2020 12:00:00 +0000</pubDate>
+      <dc:date>2020-11-09</dc:date>
+      <dc:creator>Cliff Wang</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Cliff Wang
+ACM Workshop on Moving Target Defense — 2020 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Cliff Wang<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2020, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3433233">DOI 10.1145/3433233</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3433233</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2020</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Session details: Keynote 1</title>
+      <link>https://doi.org/10.1145/3433231</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3433231</guid>
+      <pubDate>Mon, 09 Nov 2020 12:00:00 +0000</pubDate>
+      <dc:date>2020-11-09</dc:date>
+      <dc:creator>Hamed Okhravi</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Hamed Okhravi
+ACM Workshop on Moving Target Defense — 2020 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hamed Okhravi<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2020, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3433231">DOI 10.1145/3433231</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3433231</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2020</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Range and Topology Mutation Based Wireless Agility</title>
+      <link>https://doi.org/10.1145/3411496.3421228</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3411496.3421228</guid>
+      <pubDate>Mon, 09 Nov 2020 12:00:00 +0000</pubDate>
+      <dc:date>2020-11-09</dc:date>
+      <dc:creator>Qi Duan</dc:creator>
+      <dc:creator>Ehab Al-Shaer</dc:creator>
+      <dc:creator>Jiang Xie</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Qi Duan, Ehab Al-Shaer, Jiang Xie
+ACM Workshop on Moving Target Defense — 2020 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Qi Duan, Ehab Al-Shaer, Jiang Xie<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2020, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3411496.3421228">DOI 10.1145/3411496.3421228</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3411496.3421228</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2020</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>OpenMTD</title>
+      <link>https://doi.org/10.1145/3411496.3421223</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3411496.3421223</guid>
+      <pubDate>Mon, 09 Nov 2020 12:00:00 +0000</pubDate>
+      <dc:date>2020-11-09</dc:date>
+      <dc:creator>Richard Poschinger</dc:creator>
+      <dc:creator>Nils Rodday</dc:creator>
+      <dc:creator>Raphael Labaca-Castro</dc:creator>
+      <dc:creator>Gabi Dreo Rodosek</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Richard Poschinger, Nils Rodday, Raphael Labaca-Castro, Gabi Dreo Rodosek
+ACM Workshop on Moving Target Defense — 2020 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Richard Poschinger, Nils Rodday, Raphael Labaca-Castro, Gabi Dreo Rodosek<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2020, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3411496.3421223">DOI 10.1145/3411496.3421223</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3411496.3421223</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2020</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Moving Target Defense Decision-Making Method</title>
+      <link>https://doi.org/10.1145/3411496.3421222</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3411496.3421222</guid>
+      <pubDate>Mon, 09 Nov 2020 12:00:00 +0000</pubDate>
+      <dc:date>2020-11-09</dc:date>
+      <dc:creator>Hengwei Zhang</dc:creator>
+      <dc:creator>Jinglei Tan</dc:creator>
+      <dc:creator>Xiaohu Liu</dc:creator>
+      <dc:creator>Jindong Wang</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Hengwei Zhang, Jinglei Tan, Xiaohu Liu, Jindong Wang
+ACM Workshop on Moving Target Defense — 2020 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hengwei Zhang, Jinglei Tan, Xiaohu Liu, Jindong Wang<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2020, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3411496.3421222">DOI 10.1145/3411496.3421222</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3411496.3421222</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2020</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Moving Target Defense Considerations in Real-Time Safety- and Mission-Critical Systems</title>
+      <link>https://doi.org/10.1145/3411496.3421224</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3411496.3421224</guid>
+      <pubDate>Mon, 09 Nov 2020 12:00:00 +0000</pubDate>
+      <dc:date>2020-11-09</dc:date>
+      <dc:creator>Nathan Burow</dc:creator>
+      <dc:creator>Ryan Burrow</dc:creator>
+      <dc:creator>Roger Khazan</dc:creator>
+      <dc:creator>Howard Shrobe</dc:creator>
+      <dc:creator>Bryan C. Ward</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Nathan Burow, Ryan Burrow, Roger Khazan, Howard Shrobe, Bryan C. Ward
+ACM Workshop on Moving Target Defense — 2020 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Nathan Burow, Ryan Burrow, Roger Khazan, Howard Shrobe, Bryan C. Ward<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2020, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3411496.3421224">DOI 10.1145/3411496.3421224</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3411496.3421224</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2020</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Long Live Randomization</title>
+      <link>https://doi.org/10.1145/3411496.3421229</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3411496.3421229</guid>
+      <pubDate>Mon, 09 Nov 2020 12:00:00 +0000</pubDate>
+      <dc:date>2020-11-09</dc:date>
+      <dc:creator>Thien Duc Nguyen</dc:creator>
+      <dc:creator>Markus Miettinen</dc:creator>
+      <dc:creator>Ahmad-Reza Sadeghi</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Thien Duc Nguyen, Markus Miettinen, Ahmad-Reza Sadeghi
+ACM Workshop on Moving Target Defense — 2020 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Thien Duc Nguyen, Markus Miettinen, Ahmad-Reza Sadeghi<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2020, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3411496.3421229">DOI 10.1145/3411496.3421229</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3411496.3421229</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2020</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Lessons Learned in Network and Memory-Based Moving Target Defenses</title>
+      <link>https://doi.org/10.1145/3411496.3421227</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3411496.3421227</guid>
+      <pubDate>Mon, 09 Nov 2020 12:00:00 +0000</pubDate>
+      <dc:date>2020-11-09</dc:date>
+      <dc:creator>Richard Skowyra</dc:creator>
+      <dc:creator>Samuel Jero</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Richard Skowyra, Samuel Jero
+ACM Workshop on Moving Target Defense — 2020 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Richard Skowyra, Samuel Jero<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2020, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3411496.3421227">DOI 10.1145/3411496.3421227</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3411496.3421227</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2020</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Dynamic Address Validation Array (DAVA)</title>
+      <link>https://doi.org/10.1145/3411496.3421221</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3411496.3421221</guid>
+      <pubDate>Mon, 09 Nov 2020 12:00:00 +0000</pubDate>
+      <dc:date>2020-11-09</dc:date>
+      <dc:creator>Richard Brown</dc:creator>
+      <dc:creator>Alex Marti</dc:creator>
+      <dc:creator>Chris Jenkins</dc:creator>
+      <dc:creator>Susmit Shannigrahi</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Richard Brown, Alex Marti, Chris Jenkins, Susmit Shannigrahi
+ACM Workshop on Moving Target Defense — 2020 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Richard Brown, Alex Marti, Chris Jenkins, Susmit Shannigrahi<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2020, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3411496.3421221">DOI 10.1145/3411496.3421221</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3411496.3421221</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2020</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Adoption Challenges of Code Randomization</title>
+      <link>https://doi.org/10.1145/3411496.3421226</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3411496.3421226</guid>
+      <pubDate>Mon, 09 Nov 2020 12:00:00 +0000</pubDate>
+      <dc:date>2020-11-09</dc:date>
+      <dc:creator>Per Larsen</dc:creator>
+      <dc:creator>Michael Franz</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Per Larsen, Michael Franz
+ACM Workshop on Moving Target Defense — 2020 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Per Larsen, Michael Franz<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2020, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3411496.3421226">DOI 10.1145/3411496.3421226</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3411496.3421226</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2020</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Specification-driven Moving Target Defense Synthesis</title>
+      <link>https://doi.org/10.1145/3338468.3356830</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3338468.3356830</guid>
+      <pubDate>Mon, 11 Nov 2019 12:00:00 +0000</pubDate>
+      <dc:date>2019-11-11</dc:date>
+      <dc:creator>Md Mazharul Islam</dc:creator>
+      <dc:creator>Qi Duan</dc:creator>
+      <dc:creator>Ehab Al-Shaer</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Md Mazharul Islam, Qi Duan, Ehab Al-Shaer
+ACM Workshop on Moving Target Defense — 2019 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Md Mazharul Islam, Qi Duan, Ehab Al-Shaer<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2019, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3338468.3356830">DOI 10.1145/3338468.3356830</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3338468.3356830</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2019</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Should I (re)Learn or Should I Go(on)?</title>
+      <link>https://doi.org/10.1145/3338468.3356829</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3338468.3356829</guid>
+      <pubDate>Mon, 11 Nov 2019 12:00:00 +0000</pubDate>
+      <dc:date>2019-11-11</dc:date>
+      <dc:creator>Pedro Casas</dc:creator>
+      <dc:creator>Pavol Mulinka</dc:creator>
+      <dc:creator>Juan Vanerio</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Pedro Casas, Pavol Mulinka, Juan Vanerio
+ACM Workshop on Moving Target Defense — 2019 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Pedro Casas, Pavol Mulinka, Juan Vanerio<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2019, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3338468.3356829">DOI 10.1145/3338468.3356829</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3338468.3356829</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2019</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Run or Hide? Both! A Method Based on IPv6 Address Switching to Escape While Being Hidden</title>
+      <link>https://doi.org/10.1145/3338468.3356827</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3338468.3356827</guid>
+      <pubDate>Mon, 11 Nov 2019 12:00:00 +0000</pubDate>
+      <dc:date>2019-11-11</dc:date>
+      <dc:creator>Maxime Ayrault</dc:creator>
+      <dc:creator>Etienne Borde</dc:creator>
+      <dc:creator>Ulrich Kühne</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Maxime Ayrault, Etienne Borde, Ulrich Kühne
+ACM Workshop on Moving Target Defense — 2019 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Maxime Ayrault, Etienne Borde, Ulrich Kühne<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2019, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3338468.3356827">DOI 10.1145/3338468.3356827</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3338468.3356827</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2019</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>On the Resilience of Network-based Moving Target Defense Techniques Against Host Profiling Attacks</title>
+      <link>https://doi.org/10.1145/3338468.3356825</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3338468.3356825</guid>
+      <pubDate>Mon, 11 Nov 2019 12:00:00 +0000</pubDate>
+      <dc:date>2019-11-11</dc:date>
+      <dc:creator>Michal Piskozub</dc:creator>
+      <dc:creator>Riccardo Spolaor</dc:creator>
+      <dc:creator>Mauro Conti</dc:creator>
+      <dc:creator>Ivan Martinovic</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Michal Piskozub, Riccardo Spolaor, Mauro Conti, Ivan Martinovic
+ACM Workshop on Moving Target Defense — 2019 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Michal Piskozub, Riccardo Spolaor, Mauro Conti, Ivan Martinovic<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2019, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3338468.3356825">DOI 10.1145/3338468.3356825</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3338468.3356825</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2019</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Bayesian Stackelberg Game for Risk-aware Edge Computation Offloading</title>
+      <link>https://doi.org/10.1145/3338468.3356772</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3338468.3356772</guid>
+      <pubDate>Mon, 11 Nov 2019 12:00:00 +0000</pubDate>
+      <dc:date>2019-11-11</dc:date>
+      <dc:creator>Yang Bai</dc:creator>
+      <dc:creator>Lixing Chen</dc:creator>
+      <dc:creator>Linqi Song</dc:creator>
+      <dc:creator>Jie Xu</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Yang Bai, Lixing Chen, Linqi Song, Jie Xu
+ACM Workshop on Moving Target Defense — 2019 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yang Bai, Lixing Chen, Linqi Song, Jie Xu<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2019, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3338468.3356772">DOI 10.1145/3338468.3356772</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3338468.3356772</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2019</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A Scalable High Fidelity Decoy Framework against Sophisticated Cyber Attacks</title>
+      <link>https://doi.org/10.1145/3338468.3356826</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3338468.3356826</guid>
+      <pubDate>Mon, 11 Nov 2019 12:00:00 +0000</pubDate>
+      <dc:date>2019-11-11</dc:date>
+      <dc:creator>Jianhua Sun</dc:creator>
+      <dc:creator>Songsong Liu</dc:creator>
+      <dc:creator>Kun Sun</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Jianhua Sun, Songsong Liu, Kun Sun
+ACM Workshop on Moving Target Defense — 2019 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jianhua Sun, Songsong Liu, Kun Sun<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2019, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3338468.3356826">DOI 10.1145/3338468.3356826</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3338468.3356826</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2019</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A Cost-effective Shuffling Method against DDoS Attacks using Moving Target Defense</title>
+      <link>https://doi.org/10.1145/3338468.3356824</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3338468.3356824</guid>
+      <pubDate>Mon, 11 Nov 2019 12:00:00 +0000</pubDate>
+      <dc:date>2019-11-11</dc:date>
+      <dc:creator>Yuyang Zhou</dc:creator>
+      <dc:creator>Guang Cheng</dc:creator>
+      <dc:creator>Shanqing Jiang</dc:creator>
+      <dc:creator>Ying Hu</dc:creator>
+      <dc:creator>Yuyu Zhao</dc:creator>
+      <dc:creator>Zihan Chen</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Yuyang Zhou, Guang Cheng, Shanqing Jiang, Ying Hu, Yuyu Zhao, Zihan Chen
+ACM Workshop on Moving Target Defense — 2019 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yuyang Zhou, Guang Cheng, Shanqing Jiang, Ying Hu, Yuyu Zhao, Zihan Chen<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2019, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3338468.3356824">DOI 10.1145/3338468.3356824</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3338468.3356824</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2019</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A Collaborative Strategy for Mitigating Tracking through Browser Fingerprinting</title>
+      <link>https://doi.org/10.1145/3338468.3356828</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3338468.3356828</guid>
+      <pubDate>Mon, 11 Nov 2019 12:00:00 +0000</pubDate>
+      <dc:date>2019-11-11</dc:date>
+      <dc:creator>Alejandro Gómez-Boix</dc:creator>
+      <dc:creator>Davide Frey</dc:creator>
+      <dc:creator>Yérom-David Bromberg</dc:creator>
+      <dc:creator>Benoit Baudry</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Alejandro Gómez-Boix, Davide Frey, Yérom-David Bromberg, Benoit Baudry
+ACM Workshop on Moving Target Defense — 2019 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Alejandro Gómez-Boix, Davide Frey, Yérom-David Bromberg, Benoit Baudry<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2019, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3338468.3356828">DOI 10.1145/3338468.3356828</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3338468.3356828</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2019</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Session details: Session 3: Protection of Critical Services against Advanced Threats</title>
+      <link>https://doi.org/10.1145/3285947</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3285947</guid>
+      <pubDate>Mon, 15 Jan 2018 12:00:00 +0000</pubDate>
+      <dc:date>2018-01-15</dc:date>
+      <dc:creator>Valentina Casola</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Valentina Casola
+ACM Workshop on Moving Target Defense — 2018 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Valentina Casola<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2018, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3285947">DOI 10.1145/3285947</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3285947</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2018</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Session details: Session 2: Novel MTD Frameworks and Techniques</title>
+      <link>https://doi.org/10.1145/3285945</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3285945</guid>
+      <pubDate>Mon, 15 Jan 2018 12:00:00 +0000</pubDate>
+      <dc:date>2018-01-15</dc:date>
+      <dc:creator>Warren Connell</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Warren Connell
+ACM Workshop on Moving Target Defense — 2018 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Warren Connell<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2018, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3285945">DOI 10.1145/3285945</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3285945</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2018</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Session details: Session 1: Evaluation of MTD Techniques</title>
+      <link>https://doi.org/10.1145/3285944</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3285944</guid>
+      <pubDate>Mon, 15 Jan 2018 12:00:00 +0000</pubDate>
+      <dc:date>2018-01-15</dc:date>
+      <dc:creator>Indrajit Ray</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Indrajit Ray
+ACM Workshop on Moving Target Defense — 2018 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Indrajit Ray<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2018, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3285944">DOI 10.1145/3285944</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3285944</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2018</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Session details: Keynote</title>
+      <link>https://doi.org/10.1145/3285946</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3285946</guid>
+      <pubDate>Mon, 15 Jan 2018 12:00:00 +0000</pubDate>
+      <dc:date>2018-01-15</dc:date>
+      <dc:creator>Massimiliano Albanese</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Massimiliano Albanese
+ACM Workshop on Moving Target Defense — 2018 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Massimiliano Albanese<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2018, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3285946">DOI 10.1145/3285946</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3285946</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2018</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Quantifying the Effectiveness of Software Diversity using Near-Duplicate Detection Algorithms</title>
+      <link>https://doi.org/10.1145/3268966.3268974</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3268966.3268974</guid>
+      <pubDate>Mon, 15 Jan 2018 12:00:00 +0000</pubDate>
+      <dc:date>2018-01-15</dc:date>
+      <dc:creator>Joel Coffman</dc:creator>
+      <dc:creator>Aurin Chakravarty</dc:creator>
+      <dc:creator>Joshua A. Russo</dc:creator>
+      <dc:creator>Andrew S. Gearhart</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Joel Coffman, Aurin Chakravarty, Joshua A. Russo, Andrew S. Gearhart
+ACM Workshop on Moving Target Defense — 2018 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Joel Coffman, Aurin Chakravarty, Joshua A. Russo, Andrew S. Gearhart<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2018, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3268966.3268974">DOI 10.1145/3268966.3268974</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3268966.3268974</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2018</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>In-design Resilient SDN Control Plane and Elastic Forwarding Against Aggressive DDoS Attacks</title>
+      <link>https://doi.org/10.1145/3268966.3268968</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3268966.3268968</guid>
+      <pubDate>Mon, 15 Jan 2018 12:00:00 +0000</pubDate>
+      <dc:date>2018-01-15</dc:date>
+      <dc:creator>Fida Gillani</dc:creator>
+      <dc:creator>Ehab Al-Shaer</dc:creator>
+      <dc:creator>Qi Duan</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Fida Gillani, Ehab Al-Shaer, Qi Duan
+ACM Workshop on Moving Target Defense — 2018 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Fida Gillani, Ehab Al-Shaer, Qi Duan<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2018, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3268966.3268968">DOI 10.1145/3268966.3268968</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3268966.3268968</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2018</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Ensuring Deception Consistency for FTP Services Hardened against Advanced Persistent Threats</title>
+      <link>https://doi.org/10.1145/3268966.3268971</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3268966.3268971</guid>
+      <pubDate>Mon, 15 Jan 2018 12:00:00 +0000</pubDate>
+      <dc:date>2018-01-15</dc:date>
+      <dc:creator>Zhan Shu</dc:creator>
+      <dc:creator>Guanhua Yan</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Zhan Shu, Guanhua Yan
+ACM Workshop on Moving Target Defense — 2018 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhan Shu, Guanhua Yan<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2018, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3268966.3268971">DOI 10.1145/3268966.3268971</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3268966.3268971</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2018</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Dynamic Defense against Adaptive and Persistent Adversaries</title>
+      <link>https://doi.org/10.1145/3268966.3268977</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3268966.3268977</guid>
+      <pubDate>Mon, 15 Jan 2018 12:00:00 +0000</pubDate>
+      <dc:date>2018-01-15</dc:date>
+      <dc:creator>Radha Poovendran</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Radha Poovendran
+ACM Workshop on Moving Target Defense — 2018 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Radha Poovendran<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2018, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3268966.3268977">DOI 10.1145/3268966.3268977</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3268966.3268977</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2018</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Comprehensive Security Assessment of Combined MTD Techniques for the Cloud</title>
+      <link>https://doi.org/10.1145/3268966.3268967</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3268966.3268967</guid>
+      <pubDate>Mon, 15 Jan 2018 12:00:00 +0000</pubDate>
+      <dc:date>2018-01-15</dc:date>
+      <dc:creator>Hooman Alavizadeh</dc:creator>
+      <dc:creator>Jin B. Hong</dc:creator>
+      <dc:creator>Julian Jang-Jaccard</dc:creator>
+      <dc:creator>Dong Seong Kim</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Hooman Alavizadeh, Jin B. Hong, Julian Jang-Jaccard, Dong Seong Kim
+ACM Workshop on Moving Target Defense — 2018 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hooman Alavizadeh, Jin B. Hong, Julian Jang-Jaccard, Dong Seong Kim<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2018, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3268966.3268967">DOI 10.1145/3268966.3268967</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3268966.3268967</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2018</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Catch Me If You Can</title>
+      <link>https://doi.org/10.1145/3268966.3268970</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3268966.3268970</guid>
+      <pubDate>Mon, 15 Jan 2018 12:00:00 +0000</pubDate>
+      <dc:date>2018-01-15</dc:date>
+      <dc:creator>Daniel Fraunholz</dc:creator>
+      <dc:creator>Daniel Krohmer</dc:creator>
+      <dc:creator>Simon Duque Anton</dc:creator>
+      <dc:creator>Hans Dieter Schotten</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Daniel Fraunholz, Daniel Krohmer, Simon Duque Anton, Hans Dieter Schotten
+ACM Workshop on Moving Target Defense — 2018 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Daniel Fraunholz, Daniel Krohmer, Simon Duque Anton, Hans Dieter Schotten<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2018, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3268966.3268970">DOI 10.1145/3268966.3268970</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3268966.3268970</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2018</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Analysis of Concurrent Moving Target Defenses</title>
+      <link>https://doi.org/10.1145/3268966.3268972</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3268966.3268972</guid>
+      <pubDate>Mon, 15 Jan 2018 12:00:00 +0000</pubDate>
+      <dc:date>2018-01-15</dc:date>
+      <dc:creator>Warren Connell</dc:creator>
+      <dc:creator>Luan Huy Pham</dc:creator>
+      <dc:creator>Samuel Philip</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Warren Connell, Luan Huy Pham, Samuel Philip
+ACM Workshop on Moving Target Defense — 2018 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Warren Connell, Luan Huy Pham, Samuel Philip<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2018, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3268966.3268972">DOI 10.1145/3268966.3268972</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3268966.3268972</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2018</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A Security SLA-Driven Moving Target Defense Framework to Secure Cloud Applications</title>
+      <link>https://doi.org/10.1145/3268966.3268975</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3268966.3268975</guid>
+      <pubDate>Mon, 15 Jan 2018 12:00:00 +0000</pubDate>
+      <dc:date>2018-01-15</dc:date>
+      <dc:creator>Valentina Casola</dc:creator>
+      <dc:creator>Alessandra De Benedictis</dc:creator>
+      <dc:creator>Massimiliano Rak</dc:creator>
+      <dc:creator>Umberto Villano</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Valentina Casola, Alessandra De Benedictis, Massimiliano Rak, Umberto Villano
+ACM Workshop on Moving Target Defense — 2018 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Valentina Casola, Alessandra De Benedictis, Massimiliano Rak, Umberto Villano<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2018, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3268966.3268975">DOI 10.1145/3268966.3268975</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3268966.3268975</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2018</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A Secure Hash Commitment Approach for Moving Target Defense of Security-critical Services</title>
+      <link>https://doi.org/10.1145/3268966.3268969</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3268966.3268969</guid>
+      <pubDate>Mon, 15 Jan 2018 12:00:00 +0000</pubDate>
+      <dc:date>2018-01-15</dc:date>
+      <dc:creator>Dieudonne Mulamba</dc:creator>
+      <dc:creator>Athith Amarnath</dc:creator>
+      <dc:creator>Bruhadeshwar Bezawada</dc:creator>
+      <dc:creator>Indrajit Ray</dc:creator>
+      <category>ACM Workshop on Moving Target Defense</category>
+      <description>Authors: Dieudonne Mulamba, Athith Amarnath, Bruhadeshwar Bezawada, Indrajit Ray
+ACM Workshop on Moving Target Defense — 2018 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Dieudonne Mulamba, Athith Amarnath, Bruhadeshwar Bezawada, Indrajit Ray<br/><strong>Venue:</strong> ACM Workshop on Moving Target Defense (MTD), 2018, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3268966.3268969">DOI 10.1145/3268966.3268969</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3268966.3268969</prism:doi>
+      <sec:venue>ACM Workshop on Moving Target Defense</sec:venue>
+      <sec:acronym>MTD</sec:acronym>
+      <sec:year>2018</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+  </channel>
+</rss>

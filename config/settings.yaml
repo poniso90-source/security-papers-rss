@@ -1,0 +1,62 @@
+# Global settings for the Security Research Papers aggregator.
+project:
+  name: Security Research Papers
+  # Base URL of the published site (GitHub Pages).
+  # Inside GitHub Actions the workflow injects the real URL automatically via
+  # the SECRSS_BASE_URL environment variable, so you normally do NOT need to
+  # edit this. For local preview runs you can export SECRSS_BASE_URL yourself.
+  base_url: "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss"
+  # Contact address sent to Crossref/OpenAlex (polite pool => better rate limits).
+  # Replace with your real address; it is never published into the RSS output.
+  contact_email: "your-email@example.org"
+
+fetch:
+  politeness_delay_ms: 150       # minimum gap between requests to the same host
+  timeout_s: 30
+  retries: 3
+  cache_dir: ".cache/http"       # local HTTP cache (not committed)
+  cache_ttl_hours: 12
+  workers: 8                     # threads for scraper page fetches
+
+sources:
+  # Discovery priority is fixed in code: official scrapers first, then
+  # Crossref (publisher-registered metadata), then DBLP strictly as last resort.
+  crossref:
+    rows: 500                    # page size for paginated queries
+    max_pages: 30                # safety cap per venue query
+  openalex:
+    enabled: true                # enrichment only (abstracts/keywords/OA PDFs)
+    min_year: 2020
+    max_per_run: 1500
+  dblp:
+    # incremental mode queries only current + next year; full history is
+    # backfilled with the `bootstrap` profile or monthly sweeps.
+    full_sweep_every_days: 30
+
+feeds:
+  main_max_items: 300            # anti-flood: newest N items in the comprehensive feed
+  venue_max_items: 60            # anti-flood: newest N items in every venue feed
+
+# Profiles choose how far back each run reaches.
+profiles:
+  default:
+    crossref_from_year: 2018
+    scraper_years: current       # current + next edition of each venue
+    dblp_mode: incremental
+    openalex_max_per_run: 1200
+  bootstrap:
+    # One-off deep backfill: full Crossref history, every scraper edition,
+    # full DBLP sweep. Use: python -m secrss run --profile bootstrap
+    crossref_from_year: 2008
+    crossref_full: true
+    crossref_early_stop: false   # walk every page during bootstrap
+    scraper_years: venue_start
+    dblp_mode: sweep
+    openalex_max_per_run: 3000
+  sandbox:
+    # Fast profile used for the shipped demo data.
+    crossref_from_year: 2015
+    crossref_full: true
+    scraper_years: [2020, 2021, 2022, 2023, 2024, 2025, 2026]
+    dblp_mode: incremental
+    openalex_max_per_run: 700

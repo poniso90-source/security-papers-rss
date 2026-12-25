@@ -1,0 +1,1467 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>International Conference on Software Analysis, Evolution and Reengineering (SANER) — Research Papers</title>
+    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <description>Individual research papers from International Conference on Software Analysis, Evolution and Reengineering (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/saner.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Zero-Knowledge Consent: Auditable and Private Data Permission Management via Blockchain</title>
+      <link>https://doi.org/10.1109/saner-c67878.2026.00011</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner-c67878.2026.00011</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Filippo Scaramuzza</dc:creator>
+      <dc:creator>Marco Tonnarelli</dc:creator>
+      <dc:creator>Damian A. Tamburri</dc:creator>
+      <dc:creator>Willem-Jan van den Heuvel</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Filippo Scaramuzza, Marco Tonnarelli, Damian A. Tamburri, Willem-Jan van den Heuvel
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Filippo Scaramuzza, Marco Tonnarelli, Damian A. Tamburri, Willem-Jan van den Heuvel<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner-c67878.2026.00011">DOI 10.1109/saner-c67878.2026.00011</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner-c67878.2026.00011</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Workshop Program Committee: SANER-C 2026</title>
+      <link>https://doi.org/10.1109/saner-c67878.2026.00006</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner-c67878.2026.00006</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner-c67878.2026.00006">DOI 10.1109/saner-c67878.2026.00006</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner-c67878.2026.00006</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>When RAG Lies: Link-Injection Knowledge-Base Poisoning in Code Generation</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00090</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00090</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Trung-Hieu N. Nguyen</dc:creator>
+      <dc:creator>Trung-Hieu T. Nguyen</dc:creator>
+      <dc:creator>Trong-Nghia Be</dc:creator>
+      <dc:creator>Bao-Huy Hoang</dc:creator>
+      <dc:creator>Thi-Mai-Anh Bui</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Trung-Hieu N. Nguyen, Trung-Hieu T. Nguyen, Trong-Nghia Be, Bao-Huy Hoang, Thi-Mai-Anh Bui
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Trung-Hieu N. Nguyen, Trung-Hieu T. Nguyen, Trong-Nghia Be, Bao-Huy Hoang, Thi-Mai-Anh Bui<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00090">DOI 10.1109/saner67736.2026.00090</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00090</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>What You Trust is Insecure: Demystifying How Developers (Mis)Use Trusted Execution Environments in Practice</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00034</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00034</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Yuqing Niu</dc:creator>
+      <dc:creator>Jieke Shi</dc:creator>
+      <dc:creator>Ruidong Han</dc:creator>
+      <dc:creator>Ye Liu</dc:creator>
+      <dc:creator>Chengyan Ma</dc:creator>
+      <dc:creator>Yunbo Lyu</dc:creator>
+      <dc:creator>David Lo</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Yuqing Niu, Jieke Shi, Ruidong Han, Ye Liu, Chengyan Ma, Yunbo Lyu, David Lo
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yuqing Niu, Jieke Shi, Ruidong Han, Ye Liu, Chengyan Ma, Yunbo Lyu, David Lo<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00034">DOI 10.1109/saner67736.2026.00034</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00034</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>What Drives Issue Resolution Speed? An Empirical Study of Scientific Workflow Systems on GitHub</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00116</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00116</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Khairul Alam</dc:creator>
+      <dc:creator>Banani Roy</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Khairul Alam, Banani Roy
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Khairul Alam, Banani Roy<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00116">DOI 10.1109/saner67736.2026.00116</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00116</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>WasmWeaver: A Framework for Runtime-Aware WebAssembly Program Generation with Reinforcement Learning</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00045</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00045</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Kilian Müller</dc:creator>
+      <dc:creator>Siddharth Mane</dc:creator>
+      <dc:creator>Peter Wägemann</dc:creator>
+      <dc:creator>Norman Franchi</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Kilian Müller, Siddharth Mane, Peter Wägemann, Norman Franchi
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kilian Müller, Siddharth Mane, Peter Wägemann, Norman Franchi<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00045">DOI 10.1109/saner67736.2026.00045</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00045</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>VULTERMINATOR: Bringing Back Template-Based Automated Repair for Fixing Java Vulnerabilities</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00038</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00038</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Quang-Cuong Bui</dc:creator>
+      <dc:creator>Emanuele Iannone</dc:creator>
+      <dc:creator>Riccardo Scandariato</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Quang-Cuong Bui, Emanuele Iannone, Riccardo Scandariato
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Quang-Cuong Bui, Emanuele Iannone, Riccardo Scandariato<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00038">DOI 10.1109/saner67736.2026.00038</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00038</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>VulCMS: A Vulnerability Detection System Based on Centrality Analysis and Multi-Scale Attention</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00073</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00073</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Wenjing Cai</dc:creator>
+      <dc:creator>Jianfei Wang</dc:creator>
+      <dc:creator>Yaoyu Sun</dc:creator>
+      <dc:creator>Lipeng Gao</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Wenjing Cai, Jianfei Wang, Yaoyu Sun, Lipeng Gao
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wenjing Cai, Jianfei Wang, Yaoyu Sun, Lipeng Gao<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00073">DOI 10.1109/saner67736.2026.00073</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00073</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>VisualLogAnalyzer: An Interactive Web Application for Multi-Level Log Analysis</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00081</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00081</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Jesse Nyyssolä</dc:creator>
+      <dc:creator>Simo Sipilä</dc:creator>
+      <dc:creator>Mika V. Mantylä</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Jesse Nyyssolä, Simo Sipilä, Mika V. Mantylä
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jesse Nyyssolä, Simo Sipilä, Mika V. Mantylä<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00081">DOI 10.1109/saner67736.2026.00081</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00081</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>VFLAgent: A Chain-of-Thought-Guided Multi-Agent Collaboration Framework for Vulnerable Function Localization</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00072</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00072</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Minghe Bai</dc:creator>
+      <dc:creator>Wei Chen</dc:creator>
+      <dc:creator>Shuo Li</dc:creator>
+      <dc:creator>Jiaxin Zhu</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Minghe Bai, Wei Chen, Shuo Li, Jiaxin Zhu
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Minghe Bai, Wei Chen, Shuo Li, Jiaxin Zhu<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00072">DOI 10.1109/saner67736.2026.00072</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00072</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Using Large Language Models to Support Automation of Failure Management in CI/CD Pipelines: A Case Study in SAP HANA</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00063</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00063</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Duong Bui</dc:creator>
+      <dc:creator>Stefan Grintz</dc:creator>
+      <dc:creator>Alexander Berndt</dc:creator>
+      <dc:creator>Thomas Bach</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Duong Bui, Stefan Grintz, Alexander Berndt, Thomas Bach
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Duong Bui, Stefan Grintz, Alexander Berndt, Thomas Bach<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00063">DOI 10.1109/saner67736.2026.00063</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00063</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Transpilation Using Recursive Rewrite Rules: From Legacy to Maintainable Code</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00031</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00031</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Tristan Albers</dc:creator>
+      <dc:creator>Jos Hegge</dc:creator>
+      <dc:creator>Piërre van de Laar</dc:creator>
+      <dc:creator>Niels Brouwers</dc:creator>
+      <dc:creator>Paul Nelissen</dc:creator>
+      <dc:creator>Wilbert Alberts</dc:creator>
+      <dc:creator>George Azis</dc:creator>
+      <dc:creator>Theo Baan</dc:creator>
+      <dc:creator>Danny Handoko</dc:creator>
+      <dc:creator>Quint van der Linden</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Tristan Albers, Jos Hegge, Piërre van de Laar, Niels Brouwers, Paul Nelissen, Wilbert Alberts, George Azis, Theo Baan, Danny Handoko, Quint van der Linden
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tristan Albers, Jos Hegge, Piërre van de Laar, Niels Brouwers, Paul Nelissen, Wilbert Alberts, George Azis, Theo Baan, Danny Handoko, Quint van der Linden<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00031">DOI 10.1109/saner67736.2026.00031</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00031</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TrainTicketTrace: A Multi-Fault Distributed Dataset for Microservice Fault Detection and Localization</title>
+      <link>https://doi.org/10.1109/saner-c67878.2026.00051</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner-c67878.2026.00051</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Pirmin Urbanke</dc:creator>
+      <dc:creator>Stefan Fischer</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Pirmin Urbanke, Stefan Fischer
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Pirmin Urbanke, Stefan Fischer<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner-c67878.2026.00051">DOI 10.1109/saner-c67878.2026.00051</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner-c67878.2026.00051</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Secure Oracle Usage: Understanding and Detecting the Vulnerabilities in Oracle Contracts</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00074</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00074</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Ziming Chen</dc:creator>
+      <dc:creator>Yue Li</dc:creator>
+      <dc:creator>Jiashuo Zhang</dc:creator>
+      <dc:creator>Jianbo Gao</dc:creator>
+      <dc:creator>Che Wang</dc:creator>
+      <dc:creator>Jiakun Hao</dc:creator>
+      <dc:creator>Anming Xie</dc:creator>
+      <dc:creator>Zhi Guan</dc:creator>
+      <dc:creator>Zhong Chen</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Ziming Chen, Yue Li, Jiashuo Zhang, Jianbo Gao, Che Wang, Jiakun Hao, Anming Xie, Zhi Guan, Zhong Chen
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ziming Chen, Yue Li, Jiashuo Zhang, Jianbo Gao, Che Wang, Jiakun Hao, Anming Xie, Zhi Guan, Zhong Chen<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00074">DOI 10.1109/saner67736.2026.00074</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00074</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Project-Aware Actionability Detection for Coding Rule Violations</title>
+      <link>https://doi.org/10.1109/saner-c67878.2026.00040</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner-c67878.2026.00040</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Csoma Lázár Széles</dc:creator>
+      <dc:creator>Gergő Balogh</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Csoma Lázár Széles, Gergő Balogh
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Csoma Lázár Széles, Gergő Balogh<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner-c67878.2026.00040">DOI 10.1109/saner-c67878.2026.00040</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner-c67878.2026.00040</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Online Malware Detection Using Process Resource Utilization Metrics</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00077</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00077</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Themistoklis Diamantopoulos</dc:creator>
+      <dc:creator>Dimosthenis Natsos</dc:creator>
+      <dc:creator>Andreas L. Symeonidis</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Themistoklis Diamantopoulos, Dimosthenis Natsos, Andreas L. Symeonidis
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Themistoklis Diamantopoulos, Dimosthenis Natsos, Andreas L. Symeonidis<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00077">DOI 10.1109/saner67736.2026.00077</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00077</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Observation Lakehouses: Living, Interactive Archives of Software Behavior</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00083</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00083</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Marcus Kessel</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Marcus Kessel
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Marcus Kessel<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00083">DOI 10.1109/saner67736.2026.00083</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00083</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Toward Reliable Code De-Obfuscation with Large Language Models</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00051</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00051</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Yujeong Choi</dc:creator>
+      <dc:creator>Dohwan Ji</dc:creator>
+      <dc:creator>Yujin Kwon</dc:creator>
+      <dc:creator>Jinyoung Kim</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Yujeong Choi, Dohwan Ji, Yujin Kwon, Jinyoung Kim
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yujeong Choi, Dohwan Ji, Yujin Kwon, Jinyoung Kim<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00051">DOI 10.1109/saner67736.2026.00051</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00051</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Toward Measuring Prompt Quality: A Preliminary Investigation on Prompt Smells</title>
+      <link>https://doi.org/10.1109/saner-c67878.2026.00046</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner-c67878.2026.00046</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Antonio Della Porta</dc:creator>
+      <dc:creator>Gianmario Voria</dc:creator>
+      <dc:creator>Andrea Abbate</dc:creator>
+      <dc:creator>Raffaele Sulipano</dc:creator>
+      <dc:creator>Stefano Lambiase</dc:creator>
+      <dc:creator>Gemma Catolino</dc:creator>
+      <dc:creator>Fabio Palomba</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Antonio Della Porta, Gianmario Voria, Andrea Abbate, Raffaele Sulipano, Stefano Lambiase, Gemma Catolino, Fabio Palomba
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Antonio Della Porta, Gianmario Voria, Andrea Abbate, Raffaele Sulipano, Stefano Lambiase, Gemma Catolino, Fabio Palomba<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner-c67878.2026.00046">DOI 10.1109/saner-c67878.2026.00046</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner-c67878.2026.00046</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Silence of the Comments: Patterns and Pitfalls in Smart Contract Code Documentation</title>
+      <link>https://doi.org/10.1109/saner-c67878.2026.00009</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner-c67878.2026.00009</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Ermanno Francesco Sannini</dc:creator>
+      <dc:creator>Lucia Simeone</dc:creator>
+      <dc:creator>Corrado Aaron Visaggio</dc:creator>
+      <dc:creator>Andrea Di Sorbo</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Ermanno Francesco Sannini, Lucia Simeone, Corrado Aaron Visaggio, Andrea Di Sorbo
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ermanno Francesco Sannini, Lucia Simeone, Corrado Aaron Visaggio, Andrea Di Sorbo<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner-c67878.2026.00009">DOI 10.1109/saner-c67878.2026.00009</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner-c67878.2026.00009</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Green Side of the Lua</title>
+      <link>https://doi.org/10.1109/saner-c67878.2026.00033</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner-c67878.2026.00033</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>André Brandão</dc:creator>
+      <dc:creator>Diogo Matos</dc:creator>
+      <dc:creator>Miguel Guimarães</dc:creator>
+      <dc:creator>Simão Cunha</dc:creator>
+      <dc:creator>João Saraiva</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: André Brandão, Diogo Matos, Miguel Guimarães, Simão Cunha, João Saraiva
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> André Brandão, Diogo Matos, Miguel Guimarães, Simão Cunha, João Saraiva<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner-c67878.2026.00033">DOI 10.1109/saner-c67878.2026.00033</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner-c67878.2026.00033</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Energy-Throughput Trade-Off in Lossless-Compressed Source Code Storage</title>
+      <link>https://doi.org/10.1109/saner-c67878.2026.00027</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner-c67878.2026.00027</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Paolo Ferragina</dc:creator>
+      <dc:creator>Francesco Tosoni</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Paolo Ferragina, Francesco Tosoni
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Paolo Ferragina, Francesco Tosoni<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner-c67878.2026.00027">DOI 10.1109/saner-c67878.2026.00027</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner-c67878.2026.00027</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TestForge: Benchmarking LLM-Based Test Case Generation</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00014</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00014</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Marco Vieira</dc:creator>
+      <dc:creator>Bhavain Shah</dc:creator>
+      <dc:creator>Priyam Ashish Shah</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Marco Vieira, Bhavain Shah, Priyam Ashish Shah
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Marco Vieira, Bhavain Shah, Priyam Ashish Shah<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00014">DOI 10.1109/saner67736.2026.00014</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00014</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Temporal Requirement Formalization Using Large Language Models</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00099</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00099</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Zhiyuan Hu</dc:creator>
+      <dc:creator>Wei Ma</dc:creator>
+      <dc:creator>Qiang Wang</dc:creator>
+      <dc:creator>Lingxiao Jiang</dc:creator>
+      <dc:creator>Dongsheng Li</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Zhiyuan Hu, Wei Ma, Qiang Wang, Lingxiao Jiang, Dongsheng Li
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhiyuan Hu, Wei Ma, Qiang Wang, Lingxiao Jiang, Dongsheng Li<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00099">DOI 10.1109/saner67736.2026.00099</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00099</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Teaching Automated Web Regression Testing Through Character-Driven Storytelling</title>
+      <link>https://doi.org/10.1109/saner-c67878.2026.00020</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner-c67878.2026.00020</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Bogdan Iudean</dc:creator>
+      <dc:creator>Ioan-Daniel Pop</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Bogdan Iudean, Ioan-Daniel Pop
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Bogdan Iudean, Ioan-Daniel Pop<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner-c67878.2026.00020">DOI 10.1109/saner-c67878.2026.00020</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner-c67878.2026.00020</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TAM-Eval: Evaluating LLMs for Automated Unit Test Maintenance</title>
+      <link>https://doi.org/10.1109/saner-c67878.2026.00057</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner-c67878.2026.00057</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Elena Bruches</dc:creator>
+      <dc:creator>Vadim Alperovich</dc:creator>
+      <dc:creator>Dari Baturova</dc:creator>
+      <dc:creator>Roman Derunets</dc:creator>
+      <dc:creator>Daniil Grebenkin</dc:creator>
+      <dc:creator>Georgy Mkrtchyan</dc:creator>
+      <dc:creator>Oleg Sedukhin</dc:creator>
+      <dc:creator>Mikhail Klementev</dc:creator>
+      <dc:creator>Ivan Bondarenko</dc:creator>
+      <dc:creator>Nikolay Bushkov</dc:creator>
+      <dc:creator>Stanislav Moiseev</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Elena Bruches, Vadim Alperovich, Dari Baturova, Roman Derunets, Daniil Grebenkin, Georgy Mkrtchyan, Oleg Sedukhin, Mikhail Klementev, Ivan Bondarenko, Nikolay Bushkov, Stanislav Moiseev
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Elena Bruches, Vadim Alperovich, Dari Baturova, Roman Derunets, Daniil Grebenkin, Georgy Mkrtchyan, Oleg Sedukhin, Mikhail Klementev, Ivan Bondarenko, Nikolay Bushkov, Stanislav Moiseev<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner-c67878.2026.00057">DOI 10.1109/saner-c67878.2026.00057</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner-c67878.2026.00057</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Tables or Sankey Diagrams? Investigating User Interaction with Different Representations of Simulation Parameters</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00062</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00062</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Choro Ulan Uulu</dc:creator>
+      <dc:creator>Mikhail Kulyabin</dc:creator>
+      <dc:creator>Katharina M Zeiner</dc:creator>
+      <dc:creator>Jan Joosten</dc:creator>
+      <dc:creator>Nuno Miguel Martins Pacheco</dc:creator>
+      <dc:creator>Filippos Petridis</dc:creator>
+      <dc:creator>Rebecca Johnson</dc:creator>
+      <dc:creator>Jan Bosch</dc:creator>
+      <dc:creator>Helena Holmström Olsson</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Choro Ulan Uulu, Mikhail Kulyabin, Katharina M Zeiner, Jan Joosten, Nuno Miguel Martins Pacheco, Filippos Petridis, Rebecca Johnson, Jan Bosch, Helena Holmström Olsson
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Choro Ulan Uulu, Mikhail Kulyabin, Katharina M Zeiner, Jan Joosten, Nuno Miguel Martins Pacheco, Filippos Petridis, Rebecca Johnson, Jan Bosch, Helena Holmström Olsson<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00062">DOI 10.1109/saner67736.2026.00062</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00062</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Synergizing LLM-Driven Semantic Reasoning with Assertion-Guided Analysis for Enhanced Vulnerability Detection</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00075</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00075</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Ying Wang</dc:creator>
+      <dc:creator>Jie Su</dc:creator>
+      <dc:creator>Cheng Wen</dc:creator>
+      <dc:creator>Rong Wang</dc:creator>
+      <dc:creator>Cong Tian</dc:creator>
+      <dc:creator>Zhenhua Dun</dc:creator>
+      <dc:creator>Shengchao Qin</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Ying Wang, Jie Su, Cheng Wen, Rong Wang, Cong Tian, Zhenhua Dun, Shengchao Qin
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ying Wang, Jie Su, Cheng Wen, Rong Wang, Cong Tian, Zhenhua Dun, Shengchao Qin<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00075">DOI 10.1109/saner67736.2026.00075</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00075</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Symbolic Analysis for Repairing Bugs in Concurrent Persistent-Memory Programs</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00113</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00113</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Tooba Khan</dc:creator>
+      <dc:creator>Srivatsan Ravi</dc:creator>
+      <dc:creator>Chao Wang</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Tooba Khan, Srivatsan Ravi, Chao Wang
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tooba Khan, Srivatsan Ravi, Chao Wang<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00113">DOI 10.1109/saner67736.2026.00113</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00113</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>STELLAR: A Search-Based Testing Framework for Large Language Model Applications</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00093</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00093</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Lev Sorokin</dc:creator>
+      <dc:creator>Ivan Vasilev</dc:creator>
+      <dc:creator>Ken E. Friedl</dc:creator>
+      <dc:creator>Andrea Stocco</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Lev Sorokin, Ivan Vasilev, Ken E. Friedl, Andrea Stocco
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Lev Sorokin, Ivan Vasilev, Ken E. Friedl, Andrea Stocco<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00093">DOI 10.1109/saner67736.2026.00093</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00093</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Steering Committee: SANER-C 2026</title>
+      <link>https://doi.org/10.1109/saner-c67878.2026.00007</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner-c67878.2026.00007</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner-c67878.2026.00007">DOI 10.1109/saner-c67878.2026.00007</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner-c67878.2026.00007</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Steering Committee</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00008</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00008</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00008">DOI 10.1109/saner67736.2026.00008</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00008</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Static Analysis Traces can Help Dynamic Symbolic Execution: a Replication Study</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00114</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00114</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Sriteja Kummita</dc:creator>
+      <dc:creator>Fabian Schiebel</dc:creator>
+      <dc:creator>Eric Bodden</dc:creator>
+      <dc:creator>Miao Miao</dc:creator>
+      <dc:creator>Shiyi Wei</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Sriteja Kummita, Fabian Schiebel, Eric Bodden, Miao Miao, Shiyi Wei
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sriteja Kummita, Fabian Schiebel, Eric Bodden, Miao Miao, Shiyi Wei<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00114">DOI 10.1109/saner67736.2026.00114</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00114</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Static Analysis Assisted Knowledge Graph Based Automatic Functionality Discovery for Mainframe Applications</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00070</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00070</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Sasaank Janapati</dc:creator>
+      <dc:creator>Atul Kumar</dc:creator>
+      <dc:creator>Nandakishore Menon</dc:creator>
+      <dc:creator>Sridhar Chimalakonda</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Sasaank Janapati, Atul Kumar, Nandakishore Menon, Sridhar Chimalakonda
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sasaank Janapati, Atul Kumar, Nandakishore Menon, Sridhar Chimalakonda<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00070">DOI 10.1109/saner67736.2026.00070</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00070</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SQL3M: Token Efficient Text-to-SQL Generation</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00105</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00105</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Ibrahim Ücelehan</dc:creator>
+      <dc:creator>Alina Geiger</dc:creator>
+      <dc:creator>Dominik Sobania</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Ibrahim Ücelehan, Alina Geiger, Dominik Sobania
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ibrahim Ücelehan, Alina Geiger, Dominik Sobania<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00105">DOI 10.1109/saner67736.2026.00105</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00105</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Source Code-Driven GDPR Documentation: Supporting RoPA with Assessor View</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00109</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00109</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Mugdha Khedkar</dc:creator>
+      <dc:creator>Michael Schlichtig</dc:creator>
+      <dc:creator>Eric Bodden</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Mugdha Khedkar, Michael Schlichtig, Eric Bodden
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mugdha Khedkar, Michael Schlichtig, Eric Bodden<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00109">DOI 10.1109/saner67736.2026.00109</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00109</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Self-Admitted Technical Debt in LLM Software: An Empirical Comparison with ML and Non-ML Software</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00010</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00010</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Niruthiha Selvanayagam</dc:creator>
+      <dc:creator>Taher A. Ghaleb</dc:creator>
+      <dc:creator>Manel Abdellatif</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Niruthiha Selvanayagam, Taher A. Ghaleb, Manel Abdellatif
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Niruthiha Selvanayagam, Taher A. Ghaleb, Manel Abdellatif<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00010">DOI 10.1109/saner67736.2026.00010</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00010</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Search-Based Testing for an Autonomous Delivery Robots Scheduler</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00043</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00043</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Thomas Laurent</dc:creator>
+      <dc:creator>Paolo Arcaini</dc:creator>
+      <dc:creator>Fuyuki Ishikawa</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Thomas Laurent, Paolo Arcaini, Fuyuki Ishikawa
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Thomas Laurent, Paolo Arcaini, Fuyuki Ishikawa<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00043">DOI 10.1109/saner67736.2026.00043</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00043</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Scratching the Iceberg: Unveiling the Outdated Third-Party Native Libraries in Android Apps</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00054</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00054</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Shiyang Zhang</dc:creator>
+      <dc:creator>Chengwei Liu</dc:creator>
+      <dc:creator>Sen Chen</dc:creator>
+      <dc:creator>Lyuye Zhang</dc:creator>
+      <dc:creator>Yang Liu</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Shiyang Zhang, Chengwei Liu, Sen Chen, Lyuye Zhang, Yang Liu
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shiyang Zhang, Chengwei Liu, Sen Chen, Lyuye Zhang, Yang Liu<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00054">DOI 10.1109/saner67736.2026.00054</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00054</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SCOPE: A Dataset of Stereotyped Prompts for Counterfactual Fairness Assessment of LLMs</title>
+      <link>https://doi.org/10.1109/saner-c67878.2026.00025</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner-c67878.2026.00025</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Alessandra Parziale</dc:creator>
+      <dc:creator>Gianmario Voria</dc:creator>
+      <dc:creator>Valeria Pontillo</dc:creator>
+      <dc:creator>Andrea De Lucia</dc:creator>
+      <dc:creator>Gemma Catolino</dc:creator>
+      <dc:creator>Fabio Palomba</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Alessandra Parziale, Gianmario Voria, Valeria Pontillo, Andrea De Lucia, Gemma Catolino, Fabio Palomba
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Alessandra Parziale, Gianmario Voria, Valeria Pontillo, Andrea De Lucia, Gemma Catolino, Fabio Palomba<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner-c67878.2026.00025">DOI 10.1109/saner-c67878.2026.00025</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner-c67878.2026.00025</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Scala Mixed-Paradigm Maintainability Metrics</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00012</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00012</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Ivo Broekhof</dc:creator>
+      <dc:creator>Rinse van Hees</dc:creator>
+      <dc:creator>Nhat</dc:creator>
+      <dc:creator>Vadim Zaytsev</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Ivo Broekhof, Rinse van Hees, Nhat, Vadim Zaytsev
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ivo Broekhof, Rinse van Hees, Nhat, Vadim Zaytsev<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00012">DOI 10.1109/saner67736.2026.00012</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00012</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>RM -RF: Reward Model for Run-Free Unit Test Evaluation</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00015</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00015</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Elena Bruches</dc:creator>
+      <dc:creator>Daniil Grebenkin</dc:creator>
+      <dc:creator>Mikhail Klementev</dc:creator>
+      <dc:creator>Vadim Alperovich</dc:creator>
+      <dc:creator>Roman Derunets</dc:creator>
+      <dc:creator>Dari Baturova</dc:creator>
+      <dc:creator>Georgy Mkrtchyan</dc:creator>
+      <dc:creator>Oleg Sedukhin</dc:creator>
+      <dc:creator>Ivan Bondarenko</dc:creator>
+      <dc:creator>Nikolay Bushkov</dc:creator>
+      <dc:creator>Stanislav Moiseev</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Elena Bruches, Daniil Grebenkin, Mikhail Klementev, Vadim Alperovich, Roman Derunets, Dari Baturova, Georgy Mkrtchyan, Oleg Sedukhin, Ivan Bondarenko, Nikolay Bushkov, Stanislav Moiseev
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Elena Bruches, Daniil Grebenkin, Mikhail Klementev, Vadim Alperovich, Roman Derunets, Dari Baturova, Georgy Mkrtchyan, Oleg Sedukhin, Ivan Bondarenko, Nikolay Bushkov, Stanislav Moiseev<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00015">DOI 10.1109/saner67736.2026.00015</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00015</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>RisConFix: LLM-Based Automated Repair of Risk-Prone Drone Configurations</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00018</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00018</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Liping Han</dc:creator>
+      <dc:creator>Tingting Nie</dc:creator>
+      <dc:creator>Le Yu</dc:creator>
+      <dc:creator>Mingzhe Hu</dc:creator>
+      <dc:creator>Tao Yue</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Liping Han, Tingting Nie, Le Yu, Mingzhe Hu, Tao Yue
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Liping Han, Tingting Nie, Le Yu, Mingzhe Hu, Tao Yue<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00018">DOI 10.1109/saner67736.2026.00018</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00018</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Revealing Reversed Causal Effects in Bug-Fix Delays: A LiNGAM-Based Comparison Between OSS and Enterprise Systems</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00121</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00121</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Ryo Masuda</dc:creator>
+      <dc:creator>Takahiro Kinoshita</dc:creator>
+      <dc:creator>Hideyuki Kanuka</dc:creator>
+      <dc:creator>Sien Reeve O. Peralta</dc:creator>
+      <dc:creator>Hironori Washizaki</dc:creator>
+      <dc:creator>Masanari Kondo</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Ryo Masuda, Takahiro Kinoshita, Hideyuki Kanuka, Sien Reeve O. Peralta, Hironori Washizaki, Masanari Kondo
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ryo Masuda, Takahiro Kinoshita, Hideyuki Kanuka, Sien Reeve O. Peralta, Hironori Washizaki, Masanari Kondo<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00121">DOI 10.1109/saner67736.2026.00121</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00121</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Reusing Legacy Code in Wasm: Key Challenges of Compilation and Code Semantics Preservation</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00029</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00029</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Sara Baradaran</dc:creator>
+      <dc:creator>Liyan Huang</dc:creator>
+      <dc:creator>Mukund Raghothaman</dc:creator>
+      <dc:creator>Weihang Wang</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Sara Baradaran, Liyan Huang, Mukund Raghothaman, Weihang Wang
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sara Baradaran, Liyan Huang, Mukund Raghothaman, Weihang Wang<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00029">DOI 10.1109/saner67736.2026.00029</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00029</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Relocate and Emulate: Re-Hosting Android's Application Layer</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00053</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00053</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Thomas Sutter</dc:creator>
+      <dc:creator>Timo Kehrer</dc:creator>
+      <dc:creator>Bernhard Tellenbach</dc:creator>
+      <dc:creator>Marc Rennhard</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Thomas Sutter, Timo Kehrer, Bernhard Tellenbach, Marc Rennhard
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Thomas Sutter, Timo Kehrer, Bernhard Tellenbach, Marc Rennhard<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00053">DOI 10.1109/saner67736.2026.00053</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00053</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Question Answering for Multi-Release Systems: A Case Study at Ciena</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00120</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00120</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Parham Khamsepour</dc:creator>
+      <dc:creator>Mark Cole</dc:creator>
+      <dc:creator>Ish Ashraf</dc:creator>
+      <dc:creator>Sandeep Puri</dc:creator>
+      <dc:creator>Mehrdad Sabetzadeh</dc:creator>
+      <dc:creator>Shiva Nejati</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Parham Khamsepour, Mark Cole, Ish Ashraf, Sandeep Puri, Mehrdad Sabetzadeh, Shiva Nejati
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Parham Khamsepour, Mark Cole, Ish Ashraf, Sandeep Puri, Mehrdad Sabetzadeh, Shiva Nejati<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00120">DOI 10.1109/saner67736.2026.00120</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00120</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>QGMR: A New Quantum Mutation Testing Operator</title>
+      <link>https://doi.org/10.1109/saner-c67878.2026.00056</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner-c67878.2026.00056</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Sanskar Shah</dc:creator>
+      <dc:creator>Sangharatna Godboley</dc:creator>
+      <dc:creator>P. Radha Krishna</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Sanskar Shah, Sangharatna Godboley, P. Radha Krishna
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sanskar Shah, Sangharatna Godboley, P. Radha Krishna<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner-c67878.2026.00056">DOI 10.1109/saner-c67878.2026.00056</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner-c67878.2026.00056</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Prompt, Assert, Repeat: Test-Driven Prompting as a Quality Assurance Strategy for Code-Generating LLMs</title>
+      <link>https://doi.org/10.1109/saner-c67878.2026.00049</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner-c67878.2026.00049</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Brahma Reddy Korraprolu</dc:creator>
+      <dc:creator>Mohan Gangadhar Gudey</dc:creator>
+      <dc:creator>Y. Raghu Reddy</dc:creator>
+      <dc:creator>Dhiraj SM Varanasi</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Brahma Reddy Korraprolu, Mohan Gangadhar Gudey, Y. Raghu Reddy, Dhiraj SM Varanasi
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Brahma Reddy Korraprolu, Mohan Gangadhar Gudey, Y. Raghu Reddy, Dhiraj SM Varanasi<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner-c67878.2026.00049">DOI 10.1109/saner-c67878.2026.00049</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner-c67878.2026.00049</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Progressively Mitigating API Hallucination in LLM-Generated Code via Knowledge Graph Reasoning</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00086</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00086</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Yuxuan Li</dc:creator>
+      <dc:creator>Zexiong Ma</dc:creator>
+      <dc:creator>Yanzhen Zou</dc:creator>
+      <dc:creator>Yue Wang</dc:creator>
+      <dc:creator>Lihan Yang</dc:creator>
+      <dc:creator>Bing Xie</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Yuxuan Li, Zexiong Ma, Yanzhen Zou, Yue Wang, Lihan Yang, Bing Xie
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yuxuan Li, Zexiong Ma, Yanzhen Zou, Yue Wang, Lihan Yang, Bing Xie<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00086">DOI 10.1109/saner67736.2026.00086</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00086</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Programming Language Confusion: When Code LLMs Can't Keep Their Languages Straight</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00087</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00087</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Micheline Bénédicte Moumoula</dc:creator>
+      <dc:creator>Serge Lionel Nikiema</dc:creator>
+      <dc:creator>Abdoul Kader Kaboré</dc:creator>
+      <dc:creator>Jacques Klein</dc:creator>
+      <dc:creator>Tegawendé F. Bissyandé</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Micheline Bénédicte Moumoula, Serge Lionel Nikiema, Abdoul Kader Kaboré, Jacques Klein, Tegawendé F. Bissyandé
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Micheline Bénédicte Moumoula, Serge Lionel Nikiema, Abdoul Kader Kaboré, Jacques Klein, Tegawendé F. Bissyandé<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00087">DOI 10.1109/saner67736.2026.00087</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00087</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ProfRCA: LLM-Enabled Fine-Grained Root Cause Analysis with Continuous Profiling Data</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00111</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00111</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Siyuan Ye</dc:creator>
+      <dc:creator>Gou Tan</dc:creator>
+      <dc:creator>Wanqi Yang</dc:creator>
+      <dc:creator>Pengfei Chen</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Siyuan Ye, Gou Tan, Wanqi Yang, Pengfei Chen
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Siyuan Ye, Gou Tan, Wanqi Yang, Pengfei Chen<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00111">DOI 10.1109/saner67736.2026.00111</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00111</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Preserving Concurrency-Revealing Seeds in Fuzzing of Concurrent Programs via Tuple-Based Coverage Evaluation</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00096</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00096</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Junjie Huang</dc:creator>
+      <dc:creator>Cheng Wen</dc:creator>
+      <dc:creator>Jie Su</dc:creator>
+      <dc:creator>Zhiwu Xu</dc:creator>
+      <dc:creator>Bin Yu</dc:creator>
+      <dc:creator>Shengchao Qin</dc:creator>
+      <dc:creator>Cong Tian</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Junjie Huang, Cheng Wen, Jie Su, Zhiwu Xu, Bin Yu, Shengchao Qin, Cong Tian
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Junjie Huang, Cheng Wen, Jie Su, Zhiwu Xu, Bin Yu, Shengchao Qin, Cong Tian<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00096">DOI 10.1109/saner67736.2026.00096</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00096</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>PRECOG: Pull Request Prioritization and Visualization</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00122</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00122</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Hugo Raskin</dc:creator>
+      <dc:creator>Xavier Devroey</dc:creator>
+      <dc:creator>Benoît Vanderose</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Hugo Raskin, Xavier Devroey, Benoît Vanderose
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hugo Raskin, Xavier Devroey, Benoît Vanderose<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00122">DOI 10.1109/saner67736.2026.00122</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00122</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>PPTAMη: Energy Aware CI/CD Pipeline for Container Based Applications</title>
+      <link>https://doi.org/10.1109/saner-c67878.2026.00035</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner-c67878.2026.00035</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Alessandro Aneggi</dc:creator>
+      <dc:creator>Xiaozhou Li</dc:creator>
+      <dc:creator>Andrea Janes</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Alessandro Aneggi, Xiaozhou Li, Andrea Janes
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Alessandro Aneggi, Xiaozhou Li, Andrea Janes<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner-c67878.2026.00035">DOI 10.1109/saner-c67878.2026.00035</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner-c67878.2026.00035</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Power Assumptions Matter: Evaluating End-User Laptop Energy Models for Sustainability Reporting of Browser-Based Web Services</title>
+      <link>https://doi.org/10.1109/saner-c67878.2026.00031</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner-c67878.2026.00031</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Maja H. Kirkeby</dc:creator>
+      <dc:creator>Timmie M. R. Lagermann</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Maja H. Kirkeby, Timmie M. R. Lagermann
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Maja H. Kirkeby, Timmie M. R. Lagermann<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner-c67878.2026.00031">DOI 10.1109/saner-c67878.2026.00031</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner-c67878.2026.00031</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Policy-as-Code in the Wild: A Taxonomy and Dataset for Open Policy Agent from Github</title>
+      <link>https://doi.org/10.1109/saner-c67878.2026.00038</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner-c67878.2026.00038</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Cal Önal</dc:creator>
+      <dc:creator>Indika Kumara</dc:creator>
+      <dc:creator>Filippo Scaramuzza</dc:creator>
+      <dc:creator>Marco Tonnarelli</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Cal Önal, Indika Kumara, Filippo Scaramuzza, Marco Tonnarelli
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Cal Önal, Indika Kumara, Filippo Scaramuzza, Marco Tonnarelli<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner-c67878.2026.00038">DOI 10.1109/saner-c67878.2026.00038</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner-c67878.2026.00038</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>PiCo: Privacy-Preserving Code Sanitization for Cloud-Based LLMs</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00040</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00040</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Xinyuan Zhang</dc:creator>
+      <dc:creator>Yuhong Nan</dc:creator>
+      <dc:creator>Jiequan Zheng</dc:creator>
+      <dc:creator>Jiangrong Wu</dc:creator>
+      <dc:creator>Yixi Lin</dc:creator>
+      <dc:creator>Zibin Zheng</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Xinyuan Zhang, Yuhong Nan, Jiequan Zheng, Jiangrong Wu, Yixi Lin, Zibin Zheng
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xinyuan Zhang, Yuhong Nan, Jiequan Zheng, Jiangrong Wu, Yixi Lin, Zibin Zheng<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00040">DOI 10.1109/saner67736.2026.00040</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00040</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Persistent Human Feedback, LLMs, and Static Analyzers for Secure Code Generation and Vulnerability Detection</title>
+      <link>https://doi.org/10.1109/saner-c67878.2026.00042</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner-c67878.2026.00042</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Ehsan Firouzi</dc:creator>
+      <dc:creator>Mohammad Ghafari</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Ehsan Firouzi, Mohammad Ghafari
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ehsan Firouzi, Mohammad Ghafari<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner-c67878.2026.00042">DOI 10.1109/saner-c67878.2026.00042</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner-c67878.2026.00042</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Path-Optimal Symbolic Execution of Heap-Manipulating Programs</title>
+      <link>https://doi.org/10.1109/saner67736.2026.00112</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/saner67736.2026.00112</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-03-17</dc:date>
+      <dc:creator>Pietro Braione</dc:creator>
+      <dc:creator>Giovanni Denaro</dc:creator>
+      <dc:creator>Luca Guglielmo</dc:creator>
+      <category>International Conference on Software Analysis, Evolution and Reengineering</category>
+      <description>Authors: Pietro Braione, Giovanni Denaro, Luca Guglielmo
+International Conference on Software Analysis, Evolution and Reengineering — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Pietro Braione, Giovanni Denaro, Luca Guglielmo<br/><strong>Venue:</strong> International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/saner67736.2026.00112">DOI 10.1109/saner67736.2026.00112</a></p>]]></content:encoded>
+      <prism:doi>10.1109/saner67736.2026.00112</prism:doi>
+      <sec:venue>International Conference on Software Analysis, Evolution and Reengineering</sec:venue>
+      <sec:acronym>SANER</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+  </channel>
+</rss>

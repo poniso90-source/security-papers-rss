@@ -1,0 +1,1398 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ACM Workshop on Security and Privacy Analytics (SPMA) — Research Papers</title>
+    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <description>Individual research papers from ACM Workshop on Security and Privacy Analytics (a security/systems/software research workshop), aggregated by the Security Research Papers aggregator.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/spma.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>When Documented APIs Expose Identifiers: Measuring Unauthenticated SSH Key Metadata in Self-Managed GitLab</title>
+      <link>https://doi.org/10.1145/3806007.3810969</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3806007.3810969</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Philipp Schubaur</dc:creator>
+      <dc:creator>Peter Knauer</dc:creator>
+      <dc:creator>Philipp Schloyer</dc:creator>
+      <dc:creator>Dominik Merli</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Philipp Schubaur, Peter Knauer, Philipp Schloyer, Dominik Merli
+ACM Workshop on Security and Privacy Analytics — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Philipp Schubaur, Peter Knauer, Philipp Schloyer, Dominik Merli<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3806007.3810969">DOI 10.1145/3806007.3810969</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3806007.3810969</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TOSSS: A CVE-based Software Security Benchmark for Large Language Models</title>
+      <link>https://doi.org/10.1145/3806007.3810968</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3806007.3810968</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Marc Damie</dc:creator>
+      <dc:creator>Murat Bilgehan Ertan</dc:creator>
+      <dc:creator>Domenico Essoussi</dc:creator>
+      <dc:creator>Angela Makhanu</dc:creator>
+      <dc:creator>Gaetan Peter</dc:creator>
+      <dc:creator>Roos Wensveen</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Marc Damie, Murat Bilgehan Ertan, Domenico Essoussi, Angela Makhanu, Gaetan Peter, Roos Wensveen
+ACM Workshop on Security and Privacy Analytics — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Marc Damie, Murat Bilgehan Ertan, Domenico Essoussi, Angela Makhanu, Gaetan Peter, Roos Wensveen<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3806007.3810968">DOI 10.1145/3806007.3810968</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3806007.3810968</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>STALKER: Composed Quasi-Identifiers and LLM-Amplified Behavioral Leakage in Anonymized Marketplace Data</title>
+      <link>https://doi.org/10.1145/3806007.3810967</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3806007.3810967</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Anastasiya Dmytryk</dc:creator>
+      <dc:creator>Sami El Yaagoubi</dc:creator>
+      <dc:creator>Lucas Batista</dc:creator>
+      <dc:creator>Philipp Kouterguine</dc:creator>
+      <dc:creator>Samuel Gerken</dc:creator>
+      <dc:creator>Abdulaziz Alhamadani</dc:creator>
+      <dc:creator>Karim Elish</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Anastasiya Dmytryk, Sami El Yaagoubi, Lucas Batista, Philipp Kouterguine, Samuel Gerken, Abdulaziz Alhamadani, Karim Elish
+ACM Workshop on Security and Privacy Analytics — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Anastasiya Dmytryk, Sami El Yaagoubi, Lucas Batista, Philipp Kouterguine, Samuel Gerken, Abdulaziz Alhamadani, Karim Elish<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3806007.3810967">DOI 10.1145/3806007.3810967</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3806007.3810967</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Robust Ensemble of Selectively Strengthened and Augmented Predictors</title>
+      <link>https://doi.org/10.1145/3806007.3810966</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3806007.3810966</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Parsa Memarzadehsaghezi</dc:creator>
+      <dc:creator>Zahra Hashemi</dc:creator>
+      <dc:creator>Pooria Madani</dc:creator>
+      <dc:creator>Mehran Ebrahimi</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Parsa Memarzadehsaghezi, Zahra Hashemi, Pooria Madani, Mehran Ebrahimi
+ACM Workshop on Security and Privacy Analytics — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Parsa Memarzadehsaghezi, Zahra Hashemi, Pooria Madani, Mehran Ebrahimi<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3806007.3810966">DOI 10.1145/3806007.3810966</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3806007.3810966</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>RiskCast: Proactive Behavioral Risk Forecasting Across Multi-Modal Security Streams</title>
+      <link>https://doi.org/10.1145/3806007.3810965</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3806007.3810965</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Shajina Anand</dc:creator>
+      <dc:creator>Marco A. Ponce</dc:creator>
+      <dc:creator>Darin A. Duong</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Shajina Anand, Marco A. Ponce, Darin A. Duong
+ACM Workshop on Security and Privacy Analytics — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shajina Anand, Marco A. Ponce, Darin A. Duong<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3806007.3810965">DOI 10.1145/3806007.3810965</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3806007.3810965</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Private Machine Learning via Multi-Party Computation</title>
+      <link>https://doi.org/10.1145/3806007.3810964</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3806007.3810964</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Thomas Schneider</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Thomas Schneider
+ACM Workshop on Security and Privacy Analytics — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Thomas Schneider<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3806007.3810964">DOI 10.1145/3806007.3810964</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3806007.3810964</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Patient Privacy in Differentially Private Diagnostic Models</title>
+      <link>https://doi.org/10.1145/3806007.3810963</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3806007.3810963</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Priit Järv</dc:creator>
+      <dc:creator>Tapio Pahikkala</dc:creator>
+      <dc:creator>Antti Airola</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Priit Järv, Tapio Pahikkala, Antti Airola
+ACM Workshop on Security and Privacy Analytics — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Priit Järv, Tapio Pahikkala, Antti Airola<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3806007.3810963">DOI 10.1145/3806007.3810963</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3806007.3810963</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Measuring the Security of LLM Applications: A Taxonomy and Empirical Evaluation of Attacks and Defense Tools</title>
+      <link>https://doi.org/10.1145/3806007.3810962</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3806007.3810962</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Aymen Dia Eddine Berini</dc:creator>
+      <dc:creator>Norziana Jamil</dc:creator>
+      <dc:creator>Abderrahmane Lakas</dc:creator>
+      <dc:creator>Leila Ismail</dc:creator>
+      <dc:creator>Mohamed Amine Ferrag</dc:creator>
+      <dc:creator>Kwok-Yan Lam</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Aymen Dia Eddine Berini, Norziana Jamil, Abderrahmane Lakas, Leila Ismail, Mohamed Amine Ferrag, Kwok-Yan Lam
+ACM Workshop on Security and Privacy Analytics — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Aymen Dia Eddine Berini, Norziana Jamil, Abderrahmane Lakas, Leila Ismail, Mohamed Amine Ferrag, Kwok-Yan Lam<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3806007.3810962">DOI 10.1145/3806007.3810962</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3806007.3810962</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MCP-SecLint: An Open-Source Static Analyzer for Detecting Vulnerabilities in LLM Tool Integrations</title>
+      <link>https://doi.org/10.1145/3806007.3810961</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3806007.3810961</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Alfonso Pedro Ridao</dc:creator>
+      <dc:creator>Melissa Safari</dc:creator>
+      <dc:creator>Zachary Kang</dc:creator>
+      <dc:creator>Nicola Dragoni</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Alfonso Pedro Ridao, Melissa Safari, Zachary Kang, Nicola Dragoni
+ACM Workshop on Security and Privacy Analytics — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Alfonso Pedro Ridao, Melissa Safari, Zachary Kang, Nicola Dragoni<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3806007.3810961">DOI 10.1145/3806007.3810961</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3806007.3810961</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>LAPS: LLM-based ABAC Policy Synthesis from Unstructured Text</title>
+      <link>https://doi.org/10.1145/3806007.3810960</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3806007.3810960</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Pratik Sonune</dc:creator>
+      <dc:creator>Ritwik Rai</dc:creator>
+      <dc:creator>Shamik Sural</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Pratik Sonune, Ritwik Rai, Shamik Sural
+ACM Workshop on Security and Privacy Analytics — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Pratik Sonune, Ritwik Rai, Shamik Sural<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3806007.3810960">DOI 10.1145/3806007.3810960</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3806007.3810960</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Dynamic Taint Analysis for the Detection of Sensitive Data Leaks</title>
+      <link>https://doi.org/10.1145/3806007.3810959</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3806007.3810959</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Amadou Kabiné Traore</dc:creator>
+      <dc:creator>Fehmi Jaafar</dc:creator>
+      <dc:creator>Sylvain Hallé</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Amadou Kabiné Traore, Fehmi Jaafar, Sylvain Hallé
+ACM Workshop on Security and Privacy Analytics — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Amadou Kabiné Traore, Fehmi Jaafar, Sylvain Hallé<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3806007.3810959">DOI 10.1145/3806007.3810959</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3806007.3810959</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Adversarial Attacks on Locally Private Graph Neural Networks</title>
+      <link>https://doi.org/10.1145/3806007.3810958</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3806007.3810958</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Matta Varun</dc:creator>
+      <dc:creator>Ajay Kumar Dhakar</dc:creator>
+      <dc:creator>Shamik Sural</dc:creator>
+      <dc:creator>Yuan Hong</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Matta Varun, Ajay Kumar Dhakar, Shamik Sural, Yuan Hong
+ACM Workshop on Security and Privacy Analytics — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Matta Varun, Ajay Kumar Dhakar, Shamik Sural, Yuan Hong<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3806007.3810958">DOI 10.1145/3806007.3810958</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3806007.3810958</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A Case Study on the Impact of Anonymization Along the RAG Pipeline</title>
+      <link>https://doi.org/10.1145/3806007.3810957</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3806007.3810957</guid>
+      <pubDate>Mon, 22 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-22</dc:date>
+      <dc:creator>Andreea-Elena Bodea</dc:creator>
+      <dc:creator>Stephen Meisenbacher</dc:creator>
+      <dc:creator>Florian Matthes</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Andreea-Elena Bodea, Stephen Meisenbacher, Florian Matthes
+ACM Workshop on Security and Privacy Analytics — 2026 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Andreea-Elena Bodea, Stephen Meisenbacher, Florian Matthes<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3806007.3810957">DOI 10.1145/3806007.3810957</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3806007.3810957</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Sparse Moving Averages for Lifelong Open-Ended Probabilistic Prediction</title>
+      <link>https://doi.org/10.1145/3716815.3729019</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3716815.3729019</guid>
+      <pubDate>Wed, 04 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-04</dc:date>
+      <dc:creator>Omid Madani</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Omid Madani
+ACM Workshop on Security and Privacy Analytics — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Omid Madani<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3716815.3729019">DOI 10.1145/3716815.3729019</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3716815.3729019</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Secure and attack-resilient Release of Timed Information using Blockchains</title>
+      <link>https://doi.org/10.1145/3716815.3729015</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3716815.3729015</guid>
+      <pubDate>Wed, 04 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-04</dc:date>
+      <dc:creator>Balaji Palanisamy</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Balaji Palanisamy
+ACM Workshop on Security and Privacy Analytics — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Balaji Palanisamy<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3716815.3729015">DOI 10.1145/3716815.3729015</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3716815.3729015</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Real-time Analytics for APT Detection and Threat Hunting Using Cyber-threat Intelligence and Provenance Graphs</title>
+      <link>https://doi.org/10.1145/3716815.3729016</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3716815.3729016</guid>
+      <pubDate>Wed, 04 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-04</dc:date>
+      <dc:creator>V.N. Venkatakrishnan</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: V.N. Venkatakrishnan
+ACM Workshop on Security and Privacy Analytics — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> V.N. Venkatakrishnan<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3716815.3729016">DOI 10.1145/3716815.3729016</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3716815.3729016</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Privacy Risks and Protections in 2021 Texas State Abortion Data</title>
+      <link>https://doi.org/10.1145/3716815.3729017</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3716815.3729017</guid>
+      <pubDate>Wed, 04 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-04</dc:date>
+      <dc:creator>Varoon Bashyakarla</dc:creator>
+      <dc:creator>Prem Radhakrishnan</dc:creator>
+      <dc:creator>Katelynn Hernandez</dc:creator>
+      <dc:creator>Alex Hlavka</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Varoon Bashyakarla, Prem Radhakrishnan, Katelynn Hernandez, Alex Hlavka
+ACM Workshop on Security and Privacy Analytics — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Varoon Bashyakarla, Prem Radhakrishnan, Katelynn Hernandez, Alex Hlavka<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3716815.3729017">DOI 10.1145/3716815.3729017</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3716815.3729017</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Poisoning Attacks against Quantile L1 Regression in CPS Anomaly Detection Frameworks</title>
+      <link>https://doi.org/10.1145/3716815.3729009</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3716815.3729009</guid>
+      <pubDate>Wed, 04 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-04</dc:date>
+      <dc:creator>Mohammad Jaminur Islam</dc:creator>
+      <dc:creator>Richard T. Meyer</dc:creator>
+      <dc:creator>Shameek Bhattacharjee</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Mohammad Jaminur Islam, Richard T. Meyer, Shameek Bhattacharjee
+ACM Workshop on Security and Privacy Analytics — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mohammad Jaminur Islam, Richard T. Meyer, Shameek Bhattacharjee<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3716815.3729009">DOI 10.1145/3716815.3729009</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3716815.3729009</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>LLMs Under Attack: Understanding the Adversarial Mindset</title>
+      <link>https://doi.org/10.1145/3716815.3729018</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3716815.3729018</guid>
+      <pubDate>Wed, 04 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-04</dc:date>
+      <dc:creator>Bryan E. Tuck</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Bryan E. Tuck
+ACM Workshop on Security and Privacy Analytics — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Bryan E. Tuck<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3716815.3729018">DOI 10.1145/3716815.3729018</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3716815.3729018</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Generative AI vs. Human Deception: A Comparative Analysis of ChatGPT, Gemini, and Human-Generated Disinformation</title>
+      <link>https://doi.org/10.1145/3716815.3729013</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3716815.3729013</guid>
+      <pubDate>Wed, 04 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-04</dc:date>
+      <dc:creator>Christopher Mason</dc:creator>
+      <dc:creator>Ahmed Aleroud</dc:creator>
+      <dc:creator>Abdullah Melhem</dc:creator>
+      <dc:creator>Zain Halloush</dc:creator>
+      <dc:creator>Jason A. Williams</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Christopher Mason, Ahmed Aleroud, Abdullah Melhem, Zain Halloush, Jason A. Williams
+ACM Workshop on Security and Privacy Analytics — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Christopher Mason, Ahmed Aleroud, Abdullah Melhem, Zain Halloush, Jason A. Williams<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3716815.3729013">DOI 10.1145/3716815.3729013</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3716815.3729013</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Exploring Prompt Patterns for Effective Vulnerability Repair in Real-World Code by Large Language Models</title>
+      <link>https://doi.org/10.1145/3716815.3729010</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3716815.3729010</guid>
+      <pubDate>Wed, 04 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-04</dc:date>
+      <dc:creator>Yining Luo</dc:creator>
+      <dc:creator>Baobao Li</dc:creator>
+      <dc:creator>Anoop Singhal</dc:creator>
+      <dc:creator>Peiyu Tseng</dc:creator>
+      <dc:creator>Lan Zhang</dc:creator>
+      <dc:creator>Qingtian Zou</dc:creator>
+      <dc:creator>Xiaoyan Sun</dc:creator>
+      <dc:creator>Peng Liu</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Yining Luo, Baobao Li, Anoop Singhal, Peiyu Tseng, Lan Zhang, Qingtian Zou, Xiaoyan Sun, Peng Liu
+ACM Workshop on Security and Privacy Analytics — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yining Luo, Baobao Li, Anoop Singhal, Peiyu Tseng, Lan Zhang, Qingtian Zou, Xiaoyan Sun, Peng Liu<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3716815.3729010">DOI 10.1145/3716815.3729010</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3716815.3729010</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Enhancing Security Insights with KnowGen-RAG: Combining Knowledge Graphs, LLMs, and Multimodal Interpretability</title>
+      <link>https://doi.org/10.1145/3716815.3729012</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3716815.3729012</guid>
+      <pubDate>Wed, 04 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-04</dc:date>
+      <dc:creator>Arnav Nishith Sharma</dc:creator>
+      <dc:creator>Khandakar Ashrafi Akbar</dc:creator>
+      <dc:creator>Bhavani Thuraisingham</dc:creator>
+      <dc:creator>Latifur Khan</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Arnav Nishith Sharma, Khandakar Ashrafi Akbar, Bhavani Thuraisingham, Latifur Khan
+ACM Workshop on Security and Privacy Analytics — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Arnav Nishith Sharma, Khandakar Ashrafi Akbar, Bhavani Thuraisingham, Latifur Khan<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3716815.3729012">DOI 10.1145/3716815.3729012</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3716815.3729012</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Analyzing Security &amp; Privacy (S&amp;P) Labels For AI Integrated Social Robots: A Novel User Assessment Based Research Study</title>
+      <link>https://doi.org/10.1145/3716815.3729014</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3716815.3729014</guid>
+      <pubDate>Wed, 04 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-04</dc:date>
+      <dc:creator>Ezra Faith</dc:creator>
+      <dc:creator>Ankur Chattopadhyay</dc:creator>
+      <dc:creator>Mohammad Azhar</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Ezra Faith, Ankur Chattopadhyay, Mohammad Azhar
+ACM Workshop on Security and Privacy Analytics — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ezra Faith, Ankur Chattopadhyay, Mohammad Azhar<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3716815.3729014">DOI 10.1145/3716815.3729014</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3716815.3729014</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A Framework for Cryptographic Verifiability of End-to-End AI Pipelines</title>
+      <link>https://doi.org/10.1145/3716815.3729011</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3716815.3729011</guid>
+      <pubDate>Wed, 04 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-04</dc:date>
+      <dc:creator>Kar Balan</dc:creator>
+      <dc:creator>Robert Learney</dc:creator>
+      <dc:creator>Tim Wood</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Kar Balan, Robert Learney, Tim Wood
+ACM Workshop on Security and Privacy Analytics — 2025 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kar Balan, Robert Learney, Tim Wood<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3716815.3729011">DOI 10.1145/3716815.3729011</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3716815.3729011</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Transformer-based Language Models and Homomorphic Encryption: An Intersection with BERT-tiny</title>
+      <link>https://doi.org/10.1145/3643651.3659893</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3643651.3659893</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Lorenzo Rovida</dc:creator>
+      <dc:creator>Alberto Leporati</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Lorenzo Rovida, Alberto Leporati
+ACM Workshop on Security and Privacy Analytics — 2024 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Lorenzo Rovida, Alberto Leporati<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2024, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3643651.3659893">DOI 10.1145/3643651.3659893</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3643651.3659893</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Review of Existing Methods for Generating and Detecting Fake and Partially Fake Audio</title>
+      <link>https://doi.org/10.1145/3643651.3659894</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3643651.3659894</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Abdulazeez Alali</dc:creator>
+      <dc:creator>George Theodorakopoulos</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Abdulazeez Alali, George Theodorakopoulos
+ACM Workshop on Security and Privacy Analytics — 2024 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Abdulazeez Alali, George Theodorakopoulos<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2024, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3643651.3659894">DOI 10.1145/3643651.3659894</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3643651.3659894</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Privacy-Enhancing Technologies for AI Systems: A Tutorial</title>
+      <link>https://doi.org/10.1145/3643651.3659889</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3643651.3659889</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Liv Galliker d'Aliberti</dc:creator>
+      <dc:creator>Evan Gronberg</dc:creator>
+      <dc:creator>Joseph Kovba</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Liv Galliker d'Aliberti, Evan Gronberg, Joseph Kovba
+ACM Workshop on Security and Privacy Analytics — 2024 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Liv Galliker d'Aliberti, Evan Gronberg, Joseph Kovba<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2024, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3643651.3659889">DOI 10.1145/3643651.3659889</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3643651.3659889</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Modeling and Security Analysis of Attacks on Machine Learning Systems</title>
+      <link>https://doi.org/10.1145/3643651.3659899</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3643651.3659899</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Anoop Singhal</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Anoop Singhal
+ACM Workshop on Security and Privacy Analytics — 2024 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Anoop Singhal<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2024, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3643651.3659899">DOI 10.1145/3643651.3659899</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3643651.3659899</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Machine Learning Training on Encrypted Data with TFHE</title>
+      <link>https://doi.org/10.1145/3643651.3659891</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3643651.3659891</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Luis Montero</dc:creator>
+      <dc:creator>Jordan Frery</dc:creator>
+      <dc:creator>Celia Kherfallah</dc:creator>
+      <dc:creator>Roman Bredehoft</dc:creator>
+      <dc:creator>Andrei Stoian</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Luis Montero, Jordan Frery, Celia Kherfallah, Roman Bredehoft, Andrei Stoian
+ACM Workshop on Security and Privacy Analytics — 2024 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Luis Montero, Jordan Frery, Celia Kherfallah, Roman Bredehoft, Andrei Stoian<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2024, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3643651.3659891">DOI 10.1145/3643651.3659891</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3643651.3659891</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>LLMs for Explainable Few-shot Deception Detection</title>
+      <link>https://doi.org/10.1145/3643651.3659898</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3643651.3659898</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Dainis Boumber</dc:creator>
+      <dc:creator>Bryan E. Tuck</dc:creator>
+      <dc:creator>Rakesh M. Verma</dc:creator>
+      <dc:creator>Fatima Zahra Qachfar</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Dainis Boumber, Bryan E. Tuck, Rakesh M. Verma, Fatima Zahra Qachfar
+ACM Workshop on Security and Privacy Analytics — 2024 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Dainis Boumber, Bryan E. Tuck, Rakesh M. Verma, Fatima Zahra Qachfar<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2024, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3643651.3659898">DOI 10.1145/3643651.3659898</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3643651.3659898</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Legally Binding but Unfair? Towards Assessing Fairness of Privacy Policies</title>
+      <link>https://doi.org/10.1145/3643651.3659890</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3643651.3659890</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Vincent Freiberger</dc:creator>
+      <dc:creator>Erik Buchmann</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Vincent Freiberger, Erik Buchmann
+ACM Workshop on Security and Privacy Analytics — 2024 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Vincent Freiberger, Erik Buchmann<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2024, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3643651.3659890">DOI 10.1145/3643651.3659890</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3643651.3659890</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Evaluating Large Language Models for Real-World Vulnerability Repair in C/C++ Code</title>
+      <link>https://doi.org/10.1145/3643651.3659892</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3643651.3659892</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Lan Zhang</dc:creator>
+      <dc:creator>Qingtian Zou</dc:creator>
+      <dc:creator>Anoop Singhal</dc:creator>
+      <dc:creator>Xiaoyan Sun</dc:creator>
+      <dc:creator>Peng Liu</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Lan Zhang, Qingtian Zou, Anoop Singhal, Xiaoyan Sun, Peng Liu
+ACM Workshop on Security and Privacy Analytics — 2024 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Lan Zhang, Qingtian Zou, Anoop Singhal, Xiaoyan Sun, Peng Liu<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2024, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3643651.3659892">DOI 10.1145/3643651.3659892</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3643651.3659892</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Domain Independent Deception Detection: Feature Sets, LIWC Efficacy, and Synthetic Data Challenges</title>
+      <link>https://doi.org/10.1145/3643651.3659895</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3643651.3659895</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Casey Hanks</dc:creator>
+      <dc:creator>Shanina Ko</dc:creator>
+      <dc:creator>Emily Nguyen</dc:creator>
+      <dc:creator>Rakesh M. Verma</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Casey Hanks, Shanina Ko, Emily Nguyen, Rakesh M. Verma
+ACM Workshop on Security and Privacy Analytics — 2024 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Casey Hanks, Shanina Ko, Emily Nguyen, Rakesh M. Verma<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2024, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3643651.3659895">DOI 10.1145/3643651.3659895</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3643651.3659895</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>1-Diffractor: Efficient and Utility-Preserving Text Obfuscation Leveraging Word-Level Metric Differential Privacy</title>
+      <link>https://doi.org/10.1145/3643651.3659896</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3643651.3659896</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Stephen Meisenbacher</dc:creator>
+      <dc:creator>Maulik Chevli</dc:creator>
+      <dc:creator>Florian Matthes</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Stephen Meisenbacher, Maulik Chevli, Florian Matthes
+ACM Workshop on Security and Privacy Analytics — 2024 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Stephen Meisenbacher, Maulik Chevli, Florian Matthes<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2024, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3643651.3659896">DOI 10.1145/3643651.3659896</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3643651.3659896</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Privacy-preserving Deep-learning Models for Fingerprint Data using Differential Privacy</title>
+      <link>https://doi.org/10.1145/3579987.3586568</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3579987.3586568</guid>
+      <pubDate>Mon, 24 Apr 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-04-24</dc:date>
+      <dc:creator>Maryam Mohammadi</dc:creator>
+      <dc:creator>Farida Sabry</dc:creator>
+      <dc:creator>Wadha Labda</dc:creator>
+      <dc:creator>Qutaibah Malluhi</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Maryam Mohammadi, Farida Sabry, Wadha Labda, Qutaibah Malluhi
+ACM Workshop on Security and Privacy Analytics — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Maryam Mohammadi, Farida Sabry, Wadha Labda, Qutaibah Malluhi<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3579987.3586568">DOI 10.1145/3579987.3586568</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3579987.3586568</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Ontology-based Evaluation of ABAC Policies for Inter-Organizational Resource Sharing</title>
+      <link>https://doi.org/10.1145/3579987.3586572</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3579987.3586572</guid>
+      <pubDate>Mon, 24 Apr 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-04-24</dc:date>
+      <dc:creator>Tushar Gupta</dc:creator>
+      <dc:creator>Shamik Sural</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Tushar Gupta, Shamik Sural
+ACM Workshop on Security and Privacy Analytics — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tushar Gupta, Shamik Sural<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3579987.3586572">DOI 10.1145/3579987.3586572</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3579987.3586572</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Mitigating Social Media Privacy Concerns - A Comprehensive Study</title>
+      <link>https://doi.org/10.1145/3579987.3586565</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3579987.3586565</guid>
+      <pubDate>Mon, 24 Apr 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-04-24</dc:date>
+      <dc:creator>Jeremy McHatton</dc:creator>
+      <dc:creator>Kambiz Ghazinour</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Jeremy McHatton, Kambiz Ghazinour
+ACM Workshop on Security and Privacy Analytics — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jeremy McHatton, Kambiz Ghazinour<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3579987.3586565">DOI 10.1145/3579987.3586565</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3579987.3586565</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Improving Application Artifact Inference Using Matched Sector Adjacency Weighting</title>
+      <link>https://doi.org/10.1145/3579987.3586573</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3579987.3586573</guid>
+      <pubDate>Mon, 24 Apr 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-04-24</dc:date>
+      <dc:creator>Oluwaseun Adegbehingbe</dc:creator>
+      <dc:creator>James H. Jones</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Oluwaseun Adegbehingbe, James H. Jones
+ACM Workshop on Security and Privacy Analytics — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Oluwaseun Adegbehingbe, James H. Jones<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3579987.3586573">DOI 10.1145/3579987.3586573</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3579987.3586573</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Disclosure of Multiple "Patient Characteristics" Format Statistics leaks Quasi-identifier Linkage</title>
+      <link>https://doi.org/10.1145/3579987.3586571</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3579987.3586571</guid>
+      <pubDate>Mon, 24 Apr 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-04-24</dc:date>
+      <dc:creator>Kenta Kitamura</dc:creator>
+      <dc:creator>Mhd Irvan</dc:creator>
+      <dc:creator>Rie Shigetomi Yamaguchi</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Kenta Kitamura, Mhd Irvan, Rie Shigetomi Yamaguchi
+ACM Workshop on Security and Privacy Analytics — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kenta Kitamura, Mhd Irvan, Rie Shigetomi Yamaguchi<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3579987.3586571">DOI 10.1145/3579987.3586571</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3579987.3586571</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Detecting Online Grooming By Simple Contrastive Chat Embeddings</title>
+      <link>https://doi.org/10.1145/3579987.3586564</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3579987.3586564</guid>
+      <pubDate>Mon, 24 Apr 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-04-24</dc:date>
+      <dc:creator>Parisa Rezaee Borj</dc:creator>
+      <dc:creator>Kiran Raja</dc:creator>
+      <dc:creator>Patrick Bours</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Parisa Rezaee Borj, Kiran Raja, Patrick Bours
+ACM Workshop on Security and Privacy Analytics — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Parisa Rezaee Borj, Kiran Raja, Patrick Bours<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3579987.3586564">DOI 10.1145/3579987.3586564</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3579987.3586564</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Deepfake Detection</title>
+      <link>https://doi.org/10.1145/3579987.3586562</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3579987.3586562</guid>
+      <pubDate>Mon, 24 Apr 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-04-24</dc:date>
+      <dc:creator>Md Shohel Rana</dc:creator>
+      <dc:creator>Andrew H. Sung</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Md Shohel Rana, Andrew H. Sung
+ACM Workshop on Security and Privacy Analytics — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Md Shohel Rana, Andrew H. Sung<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3579987.3586562">DOI 10.1145/3579987.3586562</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3579987.3586562</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Curbing Ghost Worker Fraud In Developing Countries Using Consortium Blockchain</title>
+      <link>https://doi.org/10.1145/3579987.3586569</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3579987.3586569</guid>
+      <pubDate>Mon, 24 Apr 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-04-24</dc:date>
+      <dc:creator>Musa Ibrahim Bello</dc:creator>
+      <dc:creator>Daniel R. Thomas</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Musa Ibrahim Bello, Daniel R. Thomas
+ACM Workshop on Security and Privacy Analytics — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Musa Ibrahim Bello, Daniel R. Thomas<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3579987.3586569">DOI 10.1145/3579987.3586569</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3579987.3586569</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Continuous Group Key Agreement with Flexible Authorization and Its Applications</title>
+      <link>https://doi.org/10.1145/3579987.3586570</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3579987.3586570</guid>
+      <pubDate>Mon, 24 Apr 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-04-24</dc:date>
+      <dc:creator>Kaisei Kajita</dc:creator>
+      <dc:creator>Keita Emura</dc:creator>
+      <dc:creator>Kazuto Ogawa</dc:creator>
+      <dc:creator>Ryo Nojima</dc:creator>
+      <dc:creator>Go Ohtake</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Kaisei Kajita, Keita Emura, Kazuto Ogawa, Ryo Nojima, Go Ohtake
+ACM Workshop on Security and Privacy Analytics — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kaisei Kajita, Keita Emura, Kazuto Ogawa, Ryo Nojima, Go Ohtake<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3579987.3586570">DOI 10.1145/3579987.3586570</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3579987.3586570</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Adversarial Robustness of Phishing Email Detection Models</title>
+      <link>https://doi.org/10.1145/3579987.3586567</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3579987.3586567</guid>
+      <pubDate>Mon, 24 Apr 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-04-24</dc:date>
+      <dc:creator>Parisa Mehdi Gholampour</dc:creator>
+      <dc:creator>Rakesh M. Verma</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Parisa Mehdi Gholampour, Rakesh M. Verma
+ACM Workshop on Security and Privacy Analytics — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Parisa Mehdi Gholampour, Rakesh M. Verma<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3579987.3586567">DOI 10.1145/3579987.3586567</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3579987.3586567</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Adversarial Risk Analysis</title>
+      <link>https://doi.org/10.1145/3579987.3586563</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3579987.3586563</guid>
+      <pubDate>Mon, 24 Apr 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-04-24</dc:date>
+      <dc:creator>David Banks</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: David Banks
+ACM Workshop on Security and Privacy Analytics — 2023 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> David Banks<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3579987.3586563">DOI 10.1145/3579987.3586563</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3579987.3586563</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Proof is in the Glare</title>
+      <link>https://doi.org/10.1145/3510548.3519378</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3510548.3519378</guid>
+      <pubDate>Mon, 18 Apr 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-04-18</dc:date>
+      <dc:creator>Hassan Wasswa</dc:creator>
+      <dc:creator>Abdul Serwadda</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Hassan Wasswa, Abdul Serwadda
+ACM Workshop on Security and Privacy Analytics — 2022 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hassan Wasswa, Abdul Serwadda<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2022, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3510548.3519378">DOI 10.1145/3510548.3519378</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3510548.3519378</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Shadows Behind the Keyboard</title>
+      <link>https://doi.org/10.1145/3510548.3519379</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3510548.3519379</guid>
+      <pubDate>Mon, 18 Apr 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-04-18</dc:date>
+      <dc:creator>Daniel N. Jones</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Daniel N. Jones
+ACM Workshop on Security and Privacy Analytics — 2022 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Daniel N. Jones<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2022, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3510548.3519379">DOI 10.1145/3510548.3519379</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3510548.3519379</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SDP Based Zero-Trust Architectures</title>
+      <link>https://doi.org/10.1145/3510548.3519390</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3510548.3519390</guid>
+      <pubDate>Mon, 18 Apr 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-04-18</dc:date>
+      <dc:creator>Suku Nair</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Suku Nair
+ACM Workshop on Security and Privacy Analytics — 2022 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Suku Nair<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2022, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3510548.3519390">DOI 10.1145/3510548.3519390</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3510548.3519390</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>PriveTAB</title>
+      <link>https://doi.org/10.1145/3510548.3519377</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3510548.3519377</guid>
+      <pubDate>Mon, 18 Apr 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-04-18</dc:date>
+      <dc:creator>Anantaa Kotal</dc:creator>
+      <dc:creator>Aritran Piplai</dc:creator>
+      <dc:creator>Sai Sree Laya Chukkapalli</dc:creator>
+      <dc:creator>Anupam Joshi</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Anantaa Kotal, Aritran Piplai, Sai Sree Laya Chukkapalli, Anupam Joshi
+ACM Workshop on Security and Privacy Analytics — 2022 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Anantaa Kotal, Aritran Piplai, Sai Sree Laya Chukkapalli, Anupam Joshi<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2022, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3510548.3519377">DOI 10.1145/3510548.3519377</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3510548.3519377</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>On the Effectiveness of Dataset Watermarking</title>
+      <link>https://doi.org/10.1145/3510548.3519376</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3510548.3519376</guid>
+      <pubDate>Mon, 18 Apr 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-04-18</dc:date>
+      <dc:creator>Buse Gul Atli Tekgul</dc:creator>
+      <dc:creator>N. Asokan</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Buse Gul Atli Tekgul, N. Asokan
+ACM Workshop on Security and Privacy Analytics — 2022 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Buse Gul Atli Tekgul, N. Asokan<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2022, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3510548.3519376">DOI 10.1145/3510548.3519376</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3510548.3519376</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>No Features Needed</title>
+      <link>https://doi.org/10.1145/3510548.3519375</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3510548.3519375</guid>
+      <pubDate>Mon, 18 Apr 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-04-18</dc:date>
+      <dc:creator>Nitesh Suresh Sehwani</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Nitesh Suresh Sehwani
+ACM Workshop on Security and Privacy Analytics — 2022 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Nitesh Suresh Sehwani<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2022, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3510548.3519375">DOI 10.1145/3510548.3519375</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3510548.3519375</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>How Attacker Knowledge Affects Privacy Risks</title>
+      <link>https://doi.org/10.1145/3510548.3519380</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3510548.3519380</guid>
+      <pubDate>Mon, 18 Apr 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-04-18</dc:date>
+      <dc:creator>Louise Halvorsen</dc:creator>
+      <dc:creator>Siv L. Steffensen</dc:creator>
+      <dc:creator>Willard Rafnsson</dc:creator>
+      <dc:creator>Oksana Kulyk</dc:creator>
+      <dc:creator>Raúl Pardo</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Louise Halvorsen, Siv L. Steffensen, Willard Rafnsson, Oksana Kulyk, Raúl Pardo
+ACM Workshop on Security and Privacy Analytics — 2022 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Louise Halvorsen, Siv L. Steffensen, Willard Rafnsson, Oksana Kulyk, Raúl Pardo<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2022, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3510548.3519380">DOI 10.1145/3510548.3519380</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3510548.3519380</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Enhancing Boundary Attack in Adversarial Image Using Square Random Constraint</title>
+      <link>https://doi.org/10.1145/3510548.3519373</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3510548.3519373</guid>
+      <pubDate>Mon, 18 Apr 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-04-18</dc:date>
+      <dc:creator>Tran Van Sang</dc:creator>
+      <dc:creator>Tran Phuong Thao</dc:creator>
+      <dc:creator>Rie Shigetomi Yamaguchi</dc:creator>
+      <dc:creator>Toshiyuki Nakata</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Tran Van Sang, Tran Phuong Thao, Rie Shigetomi Yamaguchi, Toshiyuki Nakata
+ACM Workshop on Security and Privacy Analytics — 2022 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tran Van Sang, Tran Phuong Thao, Rie Shigetomi Yamaguchi, Toshiyuki Nakata<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2022, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3510548.3519373">DOI 10.1145/3510548.3519373</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3510548.3519373</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Data Poisoning in Sequential and Parallel Federated Learning</title>
+      <link>https://doi.org/10.1145/3510548.3519372</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3510548.3519372</guid>
+      <pubDate>Mon, 18 Apr 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-04-18</dc:date>
+      <dc:creator>Florian Nuding</dc:creator>
+      <dc:creator>Rudolf Mayer</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Florian Nuding, Rudolf Mayer
+ACM Workshop on Security and Privacy Analytics — 2022 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Florian Nuding, Rudolf Mayer<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2022, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3510548.3519372">DOI 10.1145/3510548.3519372</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3510548.3519372</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Chronos vs. Chaos</title>
+      <link>https://doi.org/10.1145/3510548.3519371</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3510548.3519371</guid>
+      <pubDate>Mon, 18 Apr 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-04-18</dc:date>
+      <dc:creator>Sam Dawson</dc:creator>
+      <dc:creator>Mark Batty</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Sam Dawson, Mark Batty
+ACM Workshop on Security and Privacy Analytics — 2022 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sam Dawson, Mark Batty<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2022, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3510548.3519371">DOI 10.1145/3510548.3519371</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3510548.3519371</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>An Empirical Evaluation of Adversarial Examples Defences, Combinations and Robustness Scores</title>
+      <link>https://doi.org/10.1145/3510548.3519370</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3510548.3519370</guid>
+      <pubDate>Mon, 18 Apr 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-04-18</dc:date>
+      <dc:creator>Aleksandar Jankovic</dc:creator>
+      <dc:creator>Rudolf Mayer</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Aleksandar Jankovic, Rudolf Mayer
+ACM Workshop on Security and Privacy Analytics — 2022 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Aleksandar Jankovic, Rudolf Mayer<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2022, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3510548.3519370">DOI 10.1145/3510548.3519370</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3510548.3519370</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Adversarial Robustness is Not Enough</title>
+      <link>https://doi.org/10.1145/3510548.3519369</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3510548.3519369</guid>
+      <pubDate>Mon, 18 Apr 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-04-18</dc:date>
+      <dc:creator>Sander Joos</dc:creator>
+      <dc:creator>Tim Van hamme</dc:creator>
+      <dc:creator>Davy Preuveneers</dc:creator>
+      <dc:creator>Wouter Joosen</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Sander Joos, Tim Van hamme, Davy Preuveneers, Wouter Joosen
+ACM Workshop on Security and Privacy Analytics — 2022 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sander Joos, Tim Van hamme, Davy Preuveneers, Wouter Joosen<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2022, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3510548.3519369">DOI 10.1145/3510548.3519369</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3510548.3519369</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A Dataset of Networks of Computing Hosts</title>
+      <link>https://doi.org/10.1145/3510548.3519368</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3510548.3519368</guid>
+      <pubDate>Mon, 18 Apr 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-04-18</dc:date>
+      <dc:creator>Omid Madani</dc:creator>
+      <dc:creator>Sai Ankith Averineni</dc:creator>
+      <dc:creator>Shashidhar Gandham</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Omid Madani, Sai Ankith Averineni, Shashidhar Gandham
+ACM Workshop on Security and Privacy Analytics — 2022 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Omid Madani, Sai Ankith Averineni, Shashidhar Gandham<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2022, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3510548.3519368">DOI 10.1145/3510548.3519368</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3510548.3519368</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>WeStat: a Privacy-Preserving Mobile Data Usage Statistics System</title>
+      <link>https://doi.org/10.1145/3445970.3451151</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3445970.3451151</guid>
+      <pubDate>Mon, 26 Apr 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-04-26</dc:date>
+      <dc:creator>Sébastien Canard</dc:creator>
+      <dc:creator>Nicolas Desmoulins</dc:creator>
+      <dc:creator>Sébastien Hallay</dc:creator>
+      <dc:creator>Adel Hamdi</dc:creator>
+      <dc:creator>Dominique Le Hello</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Sébastien Canard, Nicolas Desmoulins, Sébastien Hallay, Adel Hamdi, Dominique Le Hello
+ACM Workshop on Security and Privacy Analytics — 2021 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sébastien Canard, Nicolas Desmoulins, Sébastien Hallay, Adel Hamdi, Dominique Le Hello<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2021, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3445970.3451151">DOI 10.1145/3445970.3451151</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3445970.3451151</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TrollHunter2020: Real-time Detection of Trolling Narratives on Twitter During the 2020 U.S. Elections</title>
+      <link>https://doi.org/10.1145/3445970.3451158</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3445970.3451158</guid>
+      <pubDate>Mon, 26 Apr 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-04-26</dc:date>
+      <dc:creator>Peter Jachim</dc:creator>
+      <dc:creator>Filipo Sharevski</dc:creator>
+      <dc:creator>Emma Pieroni</dc:creator>
+      <category>ACM Workshop on Security and Privacy Analytics</category>
+      <description>Authors: Peter Jachim, Filipo Sharevski, Emma Pieroni
+ACM Workshop on Security and Privacy Analytics — 2021 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Peter Jachim, Filipo Sharevski, Emma Pieroni<br/><strong>Venue:</strong> ACM Workshop on Security and Privacy Analytics (SPMA), 2021, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3445970.3451158">DOI 10.1145/3445970.3451158</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3445970.3451158</prism:doi>
+      <sec:venue>ACM Workshop on Security and Privacy Analytics</sec:venue>
+      <sec:acronym>SPMA</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+  </channel>
+</rss>

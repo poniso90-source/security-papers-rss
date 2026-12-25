@@ -1,0 +1,1466 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>International Conference on Security and Privacy in Communication Networks (SecureComm) — Research Papers</title>
+    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <description>Individual research papers from International Conference on Security and Privacy in Communication Networks (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/securecomm.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Z-RegStore: A Physical-Constraint-Aware and Regulatory-Compliant Privacy-Preserving Energy Settlement Scheme for Microgrids</title>
+      <link>https://doi.org/10.1007/978-3-032-32767-3_17</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32767-3_17</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Tianyi Li</dc:creator>
+      <dc:creator>Haotian Chi</dc:creator>
+      <dc:creator>Fei Zuo</dc:creator>
+      <dc:creator>Zhihui Liu</dc:creator>
+      <dc:creator>Jinpeng Li</dc:creator>
+      <dc:creator>Shunrong Jiang</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Tianyi Li, Haotian Chi, Fei Zuo, Zhihui Liu, Jinpeng Li, Shunrong Jiang
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tianyi Li, Haotian Chi, Fei Zuo, Zhihui Liu, Jinpeng Li, Shunrong Jiang<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32767-3_17">DOI 10.1007/978-3-032-32767-3_17</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32767-3_17</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Vulnerability Analysis of Mersenne Number-Based Post-quantum Cryptosystems in Secure Communication Networks</title>
+      <link>https://doi.org/10.1007/978-3-032-32764-2_24</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32764-2_24</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Mengce Zheng</dc:creator>
+      <dc:creator>Abderrahmane Nitaj</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Mengce Zheng, Abderrahmane Nitaj
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mengce Zheng, Abderrahmane Nitaj<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32764-2_24">DOI 10.1007/978-3-032-32764-2_24</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32764-2_24</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Understanding Phishing Scams in the Steam Ecosystem</title>
+      <link>https://doi.org/10.1007/978-3-032-32767-3_14</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32767-3_14</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Jadyn Kimber</dc:creator>
+      <dc:creator>Enrico Branca</dc:creator>
+      <dc:creator>Natalia Stakhanova</dc:creator>
+      <dc:creator>Carl Gutwin</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Jadyn Kimber, Enrico Branca, Natalia Stakhanova, Carl Gutwin
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jadyn Kimber, Enrico Branca, Natalia Stakhanova, Carl Gutwin<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32767-3_14">DOI 10.1007/978-3-032-32767-3_14</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32767-3_14</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Bridge to the Quantum Fortress: How Do Hybrid Cloud Attacks Exploit the Quantum Core?</title>
+      <link>https://doi.org/10.1007/978-3-032-32764-2_25</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32764-2_25</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Prabin Lamichhane</dc:creator>
+      <dc:creator>Kyu Hyung Lee</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Prabin Lamichhane, Kyu Hyung Lee
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Prabin Lamichhane, Kyu Hyung Lee<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32764-2_25">DOI 10.1007/978-3-032-32764-2_25</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32764-2_25</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TEE-Aided Asynchronous Trust Verification for Federated Learning via Functional Encryption</title>
+      <link>https://doi.org/10.1007/978-3-032-32764-2_14</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32764-2_14</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Nengjie Hua</dc:creator>
+      <dc:creator>Yufeng Li</dc:creator>
+      <dc:creator>Jiangtao Li</dc:creator>
+      <dc:creator>Yongqiu Wang</dc:creator>
+      <dc:creator>Dandan Xiao</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Nengjie Hua, Yufeng Li, Jiangtao Li, Yongqiu Wang, Dandan Xiao
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Nengjie Hua, Yufeng Li, Jiangtao Li, Yongqiu Wang, Dandan Xiao<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32764-2_14">DOI 10.1007/978-3-032-32764-2_14</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32764-2_14</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Strengthening Practical Non-profiling Side-Channel Attacks via Kalman Filter-Based Power–EM Fusion on AES-128 Devices</title>
+      <link>https://doi.org/10.1007/978-3-032-32764-2_8</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32764-2_8</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Xiaoyong Kou</dc:creator>
+      <dc:creator>Wei Yang</dc:creator>
+      <dc:creator>Gongxuan Zhang</dc:creator>
+      <dc:creator>Jiabei Wang</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Xiaoyong Kou, Wei Yang, Gongxuan Zhang, Jiabei Wang
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiaoyong Kou, Wei Yang, Gongxuan Zhang, Jiabei Wang<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32764-2_8">DOI 10.1007/978-3-032-32764-2_8</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32764-2_8</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SNIFFER: Early Threat Detection via Chain-of-Thought of Sequence Generation and Context Alignment</title>
+      <link>https://doi.org/10.1007/978-3-032-32767-3_12</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32767-3_12</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Meng Ye</dc:creator>
+      <dc:creator>Zhiqiang Xu</dc:creator>
+      <dc:creator>Yang Zheng</dc:creator>
+      <dc:creator>Yu Wen</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Meng Ye, Zhiqiang Xu, Yang Zheng, Yu Wen
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Meng Ye, Zhiqiang Xu, Yang Zheng, Yu Wen<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32767-3_12">DOI 10.1007/978-3-032-32767-3_12</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32767-3_12</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Sinba: Low-Latency Vectorized Batch PIR via 2D Baby-Step/Giant-Step</title>
+      <link>https://doi.org/10.1007/978-3-032-32764-2_22</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32764-2_22</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Zijun Ma</dc:creator>
+      <dc:creator>Peizhe Song</dc:creator>
+      <dc:creator>Mingsheng Wang</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Zijun Ma, Peizhe Song, Mingsheng Wang
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zijun Ma, Peizhe Song, Mingsheng Wang<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32764-2_22">DOI 10.1007/978-3-032-32764-2_22</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32764-2_22</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SF-EET: Online BGP Anomaly Detection via Structural Frequency Tracking and Emerging Edge Identification</title>
+      <link>https://doi.org/10.1007/978-3-032-32767-3_6</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32767-3_6</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Zekun Tao</dc:creator>
+      <dc:creator>Di Chen</dc:creator>
+      <dc:creator>Yi Xia</dc:creator>
+      <dc:creator>Kaijie Zhu</dc:creator>
+      <dc:creator>Yichen Zhang</dc:creator>
+      <dc:creator>Zishuo Jia</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Zekun Tao, Di Chen, Yi Xia, Kaijie Zhu, Yichen Zhang, Zishuo Jia
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zekun Tao, Di Chen, Yi Xia, Kaijie Zhu, Yichen Zhang, Zishuo Jia<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32767-3_6">DOI 10.1007/978-3-032-32767-3_6</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32767-3_6</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Security-aware Resource Allocation for Fog Computing Using MDP</title>
+      <link>https://doi.org/10.1007/978-3-032-32767-3_21</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32767-3_21</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Om Thanki</dc:creator>
+      <dc:creator>Sriram Sankaran</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Om Thanki, Sriram Sankaran
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Om Thanki, Sriram Sankaran<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32767-3_21">DOI 10.1007/978-3-032-32767-3_21</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32767-3_21</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SatRFID-Net: A Robust RF Fingerprinting Framework for Anomaly Detection in Satellite Communications</title>
+      <link>https://doi.org/10.1007/978-3-032-32767-3_7</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32767-3_7</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Yubo Wang</dc:creator>
+      <dc:creator>Qiao Liu</dc:creator>
+      <dc:creator>Ziyi Gao</dc:creator>
+      <dc:creator>Jin Cao</dc:creator>
+      <dc:creator>Hui Li</dc:creator>
+      <dc:creator>Yong Wang</dc:creator>
+      <dc:creator>Huanhuan Wu</dc:creator>
+      <dc:creator>Zehua Fan</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Yubo Wang, Qiao Liu, Ziyi Gao, Jin Cao, Hui Li, Yong Wang, Huanhuan Wu, Zehua Fan
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yubo Wang, Qiao Liu, Ziyi Gao, Jin Cao, Hui Li, Yong Wang, Huanhuan Wu, Zehua Fan<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32767-3_7">DOI 10.1007/978-3-032-32767-3_7</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32767-3_7</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SAFE: Secret Algebraic Fusion of Embeddings for Private Multi-modal Biometric Authentication</title>
+      <link>https://doi.org/10.1007/978-3-032-32764-2_1</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32764-2_1</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Yatish Dubasi</dc:creator>
+      <dc:creator>Qinghua Li</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Yatish Dubasi, Qinghua Li
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yatish Dubasi, Qinghua Li<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32764-2_1">DOI 10.1007/978-3-032-32764-2_1</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32764-2_1</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Revocable Issuer-Hiding Anonymous Credential</title>
+      <link>https://doi.org/10.1007/978-3-032-32764-2_19</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32764-2_19</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Feifei Liu</dc:creator>
+      <dc:creator>Yangguang Tian</dc:creator>
+      <dc:creator>Long Meng</dc:creator>
+      <dc:creator>Liqun Chen</dc:creator>
+      <dc:creator>Yalan Wang</dc:creator>
+      <dc:creator>Jianwei Liu</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Feifei Liu, Yangguang Tian, Long Meng, Liqun Chen, Yalan Wang, Jianwei Liu
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Feifei Liu, Yangguang Tian, Long Meng, Liqun Chen, Yalan Wang, Jianwei Liu<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32764-2_19">DOI 10.1007/978-3-032-32764-2_19</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32764-2_19</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Registration-Optimized Dynamic Group Time-Based One-Time Passwords for Mobile Access</title>
+      <link>https://doi.org/10.1007/978-3-032-32764-2_26</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32764-2_26</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Jiaqing Guo</dc:creator>
+      <dc:creator>Xuelian Cao</dc:creator>
+      <dc:creator>Zengpeng Li</dc:creator>
+      <dc:creator>Yong Zhou</dc:creator>
+      <dc:creator>Zheng Yang</dc:creator>
+      <dc:creator>Jianying Zhou</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Jiaqing Guo, Xuelian Cao, Zengpeng Li, Yong Zhou, Zheng Yang, Jianying Zhou
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jiaqing Guo, Xuelian Cao, Zengpeng Li, Yong Zhou, Zheng Yang, Jianying Zhou<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32764-2_26">DOI 10.1007/978-3-032-32764-2_26</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32764-2_26</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Q-RobHFL: A QKD-Enhanced and Adversarially Robust Hierarchical Federated Learning Framework for IoMT</title>
+      <link>https://doi.org/10.1007/978-3-032-32767-3_19</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32767-3_19</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Aya Shady</dc:creator>
+      <dc:creator>Alia El Bolock</dc:creator>
+      <dc:creator>Marwa Zamzam</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Aya Shady, Alia El Bolock, Marwa Zamzam
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Aya Shady, Alia El Bolock, Marwa Zamzam<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32767-3_19">DOI 10.1007/978-3-032-32767-3_19</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32767-3_19</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Poster: SHAP-RM: An XAI Framework for Evaluating Machine Learning Reliability</title>
+      <link>https://doi.org/10.1007/978-3-032-32767-3_23</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32767-3_23</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Xueyi Wang</dc:creator>
+      <dc:creator>Shancang Li</dc:creator>
+      <dc:creator>Yifan Liu</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Xueyi Wang, Shancang Li, Yifan Liu
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xueyi Wang, Shancang Li, Yifan Liu<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32767-3_23">DOI 10.1007/978-3-032-32767-3_23</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32767-3_23</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ParaShard: A Fast Path Parallel Execution Approach for Accelerating Cross-Shard Transactions</title>
+      <link>https://doi.org/10.1007/978-3-032-32764-2_17</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32764-2_17</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Zihan Zhang</dc:creator>
+      <dc:creator>Sheng Chen</dc:creator>
+      <dc:creator>Xiulong Liu</dc:creator>
+      <dc:creator>Keqiu Li</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Zihan Zhang, Sheng Chen, Xiulong Liu, Keqiu Li
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zihan Zhang, Sheng Chen, Xiulong Liu, Keqiu Li<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32764-2_17">DOI 10.1007/978-3-032-32764-2_17</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32764-2_17</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>P$$^2$$NC-DET: A Privacy-Preserving and Network-Constrained Decentralized Energy Trading Scheme Based on Blockchain</title>
+      <link>https://doi.org/10.1007/978-3-032-32767-3_16</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32767-3_16</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Jinpeng Li</dc:creator>
+      <dc:creator>Bingyu Li</dc:creator>
+      <dc:creator>Haotian Chi</dc:creator>
+      <dc:creator>Fei Zuo</dc:creator>
+      <dc:creator>Tianyi Li</dc:creator>
+      <dc:creator>Shunrong Jiang</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Jinpeng Li, Bingyu Li, Haotian Chi, Fei Zuo, Tianyi Li, Shunrong Jiang
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jinpeng Li, Bingyu Li, Haotian Chi, Fei Zuo, Tianyi Li, Shunrong Jiang<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32767-3_16">DOI 10.1007/978-3-032-32767-3_16</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32767-3_16</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Ontology-Driven Authorization Semantics for Cross-Chain Bridges</title>
+      <link>https://doi.org/10.1007/978-3-032-32764-2_15</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32764-2_15</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Ylvie Khoo</dc:creator>
+      <dc:creator>Leonardo Aniello</dc:creator>
+      <dc:creator>Vladimiro Sassone</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Ylvie Khoo, Leonardo Aniello, Vladimiro Sassone
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ylvie Khoo, Leonardo Aniello, Vladimiro Sassone<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32764-2_15">DOI 10.1007/978-3-032-32764-2_15</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32764-2_15</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>On the Effectiveness of Insightful Mining Against Stubborn Mining</title>
+      <link>https://doi.org/10.1007/978-3-032-32764-2_16</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32764-2_16</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Yiyang Li</dc:creator>
+      <dc:creator>Tian-Ming Bu</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Yiyang Li, Tian-Ming Bu
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yiyang Li, Tian-Ming Bu<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32764-2_16">DOI 10.1007/978-3-032-32764-2_16</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32764-2_16</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Near-Ultrasonic Environmental Presence as a Third Factor for Usable Authentication</title>
+      <link>https://doi.org/10.1007/978-3-032-32764-2_28</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32764-2_28</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Hasan Al-Qudah</dc:creator>
+      <dc:creator>Abdul Serwadda</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Hasan Al-Qudah, Abdul Serwadda
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hasan Al-Qudah, Abdul Serwadda<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32764-2_28">DOI 10.1007/978-3-032-32764-2_28</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32764-2_28</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Matchmaking Inner Product Functional Encryption</title>
+      <link>https://doi.org/10.1007/978-3-032-32764-2_20</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32764-2_20</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Zongfeng Peng</dc:creator>
+      <dc:creator>Changgen Peng</dc:creator>
+      <dc:creator>Hongfa Ding</dc:creator>
+      <dc:creator>Qihong Chen</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Zongfeng Peng, Changgen Peng, Hongfa Ding, Qihong Chen
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zongfeng Peng, Changgen Peng, Hongfa Ding, Qihong Chen<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32764-2_20">DOI 10.1007/978-3-032-32764-2_20</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32764-2_20</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Localizing Hot Pixels in Android Malware Images</title>
+      <link>https://doi.org/10.1007/978-3-032-32767-3_22</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32767-3_22</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>R. Can Oztas</dc:creator>
+      <dc:creator>Sevil Sen</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: R. Can Oztas, Sevil Sen
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> R. Can Oztas, Sevil Sen<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32767-3_22">DOI 10.1007/978-3-032-32767-3_22</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32767-3_22</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Lightweight Privacy-First Federated Learning for Medical AI</title>
+      <link>https://doi.org/10.1007/978-3-032-32764-2_13</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32764-2_13</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Al Amin</dc:creator>
+      <dc:creator>Kamrul Hasan</dc:creator>
+      <dc:creator>Liang Hong</dc:creator>
+      <dc:creator>Sergei Chuprov</dc:creator>
+      <dc:creator>Rohan Thompson</dc:creator>
+      <dc:creator>Azubike D. Okpalaeze</dc:creator>
+      <dc:creator>Primo Abena</dc:creator>
+      <dc:creator>Tariqul Islam</dc:creator>
+      <dc:creator>Imtiaz Ahmed</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Al Amin, Kamrul Hasan, Liang Hong, Sergei Chuprov, Rohan Thompson, Azubike D. Okpalaeze, Primo Abena, Tariqul Islam, Imtiaz Ahmed
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Al Amin, Kamrul Hasan, Liang Hong, Sergei Chuprov, Rohan Thompson, Azubike D. Okpalaeze, Primo Abena, Tariqul Islam, Imtiaz Ahmed<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32764-2_13">DOI 10.1007/978-3-032-32764-2_13</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32764-2_13</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>LADE: LLM-Assisted Advanced Persistent Threat Detection and Explanation</title>
+      <link>https://doi.org/10.1007/978-3-032-32767-3_11</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32767-3_11</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Joon-Young Gwak</dc:creator>
+      <dc:creator>Aubrey Strier</dc:creator>
+      <dc:creator>Zhaohan Xi</dc:creator>
+      <dc:creator>Guanhua Yan</dc:creator>
+      <dc:creator>Xiaokui Shu</dc:creator>
+      <dc:creator>Scott D. Stoller</dc:creator>
+      <dc:creator>Ping Yang</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Joon-Young Gwak, Aubrey Strier, Zhaohan Xi, Guanhua Yan, Xiaokui Shu, Scott D. Stoller, Ping Yang
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Joon-Young Gwak, Aubrey Strier, Zhaohan Xi, Guanhua Yan, Xiaokui Shu, Scott D. Stoller, Ping Yang<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32767-3_11">DOI 10.1007/978-3-032-32767-3_11</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32767-3_11</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Janus: Coordinating Vulnerability Prevention and Exploit-Chain Mitigation for Containerized CI/CD Pipelines</title>
+      <link>https://doi.org/10.1007/978-3-032-32767-3_9</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32767-3_9</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Shafayat Hossain Majumder</dc:creator>
+      <dc:creator>Suryadipta Majumdar</dc:creator>
+      <dc:creator>Sourov Jajodia</dc:creator>
+      <dc:creator>Patrick Jean-Baptiste</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Shafayat Hossain Majumder, Suryadipta Majumdar, Sourov Jajodia, Patrick Jean-Baptiste
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shafayat Hossain Majumder, Suryadipta Majumdar, Sourov Jajodia, Patrick Jean-Baptiste<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32767-3_9">DOI 10.1007/978-3-032-32767-3_9</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32767-3_9</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Imperceptible Key Generation with Delay Side-Channel and Multi-path Routing over Wide-Area Networks</title>
+      <link>https://doi.org/10.1007/978-3-032-32764-2_6</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32764-2_6</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Yaohui Guo</dc:creator>
+      <dc:creator>Aiqun Hu</dc:creator>
+      <dc:creator>Dongbin He</dc:creator>
+      <dc:creator>Jiangtao Wang</dc:creator>
+      <dc:creator>Wenjie Ma</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Yaohui Guo, Aiqun Hu, Dongbin He, Jiangtao Wang, Wenjie Ma
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yaohui Guo, Aiqun Hu, Dongbin He, Jiangtao Wang, Wenjie Ma<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32764-2_6">DOI 10.1007/978-3-032-32764-2_6</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32764-2_6</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>How Enforcement Shapes 2FA Usability and Perceived Workload: A Comparative Study Across Populations</title>
+      <link>https://doi.org/10.1007/978-3-032-32764-2_2</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32764-2_2</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Zhiyu He</dc:creator>
+      <dc:creator>Francisco Vega</dc:creator>
+      <dc:creator>Yuan Cheng</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Zhiyu He, Francisco Vega, Yuan Cheng
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhiyu He, Francisco Vega, Yuan Cheng<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32764-2_2">DOI 10.1007/978-3-032-32764-2_2</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32764-2_2</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Hostmon: MoE-Orchestrated Multi-agent Reinforcement Learning for DDoS Defense</title>
+      <link>https://doi.org/10.1007/978-3-032-32767-3_2</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32767-3_2</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Yu Mi</dc:creator>
+      <dc:creator>An Wang</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Yu Mi, An Wang
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yu Mi, An Wang<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32767-3_2">DOI 10.1007/978-3-032-32767-3_2</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32767-3_2</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Hide Your Malicious Goal Into Benign Narratives: Jailbreak Large Language Models Through Carrier Articles</title>
+      <link>https://doi.org/10.1007/978-3-032-32767-3_13</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32767-3_13</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Zhilong Wang</dc:creator>
+      <dc:creator>Haizhou Wang</dc:creator>
+      <dc:creator>Nanqing Luo</dc:creator>
+      <dc:creator>Lan Zhang</dc:creator>
+      <dc:creator>Peng Liu</dc:creator>
+      <dc:creator>Yebo Cao</dc:creator>
+      <dc:creator>Xiaoyan Sun</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Zhilong Wang, Haizhou Wang, Nanqing Luo, Lan Zhang, Peng Liu, Yebo Cao, Xiaoyan Sun
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhilong Wang, Haizhou Wang, Nanqing Luo, Lan Zhang, Peng Liu, Yebo Cao, Xiaoyan Sun<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32767-3_13">DOI 10.1007/978-3-032-32767-3_13</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32767-3_13</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>GroHFL: A Group Aggregation Method for Hierarchical Federated Learning Based on Data Distribution and Training Efficiency</title>
+      <link>https://doi.org/10.1007/978-3-032-32764-2_12</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32764-2_12</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Sisi Zhou</dc:creator>
+      <dc:creator>Xuanya Wang</dc:creator>
+      <dc:creator>Jiahong Xiao</dc:creator>
+      <dc:creator>Yuxiang Chen</dc:creator>
+      <dc:creator>Kan Yang</dc:creator>
+      <dc:creator>Cangming Liang</dc:creator>
+      <dc:creator>Wei Liang</dc:creator>
+      <dc:creator>Kuanching Li</dc:creator>
+      <dc:creator>Joanna Kołodziej</dc:creator>
+      <dc:creator>Tianxiong Liu</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Sisi Zhou, Xuanya Wang, Jiahong Xiao, Yuxiang Chen, Kan Yang, Cangming Liang, Wei Liang, Kuanching Li, Joanna Kołodziej, Tianxiong Liu
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sisi Zhou, Xuanya Wang, Jiahong Xiao, Yuxiang Chen, Kan Yang, Cangming Liang, Wei Liang, Kuanching Li, Joanna Kołodziej, Tianxiong Liu<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32764-2_12">DOI 10.1007/978-3-032-32764-2_12</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32764-2_12</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>GPU Accelerated Fully Homomorphic Encryption Framework for End-to-End Logistic Regression</title>
+      <link>https://doi.org/10.1007/978-3-032-32764-2_21</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32764-2_21</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Dillon Davidson</dc:creator>
+      <dc:creator>Minjae Kang</dc:creator>
+      <dc:creator>Yeonjoon Lee</dc:creator>
+      <dc:creator>Zuobin Xiong</dc:creator>
+      <dc:creator>Junggab Son</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Dillon Davidson, Minjae Kang, Yeonjoon Lee, Zuobin Xiong, Junggab Son
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Dillon Davidson, Minjae Kang, Yeonjoon Lee, Zuobin Xiong, Junggab Son<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32764-2_21">DOI 10.1007/978-3-032-32764-2_21</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32764-2_21</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Full-Stack Model Extraction: Evaluating System-Wide Stealing Attacks</title>
+      <link>https://doi.org/10.1007/978-3-032-32764-2_3</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32764-2_3</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>William Hackett</dc:creator>
+      <dc:creator>Stefan Trawicki</dc:creator>
+      <dc:creator>Zhengxin Yu</dc:creator>
+      <dc:creator>Neeraj Suri</dc:creator>
+      <dc:creator>Peter Garraghan</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: William Hackett, Stefan Trawicki, Zhengxin Yu, Neeraj Suri, Peter Garraghan
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> William Hackett, Stefan Trawicki, Zhengxin Yu, Neeraj Suri, Peter Garraghan<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32764-2_3">DOI 10.1007/978-3-032-32764-2_3</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32764-2_3</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Fingerprinting and Biasing Bandwidth Measurements</title>
+      <link>https://doi.org/10.1007/978-3-032-32764-2_5</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32764-2_5</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Vahab Pournaghshband</dc:creator>
+      <dc:creator>Lawrence Ng</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Vahab Pournaghshband, Lawrence Ng
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Vahab Pournaghshband, Lawrence Ng<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32764-2_5">DOI 10.1007/978-3-032-32764-2_5</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32764-2_5</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Fine-Grained Residual Interval Screening Enhanced Least Square for the Secret Key Recovery of Dilithium</title>
+      <link>https://doi.org/10.1007/978-3-032-32764-2_9</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32764-2_9</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Kailong Shi</dc:creator>
+      <dc:creator>Hailong Zhang</dc:creator>
+      <dc:creator>Donddai Lin</dc:creator>
+      <dc:creator>Zichen Wang</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Kailong Shi, Hailong Zhang, Donddai Lin, Zichen Wang
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kailong Shi, Hailong Zhang, Donddai Lin, Zichen Wang<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32764-2_9">DOI 10.1007/978-3-032-32764-2_9</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32764-2_9</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Federated Graph Analytics with Privacy: The Case of Parallel Chain Detection</title>
+      <link>https://doi.org/10.1007/978-3-032-32767-3_15</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32767-3_15</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Yazhou Liu</dc:creator>
+      <dc:creator>Songlei Wang</dc:creator>
+      <dc:creator>Yifeng Zheng</dc:creator>
+      <dc:creator>Lei Xu</dc:creator>
+      <dc:creator>Zhongyun Hua</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Yazhou Liu, Songlei Wang, Yifeng Zheng, Lei Xu, Zhongyun Hua
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yazhou Liu, Songlei Wang, Yifeng Zheng, Lei Xu, Zhongyun Hua<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32767-3_15">DOI 10.1007/978-3-032-32767-3_15</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32767-3_15</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Enhancing Privacy in Explainable AI by Applying Quantum Machine Learning</title>
+      <link>https://doi.org/10.1007/978-3-032-32767-3_20</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32767-3_20</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Ahmed Farrag</dc:creator>
+      <dc:creator>Marwa Zamzam</dc:creator>
+      <dc:creator>Alia El Bolock</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Ahmed Farrag, Marwa Zamzam, Alia El Bolock
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ahmed Farrag, Marwa Zamzam, Alia El Bolock<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32767-3_20">DOI 10.1007/978-3-032-32767-3_20</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32767-3_20</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Empirical Evaluation and Benchmarking of Hybrid ML/XAI Models for HTTP-Layer DDoS Detection</title>
+      <link>https://doi.org/10.1007/978-3-032-32767-3_3</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32767-3_3</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Tawakalitu Afoluwaso Giwa</dc:creator>
+      <dc:creator>Turgay Korkmaz</dc:creator>
+      <dc:creator>Zijie Zhang</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Tawakalitu Afoluwaso Giwa, Turgay Korkmaz, Zijie Zhang
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tawakalitu Afoluwaso Giwa, Turgay Korkmaz, Zijie Zhang<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32767-3_3">DOI 10.1007/978-3-032-32767-3_3</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32767-3_3</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>DOOR: Dynamic Orthogonal Obfuscation for Secure and Collusion-Resistant Federated Learning Aggregation</title>
+      <link>https://doi.org/10.1007/978-3-032-32764-2_11</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32764-2_11</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Cangming Liang</dc:creator>
+      <dc:creator>Yinchuan Cong</dc:creator>
+      <dc:creator>Yuxiang Chen</dc:creator>
+      <dc:creator>Kan Yang</dc:creator>
+      <dc:creator>Sisi Zhou</dc:creator>
+      <dc:creator>Zulong Diao</dc:creator>
+      <dc:creator>Wei Liang</dc:creator>
+      <dc:creator>Kuanching Li</dc:creator>
+      <dc:creator>Francesco Palmieri</dc:creator>
+      <dc:creator>Tianxiong Liu</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Cangming Liang, Yinchuan Cong, Yuxiang Chen, Kan Yang, Sisi Zhou, Zulong Diao, Wei Liang, Kuanching Li, Francesco Palmieri, Tianxiong Liu
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Cangming Liang, Yinchuan Cong, Yuxiang Chen, Kan Yang, Sisi Zhou, Zulong Diao, Wei Liang, Kuanching Li, Francesco Palmieri, Tianxiong Liu<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32764-2_11">DOI 10.1007/978-3-032-32764-2_11</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32764-2_11</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>DiVeR: Differential and Verifiable Data Dissemination for Multi-path Payment Routing</title>
+      <link>https://doi.org/10.1007/978-3-032-32764-2_18</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32764-2_18</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Huan Wang</dc:creator>
+      <dc:creator>Gaowei Shi</dc:creator>
+      <dc:creator>Sheng Chen</dc:creator>
+      <dc:creator>Xiulong Liu</dc:creator>
+      <dc:creator>Weuyu Qu</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Huan Wang, Gaowei Shi, Sheng Chen, Xiulong Liu, Weuyu Qu
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Huan Wang, Gaowei Shi, Sheng Chen, Xiulong Liu, Weuyu Qu<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32764-2_18">DOI 10.1007/978-3-032-32764-2_18</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32764-2_18</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Delegate: Coalition Proof Incentivized Outsourced Computation with Smart Contracts</title>
+      <link>https://doi.org/10.1007/978-3-032-32764-2_10</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32764-2_10</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Osman Biçer</dc:creator>
+      <dc:creator>Alptekin Küpçü</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Osman Biçer, Alptekin Küpçü
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Osman Biçer, Alptekin Küpçü<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32764-2_10">DOI 10.1007/978-3-032-32764-2_10</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32764-2_10</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Decompressing LWE: Unlocking Field-Like Operations via Polynomial Matrices</title>
+      <link>https://doi.org/10.1007/978-3-032-32764-2_23</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32764-2_23</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Stefanos Vasileiadis</dc:creator>
+      <dc:creator>Dimitris Katsinis</dc:creator>
+      <dc:creator>Nada El Kassem</dc:creator>
+      <dc:creator>Liqun Chen</dc:creator>
+      <dc:creator>Simeon Tsintzos</dc:creator>
+      <dc:creator>Thanassis Giannetsos</dc:creator>
+      <dc:creator>Bruno Crispo</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Stefanos Vasileiadis, Dimitris Katsinis, Nada El Kassem, Liqun Chen, Simeon Tsintzos, Thanassis Giannetsos, Bruno Crispo
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Stefanos Vasileiadis, Dimitris Katsinis, Nada El Kassem, Liqun Chen, Simeon Tsintzos, Thanassis Giannetsos, Bruno Crispo<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32764-2_23">DOI 10.1007/978-3-032-32764-2_23</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32764-2_23</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>CRChecker: LLM-Based Semi-automated Compliance Checking of 5G Core Implementations Against 3GPP Change Requests</title>
+      <link>https://doi.org/10.1007/978-3-032-32764-2_7</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32764-2_7</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Jiazhang Wang</dc:creator>
+      <dc:creator>Taous Madi</dc:creator>
+      <dc:creator>Lianying Zhao</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Jiazhang Wang, Taous Madi, Lianying Zhao
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jiazhang Wang, Taous Madi, Lianying Zhao<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32764-2_7">DOI 10.1007/978-3-032-32764-2_7</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32764-2_7</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ConfigWiz: Automating Privilege Configuration for Containerized Applications</title>
+      <link>https://doi.org/10.1007/978-3-032-32767-3_8</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32767-3_8</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Mohammad Kavousi</dc:creator>
+      <dc:creator>Hui Xue</dc:creator>
+      <dc:creator>Yan Chen</dc:creator>
+      <dc:creator>Xin Chen</dc:creator>
+      <dc:creator>Yunlong Xing</dc:creator>
+      <dc:creator>Kun Sun</dc:creator>
+      <dc:creator>Therese Schachner</dc:creator>
+      <dc:creator>Zhiheng Tao</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Mohammad Kavousi, Hui Xue, Yan Chen, Xin Chen, Yunlong Xing, Kun Sun, Therese Schachner, Zhiheng Tao
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mohammad Kavousi, Hui Xue, Yan Chen, Xin Chen, Yunlong Xing, Kun Sun, Therese Schachner, Zhiheng Tao<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32767-3_8">DOI 10.1007/978-3-032-32767-3_8</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32767-3_8</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>C2Detect: A Deep Learning Based Real-Time Detection of Stealthy Command and Control (C2) Activities from HTTPS Traffic</title>
+      <link>https://doi.org/10.1007/978-3-032-32767-3_1</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32767-3_1</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Ramanuja Phani Vishnu Teja Kandalam</dc:creator>
+      <dc:creator>Xinyuan Wang</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Ramanuja Phani Vishnu Teja Kandalam, Xinyuan Wang
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ramanuja Phani Vishnu Teja Kandalam, Xinyuan Wang<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32767-3_1">DOI 10.1007/978-3-032-32767-3_1</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32767-3_1</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>BinGraph: Deep Structural-Semantic Learning for Vulnerability Detection in Cross-Architecture Obfuscated Binaries and IoT Firmware</title>
+      <link>https://doi.org/10.1007/978-3-032-32767-3_10</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32767-3_10</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Amir Naderi</dc:creator>
+      <dc:creator>Paria Shirani</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Amir Naderi, Paria Shirani
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Amir Naderi, Paria Shirani<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32767-3_10">DOI 10.1007/978-3-032-32767-3_10</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32767-3_10</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Beyond Local Views: Static-Guided Exploration for Deep-State Android Security Auditing</title>
+      <link>https://doi.org/10.1007/978-3-032-32764-2_4</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32764-2_4</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Jinghang Wen</dc:creator>
+      <dc:creator>Yuliang Zhang</dc:creator>
+      <dc:creator>Yongliang Chen</dc:creator>
+      <dc:creator>Ruoqin Tang</dc:creator>
+      <dc:creator>Xichen Yu</dc:creator>
+      <dc:creator>Guowen Xu</dc:creator>
+      <dc:creator>Qingchuan Zhao</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Jinghang Wen, Yuliang Zhang, Yongliang Chen, Ruoqin Tang, Xichen Yu, Guowen Xu, Qingchuan Zhao
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jinghang Wen, Yuliang Zhang, Yongliang Chen, Ruoqin Tang, Xichen Yu, Guowen Xu, Qingchuan Zhao<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32764-2_4">DOI 10.1007/978-3-032-32764-2_4</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32764-2_4</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Adaptive Image Steganography Based on CNN and GAN Architecture and Lightweight Frequency-Domain Encryption</title>
+      <link>https://doi.org/10.1007/978-3-032-32764-2_27</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32764-2_27</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Mimoun Hamdi</dc:creator>
+      <dc:creator>Iheb Gharbi</dc:creator>
+      <dc:creator>Safya Belghith</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Mimoun Hamdi, Iheb Gharbi, Safya Belghith
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mimoun Hamdi, Iheb Gharbi, Safya Belghith<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32764-2_27">DOI 10.1007/978-3-032-32764-2_27</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32764-2_27</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Adaptive and Uncertainty-Aware Intrusion Detection with Hybrid Meta-learning Under Proxy-Adversarial Exposure</title>
+      <link>https://doi.org/10.1007/978-3-032-32767-3_4</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32767-3_4</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Kulanika Gnanaratna</dc:creator>
+      <dc:creator>Jean-Christophe Nebel</dc:creator>
+      <dc:creator>Farzana Rahman</dc:creator>
+      <dc:creator>Obinna Omego</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Kulanika Gnanaratna, Jean-Christophe Nebel, Farzana Rahman, Obinna Omego
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kulanika Gnanaratna, Jean-Christophe Nebel, Farzana Rahman, Obinna Omego<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32767-3_4">DOI 10.1007/978-3-032-32767-3_4</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32767-3_4</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A Trustworthy Incentive Scheme Based on Goal Gradient Effect to Improve Data Accuracy and Coverage in Vehicular Crowdsensing</title>
+      <link>https://doi.org/10.1007/978-3-032-32767-3_18</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32767-3_18</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Xiaoyu Zhu</dc:creator>
+      <dc:creator>Yang Xiao</dc:creator>
+      <dc:creator>Pan Wang</dc:creator>
+      <dc:creator>Kanghui Chen</dc:creator>
+      <dc:creator>Qinglong Tian</dc:creator>
+      <dc:creator>Yueyi Luo</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Xiaoyu Zhu, Yang Xiao, Pan Wang, Kanghui Chen, Qinglong Tian, Yueyi Luo
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiaoyu Zhu, Yang Xiao, Pan Wang, Kanghui Chen, Qinglong Tian, Yueyi Luo<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32767-3_18">DOI 10.1007/978-3-032-32767-3_18</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32767-3_18</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>6ixmap: A Study on Active-Passive Measurement and Asset Exposure in the IPv6 Address Space</title>
+      <link>https://doi.org/10.1007/978-3-032-32767-3_5</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-32767-3_5</guid>
+      <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07-20</dc:date>
+      <dc:creator>Youjun Huang</dc:creator>
+      <dc:creator>Lu Sun</dc:creator>
+      <dc:creator>Xiang Li</dc:creator>
+      <dc:creator>Jia Zhang</dc:creator>
+      <dc:creator>Haixin Duan</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Youjun Huang, Lu Sun, Xiang Li, Jia Zhang, Haixin Duan
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Youjun Huang, Lu Sun, Xiang Li, Jia Zhang, Haixin Duan<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-32767-3_5">DOI 10.1007/978-3-032-32767-3_5</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-32767-3_5</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>XRwatcher: A Detection Scheme for XR Privacy Speculation Attacks Based on Traffic Analysis</title>
+      <link>https://doi.org/10.1007/978-3-032-23453-7_1</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-23453-7_1</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Hao Zhang</dc:creator>
+      <dc:creator>Guohao Li</dc:creator>
+      <dc:creator>Li Yang</dc:creator>
+      <dc:creator>Jiangyu Wang</dc:creator>
+      <dc:creator>Ruiyuan Yang</dc:creator>
+      <dc:creator>Huipeng Yang</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Hao Zhang, Guohao Li, Li Yang, Jiangyu Wang, Ruiyuan Yang, Huipeng Yang
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hao Zhang, Guohao Li, Li Yang, Jiangyu Wang, Ruiyuan Yang, Huipeng Yang<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-23453-7_1">DOI 10.1007/978-3-032-23453-7_1</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-23453-7_1</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>When VR is Not Just for Gaming: Unmasking GPU Resource Misuse on VR Headset</title>
+      <link>https://doi.org/10.1007/978-3-032-23456-8_29</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-23456-8_29</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Dianshi Yang</dc:creator>
+      <dc:creator>Xing Gao</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Dianshi Yang, Xing Gao
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Dianshi Yang, Xing Gao<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-23456-8_29">DOI 10.1007/978-3-032-23456-8_29</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-23456-8_29</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Unbalanced Secret Labeled Private Set Intersection via Scalable Dual-Load Bloom Filter</title>
+      <link>https://doi.org/10.1007/978-3-032-23453-7_27</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-23453-7_27</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Yang Kaijie</dc:creator>
+      <dc:creator>Guo Hua</dc:creator>
+      <dc:creator>Guan Yewei</dc:creator>
+      <dc:creator>Liu Weiwei</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Yang Kaijie, Guo Hua, Guan Yewei, Liu Weiwei
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yang Kaijie, Guo Hua, Guan Yewei, Liu Weiwei<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-23453-7_27">DOI 10.1007/978-3-032-23453-7_27</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-23453-7_27</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Two Birds with One Stone: Multi-task Detection and Attribution of LLM-Generated Text</title>
+      <link>https://doi.org/10.1007/978-3-032-23450-6_30</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-23450-6_30</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Zixin Rao</dc:creator>
+      <dc:creator>Youssef Mohamed</dc:creator>
+      <dc:creator>Shang Liu</dc:creator>
+      <dc:creator>Zeyan Liu</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Zixin Rao, Youssef Mohamed, Shang Liu, Zeyan Liu
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zixin Rao, Youssef Mohamed, Shang Liu, Zeyan Liu<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-23450-6_30">DOI 10.1007/978-3-032-23450-6_30</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-23450-6_30</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The RPKI and its Hidden Guardians: An Empirical Analysis of their Relationship and Security Implications</title>
+      <link>https://doi.org/10.1007/978-3-032-23450-6_8</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-23450-6_8</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Hui Zou</dc:creator>
+      <dc:creator>Yizhuo He</dc:creator>
+      <dc:creator>Yuxiang Jin</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Hui Zou, Yizhuo He, Yuxiang Jin
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hui Zou, Yizhuo He, Yuxiang Jin<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-23450-6_8">DOI 10.1007/978-3-032-23450-6_8</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-23450-6_8</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Framework of Variational Mode Decomposition Based for DDoS Detection</title>
+      <link>https://doi.org/10.1007/978-3-032-23447-6_19</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-23447-6_19</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Jing Lu</dc:creator>
+      <dc:creator>Yizhun Tian</dc:creator>
+      <dc:creator>Ruchun Jia</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Jing Lu, Yizhun Tian, Ruchun Jia
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jing Lu, Yizhun Tian, Ruchun Jia<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-23447-6_19">DOI 10.1007/978-3-032-23447-6_19</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-23447-6_19</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Task-Driven GAN for Class-Imbalanced Intrusion</title>
+      <link>https://doi.org/10.1007/978-3-032-23450-6_29</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-23450-6_29</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Yangle Ma</dc:creator>
+      <dc:creator>Rijie Hao</dc:creator>
+      <dc:creator>Kai Jin</dc:creator>
+      <dc:creator>Sheng Huo</dc:creator>
+      <dc:creator>Ping Jiang</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Yangle Ma, Rijie Hao, Kai Jin, Sheng Huo, Ping Jiang
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yangle Ma, Rijie Hao, Kai Jin, Sheng Huo, Ping Jiang<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-23450-6_29">DOI 10.1007/978-3-032-23450-6_29</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-23450-6_29</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TACA: Blockchain-Based Traceable and Anonymous Cross-Domain Authentication Scheme for IIoT</title>
+      <link>https://doi.org/10.1007/978-3-032-23447-6_10</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-23447-6_10</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Yufeng Liang</dc:creator>
+      <dc:creator>Xiangwei Meng</dc:creator>
+      <dc:creator>Hai Deng</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Yufeng Liang, Xiangwei Meng, Hai Deng
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yufeng Liang, Xiangwei Meng, Hai Deng<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-23447-6_10">DOI 10.1007/978-3-032-23447-6_10</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-23447-6_10</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SVD-Based Efficient Communication Scheme for Heterogeneous Federated Learning</title>
+      <link>https://doi.org/10.1007/978-3-032-23450-6_1</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-23450-6_1</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Zhenyu Tang</dc:creator>
+      <dc:creator>Yuxiang Chen</dc:creator>
+      <dc:creator>Jiahong Xiao</dc:creator>
+      <dc:creator>Yuanqiang Tang</dc:creator>
+      <dc:creator>Tianxiong Liu</dc:creator>
+      <category>International Conference on Security and Privacy in Communication Networks</category>
+      <description>Authors: Zhenyu Tang, Yuxiang Chen, Jiahong Xiao, Yuanqiang Tang, Tianxiong Liu
+International Conference on Security and Privacy in Communication Networks — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhenyu Tang, Yuxiang Chen, Jiahong Xiao, Yuanqiang Tang, Tianxiong Liu<br/><strong>Venue:</strong> International Conference on Security and Privacy in Communication Networks (SecureComm), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-23450-6_1">DOI 10.1007/978-3-032-23450-6_1</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-23450-6_1</prism:doi>
+      <sec:venue>International Conference on Security and Privacy in Communication Networks</sec:venue>
+      <sec:acronym>SecureComm</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+  </channel>
+</rss>

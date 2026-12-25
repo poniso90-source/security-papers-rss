@@ -1,0 +1,1482 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>International Conference on Automated Software Engineering (ASE) — Research Papers</title>
+    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <description>Individual research papers from International Conference on Automated Software Engineering (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/ase.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Whose Specification Did You Test? The Hidden Interpretation Bias in LLM-Generated Test Suites</title>
+      <link>https://doi.org/10.1145/3820756.3844908</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3820756.3844908</guid>
+      <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-08</dc:date>
+      <dc:creator>Md Mainul Islam</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Md Mainul Islam
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Md Mainul Islam<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3820756.3844908">DOI 10.1145/3820756.3844908</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3820756.3844908</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>When Log Parsing Removes What Matters: Detecting Failures in Distributed GPU Workloads</title>
+      <link>https://doi.org/10.1145/3820756.3844919</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3820756.3844919</guid>
+      <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-08</dc:date>
+      <dc:creator>Boyuan Cui</dc:creator>
+      <dc:creator>Yuyang Zeng</dc:creator>
+      <dc:creator>Yifang Tian</dc:creator>
+      <dc:creator>Hans-Arno Jacobsen</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Boyuan Cui, Yuyang Zeng, Yifang Tian, Hans-Arno Jacobsen
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Boyuan Cui, Yuyang Zeng, Yifang Tian, Hans-Arno Jacobsen<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3820756.3844919">DOI 10.1145/3820756.3844919</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3820756.3844919</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>When Do Inference-Cost Stress Tests Generalize? A Cross-Model and Cross-Configuration Measurement Study</title>
+      <link>https://doi.org/10.1145/3820756.3844910</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3820756.3844910</guid>
+      <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-08</dc:date>
+      <dc:creator>Arman Chhetri</dc:creator>
+      <dc:creator>Yinxi Liu</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Arman Chhetri, Yinxi Liu
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Arman Chhetri, Yinxi Liu<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3820756.3844910">DOI 10.1145/3820756.3844910</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3820756.3844910</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Reliable Agentic Infrastructure Provisioning with LLMs</title>
+      <link>https://doi.org/10.1145/3843778.3844519</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3843778.3844519</guid>
+      <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-08</dc:date>
+      <dc:creator>Yhon Castañeda</dc:creator>
+      <dc:creator>Camilo Escobar-Velásquez</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Yhon Castañeda, Camilo Escobar-Velásquez
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yhon Castañeda, Camilo Escobar-Velásquez<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3843778.3844519">DOI 10.1145/3843778.3844519</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3843778.3844519</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Declarative Composition of Heterogeneous AI Agents</title>
+      <link>https://doi.org/10.1145/3843778.3844518</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3843778.3844518</guid>
+      <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-08</dc:date>
+      <dc:creator>Antonio Marcos Alves Morais</dc:creator>
+      <dc:creator>Paulo Henrique Mendes Maia</dc:creator>
+      <dc:creator>Felip Manyà</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Antonio Marcos Alves Morais, Paulo Henrique Mendes Maia, Felip Manyà
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Antonio Marcos Alves Morais, Paulo Henrique Mendes Maia, Felip Manyà<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3843778.3844518">DOI 10.1145/3843778.3844518</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3843778.3844518</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Toward Defensible System Behavior for AI-Generated Software Artifacts</title>
+      <link>https://doi.org/10.1145/3820756.3844911</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3820756.3844911</guid>
+      <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-08</dc:date>
+      <dc:creator>Radosław Klimek</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Radosław Klimek
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Radosław Klimek<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3820756.3844911">DOI 10.1145/3820756.3844911</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3820756.3844911</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TaxVerif: Verification-Oriented COBOL Tax-Code Migration via Invariant Extraction and Semantic Validation</title>
+      <link>https://doi.org/10.1145/3820756.3844907</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3820756.3844907</guid>
+      <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-08</dc:date>
+      <dc:creator>Vadim Tynchenko</dc:creator>
+      <dc:creator>Igor Masich</dc:creator>
+      <dc:creator>Dmitry Martysyuk</dc:creator>
+      <dc:creator>Yury Kostromin</dc:creator>
+      <dc:creator>Aleksei Borodulin</dc:creator>
+      <dc:creator>Ivan Malashin</dc:creator>
+      <dc:creator>Vladimir Nelyub</dc:creator>
+      <dc:creator>Andrei Gantimurov</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Vadim Tynchenko, Igor Masich, Dmitry Martysyuk, Yury Kostromin, Aleksei Borodulin, Ivan Malashin, Vladimir Nelyub, Andrei Gantimurov
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Vadim Tynchenko, Igor Masich, Dmitry Martysyuk, Yury Kostromin, Aleksei Borodulin, Ivan Malashin, Vladimir Nelyub, Andrei Gantimurov<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3820756.3844907">DOI 10.1145/3820756.3844907</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3820756.3844907</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Sufficiently Advanced Agents Are Indistinguishable from Erlang: An Operational Mapping from OTP to Multi-agent LLM Systems</title>
+      <link>https://doi.org/10.1145/3843778.3856135</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3843778.3856135</guid>
+      <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-08</dc:date>
+      <dc:creator>Mick Darling</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Mick Darling
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mick Darling<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3843778.3856135">DOI 10.1145/3843778.3856135</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3843778.3856135</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Software Engineering Governance: Foundations for Trustworthy Automated Software Engineering</title>
+      <link>https://doi.org/10.1145/3820756.3844918</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3820756.3844918</guid>
+      <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-08</dc:date>
+      <dc:creator>Carlos Mario Braga</dc:creator>
+      <dc:creator>Manuel A. Serrano</dc:creator>
+      <dc:creator>Eduardo Fernandez-Medina</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Carlos Mario Braga, Manuel A. Serrano, Eduardo Fernandez-Medina
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Carlos Mario Braga, Manuel A. Serrano, Eduardo Fernandez-Medina<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3820756.3844918">DOI 10.1145/3820756.3844918</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3820756.3844918</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SAGE: Source-Aligned Governance for Human–Agent Requirements Clarification in Multi-agent Software Engineering</title>
+      <link>https://doi.org/10.1145/3843778.3844521</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3843778.3844521</guid>
+      <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-08</dc:date>
+      <dc:creator>Tingting Feng</dc:creator>
+      <dc:creator>Meifang Xue</dc:creator>
+      <dc:creator>Jian Wang</dc:creator>
+      <dc:creator>Zhongyan Du</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Tingting Feng, Meifang Xue, Jian Wang, Zhongyan Du
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tingting Feng, Meifang Xue, Jian Wang, Zhongyan Du<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3843778.3844521">DOI 10.1145/3843778.3844521</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3843778.3844521</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>NORMA: Automated AI Act Compliance Assessment for AI Training Datasets</title>
+      <link>https://doi.org/10.1145/3820756.3844914</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3820756.3844914</guid>
+      <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-08</dc:date>
+      <dc:creator>Elisabetta Arba</dc:creator>
+      <dc:creator>Allegra Berardi</dc:creator>
+      <dc:creator>Bedilia Estrada-Torres</dc:creator>
+      <dc:creator>Francesco Leotta</dc:creator>
+      <dc:creator>Flavia Monti</dc:creator>
+      <dc:creator>Massimo Mecella</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Elisabetta Arba, Allegra Berardi, Bedilia Estrada-Torres, Francesco Leotta, Flavia Monti, Massimo Mecella
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Elisabetta Arba, Allegra Berardi, Bedilia Estrada-Torres, Francesco Leotta, Flavia Monti, Massimo Mecella<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3820756.3844914">DOI 10.1145/3820756.3844914</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3820756.3844914</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Minimizing Vulnerability Prevalence in Maven Dependencies via Answer Set Programming</title>
+      <link>https://doi.org/10.1145/3820756.3844916</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3820756.3844916</guid>
+      <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-08</dc:date>
+      <dc:creator>Christian Macho</dc:creator>
+      <dc:creator>Laura Hofer</dc:creator>
+      <dc:creator>Martin Pinzger</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Christian Macho, Laura Hofer, Martin Pinzger
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Christian Macho, Laura Hofer, Martin Pinzger<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3820756.3844916">DOI 10.1145/3820756.3844916</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3820756.3844916</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>How Grammar-Based Synthetic Data Shapes Behavior Learning</title>
+      <link>https://doi.org/10.1145/3820756.3844912</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3820756.3844912</guid>
+      <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-08</dc:date>
+      <dc:creator>Tural Mammadov</dc:creator>
+      <dc:creator>Alireza Kheradmand</dc:creator>
+      <dc:creator>Marius Smytzek</dc:creator>
+      <dc:creator>Andreas Zeller</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Tural Mammadov, Alireza Kheradmand, Marius Smytzek, Andreas Zeller
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tural Mammadov, Alireza Kheradmand, Marius Smytzek, Andreas Zeller<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3820756.3844912">DOI 10.1145/3820756.3844912</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3820756.3844912</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>HermesAngler: Enabling Dynamic Instrumentation of iOS React Native Apps</title>
+      <link>https://doi.org/10.1145/3820756.3844913</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3820756.3844913</guid>
+      <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-08</dc:date>
+      <dc:creator>Martin Renze</dc:creator>
+      <dc:creator>Fabian Scherf</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Martin Renze, Fabian Scherf
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Martin Renze, Fabian Scherf<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3820756.3844913">DOI 10.1145/3820756.3844913</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3820756.3844913</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Formal Analysis of Software Bills of Materials with Alloy</title>
+      <link>https://doi.org/10.1145/3820756.3844915</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3820756.3844915</guid>
+      <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-08</dc:date>
+      <dc:creator>Sabato Nocera</dc:creator>
+      <dc:creator>Giuseppe Scanniello</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Sabato Nocera, Giuseppe Scanniello
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sabato Nocera, Giuseppe Scanniello<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3820756.3844915">DOI 10.1145/3820756.3844915</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3820756.3844915</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Does Architecture Matter? Comparing Multi-agent Workflows for Filtering and Prioritizing Static Analysis Findings</title>
+      <link>https://doi.org/10.1145/3843778.3844516</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3843778.3844516</guid>
+      <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-08</dc:date>
+      <dc:creator>Linus Bennin</dc:creator>
+      <dc:creator>Oshando Johnson</dc:creator>
+      <dc:creator>Eric Bodden</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Linus Bennin, Oshando Johnson, Eric Bodden
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Linus Bennin, Oshando Johnson, Eric Bodden<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3843778.3844516">DOI 10.1145/3843778.3844516</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3843778.3844516</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Decompose to Conquer: A Multi-agent LLM Pipeline for Requirements Engineering and Software Design</title>
+      <link>https://doi.org/10.1145/3843778.3844517</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3843778.3844517</guid>
+      <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-08</dc:date>
+      <dc:creator>Mesfin Tibebu</dc:creator>
+      <dc:creator>Mohamed Nabeel</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Mesfin Tibebu, Mohamed Nabeel
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mesfin Tibebu, Mohamed Nabeel<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3843778.3844517">DOI 10.1145/3843778.3844517</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3843778.3844517</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Can We Trust Strong Teachers? Auditing Knowledge Distillation for Binary Code Similarity Detection</title>
+      <link>https://doi.org/10.1145/3820756.3844917</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3820756.3844917</guid>
+      <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-08</dc:date>
+      <dc:creator>Minh Khang Van</dc:creator>
+      <dc:creator>Yunru Wang</dc:creator>
+      <dc:creator>Johannes Kinder</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Minh Khang Van, Yunru Wang, Johannes Kinder
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Minh Khang Van, Yunru Wang, Johannes Kinder<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3820756.3844917">DOI 10.1145/3820756.3844917</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3820756.3844917</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A Workflow-Driven Multi-agent Architecture for Requirements Engineering</title>
+      <link>https://doi.org/10.1145/3843778.3844524</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3843778.3844524</guid>
+      <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-08</dc:date>
+      <dc:creator>Radosław Klimek</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Radosław Klimek
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Radosław Klimek<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3843778.3844524">DOI 10.1145/3843778.3844524</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3843778.3844524</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Zero-Knowledge VMs: Security and Usability in Practice</title>
+      <link>https://doi.org/10.1145/3832783.3837500</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3837500</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Jinan Jiang</dc:creator>
+      <dc:creator>Jinzhao Chu</dc:creator>
+      <dc:creator>Pengyu Xue</dc:creator>
+      <dc:creator>Xinghao Peng</dc:creator>
+      <dc:creator>Haoran Qin</dc:creator>
+      <dc:creator>Xiapu Luo</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Jinan Jiang, Jinzhao Chu, Pengyu Xue, Xinghao Peng, Haoran Qin, Xiapu Luo
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jinan Jiang, Jinzhao Chu, Pengyu Xue, Xinghao Peng, Haoran Qin, Xiapu Luo<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3837500">DOI 10.1145/3832783.3837500</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3837500</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>xDECAF: An Extensible Data Flow Diagram Analysis Framework for Information Security</title>
+      <link>https://doi.org/10.1145/3832783.3834604</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834604</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Benjamin Arp</dc:creator>
+      <dc:creator>Felix Schwickerath</dc:creator>
+      <dc:creator>Alexander Vogt</dc:creator>
+      <dc:creator>Tom Hüller</dc:creator>
+      <dc:creator>Nils Niehues</dc:creator>
+      <dc:creator>Nicolas Boltz</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Benjamin Arp, Felix Schwickerath, Alexander Vogt, Tom Hüller, Nils Niehues, Nicolas Boltz
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Benjamin Arp, Felix Schwickerath, Alexander Vogt, Tom Hüller, Nils Niehues, Nicolas Boltz<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834604">DOI 10.1145/3832783.3834604</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834604</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>WiseSword: An Automated Computation Graph Partitioning Tool for Industrial DLRM Deployment on Ascend NPUs</title>
+      <link>https://doi.org/10.1145/3832783.3834464</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834464</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Ke Cheng</dc:creator>
+      <dc:creator>Yuhan Zhang</dc:creator>
+      <dc:creator>Bo Pan</dc:creator>
+      <dc:creator>Jiawei Zhu</dc:creator>
+      <dc:creator>Qidong Zhang</dc:creator>
+      <dc:creator>Yuting Yan</dc:creator>
+      <dc:creator>Sheng Zhang</dc:creator>
+      <dc:creator>Yibo Jin</dc:creator>
+      <dc:creator>Zhengyong Zhang</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Ke Cheng, Yuhan Zhang, Bo Pan, Jiawei Zhu, Qidong Zhang, Yuting Yan, Sheng Zhang, Yibo Jin, Zhengyong Zhang
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ke Cheng, Yuhan Zhang, Bo Pan, Jiawei Zhu, Qidong Zhang, Yuting Yan, Sheng Zhang, Yibo Jin, Zhengyong Zhang<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834464">DOI 10.1145/3832783.3834464</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834464</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>WiseSpec: Requirements-Driven Agents for Code Generation</title>
+      <link>https://doi.org/10.1145/3832783.3844573</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3844573</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Zhao Tian</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Zhao Tian
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhao Tian<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3844573">DOI 10.1145/3832783.3844573</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3844573</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>WiDepFuzz: Finding Wi-Fi Protocol Bugs in Mobile Hotspot via Field Dependency Model</title>
+      <link>https://doi.org/10.1145/3832783.3837483</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3837483</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Yuanliang Chen</dc:creator>
+      <dc:creator>Fuchen Ma</dc:creator>
+      <dc:creator>Taotao Gu</dc:creator>
+      <dc:creator>Yu Jiang</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Yuanliang Chen, Fuchen Ma, Taotao Gu, Yu Jiang
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yuanliang Chen, Fuchen Ma, Taotao Gu, Yu Jiang<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3837483">DOI 10.1145/3832783.3837483</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3837483</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Why Is This on My Bill? Documentation-Grounded Rule Learning for Itemized Bill Explanation</title>
+      <link>https://doi.org/10.1145/3832783.3834490</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834490</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>John Konstantinides</dc:creator>
+      <dc:creator>Jason Titus Lefever</dc:creator>
+      <dc:creator>Muhammed Numair Mansur</dc:creator>
+      <dc:creator>Martin Schaef</dc:creator>
+      <dc:creator>Willem Visser</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: John Konstantinides, Jason Titus Lefever, Muhammed Numair Mansur, Martin Schaef, Willem Visser
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> John Konstantinides, Jason Titus Lefever, Muhammed Numair Mansur, Martin Schaef, Willem Visser<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834490">DOI 10.1145/3832783.3834490</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834490</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Where There’s One Patch, There’s Another: Taxonomy-Driven Discovery of Missing Security Patches</title>
+      <link>https://doi.org/10.1145/3832783.3844560</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3844560</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Fangyuan Zhang</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Fangyuan Zhang
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Fangyuan Zhang<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3844560">DOI 10.1145/3832783.3844560</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3844560</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Where Does Balance Break? Boundary Discovery for Game Balance Testing under a Finite Simulation Budget</title>
+      <link>https://doi.org/10.1145/3832783.3834407</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834407</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Hiroki Mukai</dc:creator>
+      <dc:creator>Yusaku Kato</dc:creator>
+      <dc:creator>Norihiro Yoshida</dc:creator>
+      <dc:creator>Erina Makihara</dc:creator>
+      <dc:creator>Katsuro Inoue</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Hiroki Mukai, Yusaku Kato, Norihiro Yoshida, Erina Makihara, Katsuro Inoue
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hiroki Mukai, Yusaku Kato, Norihiro Yoshida, Erina Makihara, Katsuro Inoue<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834407">DOI 10.1145/3832783.3834407</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834407</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>When Elo Lies: Hidden Biases in Codeforces-Based Evaluation of Large Language Models in Practice</title>
+      <link>https://doi.org/10.1145/3832783.3834458</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834458</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Shenyu Zheng</dc:creator>
+      <dc:creator>Ximing Dong</dc:creator>
+      <dc:creator>Xiaoshuang Liu</dc:creator>
+      <dc:creator>Chun Yong Chong</dc:creator>
+      <dc:creator>Gustavo Oliva</dc:creator>
+      <dc:creator>Dayi Lin</dc:creator>
+      <dc:creator>Boyuan Chen</dc:creator>
+      <dc:creator>Shaowei Wang</dc:creator>
+      <dc:creator>Ahmed E. Hassan</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Shenyu Zheng, Ximing Dong, Xiaoshuang Liu, Chun Yong Chong, Gustavo Oliva, Dayi Lin, Boyuan Chen, Shaowei Wang, Ahmed E. Hassan
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shenyu Zheng, Ximing Dong, Xiaoshuang Liu, Chun Yong Chong, Gustavo Oliva, Dayi Lin, Boyuan Chen, Shaowei Wang, Ahmed E. Hassan<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834458">DOI 10.1145/3832783.3834458</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834458</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>When Does AI Actually Help in Incident Response? Identifying Good First Messages in Cloud Service Incidents</title>
+      <link>https://doi.org/10.1145/3832783.3837473</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3837473</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Minghua Ma</dc:creator>
+      <dc:creator>Rujia Wang</dc:creator>
+      <dc:creator>Chetan Bansal</dc:creator>
+      <dc:creator>Saravan Rajmohan</dc:creator>
+      <dc:creator>Yingnong Dang</dc:creator>
+      <dc:creator>Hongyu Zhang</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Minghua Ma, Rujia Wang, Chetan Bansal, Saravan Rajmohan, Yingnong Dang, Hongyu Zhang
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Minghua Ma, Rujia Wang, Chetan Bansal, Saravan Rajmohan, Yingnong Dang, Hongyu Zhang<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3837473">DOI 10.1145/3832783.3837473</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3837473</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>When Dependencies Depend: A Large-Scale Study on Conditional Dependencies and Their Security Implications in C/C++</title>
+      <link>https://doi.org/10.1145/3832783.3834398</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834398</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Yifeng Di</dc:creator>
+      <dc:creator>Juewei Zhang</dc:creator>
+      <dc:creator>Tianyi Zhang</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Yifeng Di, Juewei Zhang, Tianyi Zhang
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yifeng Di, Juewei Zhang, Tianyi Zhang<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834398">DOI 10.1145/3832783.3834398</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834398</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>When Compression Becomes an Attack Surface: Black-Box Attacks on Prompt-Compressed LLM Agents</title>
+      <link>https://doi.org/10.1145/3832783.3834394</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834394</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Zesen Liu</dc:creator>
+      <dc:creator>Zhixiang Zhang</dc:creator>
+      <dc:creator>Yuchong Xie</dc:creator>
+      <dc:creator>Dongdong She</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Zesen Liu, Zhixiang Zhang, Yuchong Xie, Dongdong She
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zesen Liu, Zhixiang Zhang, Yuchong Xie, Dongdong She<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834394">DOI 10.1145/3832783.3834394</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834394</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>When Comments Mislead: An Empirical Study of Outdated Comments in LLM-Based Code Completion</title>
+      <link>https://doi.org/10.1145/3832783.3834359</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834359</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Zhikun Xia</dc:creator>
+      <dc:creator>Yuan Huang</dc:creator>
+      <dc:creator>Xiangping Chen</dc:creator>
+      <dc:creator>Zibin Zheng</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Zhikun Xia, Yuan Huang, Xiangping Chen, Zibin Zheng
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhikun Xia, Yuan Huang, Xiangping Chen, Zibin Zheng<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834359">DOI 10.1145/3832783.3834359</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834359</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>When Ambiguity Meets Atypicality: Dual-Perspective Test Input Prioritization for DNNs</title>
+      <link>https://doi.org/10.1145/3832783.3834351</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834351</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Haoran Li</dc:creator>
+      <dc:creator>Shihai Wang</dc:creator>
+      <dc:creator>Bin Liu</dc:creator>
+      <dc:creator>Jialuo Chen</dc:creator>
+      <dc:creator>Wenjing Zhu</dc:creator>
+      <dc:creator>Yu Liu</dc:creator>
+      <dc:creator>Tengfei Shi</dc:creator>
+      <dc:creator>Shudi Guo</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Haoran Li, Shihai Wang, Bin Liu, Jialuo Chen, Wenjing Zhu, Yu Liu, Tengfei Shi, Shudi Guo
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Haoran Li, Shihai Wang, Bin Liu, Jialuo Chen, Wenjing Zhu, Yu Liu, Tengfei Shi, Shudi Guo<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834351">DOI 10.1145/3832783.3834351</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834351</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>What Breaks When LLMs Code? Characterizing Operational Safety Failures of Agentic Code Assistants</title>
+      <link>https://doi.org/10.1145/3832783.3834393</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834393</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Alif Al Hasan</dc:creator>
+      <dc:creator>Sumon Biswas</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Alif Al Hasan, Sumon Biswas
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Alif Al Hasan, Sumon Biswas<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834393">DOI 10.1145/3832783.3834393</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834393</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>WebCQ: Cooperative Multi-agent Deep Reinforcement Learning for Scalable Web GUI Testing</title>
+      <link>https://doi.org/10.1145/3832783.3834374</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834374</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Yujia Fan</dc:creator>
+      <dc:creator>Sinan Wang</dc:creator>
+      <dc:creator>Zebang Fei</dc:creator>
+      <dc:creator>Yao Qin</dc:creator>
+      <dc:creator>Huaxuan Li</dc:creator>
+      <dc:creator>Yepang Liu</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Yujia Fan, Sinan Wang, Zebang Fei, Yao Qin, Huaxuan Li, Yepang Liu
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yujia Fan, Sinan Wang, Zebang Fei, Yao Qin, Huaxuan Li, Yepang Liu<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834374">DOI 10.1145/3832783.3834374</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834374</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>We Must Have Missed This Comment: Detecting and Repairing Stale Function References in Linux Kernel Comments</title>
+      <link>https://doi.org/10.1145/3832783.3837474</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3837474</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Kexin Sun</dc:creator>
+      <dc:creator>Yunbo Lyu</dc:creator>
+      <dc:creator>Xutong Ma</dc:creator>
+      <dc:creator>Hongyu Kuang</dc:creator>
+      <dc:creator>Ratnadira Widyasari</dc:creator>
+      <dc:creator>He Zhang</dc:creator>
+      <dc:creator>Xiaoxing Ma</dc:creator>
+      <dc:creator>Julia Lawall</dc:creator>
+      <dc:creator>David Lo</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Kexin Sun, Yunbo Lyu, Xutong Ma, Hongyu Kuang, Ratnadira Widyasari, He Zhang, Xiaoxing Ma, Julia Lawall, David Lo
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kexin Sun, Yunbo Lyu, Xutong Ma, Hongyu Kuang, Ratnadira Widyasari, He Zhang, Xiaoxing Ma, Julia Lawall, David Lo<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3837474">DOI 10.1145/3832783.3837474</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3837474</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>VidTutorAssistant: Automating Responses to Programming Tutorial Questions</title>
+      <link>https://doi.org/10.1145/3832783.3834599</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834599</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Ahmad Tayeb</dc:creator>
+      <dc:creator>Sonia Haiduc</dc:creator>
+      <dc:creator>Mohammad D. Alahmadi</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Ahmad Tayeb, Sonia Haiduc, Mohammad D. Alahmadi
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ahmad Tayeb, Sonia Haiduc, Mohammad D. Alahmadi<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834599">DOI 10.1145/3832783.3834599</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834599</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>VidSumEval: A Web Platform and Benchmark for Evaluating AI-Generated Programming Video Summaries</title>
+      <link>https://doi.org/10.1145/3832783.3834594</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834594</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Osama AlGhamdi</dc:creator>
+      <dc:creator>Ameer AlGhamdi</dc:creator>
+      <dc:creator>Faisal Alorabi</dc:creator>
+      <dc:creator>Mohammad D. Alahmadi</dc:creator>
+      <dc:creator>Abdulmalik Alzahrani</dc:creator>
+      <dc:creator>Abdullah Almazroui</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Osama AlGhamdi, Ameer AlGhamdi, Faisal Alorabi, Mohammad D. Alahmadi, Abdulmalik Alzahrani, Abdullah Almazroui
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Osama AlGhamdi, Ameer AlGhamdi, Faisal Alorabi, Mohammad D. Alahmadi, Abdulmalik Alzahrani, Abdullah Almazroui<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834594">DOI 10.1145/3832783.3834594</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834594</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>VerusSeek: Retrieval-Augmented LLM-Based Proof Synthesis for Rust Programs</title>
+      <link>https://doi.org/10.1145/3832783.3834603</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834603</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Yuchen Zhang</dc:creator>
+      <dc:creator>Cheng Wen</dc:creator>
+      <dc:creator>Jialun Cao</dc:creator>
+      <dc:creator>Dugang Liu</dc:creator>
+      <dc:creator>Zhiwu Xu</dc:creator>
+      <dc:creator>Yuwei Liu</dc:creator>
+      <dc:creator>Shengchao Qin</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Yuchen Zhang, Cheng Wen, Jialun Cao, Dugang Liu, Zhiwu Xu, Yuwei Liu, Shengchao Qin
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yuchen Zhang, Cheng Wen, Jialun Cao, Dugang Liu, Zhiwu Xu, Yuwei Liu, Shengchao Qin<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834603">DOI 10.1145/3832783.3834603</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834603</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>VeriSBOM: Secure and Verifiable SBOM Sharing via Zero-Knowledge Proofs</title>
+      <link>https://doi.org/10.1145/3832783.3834432</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834432</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Gianpietro Castiglione</dc:creator>
+      <dc:creator>Shahriar Ebrahimi</dc:creator>
+      <dc:creator>Narges Khakpour</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Gianpietro Castiglione, Shahriar Ebrahimi, Narges Khakpour
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Gianpietro Castiglione, Shahriar Ebrahimi, Narges Khakpour<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834432">DOI 10.1145/3832783.3834432</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834432</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>VARIES: Verification Harness Synthesis and Efficient Scheduling for Unsoundness Detection in Rust Libraries</title>
+      <link>https://doi.org/10.1145/3832783.3837450</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3837450</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Huan Li</dc:creator>
+      <dc:creator>Xing Hu</dc:creator>
+      <dc:creator>Xin Xia</dc:creator>
+      <dc:creator>Xinyu Wang</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Huan Li, Xing Hu, Xin Xia, Xinyu Wang
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Huan Li, Xing Hu, Xin Xia, Xinyu Wang<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3837450">DOI 10.1145/3832783.3837450</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3837450</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Understanding the Performance-Effectiveness Trade-Offs of AddressSanitizer in Real-World Programs: An Empirical Study</title>
+      <link>https://doi.org/10.1145/3832783.3834469</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834469</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Jiaxin Xi</dc:creator>
+      <dc:creator>Cheng Wen</dc:creator>
+      <dc:creator>Zhiwei Lin</dc:creator>
+      <dc:creator>Yuandao Cai</dc:creator>
+      <dc:creator>Jie Su</dc:creator>
+      <dc:creator>Bin Yu</dc:creator>
+      <dc:creator>Zhuohua Li</dc:creator>
+      <dc:creator>Shengchao Qin</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Jiaxin Xi, Cheng Wen, Zhiwei Lin, Yuandao Cai, Jie Su, Bin Yu, Zhuohua Li, Shengchao Qin
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jiaxin Xi, Cheng Wen, Zhiwei Lin, Yuandao Cai, Jie Su, Bin Yu, Zhuohua Li, Shengchao Qin<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834469">DOI 10.1145/3832783.3834469</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834469</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Understanding the Code and Architectural Smells Generated by LLMs and Autonomous Agents</title>
+      <link>https://doi.org/10.1145/3832783.3834413</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834413</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Yuecai Zhu</dc:creator>
+      <dc:creator>Nikolaos Tsantalis</dc:creator>
+      <dc:creator>Peter C. Rigby</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Yuecai Zhu, Nikolaos Tsantalis, Peter C. Rigby
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yuecai Zhu, Nikolaos Tsantalis, Peter C. Rigby<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834413">DOI 10.1145/3832783.3834413</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834413</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Understanding Real-World Ordering-Related Concurrency Bugs under Weak-Memory and Cross-Architecture Settings</title>
+      <link>https://doi.org/10.1145/3832783.3834494</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834494</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Shaohao Wang</dc:creator>
+      <dc:creator>Cheng Wen</dc:creator>
+      <dc:creator>Yuandao Cai</dc:creator>
+      <dc:creator>Shengchao Qin</dc:creator>
+      <dc:creator>Jie Su</dc:creator>
+      <dc:creator>Mengda He</dc:creator>
+      <dc:creator>Xiaoxue Ma</dc:creator>
+      <dc:creator>Cong Tian</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Shaohao Wang, Cheng Wen, Yuandao Cai, Shengchao Qin, Jie Su, Mengda He, Xiaoxue Ma, Cong Tian
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shaohao Wang, Cheng Wen, Yuandao Cai, Shengchao Qin, Jie Su, Mengda He, Xiaoxue Ma, Cong Tian<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834494">DOI 10.1145/3832783.3834494</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834494</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>UIXPOSE: Screen-Conditioned Runtime Discrepancy Analysis for Security-Aware Android GUI Exploration</title>
+      <link>https://doi.org/10.1145/3832783.3834556</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834556</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Amirmohammad Pasdar</dc:creator>
+      <dc:creator>Van-Thuan Pham</dc:creator>
+      <dc:creator>Toby Murray</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Amirmohammad Pasdar, Van-Thuan Pham, Toby Murray
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Amirmohammad Pasdar, Van-Thuan Pham, Toby Murray<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834556">DOI 10.1145/3832783.3834556</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834556</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>UIBenchKit: A Unified Toolkit for Design-to-Code Model Evaluation</title>
+      <link>https://doi.org/10.1145/3832783.3834612</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834612</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Chinh T. Le</dc:creator>
+      <dc:creator>Trevor Yee Siang Ong</dc:creator>
+      <dc:creator>Jingyu Xiao</dc:creator>
+      <dc:creator>Yuxuan Wan</dc:creator>
+      <dc:creator>Yintong Huo</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Chinh T. Le, Trevor Yee Siang Ong, Jingyu Xiao, Yuxuan Wan, Yintong Huo
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Chinh T. Le, Trevor Yee Siang Ong, Jingyu Xiao, Yuxuan Wan, Yintong Huo<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834612">DOI 10.1145/3832783.3834612</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834612</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>UCT: A Versatile Code Translation Framework Based on a Unified Intermediate Representation</title>
+      <link>https://doi.org/10.1145/3832783.3834636</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834636</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Wangcai Li</dc:creator>
+      <dc:creator>Dongyan Wang</dc:creator>
+      <dc:creator>Zehong Yu</dc:creator>
+      <dc:creator>Yifan Cheng</dc:creator>
+      <dc:creator>Ning Ge</dc:creator>
+      <dc:creator>Chunming Hu</dc:creator>
+      <dc:creator>Zhuo Su</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Wangcai Li, Dongyan Wang, Zehong Yu, Yifan Cheng, Ning Ge, Chunming Hu, Zhuo Su
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wangcai Li, Dongyan Wang, Zehong Yu, Yifan Cheng, Ning Ge, Chunming Hu, Zhuo Su<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834636">DOI 10.1145/3832783.3834636</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834636</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TypeScript Repository Indexing for Code Agent Retrieval</title>
+      <link>https://doi.org/10.1145/3832783.3834616</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834616</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Junsong Pu</dc:creator>
+      <dc:creator>Yichen Li</dc:creator>
+      <dc:creator>Zhuangbin Chen</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Junsong Pu, Yichen Li, Zhuangbin Chen
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Junsong Pu, Yichen Li, Zhuangbin Chen<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834616">DOI 10.1145/3832783.3834616</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834616</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Trust the Delta: Rethinking Software Validation in the AI Era (Keynote)</title>
+      <link>https://doi.org/10.1145/3832783.3857283</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3857283</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Michael Pradel</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Michael Pradel
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Michael Pradel<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3857283">DOI 10.1145/3832783.3857283</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3857283</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Translation Tag Team: Formal Rules and LLMs Translate More Macros Together Than Apart</title>
+      <link>https://doi.org/10.1145/3832783.3837412</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3837412</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Brent Pappas</dc:creator>
+      <dc:creator>Joseph Zalusky</dc:creator>
+      <dc:creator>Zachary Burkett</dc:creator>
+      <dc:creator>Paul Gazzillo</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Brent Pappas, Joseph Zalusky, Zachary Burkett, Paul Gazzillo
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Brent Pappas, Joseph Zalusky, Zachary Burkett, Paul Gazzillo<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3837412">DOI 10.1145/3832783.3837412</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3837412</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Tracing the Invisible: Semantic Message Flow Discovery via Data Contracts in Real-World Distributed Systems</title>
+      <link>https://doi.org/10.1145/3832783.3834372</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834372</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Youlong Chen</dc:creator>
+      <dc:creator>Jie Lu</dc:creator>
+      <dc:creator>Mingtao Huang</dc:creator>
+      <dc:creator>Chenghang Shi</dc:creator>
+      <dc:creator>Yongheng Huang</dc:creator>
+      <dc:creator>Haofeng Li</dc:creator>
+      <dc:creator>Dong Liu</dc:creator>
+      <dc:creator>Mengna Ma</dc:creator>
+      <dc:creator>Yong Liu</dc:creator>
+      <dc:creator>Qinfen Hao</dc:creator>
+      <dc:creator>Lian Li</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Youlong Chen, Jie Lu, Mingtao Huang, Chenghang Shi, Yongheng Huang, Haofeng Li, Dong Liu, Mengna Ma, Yong Liu, Qinfen Hao, Lian Li
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Youlong Chen, Jie Lu, Mingtao Huang, Chenghang Shi, Yongheng Huang, Haofeng Li, Dong Liu, Mengna Ma, Yong Liu, Qinfen Hao, Lian Li<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834372">DOI 10.1145/3832783.3834372</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834372</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TraceGate: A Framework for Policy-Controlled Failure Evidence in LLM-Assisted Program Repair</title>
+      <link>https://doi.org/10.1145/3832783.3834596</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834596</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Nicolas Schuler</dc:creator>
+      <dc:creator>Vincenzo Scotti</dc:creator>
+      <dc:creator>Raffaela Mirandola</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Nicolas Schuler, Vincenzo Scotti, Raffaela Mirandola
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Nicolas Schuler, Vincenzo Scotti, Raffaela Mirandola<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834596">DOI 10.1145/3832783.3834596</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834596</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Trace-Driven Automated PoC Synthesis for On-Chain Attacks</title>
+      <link>https://doi.org/10.1145/3832783.3834332</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834332</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Xing Su</dc:creator>
+      <dc:creator>Hao Wu</dc:creator>
+      <dc:creator>Hanzhong Liang</dc:creator>
+      <dc:creator>Yunlin Jiang</dc:creator>
+      <dc:creator>Yuxi Cheng</dc:creator>
+      <dc:creator>Yating Liu</dc:creator>
+      <dc:creator>Fengyuan Xu</dc:creator>
+      <dc:creator>Sheng Zhong</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Xing Su, Hao Wu, Hanzhong Liang, Yunlin Jiang, Yuxi Cheng, Yating Liu, Fengyuan Xu, Sheng Zhong
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xing Su, Hao Wu, Hanzhong Liang, Yunlin Jiang, Yuxi Cheng, Yating Liu, Fengyuan Xu, Sheng Zhong<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834332">DOI 10.1145/3832783.3834332</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834332</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Verifiable Fairness Testing: Auditable Coverage over Data-Supported Input Domains</title>
+      <link>https://doi.org/10.1145/3832783.3834430</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834430</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Yingqian Guo</dc:creator>
+      <dc:creator>Wentian Zhao</dc:creator>
+      <dc:creator>Tian Song</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Yingqian Guo, Wentian Zhao, Tian Song
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yingqian Guo, Wentian Zhao, Tian Song<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834430">DOI 10.1145/3832783.3834430</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834430</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Reliable C-to-Rust Translation with Rule-Guided Reasoning and Reinforcement Learning</title>
+      <link>https://doi.org/10.1145/3832783.3834534</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834534</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Feng Luo</dc:creator>
+      <dc:creator>Jiachen Liu</dc:creator>
+      <dc:creator>Cuiyun Gao</dc:creator>
+      <dc:creator>Jia Feng</dc:creator>
+      <dc:creator>Kui Liu</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Feng Luo, Jiachen Liu, Cuiyun Gao, Jia Feng, Kui Liu
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Feng Luo, Jiachen Liu, Cuiyun Gao, Jia Feng, Kui Liu<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834534">DOI 10.1145/3832783.3834534</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834534</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Reliable Alarm Flood Reduction in Data Center via Grammar-Guided Verifiable LLM Reasoning</title>
+      <link>https://doi.org/10.1145/3832783.3834481</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834481</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Jiacheng Liu</dc:creator>
+      <dc:creator>Guocong Lin</dc:creator>
+      <dc:creator>Jichao Yan</dc:creator>
+      <dc:creator>Huiwen Zheng</dc:creator>
+      <dc:creator>Hongli Ma</dc:creator>
+      <dc:creator>Changhao Zhou</dc:creator>
+      <dc:creator>Zhiyi Yu</dc:creator>
+      <dc:creator>Yuanchun Li</dc:creator>
+      <dc:creator>Yunxin Liu</dc:creator>
+      <dc:creator>Ding Li</dc:creator>
+      <dc:creator>Tao Xie</dc:creator>
+      <dc:creator>Yao Guo</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Jiacheng Liu, Guocong Lin, Jichao Yan, Huiwen Zheng, Hongli Ma, Changhao Zhou, Zhiyi Yu, Yuanchun Li, Yunxin Liu, Ding Li, Tao Xie, Yao Guo
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jiacheng Liu, Guocong Lin, Jichao Yan, Huiwen Zheng, Hongli Ma, Changhao Zhou, Zhiyi Yu, Yuanchun Li, Yunxin Liu, Ding Li, Tao Xie, Yao Guo<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834481">DOI 10.1145/3832783.3834481</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834481</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Multilingual AI-Assisted Software Engineering</title>
+      <link>https://doi.org/10.1145/3832783.3834558</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834558</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Shivadharshan S</dc:creator>
+      <dc:creator>Anirudh Arrepu</dc:creator>
+      <dc:creator>Sridhar Chimalakonda</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Shivadharshan S, Anirudh Arrepu, Sridhar Chimalakonda
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shivadharshan S, Anirudh Arrepu, Sridhar Chimalakonda<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834558">DOI 10.1145/3832783.3834558</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834558</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Fully Automated Medical Imaging Code Generation via Validation-Based Context Engineering</title>
+      <link>https://doi.org/10.1145/3832783.3834399</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834399</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Zixiao Zhao</dc:creator>
+      <dc:creator>Jing Sun</dc:creator>
+      <dc:creator>Zhe Hou</dc:creator>
+      <dc:creator>Cheng-Hao Cai</dc:creator>
+      <dc:creator>Qian Liu</dc:creator>
+      <dc:creator>Mengze Li</dc:creator>
+      <dc:creator>Zijian Zhang</dc:creator>
+      <dc:creator>Jin Song Dong</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Zixiao Zhao, Jing Sun, Zhe Hou, Cheng-Hao Cai, Qian Liu, Mengze Li, Zijian Zhang, Jin Song Dong
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zixiao Zhao, Jing Sun, Zhe Hou, Cheng-Hao Cai, Qian Liu, Mengze Li, Zijian Zhang, Jin Song Dong<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834399">DOI 10.1145/3832783.3834399</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834399</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Diagnostic Explainability in Workflow Verification via Shapley Attribution</title>
+      <link>https://doi.org/10.1145/3832783.3834542</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834542</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Radosław Klimek</dc:creator>
+      <dc:creator>Jakub Błażowski</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Radosław Klimek, Jakub Błażowski
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Radosław Klimek, Jakub Błażowski<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834542">DOI 10.1145/3832783.3834542</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834542</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Toward Inclusive Programming Support for Novice Programmers with Dyslexia: Insights from a Comparative Study</title>
+      <link>https://doi.org/10.1145/3832783.3834414</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3832783.3834414</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-07</dc:date>
+      <dc:creator>Zihan Fang</dc:creator>
+      <dc:creator>Janice Chung</dc:creator>
+      <dc:creator>Ruijia Chen</dc:creator>
+      <dc:creator>Marcia Barnes</dc:creator>
+      <dc:creator>Yuhang Zhao</dc:creator>
+      <dc:creator>Yu Huang</dc:creator>
+      <category>International Conference on Automated Software Engineering</category>
+      <description>Authors: Zihan Fang, Janice Chung, Ruijia Chen, Marcia Barnes, Yuhang Zhao, Yu Huang
+International Conference on Automated Software Engineering — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zihan Fang, Janice Chung, Ruijia Chen, Marcia Barnes, Yuhang Zhao, Yu Huang<br/><strong>Venue:</strong> International Conference on Automated Software Engineering (ASE), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3832783.3834414">DOI 10.1145/3832783.3834414</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3832783.3834414</prism:doi>
+      <sec:venue>International Conference on Automated Software Engineering</sec:venue>
+      <sec:acronym>ASE</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+  </channel>
+</rss>

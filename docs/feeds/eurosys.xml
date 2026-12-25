@@ -1,0 +1,1677 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>European Conference on Computer Systems (EuroSys) — Research Papers</title>
+    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <description>Individual research papers from European Conference on Computer Systems (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/eurosys.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Zeppelin: Balancing Variable-length Workloads in Data Parallel Large Model Training</title>
+      <link>https://doi.org/10.1145/3767295.3769369</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769369</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Chang Chen</dc:creator>
+      <dc:creator>Tiancheng Chen</dc:creator>
+      <dc:creator>Jiangfei Duan</dc:creator>
+      <dc:creator>Qianchao Zhu</dc:creator>
+      <dc:creator>Zerui Wang</dc:creator>
+      <dc:creator>Qinghao Hu</dc:creator>
+      <dc:creator>Peng Sun</dc:creator>
+      <dc:creator>Xiuhong Li</dc:creator>
+      <dc:creator>Chao Yang</dc:creator>
+      <dc:creator>Torsten Hoefler</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Chang Chen, Tiancheng Chen, Jiangfei Duan, Qianchao Zhu, Zerui Wang, Qinghao Hu, Peng Sun, Xiuhong Li, Chao Yang, Torsten Hoefler
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Chang Chen, Tiancheng Chen, Jiangfei Duan, Qianchao Zhu, Zerui Wang, Qinghao Hu, Peng Sun, Xiuhong Li, Chao Yang, Torsten Hoefler<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769369">DOI 10.1145/3767295.3769369</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769369</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Yield Not Thy Core</title>
+      <link>https://doi.org/10.1145/3767295.3803616</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3803616</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Achilles Benetopoulos</dc:creator>
+      <dc:creator>Peter Alvaro</dc:creator>
+      <dc:creator>Andi Quinn</dc:creator>
+      <dc:creator>Robert Soule</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Achilles Benetopoulos, Peter Alvaro, Andi Quinn, Robert Soule
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Achilles Benetopoulos, Peter Alvaro, Andi Quinn, Robert Soule<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3803616">DOI 10.1145/3767295.3803616</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3803616</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>viNPU: Optimizing Vision Transformer Inference on Mobile NPUs</title>
+      <link>https://doi.org/10.1145/3767295.3803619</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3803619</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Jeho Lee</dc:creator>
+      <dc:creator>Gunjoong Kim</dc:creator>
+      <dc:creator>Chanyoung Jung</dc:creator>
+      <dc:creator>Jaehee Kim</dc:creator>
+      <dc:creator>Seonghoon Park</dc:creator>
+      <dc:creator>Hojung Cha</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Jeho Lee, Gunjoong Kim, Chanyoung Jung, Jaehee Kim, Seonghoon Park, Hojung Cha
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jeho Lee, Gunjoong Kim, Chanyoung Jung, Jaehee Kim, Seonghoon Park, Hojung Cha<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3803619">DOI 10.1145/3767295.3803619</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3803619</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TZ-LLM: Protecting On-Device Large Language Models with Arm TrustZone</title>
+      <link>https://doi.org/10.1145/3767295.3769334</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769334</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Xunjie Wang</dc:creator>
+      <dc:creator>Jiacheng Shi</dc:creator>
+      <dc:creator>Zihan Zhao</dc:creator>
+      <dc:creator>Yang Yu</dc:creator>
+      <dc:creator>Zhichao Hua</dc:creator>
+      <dc:creator>Jinyu Gu</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Xunjie Wang, Jiacheng Shi, Zihan Zhao, Yang Yu, Zhichao Hua, Jinyu Gu
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xunjie Wang, Jiacheng Shi, Zihan Zhao, Yang Yu, Zhichao Hua, Jinyu Gu<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769334">DOI 10.1145/3767295.3769334</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769334</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Turnstile: Hybrid Information Flow Control Framework for Managing Privacy in Internet-of-Things Applications</title>
+      <link>https://doi.org/10.1145/3767295.3769352</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769352</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Kumseok Jung</dc:creator>
+      <dc:creator>Mohanna Shahrad</dc:creator>
+      <dc:creator>Gargi Mitra</dc:creator>
+      <dc:creator>Karthik Pattabiraman</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Kumseok Jung, Mohanna Shahrad, Gargi Mitra, Karthik Pattabiraman
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kumseok Jung, Mohanna Shahrad, Gargi Mitra, Karthik Pattabiraman<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769352">DOI 10.1145/3767295.3769352</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769352</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TrustWeave: Integrity Measurement and Attestation For Multi-Cloud LLMs</title>
+      <link>https://doi.org/10.1145/3767295.3803586</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3803586</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Jianchang Su</dc:creator>
+      <dc:creator>Wenhui Zhang</dc:creator>
+      <dc:creator>Yifan Zhang</dc:creator>
+      <dc:creator>Kexin Chu</dc:creator>
+      <dc:creator>Hao Guo</dc:creator>
+      <dc:creator>Youyou Lu</dc:creator>
+      <dc:creator>Wei Zhang</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Jianchang Su, Wenhui Zhang, Yifan Zhang, Kexin Chu, Hao Guo, Youyou Lu, Wei Zhang
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jianchang Su, Wenhui Zhang, Yifan Zhang, Kexin Chu, Hao Guo, Youyou Lu, Wei Zhang<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3803586">DOI 10.1145/3767295.3803586</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3803586</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Improving Throughput and Scalability of DAG-based BFT SMR</title>
+      <link>https://doi.org/10.1145/3767295.3769363</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769363</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Nibesh Shrestha</dc:creator>
+      <dc:creator>Aniket Kate</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Nibesh Shrestha, Aniket Kate
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Nibesh Shrestha, Aniket Kate<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769363">DOI 10.1145/3767295.3769363</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769363</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TierScape: Harnessing Multiple Compressed Tiers to Tame Server Memory TCO</title>
+      <link>https://doi.org/10.1145/3767295.3769321</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769321</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Sandeep Kumar</dc:creator>
+      <dc:creator>Aravinda Prasad</dc:creator>
+      <dc:creator>Sreenivas Subramoney</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Sandeep Kumar, Aravinda Prasad, Sreenivas Subramoney
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sandeep Kumar, Aravinda Prasad, Sreenivas Subramoney<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769321">DOI 10.1145/3767295.3769321</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769321</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TCO-driven Storage Provisioning for Exascale Data Centers</title>
+      <link>https://doi.org/10.1145/3767295.3803599</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3803599</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Timothy Kim</dc:creator>
+      <dc:creator>Saurabh Kadekodi</dc:creator>
+      <dc:creator>Arif Merchant</dc:creator>
+      <dc:creator>Prashant Nema</dc:creator>
+      <dc:creator>Jai Menon</dc:creator>
+      <dc:creator>K. V. Rashmi</dc:creator>
+      <dc:creator>Gregory R. Ganger</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Timothy Kim, Saurabh Kadekodi, Arif Merchant, Prashant Nema, Jai Menon, K. V. Rashmi, Gregory R. Ganger
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Timothy Kim, Saurabh Kadekodi, Arif Merchant, Prashant Nema, Jai Menon, K. V. Rashmi, Gregory R. Ganger<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3803599">DOI 10.1145/3767295.3803599</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3803599</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TAO: Tolerance-Aware Optimistic Verification for Floating-Point Neural Networks</title>
+      <link>https://doi.org/10.1145/3767295.3803612</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3803612</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Jianzhu Yao</dc:creator>
+      <dc:creator>Hongxu Su</dc:creator>
+      <dc:creator>Taobo Liao</dc:creator>
+      <dc:creator>Zerui Cheng</dc:creator>
+      <dc:creator>Huan Zhang</dc:creator>
+      <dc:creator>Xuechao Wang</dc:creator>
+      <dc:creator>Pramod Viswanath</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Jianzhu Yao, Hongxu Su, Taobo Liao, Zerui Cheng, Huan Zhang, Xuechao Wang, Pramod Viswanath
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jianzhu Yao, Hongxu Su, Taobo Liao, Zerui Cheng, Huan Zhang, Xuechao Wang, Pramod Viswanath<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3803612">DOI 10.1145/3767295.3803612</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3803612</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Taming Latency-Memory Trade-Off in MoE-Based LLM Serving via Fine-Grained Expert Offloading</title>
+      <link>https://doi.org/10.1145/3767295.3769319</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769319</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Hanfei Yu</dc:creator>
+      <dc:creator>Xingqi Cui</dc:creator>
+      <dc:creator>Hong Zhang</dc:creator>
+      <dc:creator>Hao Wang</dc:creator>
+      <dc:creator>Hao Wang</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Hanfei Yu, Xingqi Cui, Hong Zhang, Hao Wang, Hao Wang
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hanfei Yu, Xingqi Cui, Hong Zhang, Hao Wang, Hao Wang<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769319">DOI 10.1145/3767295.3769319</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769319</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TailorLLM: Collaborative End-Cloud Inference of Large and Small Language Models Based on Low-Rank Adaptation</title>
+      <link>https://doi.org/10.1145/3767295.3769346</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769346</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Zian Wang</dc:creator>
+      <dc:creator>Ziyi Wang</dc:creator>
+      <dc:creator>Haonan Jin</dc:creator>
+      <dc:creator>Jie Xing</dc:creator>
+      <dc:creator>Lanshan Zhang</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Zian Wang, Ziyi Wang, Haonan Jin, Jie Xing, Lanshan Zhang
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zian Wang, Ziyi Wang, Haonan Jin, Jie Xing, Lanshan Zhang<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769346">DOI 10.1145/3767295.3769346</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769346</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>swKokkos: An Athread Backend for Enhanced Kokkos with the Sunway Heterogeneous Architecture</title>
+      <link>https://doi.org/10.1145/3767295.3803604</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3803604</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Junlin Wei</dc:creator>
+      <dc:creator>Jinrong Jiang</dc:creator>
+      <dc:creator>Wu Wang</dc:creator>
+      <dc:creator>Chen Li</dc:creator>
+      <dc:creator>Yehong Zhang</dc:creator>
+      <dc:creator>Yue Yu</dc:creator>
+      <dc:creator>Lian Zhao</dc:creator>
+      <dc:creator>Xiang Han</dc:creator>
+      <dc:creator>Zhenjia Li</dc:creator>
+      <dc:creator>Feng Zhang</dc:creator>
+      <dc:creator>Haoyuan Zhang</dc:creator>
+      <dc:creator>Yidi Bai</dc:creator>
+      <dc:creator>Maoxue Yu</dc:creator>
+      <dc:creator>Kai Xu</dc:creator>
+      <dc:creator>Hailong Liu</dc:creator>
+      <dc:creator>Xuebin Chi</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Junlin Wei, Jinrong Jiang, Wu Wang, Chen Li, Yehong Zhang, Yue Yu, Lian Zhao, Xiang Han, Zhenjia Li, Feng Zhang, Haoyuan Zhang, Yidi Bai
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Junlin Wei, Jinrong Jiang, Wu Wang, Chen Li, Yehong Zhang, Yue Yu, Lian Zhao, Xiang Han, Zhenjia Li, Feng Zhang, Haoyuan Zhang, Yidi Bai, Maoxue Yu, Kai Xu, Hailong Liu, Xuebin Chi<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3803604">DOI 10.1145/3767295.3803604</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3803604</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SwitchFS: Asynchronous Metadata Updates for Distributed Filesystems with In-Network Coordination</title>
+      <link>https://doi.org/10.1145/3767295.3769349</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769349</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Jingwei Xu</dc:creator>
+      <dc:creator>Mingkai Dong</dc:creator>
+      <dc:creator>Qiulin Tian</dc:creator>
+      <dc:creator>Ziyi Tian</dc:creator>
+      <dc:creator>Tong Xin</dc:creator>
+      <dc:creator>Haibo Chen</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Jingwei Xu, Mingkai Dong, Qiulin Tian, Ziyi Tian, Tong Xin, Haibo Chen
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jingwei Xu, Mingkai Dong, Qiulin Tian, Ziyi Tian, Tong Xin, Haibo Chen<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769349">DOI 10.1145/3767295.3769349</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769349</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SwiftFL: Enabling Speculative Training for On-Device Federated Deep Learning</title>
+      <link>https://doi.org/10.1145/3767295.3803605</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3803605</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Yuhui Zhang</dc:creator>
+      <dc:creator>Guang Yan</dc:creator>
+      <dc:creator>Xin Zhang</dc:creator>
+      <dc:creator>Zimu Guo</dc:creator>
+      <dc:creator>Lutan Zhao</dc:creator>
+      <dc:creator>Jiangfeng Cao</dc:creator>
+      <dc:creator>Dan Meng</dc:creator>
+      <dc:creator>Rui Hou</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Yuhui Zhang, Guang Yan, Xin Zhang, Zimu Guo, Lutan Zhao, Jiangfeng Cao, Dan Meng, Rui Hou
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yuhui Zhang, Guang Yan, Xin Zhang, Zimu Guo, Lutan Zhao, Jiangfeng Cao, Dan Meng, Rui Hou<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3803605">DOI 10.1145/3767295.3803605</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3803605</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Suika: Efficient and High-quality Re-scheduling of 3D-parallelized LLM Training Jobs in Shared Clusters</title>
+      <link>https://doi.org/10.1145/3767295.3803623</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3803623</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Yuxuan Wang</dc:creator>
+      <dc:creator>Yanbo Wang</dc:creator>
+      <dc:creator>Chen Chen</dc:creator>
+      <dc:creator>Chunyu Xue</dc:creator>
+      <dc:creator>Qizhen Weng</dc:creator>
+      <dc:creator>Yin Chen</dc:creator>
+      <dc:creator>Zeren Li</dc:creator>
+      <dc:creator>Xuqi Zhu</dc:creator>
+      <dc:creator>Yongqiang Yang</dc:creator>
+      <dc:creator>Quan Chen</dc:creator>
+      <dc:creator>Minyi Guo</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Yuxuan Wang, Yanbo Wang, Chen Chen, Chunyu Xue, Qizhen Weng, Yin Chen, Zeren Li, Xuqi Zhu, Yongqiang Yang, Quan Chen, Minyi Guo
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yuxuan Wang, Yanbo Wang, Chen Chen, Chunyu Xue, Qizhen Weng, Yin Chen, Zeren Li, Xuqi Zhu, Yongqiang Yang, Quan Chen, Minyi Guo<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3803623">DOI 10.1145/3767295.3803623</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3803623</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Squeezy: Rapid VM Memory Reclamation for Serverless Functions</title>
+      <link>https://doi.org/10.1145/3767295.3769357</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769357</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Orestis Lagkas Nikolos</dc:creator>
+      <dc:creator>Chloe Alverti</dc:creator>
+      <dc:creator>Stratos Psomadakis</dc:creator>
+      <dc:creator>Georgios Goumas</dc:creator>
+      <dc:creator>Nectarios Koziris</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Orestis Lagkas Nikolos, Chloe Alverti, Stratos Psomadakis, Georgios Goumas, Nectarios Koziris
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Orestis Lagkas Nikolos, Chloe Alverti, Stratos Psomadakis, Georgios Goumas, Nectarios Koziris<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769357">DOI 10.1145/3767295.3769357</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769357</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SmartNS: Enabling Line-rate and Flexible Network Stack with SmartNIC</title>
+      <link>https://doi.org/10.1145/3767295.3803594</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3803594</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Xuzheng Chen</dc:creator>
+      <dc:creator>Jie Zhang</dc:creator>
+      <dc:creator>Baolin Zhu</dc:creator>
+      <dc:creator>Xueying Zhu</dc:creator>
+      <dc:creator>Zhongqing Chen</dc:creator>
+      <dc:creator>Ting Fu</dc:creator>
+      <dc:creator>Shu Ma</dc:creator>
+      <dc:creator>Lingjun Zhu</dc:creator>
+      <dc:creator>Chao Shi</dc:creator>
+      <dc:creator>Yin Zhang</dc:creator>
+      <dc:creator>Yuanchao Shu</dc:creator>
+      <dc:creator>Peng Cheng</dc:creator>
+      <dc:creator>Zeke Wang</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Xuzheng Chen, Jie Zhang, Baolin Zhu, Xueying Zhu, Zhongqing Chen, Ting Fu, Shu Ma, Lingjun Zhu, Chao Shi, Yin Zhang, Yuanchao Shu, Peng Cheng
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xuzheng Chen, Jie Zhang, Baolin Zhu, Xueying Zhu, Zhongqing Chen, Ting Fu, Shu Ma, Lingjun Zhu, Chao Shi, Yin Zhang, Yuanchao Shu, Peng Cheng, Zeke Wang<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3803594">DOI 10.1145/3767295.3803594</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3803594</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SkyWalker: A Locality-Aware Cross-Region Load Balancer for LLM Inference</title>
+      <link>https://doi.org/10.1145/3767295.3769353</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769353</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Tian Xia</dc:creator>
+      <dc:creator>Ziming Mao</dc:creator>
+      <dc:creator>Jamison Kerney</dc:creator>
+      <dc:creator>Ethan J. Jackson</dc:creator>
+      <dc:creator>Zhifei Li</dc:creator>
+      <dc:creator>Jiarong Xing</dc:creator>
+      <dc:creator>Scott Shenker</dc:creator>
+      <dc:creator>Ion Stoica</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Tian Xia, Ziming Mao, Jamison Kerney, Ethan J. Jackson, Zhifei Li, Jiarong Xing, Scott Shenker, Ion Stoica
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tian Xia, Ziming Mao, Jamison Kerney, Ethan J. Jackson, Zhifei Li, Jiarong Xing, Scott Shenker, Ion Stoica<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769353">DOI 10.1145/3767295.3769353</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769353</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SKernel: An Elastic and Efficient Secure Container System at Scale with a Split-Kernel Architecture</title>
+      <link>https://doi.org/10.1145/3767295.3769332</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769332</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Xiaohu Chai</dc:creator>
+      <dc:creator>Keyang Hu</dc:creator>
+      <dc:creator>Jianfeng Tan</dc:creator>
+      <dc:creator>Tiwei Bie</dc:creator>
+      <dc:creator>Guotao Tan</dc:creator>
+      <dc:creator>Tianyu Zhou</dc:creator>
+      <dc:creator>Anqi Shen</dc:creator>
+      <dc:creator>Dawei Shen</dc:creator>
+      <dc:creator>Xinyao Yang</dc:creator>
+      <dc:creator>Xin Chen</dc:creator>
+      <dc:creator>Xu Wang</dc:creator>
+      <dc:creator>Feng Yu</dc:creator>
+      <dc:creator>Zhengyu He</dc:creator>
+      <dc:creator>Dong Du</dc:creator>
+      <dc:creator>Yubin Xia</dc:creator>
+      <dc:creator>Kang Chen</dc:creator>
+      <dc:creator>Yu Chen</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Xiaohu Chai, Keyang Hu, Jianfeng Tan, Tiwei Bie, Guotao Tan, Tianyu Zhou, Anqi Shen, Dawei Shen, Xinyao Yang, Xin Chen, Xu Wang, Feng Yu
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiaohu Chai, Keyang Hu, Jianfeng Tan, Tiwei Bie, Guotao Tan, Tianyu Zhou, Anqi Shen, Dawei Shen, Xinyao Yang, Xin Chen, Xu Wang, Feng Yu, Zhengyu He, Dong Du, Yubin Xia, Kang Chen, Yu Chen<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769332">DOI 10.1145/3767295.3769332</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769332</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Serverless Replication of Object Storage across Multi-Vendor Clouds and Regions</title>
+      <link>https://doi.org/10.1145/3767295.3769367</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769367</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Junyi Shu</dc:creator>
+      <dc:creator>Xiaolong Huang</dc:creator>
+      <dc:creator>Gang Huang</dc:creator>
+      <dc:creator>Hong Mei</dc:creator>
+      <dc:creator>Xuanzhe Liu</dc:creator>
+      <dc:creator>Xin Jin</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Junyi Shu, Xiaolong Huang, Gang Huang, Hong Mei, Xuanzhe Liu, Xin Jin
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Junyi Shu, Xiaolong Huang, Gang Huang, Hong Mei, Xuanzhe Liu, Xin Jin<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769367">DOI 10.1145/3767295.3769367</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769367</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Scheduling Cloud Block Storage Proactively and Reactively with Omar</title>
+      <link>https://doi.org/10.1145/3767295.3769341</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769341</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Xinqi Chen</dc:creator>
+      <dc:creator>Weidong Zhang</dc:creator>
+      <dc:creator>Zhongyu Wang</dc:creator>
+      <dc:creator>Erci Xu</dc:creator>
+      <dc:creator>Xiaolu Zhang</dc:creator>
+      <dc:creator>Dong Wu</dc:creator>
+      <dc:creator>Junping Wu</dc:creator>
+      <dc:creator>Haonan Wu</dc:creator>
+      <dc:creator>Ruiming Lu</dc:creator>
+      <dc:creator>Yaheng Song</dc:creator>
+      <dc:creator>Chaolei Hu</dc:creator>
+      <dc:creator>Lijun Ding</dc:creator>
+      <dc:creator>Guangtao Xue</dc:creator>
+      <dc:creator>Patrick P. C. Lee</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Xinqi Chen, Weidong Zhang, Zhongyu Wang, Erci Xu, Xiaolu Zhang, Dong Wu, Junping Wu, Haonan Wu, Ruiming Lu, Yaheng Song, Chaolei Hu, Lijun Ding
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xinqi Chen, Weidong Zhang, Zhongyu Wang, Erci Xu, Xiaolu Zhang, Dong Wu, Junping Wu, Haonan Wu, Ruiming Lu, Yaheng Song, Chaolei Hu, Lijun Ding, Guangtao Xue, Patrick P. C. Lee<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769341">DOI 10.1145/3767295.3769341</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769341</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Scaling LLM Test-Time Compute with Mobile NPU on Smartphones</title>
+      <link>https://doi.org/10.1145/3767295.3769382</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769382</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Zixu Hao</dc:creator>
+      <dc:creator>Jianyu Wei</dc:creator>
+      <dc:creator>Tuowei Wang</dc:creator>
+      <dc:creator>Minxing Huang</dc:creator>
+      <dc:creator>Huiqiang Jiang</dc:creator>
+      <dc:creator>Shiqi Jiang</dc:creator>
+      <dc:creator>Ting Cao</dc:creator>
+      <dc:creator>Ju Ren</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Zixu Hao, Jianyu Wei, Tuowei Wang, Minxing Huang, Huiqiang Jiang, Shiqi Jiang, Ting Cao, Ju Ren
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zixu Hao, Jianyu Wei, Tuowei Wang, Minxing Huang, Huiqiang Jiang, Shiqi Jiang, Ting Cao, Ju Ren<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769382">DOI 10.1145/3767295.3769382</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769382</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Scalable RDMA-accelerated Distributed Locks with Shared Stream Abstraction</title>
+      <link>https://doi.org/10.1145/3767295.3803598</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3803598</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Miao Cai</dc:creator>
+      <dc:creator>Junru Shen</dc:creator>
+      <dc:creator>Xiaojian Liao</dc:creator>
+      <dc:creator>Rong Gu</dc:creator>
+      <dc:creator>Yanchao Zhao</dc:creator>
+      <dc:creator>Hao Han</dc:creator>
+      <dc:creator>Bing Chen</dc:creator>
+      <dc:creator>Baoliu Ye</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Miao Cai, Junru Shen, Xiaojian Liao, Rong Gu, Yanchao Zhao, Hao Han, Bing Chen, Baoliu Ye
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Miao Cai, Junru Shen, Xiaojian Liao, Rong Gu, Yanchao Zhao, Hao Han, Bing Chen, Baoliu Ye<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3803598">DOI 10.1145/3767295.3803598</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3803598</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Rose: Reproducing External-Fault-Induced Failures in Distributed Systems with Lightweight Instrumentation</title>
+      <link>https://doi.org/10.1145/3767295.3803625</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3803625</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Sebastião Amaro</dc:creator>
+      <dc:creator>Pedro Fonseca</dc:creator>
+      <dc:creator>Miguel Matos</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Sebastião Amaro, Pedro Fonseca, Miguel Matos
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sebastião Amaro, Pedro Fonseca, Miguel Matos<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3803625">DOI 10.1145/3767295.3803625</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3803625</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>RoPeerTo: A Datacenter-Scale Architecture for Peer-To-Peer DMA between GPUs and FPGAs</title>
+      <link>https://doi.org/10.1145/3767295.3803620</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3803620</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Marco Venere</dc:creator>
+      <dc:creator>Giuseppe Sorrentino</dc:creator>
+      <dc:creator>Benjamin Ramhorst</dc:creator>
+      <dc:creator>Maximilian Jakob Heer</dc:creator>
+      <dc:creator>Lucian Petrica</dc:creator>
+      <dc:creator>Dario Korolija</dc:creator>
+      <dc:creator>Marco D. Santambrogio</dc:creator>
+      <dc:creator>Davide Conficconi</dc:creator>
+      <dc:creator>Gustavo Alonso</dc:creator>
+      <dc:creator>Ken O'Brien</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Marco Venere, Giuseppe Sorrentino, Benjamin Ramhorst, Maximilian Jakob Heer, Lucian Petrica, Dario Korolija, Marco D. Santambrogio, Davide Conficconi, Gustavo Alonso, Ken O'Brien
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Marco Venere, Giuseppe Sorrentino, Benjamin Ramhorst, Maximilian Jakob Heer, Lucian Petrica, Dario Korolija, Marco D. Santambrogio, Davide Conficconi, Gustavo Alonso, Ken O'Brien<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3803620">DOI 10.1145/3767295.3803620</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3803620</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>RLive: Robust Delivery System for Scaling Live Streaming Services</title>
+      <link>https://doi.org/10.1145/3767295.3769360</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769360</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Yu Tian</dc:creator>
+      <dc:creator>Gerui Lv</dc:creator>
+      <dc:creator>Qinghua Wu</dc:creator>
+      <dc:creator>Ruili Fang</dc:creator>
+      <dc:creator>Yajie Peng</dc:creator>
+      <dc:creator>Zhichen Xue</dc:creator>
+      <dc:creator>Rui Han</dc:creator>
+      <dc:creator>Chuanqing Lin</dc:creator>
+      <dc:creator>Xiaofei Pang</dc:creator>
+      <dc:creator>Ri Lu</dc:creator>
+      <dc:creator>Zhenyu Li</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Yu Tian, Gerui Lv, Qinghua Wu, Ruili Fang, Yajie Peng, Zhichen Xue, Rui Han, Chuanqing Lin, Xiaofei Pang, Ri Lu, Zhenyu Li
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yu Tian, Gerui Lv, Qinghua Wu, Ruili Fang, Yajie Peng, Zhichen Xue, Rui Han, Chuanqing Lin, Xiaofei Pang, Ri Lu, Zhenyu Li<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769360">DOI 10.1145/3767295.3769360</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769360</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Reducing the GPU Memory Bottleneck with Lossless Compression for ML</title>
+      <link>https://doi.org/10.1145/3767295.3803595</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3803595</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Aditya K Kamath</dc:creator>
+      <dc:creator>Arvind Krishnamurthy</dc:creator>
+      <dc:creator>Marco Canini</dc:creator>
+      <dc:creator>Simon Peter</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Aditya K Kamath, Arvind Krishnamurthy, Marco Canini, Simon Peter
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Aditya K Kamath, Arvind Krishnamurthy, Marco Canini, Simon Peter<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3803595">DOI 10.1145/3767295.3803595</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3803595</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>RaidenSwap: A Multi-Swap Remote System for Multi-core Applications</title>
+      <link>https://doi.org/10.1145/3767295.3803575</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3803575</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Kefan Liu</dc:creator>
+      <dc:creator>Ke Liu</dc:creator>
+      <dc:creator>Xu Zhang</dc:creator>
+      <dc:creator>Hui Yuan</dc:creator>
+      <dc:creator>Xiaolong Zheng</dc:creator>
+      <dc:creator>Ning Liu</dc:creator>
+      <dc:creator>Sa Wang</dc:creator>
+      <dc:creator>Guanghui Zhang</dc:creator>
+      <dc:creator>Yungang Bao</dc:creator>
+      <dc:creator>Mingyu Chen</dc:creator>
+      <dc:creator>Chenxi Wang</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Kefan Liu, Ke Liu, Xu Zhang, Hui Yuan, Xiaolong Zheng, Ning Liu, Sa Wang, Guanghui Zhang, Yungang Bao, Mingyu Chen, Chenxi Wang
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kefan Liu, Ke Liu, Xu Zhang, Hui Yuan, Xiaolong Zheng, Ning Liu, Sa Wang, Guanghui Zhang, Yungang Bao, Mingyu Chen, Chenxi Wang<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3803575">DOI 10.1145/3767295.3803575</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3803575</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Pyramid: A Secure, Resource-Efficient, and Pluggable Kubernetes for Multi-Tenancy</title>
+      <link>https://doi.org/10.1145/3767295.3769324</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769324</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Xiang Li</dc:creator>
+      <dc:creator>Weijie Liu</dc:creator>
+      <dc:creator>Fabing Li</dc:creator>
+      <dc:creator>Hongliang Tian</dc:creator>
+      <dc:creator>Zheli Liu</dc:creator>
+      <dc:creator>Shoumeng Yan</dc:creator>
+      <dc:creator>Mingyu Gao</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Xiang Li, Weijie Liu, Fabing Li, Hongliang Tian, Zheli Liu, Shoumeng Yan, Mingyu Gao
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiang Li, Weijie Liu, Fabing Li, Hongliang Tian, Zheli Liu, Shoumeng Yan, Mingyu Gao<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769324">DOI 10.1145/3767295.3769324</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769324</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Proactive Change Risk Detection in Production Cloud Systems: ByteDance’s Experience</title>
+      <link>https://doi.org/10.1145/3767295.3803614</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3803614</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Jinyang Liu</dc:creator>
+      <dc:creator>Yichen Li</dc:creator>
+      <dc:creator>Tieying Zhang</dc:creator>
+      <dc:creator>Binbin Chen</dc:creator>
+      <dc:creator>Xiao He</dc:creator>
+      <dc:creator>Zhihan Jiang</dc:creator>
+      <dc:creator>Haipeng Zhang</dc:creator>
+      <dc:creator>Gang Wu</dc:creator>
+      <dc:creator>Yi Li</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Jinyang Liu, Yichen Li, Tieying Zhang, Binbin Chen, Xiao He, Zhihan Jiang, Haipeng Zhang, Gang Wu, Yi Li
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jinyang Liu, Yichen Li, Tieying Zhang, Binbin Chen, Xiao He, Zhihan Jiang, Haipeng Zhang, Gang Wu, Yi Li<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3803614">DOI 10.1145/3767295.3803614</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3803614</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Prediction-Informed Power Management for General-Purpose Compute Servers</title>
+      <link>https://doi.org/10.1145/3767295.3803617</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3803617</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Jonggyu Park</dc:creator>
+      <dc:creator>Simon Peter</dc:creator>
+      <dc:creator>Thomas E. Anderson</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Jonggyu Park, Simon Peter, Thomas E. Anderson
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jonggyu Park, Simon Peter, Thomas E. Anderson<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3803617">DOI 10.1145/3767295.3803617</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3803617</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Practical and Efficient x86-64 Emulation on RISC-V</title>
+      <link>https://doi.org/10.1145/3767295.3803574</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3803574</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Xiongchuan Tan</dc:creator>
+      <dc:creator>Yang Liu</dc:creator>
+      <dc:creator>Sebastien Chevalier</dc:creator>
+      <dc:creator>Yangyu Chen</dc:creator>
+      <dc:creator>Xiaoyi Liu</dc:creator>
+      <dc:creator>Haohuan Fu</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Xiongchuan Tan, Yang Liu, Sebastien Chevalier, Yangyu Chen, Xiaoyi Liu, Haohuan Fu
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiongchuan Tan, Yang Liu, Sebastien Chevalier, Yangyu Chen, Xiaoyi Liu, Haohuan Fu<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3803574">DOI 10.1145/3767295.3803574</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3803574</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>PointShuffler: Accelerating Point Cloud Neural Networks on General-Purpose GPUs</title>
+      <link>https://doi.org/10.1145/3767295.3803611</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3803611</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Yangfan Li</dc:creator>
+      <dc:creator>Zhengjie Jin</dc:creator>
+      <dc:creator>Yue Tian</dc:creator>
+      <dc:creator>Mengquan Li</dc:creator>
+      <dc:creator>Fengxiao Tang</dc:creator>
+      <dc:creator>Ming Zhao</dc:creator>
+      <dc:creator>Cen Chen</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Yangfan Li, Zhengjie Jin, Yue Tian, Mengquan Li, Fengxiao Tang, Ming Zhao, Cen Chen
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yangfan Li, Zhengjie Jin, Yue Tian, Mengquan Li, Fengxiao Tang, Ming Zhao, Cen Chen<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3803611">DOI 10.1145/3767295.3803611</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3803611</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>PiLLM: Resource-Efficient LLM Inference Using Workload Prediction</title>
+      <link>https://doi.org/10.1145/3767295.3769393</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769393</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Yunqian Fan</dc:creator>
+      <dc:creator>Shihao Bai</dc:creator>
+      <dc:creator>Ruihao Gong</dc:creator>
+      <dc:creator>Zaijun Wang</dc:creator>
+      <dc:creator>Rui Fan</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Yunqian Fan, Shihao Bai, Ruihao Gong, Zaijun Wang, Rui Fan
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yunqian Fan, Shihao Bai, Ruihao Gong, Zaijun Wang, Rui Fan<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769393">DOI 10.1145/3767295.3769393</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769393</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>PatternSketch: General and Runtime Reconfigurable Time-series Network Traffic Pattern Detection</title>
+      <link>https://doi.org/10.1145/3767295.3769337</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769337</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Yang Du</dc:creator>
+      <dc:creator>Dan Wang</dc:creator>
+      <dc:creator>He Huang</dc:creator>
+      <dc:creator>Hanwen Zhang</dc:creator>
+      <dc:creator>Jianzhi Tang</dc:creator>
+      <dc:creator>Fu Xiao</dc:creator>
+      <dc:creator>Yu-E Sun</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Yang Du, Dan Wang, He Huang, Hanwen Zhang, Jianzhi Tang, Fu Xiao, Yu-E Sun
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yang Du, Dan Wang, He Huang, Hanwen Zhang, Jianzhi Tang, Fu Xiao, Yu-E Sun<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769337">DOI 10.1145/3767295.3769337</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769337</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>PASS: A Power Adaptive Storage Server</title>
+      <link>https://doi.org/10.1145/3767295.3769354</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769354</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Dedong Xie</dc:creator>
+      <dc:creator>Theano Stavrinos</dc:creator>
+      <dc:creator>Jonggyu Park</dc:creator>
+      <dc:creator>Simon Peter</dc:creator>
+      <dc:creator>Baris Kasikci</dc:creator>
+      <dc:creator>Thomas E. Anderson</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Dedong Xie, Theano Stavrinos, Jonggyu Park, Simon Peter, Baris Kasikci, Thomas E. Anderson
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Dedong Xie, Theano Stavrinos, Jonggyu Park, Simon Peter, Baris Kasikci, Thomas E. Anderson<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769354">DOI 10.1145/3767295.3769354</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769354</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>PARD: Enhancing Goodput for Inference Pipeline via Proactive Request Dropping</title>
+      <link>https://doi.org/10.1145/3767295.3803581</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3803581</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Zhixin Zhao</dc:creator>
+      <dc:creator>Yitao Hu</dc:creator>
+      <dc:creator>Simin Chen</dc:creator>
+      <dc:creator>Mingfang Ji</dc:creator>
+      <dc:creator>Wei Yang</dc:creator>
+      <dc:creator>Yuhao Zhang</dc:creator>
+      <dc:creator>Laiping Zhao</dc:creator>
+      <dc:creator>Wenxin Li</dc:creator>
+      <dc:creator>Xiulong Liu</dc:creator>
+      <dc:creator>Wenyu Qu</dc:creator>
+      <dc:creator>Hao Wang</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Zhixin Zhao, Yitao Hu, Simin Chen, Mingfang Ji, Wei Yang, Yuhao Zhang, Laiping Zhao, Wenxin Li, Xiulong Liu, Wenyu Qu, Hao Wang
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhixin Zhao, Yitao Hu, Simin Chen, Mingfang Ji, Wei Yang, Yuhao Zhang, Laiping Zhao, Wenxin Li, Xiulong Liu, Wenyu Qu, Hao Wang<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3803581">DOI 10.1145/3767295.3803581</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3803581</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>OptiLog: Assigning Roles in Byzantine Consensus</title>
+      <link>https://doi.org/10.1145/3767295.3769342</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769342</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Hanish Gogada</dc:creator>
+      <dc:creator>Christian Berger</dc:creator>
+      <dc:creator>Leander Jehl</dc:creator>
+      <dc:creator>Hans P. Reiser</dc:creator>
+      <dc:creator>Hein Meling</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Hanish Gogada, Christian Berger, Leander Jehl, Hans P. Reiser, Hein Meling
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hanish Gogada, Christian Berger, Leander Jehl, Hans P. Reiser, Hein Meling<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769342">DOI 10.1145/3767295.3769342</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769342</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Once Rolling Hashing is Enough: Exploiting Rolling Hash Reuse in Delta Compression</title>
+      <link>https://doi.org/10.1145/3767295.3803596</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3803596</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Haoliang Tan</dc:creator>
+      <dc:creator>Wenhao Ou</dc:creator>
+      <dc:creator>Xiangyu Zou</dc:creator>
+      <dc:creator>Cai Deng</dc:creator>
+      <dc:creator>Yanqi Pan</dc:creator>
+      <dc:creator>Hao Huang</dc:creator>
+      <dc:creator>Zhaoquan Gu</dc:creator>
+      <dc:creator>Wen Xia</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Haoliang Tan, Wenhao Ou, Xiangyu Zou, Cai Deng, Yanqi Pan, Hao Huang, Zhaoquan Gu, Wen Xia
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Haoliang Tan, Wenhao Ou, Xiangyu Zou, Cai Deng, Yanqi Pan, Hao Huang, Zhaoquan Gu, Wen Xia<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3803596">DOI 10.1145/3767295.3803596</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3803596</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Not A DPU in Name Only! Unleashing RDMA-capable DPUs in Multi-Tenant Serverless Clouds with NADINO</title>
+      <link>https://doi.org/10.1145/3767295.3769386</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769386</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Shixiong Qi</dc:creator>
+      <dc:creator>Songyu Zhang</dc:creator>
+      <dc:creator>K. K. Ramakrishnan</dc:creator>
+      <dc:creator>Diman Zad Tootaghaj</dc:creator>
+      <dc:creator>Hardik Soni</dc:creator>
+      <dc:creator>Puneet Sharma</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Shixiong Qi, Songyu Zhang, K. K. Ramakrishnan, Diman Zad Tootaghaj, Hardik Soni, Puneet Sharma
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shixiong Qi, Songyu Zhang, K. K. Ramakrishnan, Diman Zad Tootaghaj, Hardik Soni, Puneet Sharma<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769386">DOI 10.1145/3767295.3769386</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769386</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>No More Translation at Runtime: LLM-Empowered Static Binary Translation</title>
+      <link>https://doi.org/10.1145/3767295.3803600</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3803600</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Zhibo Liu</dc:creator>
+      <dc:creator>Huaijin Wang</dc:creator>
+      <dc:creator>Wai Kin Wong</dc:creator>
+      <dc:creator>Daoyuan Wu</dc:creator>
+      <dc:creator>Shuai Wang</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Zhibo Liu, Huaijin Wang, Wai Kin Wong, Daoyuan Wu, Shuai Wang
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhibo Liu, Huaijin Wang, Wai Kin Wong, Daoyuan Wu, Shuai Wang<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3803600">DOI 10.1145/3767295.3803600</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3803600</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Neuro-C: Neural Inference Shaped by Hardware Limits</title>
+      <link>https://doi.org/10.1145/3767295.3769380</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769380</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Diletta Romano</dc:creator>
+      <dc:creator>Luca Mottola</dc:creator>
+      <dc:creator>Thiemo Voigt</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Diletta Romano, Luca Mottola, Thiemo Voigt
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Diletta Romano, Luca Mottola, Thiemo Voigt<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769380">DOI 10.1145/3767295.3769380</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769380</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>NecoFuzz: Effective Fuzzing of Nested Virtualization via Fuzz-Harness Virtual Machines</title>
+      <link>https://doi.org/10.1145/3767295.3769347</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769347</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Reima Ishii</dc:creator>
+      <dc:creator>Takaaki Fukai</dc:creator>
+      <dc:creator>Takahiro Shinagawa</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Reima Ishii, Takaaki Fukai, Takahiro Shinagawa
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Reima Ishii, Takaaki Fukai, Takahiro Shinagawa<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769347">DOI 10.1145/3767295.3769347</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769347</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Multipath Collective Communication Beyond Scale-up Networks in GPU Clouds</title>
+      <link>https://doi.org/10.1145/3767295.3769330</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769330</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Yuchen Xu</dc:creator>
+      <dc:creator>Jianglong Nie</dc:creator>
+      <dc:creator>Baojia Li</dc:creator>
+      <dc:creator>Mingzhuo Chen</dc:creator>
+      <dc:creator>Hao Lu</dc:creator>
+      <dc:creator>Guanyu Qu</dc:creator>
+      <dc:creator>Zhenchuan Liu</dc:creator>
+      <dc:creator>Shuangshuang Yin</dc:creator>
+      <dc:creator>Xiaojie Huang</dc:creator>
+      <dc:creator>Chunzhi He</dc:creator>
+      <dc:creator>Yinben Xia</dc:creator>
+      <dc:creator>Quan Wen</dc:creator>
+      <dc:creator>Xiang Li</dc:creator>
+      <dc:creator>Zekun He</dc:creator>
+      <dc:creator>Yachen Wang</dc:creator>
+      <dc:creator>Xianneng Zou</dc:creator>
+      <dc:creator>Congcong Miao</dc:creator>
+      <dc:creator>Wenfei Wu</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Yuchen Xu, Jianglong Nie, Baojia Li, Mingzhuo Chen, Hao Lu, Guanyu Qu, Zhenchuan Liu, Shuangshuang Yin, Xiaojie Huang, Chunzhi He, Yinben Xia, Quan Wen
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yuchen Xu, Jianglong Nie, Baojia Li, Mingzhuo Chen, Hao Lu, Guanyu Qu, Zhenchuan Liu, Shuangshuang Yin, Xiaojie Huang, Chunzhi He, Yinben Xia, Quan Wen, Xiang Li, Zekun He, Yachen Wang, Xianneng Zou, Congcong Miao, Wenfei Wu<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769330">DOI 10.1145/3767295.3769330</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769330</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MTTM: Dynamic Fast Memory Partitioning with Bandwidth Optimization for Multi-tenant Cloud</title>
+      <link>https://doi.org/10.1145/3767295.3769371</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769371</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Changjun Lee</dc:creator>
+      <dc:creator>Sangjin Choi</dc:creator>
+      <dc:creator>Youngjin Kwon</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Changjun Lee, Sangjin Choi, Youngjin Kwon
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Changjun Lee, Sangjin Choi, Youngjin Kwon<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769371">DOI 10.1145/3767295.3769371</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769371</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Mitigating CDN Cache Misses with Scheduling: An Origin Shield for Billion-QPS Social Platforms</title>
+      <link>https://doi.org/10.1145/3767295.3803578</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3803578</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Zixuan Yang</dc:creator>
+      <dc:creator>Yimeng Xu</dc:creator>
+      <dc:creator>Jiaqi Zheng</dc:creator>
+      <dc:creator>Boxi Liu</dc:creator>
+      <dc:creator>Guihai Chen</dc:creator>
+      <dc:creator>Quan Xia</dc:creator>
+      <dc:creator>He Lin</dc:creator>
+      <dc:creator>Zhihai Huang</dc:creator>
+      <dc:creator>Shangce Yuan</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Zixuan Yang, Yimeng Xu, Jiaqi Zheng, Boxi Liu, Guihai Chen, Quan Xia, He Lin, Zhihai Huang, Shangce Yuan
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zixuan Yang, Yimeng Xu, Jiaqi Zheng, Boxi Liu, Guihai Chen, Quan Xia, He Lin, Zhihai Huang, Shangce Yuan<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3803578">DOI 10.1145/3767295.3803578</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3803578</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MinatoLoader: Accelerating Machine Learning Training Through Efficient Data Preprocessing</title>
+      <link>https://doi.org/10.1145/3767295.3769376</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769376</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Rahma Nouaji</dc:creator>
+      <dc:creator>Stella Bitchebe</dc:creator>
+      <dc:creator>Ricardo Macedo</dc:creator>
+      <dc:creator>Oana Balmau</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Rahma Nouaji, Stella Bitchebe, Ricardo Macedo, Oana Balmau
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Rahma Nouaji, Stella Bitchebe, Ricardo Macedo, Oana Balmau<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769376">DOI 10.1145/3767295.3769376</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769376</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Million-Scale Text-to-Video Retrieval with Hyperdimensional Computing</title>
+      <link>https://doi.org/10.1145/3767295.3803610</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3803610</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Hyunsei Lee</dc:creator>
+      <dc:creator>Jaewoo Gwak</dc:creator>
+      <dc:creator>Shinhyoung Jang</dc:creator>
+      <dc:creator>Junyoung Lee</dc:creator>
+      <dc:creator>Yeseong Kim</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Hyunsei Lee, Jaewoo Gwak, Shinhyoung Jang, Junyoung Lee, Yeseong Kim
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hyunsei Lee, Jaewoo Gwak, Shinhyoung Jang, Junyoung Lee, Yeseong Kim<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3803610">DOI 10.1145/3767295.3803610</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3803610</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MFS: An Efficient Model Family Serving System for LLMs</title>
+      <link>https://doi.org/10.1145/3767295.3769355</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769355</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Yunxuan Zhang</dc:creator>
+      <dc:creator>Hao Wang</dc:creator>
+      <dc:creator>Han Tian</dc:creator>
+      <dc:creator>Liu Yang</dc:creator>
+      <dc:creator>Xudong Liao</dc:creator>
+      <dc:creator>Wenxue Li</dc:creator>
+      <dc:creator>Ping Yin</dc:creator>
+      <dc:creator>Bowen Liu</dc:creator>
+      <dc:creator>Kai Chen</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Yunxuan Zhang, Hao Wang, Han Tian, Liu Yang, Xudong Liao, Wenxue Li, Ping Yin, Bowen Liu, Kai Chen
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yunxuan Zhang, Hao Wang, Han Tian, Liu Yang, Xudong Liao, Wenxue Li, Ping Yin, Bowen Liu, Kai Chen<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769355">DOI 10.1145/3767295.3769355</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769355</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MesaFS: An I/O-Efficient Metadata Service for Distributed File Systems</title>
+      <link>https://doi.org/10.1145/3767295.3803573</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3803573</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Hao Guo</dc:creator>
+      <dc:creator>Jiwu Shu</dc:creator>
+      <dc:creator>Youyou Lu</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Hao Guo, Jiwu Shu, Youyou Lu
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hao Guo, Jiwu Shu, Youyou Lu<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3803573">DOI 10.1145/3767295.3803573</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3803573</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MegaScale-Omni: A Hyper-Scale, Workload-Resilient System for MultiModal LLM Training in Production</title>
+      <link>https://doi.org/10.1145/3767295.3803587</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3803587</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Chunyu Xue</dc:creator>
+      <dc:creator>Yangrui Chen</dc:creator>
+      <dc:creator>Jianyu Jiang</dc:creator>
+      <dc:creator>Ningxin Zheng</dc:creator>
+      <dc:creator>Junda Feng</dc:creator>
+      <dc:creator>Jingji Chen</dc:creator>
+      <dc:creator>Shixiong Zhao</dc:creator>
+      <dc:creator>Shen Yan</dc:creator>
+      <dc:creator>Yi Lin</dc:creator>
+      <dc:creator>Lei Shi</dc:creator>
+      <dc:creator>Zanbo Wang</dc:creator>
+      <dc:creator>Lishu Luo</dc:creator>
+      <dc:creator>Faming Wu</dc:creator>
+      <dc:creator>Haibin Lin</dc:creator>
+      <dc:creator>Yanghua Peng</dc:creator>
+      <dc:creator>Xin Liu</dc:creator>
+      <dc:creator>Quan Chen</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Chunyu Xue, Yangrui Chen, Jianyu Jiang, Ningxin Zheng, Junda Feng, Jingji Chen, Shixiong Zhao, Shen Yan, Yi Lin, Lei Shi, Zanbo Wang, Lishu Luo
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Chunyu Xue, Yangrui Chen, Jianyu Jiang, Ningxin Zheng, Junda Feng, Jingji Chen, Shixiong Zhao, Shen Yan, Yi Lin, Lei Shi, Zanbo Wang, Lishu Luo, Faming Wu, Haibin Lin, Yanghua Peng, Xin Liu, Quan Chen<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3803587">DOI 10.1145/3767295.3803587</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3803587</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MegaScale-MoE: Large-Scale Communication-Efficient Training of Mixture-of-Experts Models in Production</title>
+      <link>https://doi.org/10.1145/3767295.3769325</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769325</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Chao Jin</dc:creator>
+      <dc:creator>Ziheng Jiang</dc:creator>
+      <dc:creator>Zhihao Bai</dc:creator>
+      <dc:creator>Zheng Zhong</dc:creator>
+      <dc:creator>Juncai Liu</dc:creator>
+      <dc:creator>Xiang Li</dc:creator>
+      <dc:creator>Ningxin Zheng</dc:creator>
+      <dc:creator>Xi Wang</dc:creator>
+      <dc:creator>Cong Xie</dc:creator>
+      <dc:creator>Qi Huang</dc:creator>
+      <dc:creator>Wen Heng</dc:creator>
+      <dc:creator>Yiyuan Ma</dc:creator>
+      <dc:creator>Wenlei Bao</dc:creator>
+      <dc:creator>Size Zheng</dc:creator>
+      <dc:creator>Xuegui Zheng</dc:creator>
+      <dc:creator>Yanghua Peng</dc:creator>
+      <dc:creator>Haibin Lin</dc:creator>
+      <dc:creator>Xuanzhe Liu</dc:creator>
+      <dc:creator>Xin Jin</dc:creator>
+      <dc:creator>Xin Liu</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Chao Jin, Ziheng Jiang, Zhihao Bai, Zheng Zhong, Juncai Liu, Xiang Li, Ningxin Zheng, Xi Wang, Cong Xie, Qi Huang, Wen Heng, Yiyuan Ma
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Chao Jin, Ziheng Jiang, Zhihao Bai, Zheng Zhong, Juncai Liu, Xiang Li, Ningxin Zheng, Xi Wang, Cong Xie, Qi Huang, Wen Heng, Yiyuan Ma, Wenlei Bao, Size Zheng, Xuegui Zheng, Yanghua Peng, Haibin Lin, Xuanzhe Liu, Xin Jin, Xin Liu<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769325">DOI 10.1145/3767295.3769325</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769325</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MegaScale-Data: Scaling DataLoader for Multisource Large Foundation Model Training</title>
+      <link>https://doi.org/10.1145/3767295.3803568</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3803568</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Juntao Zhao</dc:creator>
+      <dc:creator>Qi Lu</dc:creator>
+      <dc:creator>Wei Jia</dc:creator>
+      <dc:creator>Borui Wan</dc:creator>
+      <dc:creator>Lei Zuo</dc:creator>
+      <dc:creator>Junda Feng</dc:creator>
+      <dc:creator>Jianyu Jiang</dc:creator>
+      <dc:creator>Yangrui Chen</dc:creator>
+      <dc:creator>Shuaishuai Cao</dc:creator>
+      <dc:creator>Jialing He</dc:creator>
+      <dc:creator>Kaihua Jiang</dc:creator>
+      <dc:creator>Yuanzhe Hu</dc:creator>
+      <dc:creator>Shibiao Nong</dc:creator>
+      <dc:creator>Yanghua Peng</dc:creator>
+      <dc:creator>Haibin Lin</dc:creator>
+      <dc:creator>Chuan Wu</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Juntao Zhao, Qi Lu, Wei Jia, Borui Wan, Lei Zuo, Junda Feng, Jianyu Jiang, Yangrui Chen, Shuaishuai Cao, Jialing He, Kaihua Jiang, Yuanzhe Hu
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Juntao Zhao, Qi Lu, Wei Jia, Borui Wan, Lei Zuo, Junda Feng, Jianyu Jiang, Yangrui Chen, Shuaishuai Cao, Jialing He, Kaihua Jiang, Yuanzhe Hu, Shibiao Nong, Yanghua Peng, Haibin Lin, Chuan Wu<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3803568">DOI 10.1145/3767295.3803568</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3803568</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Maya: Optimizing Deep Learning Training Workloads using GPU Runtime Emulation</title>
+      <link>https://doi.org/10.1145/3767295.3769366</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769366</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Srihas Yarlagadda</dc:creator>
+      <dc:creator>Amey Agrawal</dc:creator>
+      <dc:creator>Elton Pinto</dc:creator>
+      <dc:creator>Hakesh Darapaneni</dc:creator>
+      <dc:creator>Mitali Meratwal</dc:creator>
+      <dc:creator>Shivam Mittal</dc:creator>
+      <dc:creator>Pranavi Bajjuri</dc:creator>
+      <dc:creator>Srinivas Sridharan</dc:creator>
+      <dc:creator>Alexey Tumanov</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Srihas Yarlagadda, Amey Agrawal, Elton Pinto, Hakesh Darapaneni, Mitali Meratwal, Shivam Mittal, Pranavi Bajjuri, Srinivas Sridharan, Alexey Tumanov
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Srihas Yarlagadda, Amey Agrawal, Elton Pinto, Hakesh Darapaneni, Mitali Meratwal, Shivam Mittal, Pranavi Bajjuri, Srinivas Sridharan, Alexey Tumanov<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769366">DOI 10.1145/3767295.3769366</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769366</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Matrix‑PIC: Harnessing Matrix Outer-product for High‑Performance Particle‑in‑Cell Simulations</title>
+      <link>https://doi.org/10.1145/3767295.3769378</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769378</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Yizhuo Rao</dc:creator>
+      <dc:creator>Xingjian Cui</dc:creator>
+      <dc:creator>Jiabin Xie</dc:creator>
+      <dc:creator>Shangzhi Pang</dc:creator>
+      <dc:creator>Guangnan Feng</dc:creator>
+      <dc:creator>Jinhui Wei</dc:creator>
+      <dc:creator>Zhiguang Chen</dc:creator>
+      <dc:creator>Yutong Lu</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Yizhuo Rao, Xingjian Cui, Jiabin Xie, Shangzhi Pang, Guangnan Feng, Jinhui Wei, Zhiguang Chen, Yutong Lu
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yizhuo Rao, Xingjian Cui, Jiabin Xie, Shangzhi Pang, Guangnan Feng, Jinhui Wei, Zhiguang Chen, Yutong Lu<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769378">DOI 10.1145/3767295.3769378</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769378</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Low-Compilation-Cost Register Allocation in LLVM-Based Binary Translation</title>
+      <link>https://doi.org/10.1145/3767295.3803591</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3803591</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Xiangwei Meng</dc:creator>
+      <dc:creator>Chen Gao</dc:creator>
+      <dc:creator>Wei Li</dc:creator>
+      <dc:creator>Fengyuan Ren</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Xiangwei Meng, Chen Gao, Wei Li, Fengyuan Ren
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiangwei Meng, Chen Gao, Wei Li, Fengyuan Ren<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3803591">DOI 10.1145/3767295.3803591</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3803591</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>LoRAFusion: Efficient LoRA Fine-Tuning for LLMs</title>
+      <link>https://doi.org/10.1145/3767295.3769331</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769331</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Zhanda Zhu</dc:creator>
+      <dc:creator>Qidong Su</dc:creator>
+      <dc:creator>Yaoyao Ding</dc:creator>
+      <dc:creator>Kevin Song</dc:creator>
+      <dc:creator>Shang Wang</dc:creator>
+      <dc:creator>Gennady Pekhimenko</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Zhanda Zhu, Qidong Su, Yaoyao Ding, Kevin Song, Shang Wang, Gennady Pekhimenko
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhanda Zhu, Qidong Su, Yaoyao Ding, Kevin Song, Shang Wang, Gennady Pekhimenko<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769331">DOI 10.1145/3767295.3769331</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769331</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>LLMFolder: Revisiting Constant Folding in Large Language Models</title>
+      <link>https://doi.org/10.1145/3767295.3769339</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3769339</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Gansen Hu</dc:creator>
+      <dc:creator>Zhaoguo Wang</dc:creator>
+      <dc:creator>Wei Huang</dc:creator>
+      <dc:creator>Jinglin Wei</dc:creator>
+      <dc:creator>Haibo Chen</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Gansen Hu, Zhaoguo Wang, Wei Huang, Jinglin Wei, Haibo Chen
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Gansen Hu, Zhaoguo Wang, Wei Huang, Jinglin Wei, Haibo Chen<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3769339">DOI 10.1145/3767295.3769339</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3769339</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Lessons Learned from Incorporating Formal Methods in Huawei Cloud Reliability</title>
+      <link>https://doi.org/10.1145/3767295.3803626</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3767295.3803626</guid>
+      <pubDate>Sun, 26 Apr 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-04-26</dc:date>
+      <dc:creator>Claudia Cauli</dc:creator>
+      <dc:creator>Timo Lang</dc:creator>
+      <dc:creator>Shuo Chen</dc:creator>
+      <dc:creator>Sebti Mouelhi</dc:creator>
+      <dc:creator>Xin Jin</dc:creator>
+      <dc:creator>Subhajit Bandopadhyay</dc:creator>
+      <dc:creator>Xusheng Chen</dc:creator>
+      <dc:creator>Yazhi Feng</dc:creator>
+      <dc:creator>Haoze Song</dc:creator>
+      <dc:creator>Linhua Tang</dc:creator>
+      <dc:creator>Zhenli Sheng</dc:creator>
+      <dc:creator>Ananth Shrinivas Srinath</dc:creator>
+      <category>European Conference on Computer Systems</category>
+      <description>Authors: Claudia Cauli, Timo Lang, Shuo Chen, Sebti Mouelhi, Xin Jin, Subhajit Bandopadhyay, Xusheng Chen, Yazhi Feng, Haoze Song, Linhua Tang, Zhenli Sheng, Ananth Shrinivas Srinath
+European Conference on Computer Systems — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Claudia Cauli, Timo Lang, Shuo Chen, Sebti Mouelhi, Xin Jin, Subhajit Bandopadhyay, Xusheng Chen, Yazhi Feng, Haoze Song, Linhua Tang, Zhenli Sheng, Ananth Shrinivas Srinath<br/><strong>Venue:</strong> European Conference on Computer Systems (EuroSys), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3767295.3803626">DOI 10.1145/3767295.3803626</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3767295.3803626</prism:doi>
+      <sec:venue>European Conference on Computer Systems</sec:venue>
+      <sec:acronym>EuroSys</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+  </channel>
+</rss>

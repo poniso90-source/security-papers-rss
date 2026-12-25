@@ -1,0 +1,1615 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ACM Symposium on Operating Systems Principles (SOSP) — Research Papers</title>
+    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <description>Individual research papers from ACM Symposium on Operating Systems Principles (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/sosp.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>You Can Always Get What You Want: CPU Virtualization Made Fast and Free</title>
+      <link>https://doi.org/10.1145/3830418.3843895</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843895</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Yun Wang</dc:creator>
+      <dc:creator>Xingguo Jia</dc:creator>
+      <dc:creator>Ben Luo</dc:creator>
+      <dc:creator>Kenan Liu</dc:creator>
+      <dc:creator>Shengdong Dai</dc:creator>
+      <dc:creator>Jingdong Han</dc:creator>
+      <dc:creator>Weihao Chen</dc:creator>
+      <dc:creator>Xingzi Yu</dc:creator>
+      <dc:creator>Chenggang Wu</dc:creator>
+      <dc:creator>Yibin Shen</dc:creator>
+      <dc:creator>Jiesheng Wu</dc:creator>
+      <dc:creator>Tao Song</dc:creator>
+      <dc:creator>Zhengwei Qi</dc:creator>
+      <dc:creator>Haibing Guan</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Yun Wang, Xingguo Jia, Ben Luo, Kenan Liu, Shengdong Dai, Jingdong Han, Weihao Chen, Xingzi Yu, Chenggang Wu, Yibin Shen, Jiesheng Wu, Tao Song
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yun Wang, Xingguo Jia, Ben Luo, Kenan Liu, Shengdong Dai, Jingdong Han, Weihao Chen, Xingzi Yu, Chenggang Wu, Yibin Shen, Jiesheng Wu, Tao Song, Zhengwei Qi, Haibing Guan<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843895">DOI 10.1145/3830418.3843895</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843895</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>XTRA: Unifying Cache Coherence and Concurrency Control for Distributed Transactions in a CXL Pod</title>
+      <link>https://doi.org/10.1145/3830418.3843888</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843888</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Zhijun Yang</dc:creator>
+      <dc:creator>Yu Hua</dc:creator>
+      <dc:creator>Ming Zhang</dc:creator>
+      <dc:creator>Menglei Chen</dc:creator>
+      <dc:creator>Xumin Chen</dc:creator>
+      <dc:creator>Aoyang Tong</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Zhijun Yang, Yu Hua, Ming Zhang, Menglei Chen, Xumin Chen, Aoyang Tong
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhijun Yang, Yu Hua, Ming Zhang, Menglei Chen, Xumin Chen, Aoyang Tong<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843888">DOI 10.1145/3830418.3843888</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843888</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Welder: Compositional Liveness Verification of Cluster Control Planes</title>
+      <link>https://doi.org/10.1145/3830418.3843868</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843868</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Zhizhen Cathy Cai</dc:creator>
+      <dc:creator>Nikhil Date</dc:creator>
+      <dc:creator>Jiawei Tyler Gu</dc:creator>
+      <dc:creator>Cody Rivera</dc:creator>
+      <dc:creator>Tej Chajed</dc:creator>
+      <dc:creator>Oded Padon</dc:creator>
+      <dc:creator>Tianyin Xu</dc:creator>
+      <dc:creator>Xudong Sun</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Zhizhen Cathy Cai, Nikhil Date, Jiawei Tyler Gu, Cody Rivera, Tej Chajed, Oded Padon, Tianyin Xu, Xudong Sun
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhizhen Cathy Cai, Nikhil Date, Jiawei Tyler Gu, Cody Rivera, Tej Chajed, Oded Padon, Tianyin Xu, Xudong Sun<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843868">DOI 10.1145/3830418.3843868</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843868</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Wavel: A Fast and Efficient Compilation System for Wafer-Scale Accelerators</title>
+      <link>https://doi.org/10.1145/3830418.3843884</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843884</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Yeqi Huang</dc:creator>
+      <dc:creator>Congjie He</dc:creator>
+      <dc:creator>Haocheng Xiao</dc:creator>
+      <dc:creator>Yanwei Ye</dc:creator>
+      <dc:creator>Yi-Chieh Wang</dc:creator>
+      <dc:creator>Boyao Song</dc:creator>
+      <dc:creator>Yangshen Deng</dc:creator>
+      <dc:creator>Ziming Miao</dc:creator>
+      <dc:creator>Lingxiao Ma</dc:creator>
+      <dc:creator>Fan Yang</dc:creator>
+      <dc:creator>Luo Mai</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Yeqi Huang, Congjie He, Haocheng Xiao, Yanwei Ye, Yi-Chieh Wang, Boyao Song, Yangshen Deng, Ziming Miao, Lingxiao Ma, Fan Yang, Luo Mai
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yeqi Huang, Congjie He, Haocheng Xiao, Yanwei Ye, Yi-Chieh Wang, Boyao Song, Yangshen Deng, Ziming Miao, Lingxiao Ma, Fan Yang, Luo Mai<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843884">DOI 10.1145/3830418.3843884</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843884</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>VoliStorM: A Crash-Consistent I/O Cache with Two Kernels Instead of Two Caches</title>
+      <link>https://doi.org/10.1145/3830418.3843887</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843887</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Jana Toljaga</dc:creator>
+      <dc:creator>Nicolas Derumigny</dc:creator>
+      <dc:creator>Tara Aggoun</dc:creator>
+      <dc:creator>Mathieu Bacou</dc:creator>
+      <dc:creator>Gaël Thomas</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Jana Toljaga, Nicolas Derumigny, Tara Aggoun, Mathieu Bacou, Gaël Thomas
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jana Toljaga, Nicolas Derumigny, Tara Aggoun, Mathieu Bacou, Gaël Thomas<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843887">DOI 10.1145/3830418.3843887</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843887</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Verifying a high-performance distributed transaction system using permissioned state machines</title>
+      <link>https://doi.org/10.1145/3830418.3843873</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843873</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Yun-Sheng Chang</dc:creator>
+      <dc:creator>Joseph Tassarotti</dc:creator>
+      <dc:creator>Frans Kaashoek</dc:creator>
+      <dc:creator>Nickolai Zeldovich</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Yun-Sheng Chang, Joseph Tassarotti, Frans Kaashoek, Nickolai Zeldovich
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yun-Sheng Chang, Joseph Tassarotti, Frans Kaashoek, Nickolai Zeldovich<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843873">DOI 10.1145/3830418.3843873</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843873</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Validating Rust Compilers with Trait-Type Constraint Graph</title>
+      <link>https://doi.org/10.1145/3830418.3843907</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843907</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Xin Lai</dc:creator>
+      <dc:creator>Ming Wen</dc:creator>
+      <dc:creator>Xiaofei Liao</dc:creator>
+      <dc:creator>Hai Jin</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Xin Lai, Ming Wen, Xiaofei Liao, Hai Jin
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xin Lai, Ming Wen, Xiaofei Liao, Hai Jin<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843907">DOI 10.1145/3830418.3843907</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843907</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Validating a High-Performance Cloud Object Store with Lightweight Formal Methods</title>
+      <link>https://doi.org/10.1145/3830418.3843899</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843899</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Rajeev Joshi</dc:creator>
+      <dc:creator>Bernhard Kragl</dc:creator>
+      <dc:creator>Vimuth Fernando</dc:creator>
+      <dc:creator>Sarek Høverstad Skotåm</dc:creator>
+      <dc:creator>Jake Wires</dc:creator>
+      <dc:creator>Matthew Russo</dc:creator>
+      <dc:creator>Colin Walker</dc:creator>
+      <dc:creator>Julien Mascart</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Rajeev Joshi, Bernhard Kragl, Vimuth Fernando, Sarek Høverstad Skotåm, Jake Wires, Matthew Russo, Colin Walker, Julien Mascart
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Rajeev Joshi, Bernhard Kragl, Vimuth Fernando, Sarek Høverstad Skotåm, Jake Wires, Matthew Russo, Colin Walker, Julien Mascart<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843899">DOI 10.1145/3830418.3843899</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843899</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TuxBot: Semantic-Aware Online OS Tuning with LLMs</title>
+      <link>https://doi.org/10.1145/3830418.3843885</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843885</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Georgios Liargkovas</dc:creator>
+      <dc:creator>Mihir Nitin Joshi</dc:creator>
+      <dc:creator>Hubertus Franke</dc:creator>
+      <dc:creator>Kostis Kaffes</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Georgios Liargkovas, Mihir Nitin Joshi, Hubertus Franke, Kostis Kaffes
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Georgios Liargkovas, Mihir Nitin Joshi, Hubertus Franke, Kostis Kaffes<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843885">DOI 10.1145/3830418.3843885</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843885</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Turning Linux into a High-Performance Library OS with Flux</title>
+      <link>https://doi.org/10.1145/3830418.3843881</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843881</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Kaifu Tian</dc:creator>
+      <dc:creator>Youjie Zheng</dc:creator>
+      <dc:creator>Yiren Zhang</dc:creator>
+      <dc:creator>Yuyang You</dc:creator>
+      <dc:creator>Keyang Hu</dc:creator>
+      <dc:creator>Kang Chen</dc:creator>
+      <dc:creator>Yu Chen</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Kaifu Tian, Youjie Zheng, Yiren Zhang, Yuyang You, Keyang Hu, Kang Chen, Yu Chen
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kaifu Tian, Youjie Zheng, Yiren Zhang, Yuyang You, Keyang Hu, Kang Chen, Yu Chen<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843881">DOI 10.1145/3830418.3843881</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843881</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Tierce: Observability-Driven Tiered Memory Management for Colocated Workloads</title>
+      <link>https://doi.org/10.1145/3830418.3843905</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843905</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Hanchen Xu</dc:creator>
+      <dc:creator>Berkay Inceisci</dc:creator>
+      <dc:creator>Hao Li</dc:creator>
+      <dc:creator>Zhenyu Zhang</dc:creator>
+      <dc:creator>Huaicheng Li</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Hanchen Xu, Berkay Inceisci, Hao Li, Zhenyu Zhang, Huaicheng Li
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hanchen Xu, Berkay Inceisci, Hao Li, Zhenyu Zhang, Huaicheng Li<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843905">DOI 10.1145/3830418.3843905</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843905</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Testing Custom Control Planes Without the Cluster</title>
+      <link>https://doi.org/10.1145/3830418.3843898</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843898</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Tim Goodwin</dc:creator>
+      <dc:creator>Lindsey Kuper</dc:creator>
+      <dc:creator>Andi Quinn</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Tim Goodwin, Lindsey Kuper, Andi Quinn
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tim Goodwin, Lindsey Kuper, Andi Quinn<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843898">DOI 10.1145/3830418.3843898</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843898</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TensorHub: Scalable and Elastic Weight Transfer for LLM RL Training</title>
+      <link>https://doi.org/10.1145/3830418.3843859</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843859</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Chenhao Ye</dc:creator>
+      <dc:creator>Huaizheng Zhang</dc:creator>
+      <dc:creator>Mingcong Han</dc:creator>
+      <dc:creator>Baoquan Zhong</dc:creator>
+      <dc:creator>Xiang Li</dc:creator>
+      <dc:creator>Qixiang Chen</dc:creator>
+      <dc:creator>Xinyi Zhang</dc:creator>
+      <dc:creator>Weidong Zhang</dc:creator>
+      <dc:creator>Kaihua Jiang</dc:creator>
+      <dc:creator>Wang Zhang</dc:creator>
+      <dc:creator>Sun He</dc:creator>
+      <dc:creator>Wencong Xiao</dc:creator>
+      <dc:creator>Andrea Arpaci-Dusseau</dc:creator>
+      <dc:creator>Remzi Arpaci-Dusseau</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Chenhao Ye, Huaizheng Zhang, Mingcong Han, Baoquan Zhong, Xiang Li, Qixiang Chen, Xinyi Zhang, Weidong Zhang, Kaihua Jiang, Wang Zhang, Sun He, Wencong Xiao
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Chenhao Ye, Huaizheng Zhang, Mingcong Han, Baoquan Zhong, Xiang Li, Qixiang Chen, Xinyi Zhang, Weidong Zhang, Kaihua Jiang, Wang Zhang, Sun He, Wencong Xiao, Andrea Arpaci-Dusseau, Remzi Arpaci-Dusseau<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843859">DOI 10.1145/3830418.3843859</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843859</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TensorDex: A Compact, Tensor-Centric Storage System for Modern AI Models</title>
+      <link>https://doi.org/10.1145/3830418.3843872</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843872</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Tingfeng Lan</dc:creator>
+      <dc:creator>Zirui Wang</dc:creator>
+      <dc:creator>Yunjia Zheng</dc:creator>
+      <dc:creator>Zhaoyuan Su</dc:creator>
+      <dc:creator>Juncheng Yang</dc:creator>
+      <dc:creator>Yue Cheng</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Tingfeng Lan, Zirui Wang, Yunjia Zheng, Zhaoyuan Su, Juncheng Yang, Yue Cheng
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tingfeng Lan, Zirui Wang, Yunjia Zheng, Zhaoyuan Su, Juncheng Yang, Yue Cheng<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843872">DOI 10.1145/3830418.3843872</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843872</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Taming Inference Workloads at Global Scale: Foundation Model Serving in Amazon Bedrock</title>
+      <link>https://doi.org/10.1145/3830418.3843855</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843855</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Pratik Pankaj Raichura</dc:creator>
+      <dc:creator>Somu Perianayagam</dc:creator>
+      <dc:creator>Rama Krishna Sandeep Pokkunuri</dc:creator>
+      <dc:creator>Divya Jain</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Pratik Pankaj Raichura, Somu Perianayagam, Rama Krishna Sandeep Pokkunuri, Divya Jain
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Pratik Pankaj Raichura, Somu Perianayagam, Rama Krishna Sandeep Pokkunuri, Divya Jain<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843855">DOI 10.1145/3830418.3843855</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843855</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Taming Dynamism on GPUs: Cross-SM Kernel Fusion via SM Cooperation and Just-in-Time Reduction</title>
+      <link>https://doi.org/10.1145/3830418.3843857</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843857</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Jingkai He</dc:creator>
+      <dc:creator>Guangda Sun</dc:creator>
+      <dc:creator>TianJian Li</dc:creator>
+      <dc:creator>Dong Du</dc:creator>
+      <dc:creator>Yubin Xia</dc:creator>
+      <dc:creator>Haibo Chen</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Jingkai He, Guangda Sun, TianJian Li, Dong Du, Yubin Xia, Haibo Chen
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jingkai He, Guangda Sun, TianJian Li, Dong Du, Yubin Xia, Haibo Chen<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843857">DOI 10.1145/3830418.3843857</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843857</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>T amias: Feedback-Guided Systematic Concurrency Exploration for Transparent Distributed System Fuzzing</title>
+      <link>https://doi.org/10.1145/3830418.3843891</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843891</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Congyu Liu</dc:creator>
+      <dc:creator>Yaoxu Song</dc:creator>
+      <dc:creator>Pedro Fonseca</dc:creator>
+      <dc:creator>Yongle Zhang</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Congyu Liu, Yaoxu Song, Pedro Fonseca, Yongle Zhang
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Congyu Liu, Yaoxu Song, Pedro Fonseca, Yongle Zhang<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843891">DOI 10.1145/3830418.3843891</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843891</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>StreamEP: Straggler-Tolerant MoE Decoding without Communication Barriers</title>
+      <link>https://doi.org/10.1145/3830418.3843869</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843869</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Yizhuo Liang</dc:creator>
+      <dc:creator>Shaoyu Wang</dc:creator>
+      <dc:creator>Jaeyong Song</dc:creator>
+      <dc:creator>Yanqi Zhou</dc:creator>
+      <dc:creator>Geon-Woo Kim</dc:creator>
+      <dc:creator>Guangrong He</dc:creator>
+      <dc:creator>Seo Jin Park</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Yizhuo Liang, Shaoyu Wang, Jaeyong Song, Yanqi Zhou, Geon-Woo Kim, Guangrong He, Seo Jin Park
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yizhuo Liang, Shaoyu Wang, Jaeyong Song, Yanqi Zhou, Geon-Woo Kim, Guangrong He, Seo Jin Park<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843869">DOI 10.1145/3830418.3843869</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843869</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>State-Aware Fuzzing of JavaScript Engines with LLM-Guided Instrumentation</title>
+      <link>https://doi.org/10.1145/3830418.3843900</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843900</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Wai Kin Wong</dc:creator>
+      <dc:creator>Dongwei Xiao</dc:creator>
+      <dc:creator>Anthony Cheuk Tung Lai</dc:creator>
+      <dc:creator>Ping Fan Ke</dc:creator>
+      <dc:creator>Shuai Wang</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Wai Kin Wong, Dongwei Xiao, Anthony Cheuk Tung Lai, Ping Fan Ke, Shuai Wang
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wai Kin Wong, Dongwei Xiao, Anthony Cheuk Tung Lai, Ping Fan Ke, Shuai Wang<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843900">DOI 10.1145/3830418.3843900</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843900</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>StarfishOS: Revisiting Single System Image on CXL with State-Partitioned Microkernel</title>
+      <link>https://doi.org/10.1145/3830418.3843894</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843894</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Fangnuo Wu</dc:creator>
+      <dc:creator>Jingsheng Yan</dc:creator>
+      <dc:creator>Mingkai Dong</dc:creator>
+      <dc:creator>Wenjun Cai</dc:creator>
+      <dc:creator>Jingwei Xu</dc:creator>
+      <dc:creator>Tong Xin</dc:creator>
+      <dc:creator>Haibo Chen</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Fangnuo Wu, Jingsheng Yan, Mingkai Dong, Wenjun Cai, Jingwei Xu, Tong Xin, Haibo Chen
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Fangnuo Wu, Jingsheng Yan, Mingkai Dong, Wenjun Cai, Jingwei Xu, Tong Xin, Haibo Chen<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843894">DOI 10.1145/3830418.3843894</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843894</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Sockeye: Bug-finding and proofs for platform configurations and hardware based on reference manuals</title>
+      <link>https://doi.org/10.1145/3830418.3843883</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843883</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Ben Fiedler</dc:creator>
+      <dc:creator>Sedan Abdelgawad</dc:creator>
+      <dc:creator>Teymour Aldridge</dc:creator>
+      <dc:creator>Viktor Fukala</dc:creator>
+      <dc:creator>Jan Häussermann</dc:creator>
+      <dc:creator>Gamal Hassan</dc:creator>
+      <dc:creator>Lars Leuthold</dc:creator>
+      <dc:creator>Konstantin Lucny</dc:creator>
+      <dc:creator>Max Wierse</dc:creator>
+      <dc:creator>Samuel Gruetter</dc:creator>
+      <dc:creator>Timothy Roscoe</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Ben Fiedler, Sedan Abdelgawad, Teymour Aldridge, Viktor Fukala, Jan Häussermann, Gamal Hassan, Lars Leuthold, Konstantin Lucny, Max Wierse, Samuel Gruetter, Timothy Roscoe
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ben Fiedler, Sedan Abdelgawad, Teymour Aldridge, Viktor Fukala, Jan Häussermann, Gamal Hassan, Lars Leuthold, Konstantin Lucny, Max Wierse, Samuel Gruetter, Timothy Roscoe<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843883">DOI 10.1145/3830418.3843883</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843883</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Smaran: Serving Authenticated Time-Travel Queries</title>
+      <link>https://doi.org/10.1145/3830418.3843882</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843882</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Asim Nepal</dc:creator>
+      <dc:creator>Shistata Subedi</dc:creator>
+      <dc:creator>Shubham Mishra</dc:creator>
+      <dc:creator>Suyash Gupta</dc:creator>
+      <dc:creator>Aniket Kate</dc:creator>
+      <dc:creator>Hein Meling</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Asim Nepal, Shistata Subedi, Shubham Mishra, Suyash Gupta, Aniket Kate, Hein Meling
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Asim Nepal, Shistata Subedi, Shubham Mishra, Suyash Gupta, Aniket Kate, Hein Meling<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843882">DOI 10.1145/3830418.3843882</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843882</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Skill VM: Write Once, Run Everywhere Efficiently</title>
+      <link>https://doi.org/10.1145/3830418.3843874</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843874</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Le Chen</dc:creator>
+      <dc:creator>Erhu Feng</dc:creator>
+      <dc:creator>Yubin Xia</dc:creator>
+      <dc:creator>Haibo Chen</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Le Chen, Erhu Feng, Yubin Xia, Haibo Chen
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Le Chen, Erhu Feng, Yubin Xia, Haibo Chen<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843874">DOI 10.1145/3830418.3843874</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843874</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Sintr: Safe Interactive Transactions in the Presence of Byzantine Clients</title>
+      <link>https://doi.org/10.1145/3830418.3843865</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843865</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Austin T. Li</dc:creator>
+      <dc:creator>Daniel H. Lee</dc:creator>
+      <dc:creator>Lorenzo Alvisi</dc:creator>
+      <dc:creator>Natacha Crooks</dc:creator>
+      <dc:creator>Florian Suri-Payer</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Austin T. Li, Daniel H. Lee, Lorenzo Alvisi, Natacha Crooks, Florian Suri-Payer
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Austin T. Li, Daniel H. Lee, Lorenzo Alvisi, Natacha Crooks, Florian Suri-Payer<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843865">DOI 10.1145/3830418.3843865</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843865</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Scheduling Linux Threads under I/O Chiplet Wall Using cSwitch</title>
+      <link>https://doi.org/10.1145/3830418.3843889</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843889</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Seunghyun An</dc:creator>
+      <dc:creator>Joontaek Oh</dc:creator>
+      <dc:creator>Ming Liu</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Seunghyun An, Joontaek Oh, Ming Liu
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Seunghyun An, Joontaek Oh, Ming Liu<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843889">DOI 10.1145/3830418.3843889</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843889</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Scalable Context Orchestration for Serving LLMs Over Voice</title>
+      <link>https://doi.org/10.1145/3830418.3843860</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843860</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Linyi Jiang</dc:creator>
+      <dc:creator>Silvery D. Fu</dc:creator>
+      <dc:creator>Yifei Zhu</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Linyi Jiang, Silvery D. Fu, Yifei Zhu
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Linyi Jiang, Silvery D. Fu, Yifei Zhu<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843860">DOI 10.1145/3830418.3843860</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843860</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>S andhi: Fine-Grained Merging for Memory Efficient Multi-Model Serving</title>
+      <link>https://doi.org/10.1145/3830418.3843911</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843911</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Vima Gupta</dc:creator>
+      <dc:creator>Oytun Kuday Duran</dc:creator>
+      <dc:creator>Nandan Suresh Meda</dc:creator>
+      <dc:creator>Ikhyun An</dc:creator>
+      <dc:creator>Ganesh Ananthanarayanan</dc:creator>
+      <dc:creator>Anand Iyer</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Vima Gupta, Oytun Kuday Duran, Nandan Suresh Meda, Ikhyun An, Ganesh Ananthanarayanan, Anand Iyer
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Vima Gupta, Oytun Kuday Duran, Nandan Suresh Meda, Ikhyun An, Ganesh Ananthanarayanan, Anand Iyer<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843911">DOI 10.1145/3830418.3843911</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843911</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>RPCS hield: Defending Microservices Against Cascading Failures</title>
+      <link>https://doi.org/10.1145/3830418.3843878</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843878</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Milind Chabbi</dc:creator>
+      <dc:creator>Sonal Mahajan</dc:creator>
+      <dc:creator>Ivan Beschastnikh</dc:creator>
+      <dc:creator>René Just</dc:creator>
+      <dc:creator>Yuxin Wang</dc:creator>
+      <dc:creator>Yufan Xu</dc:creator>
+      <dc:creator>Elton Pinto</dc:creator>
+      <dc:creator>Seemanta Saha</dc:creator>
+      <dc:creator>Manu Sridharan</dc:creator>
+      <dc:creator>Abhishek Jha</dc:creator>
+      <dc:creator>Sandeep Koushik Sheshadri</dc:creator>
+      <dc:creator>Mayank Bansal</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Milind Chabbi, Sonal Mahajan, Ivan Beschastnikh, René Just, Yuxin Wang, Yufan Xu, Elton Pinto, Seemanta Saha, Manu Sridharan, Abhishek Jha, Sandeep Koushik Sheshadri, Mayank Bansal
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Milind Chabbi, Sonal Mahajan, Ivan Beschastnikh, René Just, Yuxin Wang, Yufan Xu, Elton Pinto, Seemanta Saha, Manu Sridharan, Abhishek Jha, Sandeep Koushik Sheshadri, Mayank Bansal<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843878">DOI 10.1145/3830418.3843878</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843878</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>QProf: Fleetwide Transitive Cost Profiling of Warehouse-Scale Services</title>
+      <link>https://doi.org/10.1145/3830418.3843854</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843854</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Sam (Likun) Xi</dc:creator>
+      <dc:creator>Alexey Alexandrov</dc:creator>
+      <dc:creator>Ali Sheikh</dc:creator>
+      <dc:creator>Ning Wang</dc:creator>
+      <dc:creator>Vance Lankhaar</dc:creator>
+      <dc:creator>Tipp Moseley</dc:creator>
+      <dc:creator>Parthasarathy Ranganathan</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Sam (Likun) Xi, Alexey Alexandrov, Ali Sheikh, Ning Wang, Vance Lankhaar, Tipp Moseley, Parthasarathy Ranganathan
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sam (Likun) Xi, Alexey Alexandrov, Ali Sheikh, Ning Wang, Vance Lankhaar, Tipp Moseley, Parthasarathy Ranganathan<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843854">DOI 10.1145/3830418.3843854</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843854</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ProbeFS: Hierarchical DNA File Systems via Biochemical Content Addressability and Parallelism</title>
+      <link>https://doi.org/10.1145/3830418.3843890</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843890</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Ruihan Li</dc:creator>
+      <dc:creator>Yuankun Zhang</dc:creator>
+      <dc:creator>Mingkai Dong</dc:creator>
+      <dc:creator>Yaya Hao</dc:creator>
+      <dc:creator>Fei Wang</dc:creator>
+      <dc:creator>Chunhai Fan</dc:creator>
+      <dc:creator>Haibo Chen</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Ruihan Li, Yuankun Zhang, Mingkai Dong, Yaya Hao, Fei Wang, Chunhai Fan, Haibo Chen
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ruihan Li, Yuankun Zhang, Mingkai Dong, Yaya Hao, Fei Wang, Chunhai Fan, Haibo Chen<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843890">DOI 10.1145/3830418.3843890</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843890</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Pirateship: Append-Only Ledgers for (Mostly) Trusted Execution Environments</title>
+      <link>https://doi.org/10.1145/3830418.3843903</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843903</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Shubham Mishra</dc:creator>
+      <dc:creator>João Gonçalves</dc:creator>
+      <dc:creator>Chawinphat Tankuranand</dc:creator>
+      <dc:creator>Natacha Crooks</dc:creator>
+      <dc:creator>Neil Giridharan</dc:creator>
+      <dc:creator>Heidi Howard</dc:creator>
+      <dc:creator>Chris Jensen</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Shubham Mishra, João Gonçalves, Chawinphat Tankuranand, Natacha Crooks, Neil Giridharan, Heidi Howard, Chris Jensen
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shubham Mishra, João Gonçalves, Chawinphat Tankuranand, Natacha Crooks, Neil Giridharan, Heidi Howard, Chris Jensen<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843903">DOI 10.1145/3830418.3843903</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843903</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>On-site, Non-speculative Failure Diagnosis with CLODS</title>
+      <link>https://doi.org/10.1145/3830418.3843912</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843912</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Rishikesh Devsot</dc:creator>
+      <dc:creator>Yi Fan Yu</dc:creator>
+      <dc:creator>ChenXing Yang</dc:creator>
+      <dc:creator>Ellen Shi</dc:creator>
+      <dc:creator>Ding Yuan</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Rishikesh Devsot, Yi Fan Yu, ChenXing Yang, Ellen Shi, Ding Yuan
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Rishikesh Devsot, Yi Fan Yu, ChenXing Yang, Ellen Shi, Ding Yuan<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843912">DOI 10.1145/3830418.3843912</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843912</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MeshRT: Compile-Time Governed Wafer-Scale Runtime for Low-Latency High-Throughput Inference</title>
+      <link>https://doi.org/10.1145/3830418.3843856</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843856</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Congjie He</dc:creator>
+      <dc:creator>Le Xu</dc:creator>
+      <dc:creator>Zhan Lu</dc:creator>
+      <dc:creator>Yeqi Huang</dc:creator>
+      <dc:creator>Haocheng Xiao</dc:creator>
+      <dc:creator>Cheng Deng</dc:creator>
+      <dc:creator>Lingxiao Ma</dc:creator>
+      <dc:creator>Ziming Miao</dc:creator>
+      <dc:creator>Fan Yang</dc:creator>
+      <dc:creator>Luo Mai</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Congjie He, Le Xu, Zhan Lu, Yeqi Huang, Haocheng Xiao, Cheng Deng, Lingxiao Ma, Ziming Miao, Fan Yang, Luo Mai
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Congjie He, Le Xu, Zhan Lu, Yeqi Huang, Haocheng Xiao, Cheng Deng, Lingxiao Ma, Ziming Miao, Fan Yang, Luo Mai<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843856">DOI 10.1145/3830418.3843856</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843856</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MCon: Building an Elastic Cloud for Android Applications with Framework Consolidation</title>
+      <link>https://doi.org/10.1145/3830418.3843866</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843866</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Jiaxing Qiu</dc:creator>
+      <dc:creator>Zijie Zhou</dc:creator>
+      <dc:creator>Zhenhua Li</dc:creator>
+      <dc:creator>Hongyi Wang</dc:creator>
+      <dc:creator>Zizhang Liu</dc:creator>
+      <dc:creator>Yunhao Liu</dc:creator>
+      <dc:creator>Yumeng Liang</dc:creator>
+      <dc:creator>Jie Wu</dc:creator>
+      <dc:creator>Wen Xia</dc:creator>
+      <dc:creator>Tianyin Xu</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Jiaxing Qiu, Zijie Zhou, Zhenhua Li, Hongyi Wang, Zizhang Liu, Yunhao Liu, Yumeng Liang, Jie Wu, Wen Xia, Tianyin Xu
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jiaxing Qiu, Zijie Zhou, Zhenhua Li, Hongyi Wang, Zizhang Liu, Yunhao Liu, Yumeng Liang, Jie Wu, Wen Xia, Tianyin Xu<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843866">DOI 10.1145/3830418.3843866</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843866</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>M2K: Making the Model-Kernel Interface Explicit for Reliable CUDA Kernel Verification</title>
+      <link>https://doi.org/10.1145/3830418.3843908</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843908</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Mengting He</dc:creator>
+      <dc:creator>Shihao Xia</dc:creator>
+      <dc:creator>Haomin Jia</dc:creator>
+      <dc:creator>Wenfei Wu</dc:creator>
+      <dc:creator>Linhai Song</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Mengting He, Shihao Xia, Haomin Jia, Wenfei Wu, Linhai Song
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mengting He, Shihao Xia, Haomin Jia, Wenfei Wu, Linhai Song<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843908">DOI 10.1145/3830418.3843908</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843908</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>LMTracer: Fine-Grained and Real-Time Performance Profiling for Production LLM Systems</title>
+      <link>https://doi.org/10.1145/3830418.3843871</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843871</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Wei Liu</dc:creator>
+      <dc:creator>Yongchao He</dc:creator>
+      <dc:creator>Bohan Zhao</dc:creator>
+      <dc:creator>Hongyi Wang</dc:creator>
+      <dc:creator>Zhenhua Li</dc:creator>
+      <dc:creator>Junping Zhao</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Wei Liu, Yongchao He, Bohan Zhao, Hongyi Wang, Zhenhua Li, Junping Zhao
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wei Liu, Yongchao He, Bohan Zhao, Hongyi Wang, Zhenhua Li, Junping Zhao<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843871">DOI 10.1145/3830418.3843871</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843871</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>LLM-42: Enabling Determinism in LLM Inference with Verified Speculation</title>
+      <link>https://doi.org/10.1145/3830418.3843901</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843901</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Raja Gond</dc:creator>
+      <dc:creator>Aditya K Kamath</dc:creator>
+      <dc:creator>Ramachandran Ramjee</dc:creator>
+      <dc:creator>Ashish Panwar</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Raja Gond, Aditya K Kamath, Ramachandran Ramjee, Ashish Panwar
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Raja Gond, Aditya K Kamath, Ramachandran Ramjee, Ashish Panwar<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843901">DOI 10.1145/3830418.3843901</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843901</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Lion: Modular Verification of Async Runtime Liveness</title>
+      <link>https://doi.org/10.1145/3830418.3843879</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843879</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Ti Zhou</dc:creator>
+      <dc:creator>Zihao Zhang</dc:creator>
+      <dc:creator>Omar Chowdhury</dc:creator>
+      <dc:creator>Shuai Mu</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Ti Zhou, Zihao Zhang, Omar Chowdhury, Shuai Mu
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ti Zhou, Zihao Zhang, Omar Chowdhury, Shuai Mu<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843879">DOI 10.1145/3830418.3843879</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843879</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Linux AGX: An Adaptive GPU eXtension to Linux Fair Scheduling for Physical AI and Robotic Systems</title>
+      <link>https://doi.org/10.1145/3830418.3843893</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843893</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Soheil Shirvani</dc:creator>
+      <dc:creator>Cong Liu</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Soheil Shirvani, Cong Liu
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Soheil Shirvani, Cong Liu<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843893">DOI 10.1145/3830418.3843893</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843893</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Janus: Multi-LLM Serving at Production Scale</title>
+      <link>https://doi.org/10.1145/3830418.3843867</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843867</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Tianbao Zhou</dc:creator>
+      <dc:creator>Yi Wang</dc:creator>
+      <dc:creator>Yu Zhou</dc:creator>
+      <dc:creator>Zirui Liu</dc:creator>
+      <dc:creator>Zhiming Wang</dc:creator>
+      <dc:creator>Yebo Peng</dc:creator>
+      <dc:creator>Yongfu Wang</dc:creator>
+      <dc:creator>Yi Zhang</dc:creator>
+      <dc:creator>Jinrun Yin</dc:creator>
+      <dc:creator>Kemeng Tian</dc:creator>
+      <dc:creator>Fangcheng Fu</dc:creator>
+      <dc:creator>Tongxuan Liu</dc:creator>
+      <dc:creator>Tao Peng</dc:creator>
+      <dc:creator>Tong Yang</dc:creator>
+      <dc:creator>Bin Cui</dc:creator>
+      <dc:creator>Xupeng Miao</dc:creator>
+      <dc:creator>Ke Zhang</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Tianbao Zhou, Yi Wang, Yu Zhou, Zirui Liu, Zhiming Wang, Yebo Peng, Yongfu Wang, Yi Zhang, Jinrun Yin, Kemeng Tian, Fangcheng Fu, Tongxuan Liu
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tianbao Zhou, Yi Wang, Yu Zhou, Zirui Liu, Zhiming Wang, Yebo Peng, Yongfu Wang, Yi Zhang, Jinrun Yin, Kemeng Tian, Fangcheng Fu, Tongxuan Liu, Tao Peng, Tong Yang, Bin Cui, Xupeng Miao, Ke Zhang<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843867">DOI 10.1145/3830418.3843867</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843867</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>It's the Kernel's Fault! Custom Page Fault Handling With bpf_fault</title>
+      <link>https://doi.org/10.1145/3830418.3843896</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843896</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Tal Zussman</dc:creator>
+      <dc:creator>Riju Dey</dc:creator>
+      <dc:creator>Hasan Zengin</dc:creator>
+      <dc:creator>Yiming Fang</dc:creator>
+      <dc:creator>David Hildenbrand</dc:creator>
+      <dc:creator>Asaf Cidon</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Tal Zussman, Riju Dey, Hasan Zengin, Yiming Fang, David Hildenbrand, Asaf Cidon
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tal Zussman, Riju Dey, Hasan Zengin, Yiming Fang, David Hildenbrand, Asaf Cidon<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843896">DOI 10.1145/3830418.3843896</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843896</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>I3DP: Neuro-Symbolic Inductive Invariant Inference for Distributed Protocols</title>
+      <link>https://doi.org/10.1145/3830418.3843876</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843876</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Weining Cao</dc:creator>
+      <dc:creator>Guangyuan Wu</dc:creator>
+      <dc:creator>Yuan Yao</dc:creator>
+      <dc:creator>Hengfeng Wei</dc:creator>
+      <dc:creator>Taolue Chen</dc:creator>
+      <dc:creator>Xiaoxing Ma</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Weining Cao, Guangyuan Wu, Yuan Yao, Hengfeng Wei, Taolue Chen, Xiaoxing Ma
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Weining Cao, Guangyuan Wu, Yuan Yao, Hengfeng Wei, Taolue Chen, Xiaoxing Ma<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843876">DOI 10.1145/3830418.3843876</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843876</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>GAZE: Rearchitecting Log-Structured Filesystem for Garbage Collection on Zoned Namespace Flash Storage</title>
+      <link>https://doi.org/10.1145/3830418.3843870</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843870</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Juwon Kim</dc:creator>
+      <dc:creator>Hwanseok Yoo</dc:creator>
+      <dc:creator>Seung Won Yoo</dc:creator>
+      <dc:creator>Youjip Won</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Juwon Kim, Hwanseok Yoo, Seung Won Yoo, Youjip Won
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Juwon Kim, Hwanseok Yoo, Seung Won Yoo, Youjip Won<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843870">DOI 10.1145/3830418.3843870</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843870</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Efficient GPU Multitasking with Morphable Kernels</title>
+      <link>https://doi.org/10.1145/3830418.3843904</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843904</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Tingxu Ren</dc:creator>
+      <dc:creator>Ruwen Fan</dc:creator>
+      <dc:creator>Hao Guo</dc:creator>
+      <dc:creator>Minhui Xie</dc:creator>
+      <dc:creator>Shiwei Gao</dc:creator>
+      <dc:creator>Jiwu Shu</dc:creator>
+      <dc:creator>Youyou Lu</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Tingxu Ren, Ruwen Fan, Hao Guo, Minhui Xie, Shiwei Gao, Jiwu Shu, Youyou Lu
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tingxu Ren, Ruwen Fan, Hao Guo, Minhui Xie, Shiwei Gao, Jiwu Shu, Youyou Lu<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843904">DOI 10.1145/3830418.3843904</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843904</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Don't Let AI Agents YOLO Your Files: Information and Control in Agent-Native Filesystems</title>
+      <link>https://doi.org/10.1145/3830418.3843858</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843858</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Shawn (Wanxiang) Zhong</dc:creator>
+      <dc:creator>Junxuan Liao</dc:creator>
+      <dc:creator>Jing Liu</dc:creator>
+      <dc:creator>Mai Zheng</dc:creator>
+      <dc:creator>Andrea C. Arpaci-Dusseau</dc:creator>
+      <dc:creator>Remzi H. Arpaci-Dusseau</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Shawn (Wanxiang) Zhong, Junxuan Liao, Jing Liu, Mai Zheng, Andrea C. Arpaci-Dusseau, Remzi H. Arpaci-Dusseau
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shawn (Wanxiang) Zhong, Junxuan Liao, Jing Liu, Mai Zheng, Andrea C. Arpaci-Dusseau, Remzi H. Arpaci-Dusseau<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843858">DOI 10.1145/3830418.3843858</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843858</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Disk-Based LSMs: An Unexpectedly Good Index for Partly Coherent CXL Memory</title>
+      <link>https://doi.org/10.1145/3830418.3843886</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843886</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Kiran Hombal</dc:creator>
+      <dc:creator>Jiyu Hu</dc:creator>
+      <dc:creator>Marcos K. Aguilera</dc:creator>
+      <dc:creator>Ramnatthan Alagappan</dc:creator>
+      <dc:creator>Aishwarya Ganesan</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Kiran Hombal, Jiyu Hu, Marcos K. Aguilera, Ramnatthan Alagappan, Aishwarya Ganesan
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kiran Hombal, Jiyu Hu, Marcos K. Aguilera, Ramnatthan Alagappan, Aishwarya Ganesan<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843886">DOI 10.1145/3830418.3843886</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843886</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>DISCO*: Distributed and SCalable Oblivious Joins and Oblivious Primitives</title>
+      <link>https://doi.org/10.1145/3830418.3843862</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843862</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Apostolos Mavrogiannakis</dc:creator>
+      <dc:creator>Xian Wang</dc:creator>
+      <dc:creator>Ioannis Demertzis</dc:creator>
+      <dc:creator>Dimitrios Papadopoulos</dc:creator>
+      <dc:creator>Minos Garofalakis</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Apostolos Mavrogiannakis, Xian Wang, Ioannis Demertzis, Dimitrios Papadopoulos, Minos Garofalakis
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Apostolos Mavrogiannakis, Xian Wang, Ioannis Demertzis, Dimitrios Papadopoulos, Minos Garofalakis<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843862">DOI 10.1145/3830418.3843862</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843862</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>DDB: Source-Level Interactive Debugging for Distributed Applications</title>
+      <link>https://doi.org/10.1145/3830418.3843853</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843853</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Yibo Yan</dc:creator>
+      <dc:creator>Junzhou He</dc:creator>
+      <dc:creator>Seo Jin Park</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Yibo Yan, Junzhou He, Seo Jin Park
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yibo Yan, Junzhou He, Seo Jin Park<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843853">DOI 10.1145/3830418.3843853</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843853</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>D i F low: A System for Micro-Serving Text-to-image Di ffusion Work flows</title>
+      <link>https://doi.org/10.1145/3830418.3843880</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843880</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Lingyun Yang</dc:creator>
+      <dc:creator>Suyi Li</dc:creator>
+      <dc:creator>Tianyu Feng</dc:creator>
+      <dc:creator>Xiaoxiao Jiang</dc:creator>
+      <dc:creator>Zhipeng Di</dc:creator>
+      <dc:creator>Weiyi Lu</dc:creator>
+      <dc:creator>Kan Liu</dc:creator>
+      <dc:creator>Yinghao Yu</dc:creator>
+      <dc:creator>Tao Lan</dc:creator>
+      <dc:creator>Guodong Yang</dc:creator>
+      <dc:creator>Lin Qu</dc:creator>
+      <dc:creator>Liping Zhang</dc:creator>
+      <dc:creator>Wei Wang</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Lingyun Yang, Suyi Li, Tianyu Feng, Xiaoxiao Jiang, Zhipeng Di, Weiyi Lu, Kan Liu, Yinghao Yu, Tao Lan, Guodong Yang, Lin Qu, Liping Zhang
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Lingyun Yang, Suyi Li, Tianyu Feng, Xiaoxiao Jiang, Zhipeng Di, Weiyi Lu, Kan Liu, Yinghao Yu, Tao Lan, Guodong Yang, Lin Qu, Liping Zhang, Wei Wang<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843880">DOI 10.1145/3830418.3843880</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843880</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Computation Is Fast, Use T hreadlet!: Efficient Threading for μs-Scale Computing via OS/Hardware Co-Design</title>
+      <link>https://doi.org/10.1145/3830418.3843863</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843863</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Yiming Yao</dc:creator>
+      <dc:creator>Xiaohe Qin</dc:creator>
+      <dc:creator>Yi Fan</dc:creator>
+      <dc:creator>Yuanlong Li</dc:creator>
+      <dc:creator>Kang Hu</dc:creator>
+      <dc:creator>Liujia Li</dc:creator>
+      <dc:creator>Xiaolin Wang</dc:creator>
+      <dc:creator>Tao Xie</dc:creator>
+      <dc:creator>Zhenlin Wang</dc:creator>
+      <dc:creator>Yuval Tamir</dc:creator>
+      <dc:creator>Yingwei Luo</dc:creator>
+      <dc:creator>Diyu Zhou</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Yiming Yao, Xiaohe Qin, Yi Fan, Yuanlong Li, Kang Hu, Liujia Li, Xiaolin Wang, Tao Xie, Zhenlin Wang, Yuval Tamir, Yingwei Luo, Diyu Zhou
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yiming Yao, Xiaohe Qin, Yi Fan, Yuanlong Li, Kang Hu, Liujia Li, Xiaolin Wang, Tao Xie, Zhenlin Wang, Yuval Tamir, Yingwei Luo, Diyu Zhou<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843863">DOI 10.1145/3830418.3843863</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843863</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Cohort: Decentralized PIR</title>
+      <link>https://doi.org/10.1145/3830418.3843910</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843910</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Jonathan Weiss</dc:creator>
+      <dc:creator>Yossi Gilad</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Jonathan Weiss, Yossi Gilad
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jonathan Weiss, Yossi Gilad<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843910">DOI 10.1145/3830418.3843910</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843910</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Cerium: A Multi-GPU Framework for Terabyte-Scale Encrypted Inference</title>
+      <link>https://doi.org/10.1145/3830418.3843864</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843864</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Siddharth Jayashankar</dc:creator>
+      <dc:creator>Joshua Kim</dc:creator>
+      <dc:creator>Michael B. Sullivan</dc:creator>
+      <dc:creator>Wenting Zheng</dc:creator>
+      <dc:creator>Dimitrios Skarlatos</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Siddharth Jayashankar, Joshua Kim, Michael B. Sullivan, Wenting Zheng, Dimitrios Skarlatos
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Siddharth Jayashankar, Joshua Kim, Michael B. Sullivan, Wenting Zheng, Dimitrios Skarlatos<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843864">DOI 10.1145/3830418.3843864</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843864</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>C rypt D ough: A Unified Analytics Engine for Secure Multiparty Computation</title>
+      <link>https://doi.org/10.1145/3830418.3843909</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843909</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Muhammad Faisal</dc:creator>
+      <dc:creator>Alessandra Lanz</dc:creator>
+      <dc:creator>Sam Buxbaum</dc:creator>
+      <dc:creator>Adam Godel</dc:creator>
+      <dc:creator>Vasiliki Kalavri</dc:creator>
+      <dc:creator>Mayank Varia</dc:creator>
+      <dc:creator>John Liagouris</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Muhammad Faisal, Alessandra Lanz, Sam Buxbaum, Adam Godel, Vasiliki Kalavri, Mayank Varia, John Liagouris
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Muhammad Faisal, Alessandra Lanz, Sam Buxbaum, Adam Godel, Vasiliki Kalavri, Mayank Varia, John Liagouris<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843909">DOI 10.1145/3830418.3843909</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843909</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Borges: A Low-Latency Distributed Shared Log on a CXL Memory/SSD Hybrid</title>
+      <link>https://doi.org/10.1145/3830418.3843906</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843906</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Haowei Chen</dc:creator>
+      <dc:creator>Yiming Xiang</dc:creator>
+      <dc:creator>Zhipeng Jia</dc:creator>
+      <dc:creator>Yan Sun</dc:creator>
+      <dc:creator>Nam Sung Kim</dc:creator>
+      <dc:creator>Emmett Witchel</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Haowei Chen, Yiming Xiang, Zhipeng Jia, Yan Sun, Nam Sung Kim, Emmett Witchel
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Haowei Chen, Yiming Xiang, Zhipeng Jia, Yan Sun, Nam Sung Kim, Emmett Witchel<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843906">DOI 10.1145/3830418.3843906</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843906</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Big Bird: Resilient Privacy Budgeting Across Untrusted Web Domains</title>
+      <link>https://doi.org/10.1145/3830418.3843897</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843897</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Pierre Tholoniat</dc:creator>
+      <dc:creator>Alison Caulfield</dc:creator>
+      <dc:creator>Giorgio Cavicchioli</dc:creator>
+      <dc:creator>Mark Chen</dc:creator>
+      <dc:creator>Benjamin Case</dc:creator>
+      <dc:creator>Asaf Cidon</dc:creator>
+      <dc:creator>Roxana Geambasu</dc:creator>
+      <dc:creator>Mathias Lécuyer</dc:creator>
+      <dc:creator>Martin Thomson</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Pierre Tholoniat, Alison Caulfield, Giorgio Cavicchioli, Mark Chen, Benjamin Case, Asaf Cidon, Roxana Geambasu, Mathias Lécuyer, Martin Thomson
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Pierre Tholoniat, Alison Caulfield, Giorgio Cavicchioli, Mark Chen, Benjamin Case, Asaf Cidon, Roxana Geambasu, Mathias Lécuyer, Martin Thomson<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843897">DOI 10.1145/3830418.3843897</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843897</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Beyond Utilization: Energy-Conscious GPU Sharing for Inference Serving</title>
+      <link>https://doi.org/10.1145/3830418.3843913</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843913</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Prasoon Sinha</dc:creator>
+      <dc:creator>Dimitrios Liakopoulos</dc:creator>
+      <dc:creator>Nathan Lemma</dc:creator>
+      <dc:creator>Neeraja J. Yadwadkar</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Prasoon Sinha, Dimitrios Liakopoulos, Nathan Lemma, Neeraja J. Yadwadkar
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Prasoon Sinha, Dimitrios Liakopoulos, Nathan Lemma, Neeraja J. Yadwadkar<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843913">DOI 10.1145/3830418.3843913</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843913</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Batched in Back: Characterizing and Optimizing Offline LLM Inference in Production with ACDC</title>
+      <link>https://doi.org/10.1145/3830418.3843877</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843877</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Leping Yang</dc:creator>
+      <dc:creator>Xue Li</dc:creator>
+      <dc:creator>Kun Qian</dc:creator>
+      <dc:creator>Erci Xu</dc:creator>
+      <dc:creator>Mingzhen Han</dc:creator>
+      <dc:creator>Haoran Zhu</dc:creator>
+      <dc:creator>Tao He</dc:creator>
+      <dc:creator>Zuolong Yin</dc:creator>
+      <dc:creator>Ennan Zhai</dc:creator>
+      <dc:creator>Wenyuan Yu</dc:creator>
+      <dc:creator>Jingren Zhou</dc:creator>
+      <dc:creator>Guangtao Xue</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Leping Yang, Xue Li, Kun Qian, Erci Xu, Mingzhen Han, Haoran Zhu, Tao He, Zuolong Yin, Ennan Zhai, Wenyuan Yu, Jingren Zhou, Guangtao Xue
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Leping Yang, Xue Li, Kun Qian, Erci Xu, Mingzhen Han, Haoran Zhu, Tao He, Zuolong Yin, Ennan Zhai, Wenyuan Yu, Jingren Zhou, Guangtao Xue<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843877">DOI 10.1145/3830418.3843877</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843877</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Ahead-of-Time Analysis of Shell Program Effects</title>
+      <link>https://doi.org/10.1145/3830418.3843861</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843861</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Lukas Lazarek</dc:creator>
+      <dc:creator>Evangelos Lamprou</dc:creator>
+      <dc:creator>George Kapetanakis</dc:creator>
+      <dc:creator>Anirudh Narsipur</dc:creator>
+      <dc:creator>Eric Zhao</dc:creator>
+      <dc:creator>Zhiwen Zheng</dc:creator>
+      <dc:creator>Michael Greenberg</dc:creator>
+      <dc:creator>Konstantinos Kallas</dc:creator>
+      <dc:creator>Nikos Vasilakis</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Lukas Lazarek, Evangelos Lamprou, George Kapetanakis, Anirudh Narsipur, Eric Zhao, Zhiwen Zheng, Michael Greenberg, Konstantinos Kallas, Nikos Vasilakis
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Lukas Lazarek, Evangelos Lamprou, George Kapetanakis, Anirudh Narsipur, Eric Zhao, Zhiwen Zheng, Michael Greenberg, Konstantinos Kallas, Nikos Vasilakis<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843861">DOI 10.1145/3830418.3843861</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843861</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>AgileLog: A Forkable Shared Log for Agents on Data Streams</title>
+      <link>https://doi.org/10.1145/3830418.3843875</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843875</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Shreesha G. Bhat</dc:creator>
+      <dc:creator>Tony Hong</dc:creator>
+      <dc:creator>Michael A Noguera</dc:creator>
+      <dc:creator>Aishwarya Ganesan</dc:creator>
+      <dc:creator>Ramnatthan Alagappan</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Shreesha G. Bhat, Tony Hong, Michael A Noguera, Aishwarya Ganesan, Ramnatthan Alagappan
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shreesha G. Bhat, Tony Hong, Michael A Noguera, Aishwarya Ganesan, Ramnatthan Alagappan<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843875">DOI 10.1145/3830418.3843875</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843875</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A ve: Guiding Agentic GPU Optimization Using Data-Flow Invariants</title>
+      <link>https://doi.org/10.1145/3830418.3843902</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830418.3843902</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-09-28</dc:date>
+      <dc:creator>Haohui Mai</dc:creator>
+      <dc:creator>Xiaoyan Guo</dc:creator>
+      <dc:creator>Xiangyun Ding</dc:creator>
+      <dc:creator>Daifeng Li</dc:creator>
+      <dc:creator>Qiuchu Yu</dc:creator>
+      <dc:creator>Chenzhun Guo</dc:creator>
+      <dc:creator>Cong Wang</dc:creator>
+      <dc:creator>Jiacheng Zhao</dc:creator>
+      <dc:creator>Christos Kozyrakis</dc:creator>
+      <dc:creator>Binhang Yuan</dc:creator>
+      <category>ACM Symposium on Operating Systems Principles</category>
+      <description>Authors: Haohui Mai, Xiaoyan Guo, Xiangyun Ding, Daifeng Li, Qiuchu Yu, Chenzhun Guo, Cong Wang, Jiacheng Zhao, Christos Kozyrakis, Binhang Yuan
+ACM Symposium on Operating Systems Principles — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Haohui Mai, Xiaoyan Guo, Xiangyun Ding, Daifeng Li, Qiuchu Yu, Chenzhun Guo, Cong Wang, Jiacheng Zhao, Christos Kozyrakis, Binhang Yuan<br/><strong>Venue:</strong> ACM Symposium on Operating Systems Principles (SOSP), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830418.3843902">DOI 10.1145/3830418.3843902</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830418.3843902</prism:doi>
+      <sec:venue>ACM Symposium on Operating Systems Principles</sec:venue>
+      <sec:acronym>SOSP</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,1595 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>IEEE/ACM International Symposium on Microarchitecture — Research Papers</title>
+    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <description>Individual research papers from IEEE/ACM International Symposium on Microarchitecture (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/micro.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>YOUTIAO: Hybrid Multiplexing with Dynamic Qubit Grouping for Low-cost and Scalable Quantum Wiring</title>
+      <link>https://doi.org/10.1145/3725843.3756061</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756061</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Wuwei Tian</dc:creator>
+      <dc:creator>Liqiang Lu</dc:creator>
+      <dc:creator>Siwei Tan</dc:creator>
+      <dc:creator>Shiyu Li</dc:creator>
+      <dc:creator>Hengyi Li</dc:creator>
+      <dc:creator>Tianyao Chu</dc:creator>
+      <dc:creator>Xuhong Zhang</dc:creator>
+      <dc:creator>Mingshuai Chen</dc:creator>
+      <dc:creator>Jianwei Yin</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Wuwei Tian, Liqiang Lu, Siwei Tan, Shiyu Li, Hengyi Li, Tianyao Chu, Xuhong Zhang, Mingshuai Chen, Jianwei Yin
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wuwei Tian, Liqiang Lu, Siwei Tan, Shiyu Li, Hengyi Li, Tianyao Chu, Xuhong Zhang, Mingshuai Chen, Jianwei Yin<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756061">DOI 10.1145/3725843.3756061</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756061</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>X-SET: An Efficient Graph Pattern Matching Accelerator With Order-Aware Parallel Intersection Units</title>
+      <link>https://doi.org/10.1145/3725843.3756112</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756112</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Chenxi Xu</dc:creator>
+      <dc:creator>Tianhui Shi</dc:creator>
+      <dc:creator>Shixuan Sun</dc:creator>
+      <dc:creator>Jidong Zhai</dc:creator>
+      <dc:creator>Xinyu Chen</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Chenxi Xu, Tianhui Shi, Shixuan Sun, Jidong Zhai, Xinyu Chen
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Chenxi Xu, Tianhui Shi, Shixuan Sun, Jidong Zhai, Xinyu Chen<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756112">DOI 10.1145/3725843.3756112</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756112</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Vegapunk: Accurate and Fast Decoding for Quantum LDPC Codes with Online Hierarchical Algorithm and Sparse Accelerator</title>
+      <link>https://doi.org/10.1145/3725843.3756084</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756084</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Kaiwen Zhou</dc:creator>
+      <dc:creator>Liqiang Lu</dc:creator>
+      <dc:creator>Debin Xiang</dc:creator>
+      <dc:creator>Chenning Tao</dc:creator>
+      <dc:creator>Anbang Wu</dc:creator>
+      <dc:creator>Jingwen Leng</dc:creator>
+      <dc:creator>Fangxin Liu</dc:creator>
+      <dc:creator>Mingshuai Chen</dc:creator>
+      <dc:creator>Jianwei Yin</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Kaiwen Zhou, Liqiang Lu, Debin Xiang, Chenning Tao, Anbang Wu, Jingwen Leng, Fangxin Liu, Mingshuai Chen, Jianwei Yin
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kaiwen Zhou, Liqiang Lu, Debin Xiang, Chenning Tao, Anbang Wu, Jingwen Leng, Fangxin Liu, Mingshuai Chen, Jianwei Yin<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756084">DOI 10.1145/3725843.3756084</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756084</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Understanding and Mitigating Covert Channel and Side Channel Vulnerabilities Introduced by RowHammer Defenses</title>
+      <link>https://doi.org/10.1145/3725843.3756029</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756029</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>F. Nisa Bostancı</dc:creator>
+      <dc:creator>Oğuzhan Canpolat</dc:creator>
+      <dc:creator>Ataberk Olgun</dc:creator>
+      <dc:creator>Ismail Emir Yüksel</dc:creator>
+      <dc:creator>Konstantinos Kanellopoulos</dc:creator>
+      <dc:creator>Mohammad Sadrosadati</dc:creator>
+      <dc:creator>Abdullah Giray Yağlıkçı</dc:creator>
+      <dc:creator>Onur Mutlu</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: F. Nisa Bostancı, Oğuzhan Canpolat, Ataberk Olgun, Ismail Emir Yüksel, Konstantinos Kanellopoulos, Mohammad Sadrosadati, Abdullah Giray Yağlıkçı, Onur Mutlu
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> F. Nisa Bostancı, Oğuzhan Canpolat, Ataberk Olgun, Ismail Emir Yüksel, Konstantinos Kanellopoulos, Mohammad Sadrosadati, Abdullah Giray Yağlıkçı, Onur Mutlu<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756029">DOI 10.1145/3725843.3756029</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756029</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TransFusion: End-to-End Transformer Acceleration via Graph Fusion and Pipelining</title>
+      <link>https://doi.org/10.1145/3725843.3756105</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756105</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Linxuan Zhang</dc:creator>
+      <dc:creator>J. Nelson Amaral</dc:creator>
+      <dc:creator>Di Niu</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Linxuan Zhang, J. Nelson Amaral, Di Niu
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Linxuan Zhang, J. Nelson Amaral, Di Niu<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756105">DOI 10.1145/3725843.3756105</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756105</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Closing the Performance Gap for Cryptographic Kernels Between CPUs and Specialized Hardware</title>
+      <link>https://doi.org/10.1145/3725843.3756120</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756120</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Naifeng Zhang</dc:creator>
+      <dc:creator>Sophia Fu</dc:creator>
+      <dc:creator>Franz Franchetti</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Naifeng Zhang, Sophia Fu, Franz Franchetti
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Naifeng Zhang, Sophia Fu, Franz Franchetti<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756120">DOI 10.1145/3725843.3756120</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756120</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Titan-I: An Open-Source, High Performance RISC-V Vector Core</title>
+      <link>https://doi.org/10.1145/3725843.3756059</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756059</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Jiuyang Liu</dc:creator>
+      <dc:creator>Qinjun Li</dc:creator>
+      <dc:creator>Yunqian Luo</dc:creator>
+      <dc:creator>Hongbin Zhang</dc:creator>
+      <dc:creator>Jiongjia Lu</dc:creator>
+      <dc:creator>Shupei Fan</dc:creator>
+      <dc:creator>Jianhao Ye</dc:creator>
+      <dc:creator>Yang Liu</dc:creator>
+      <dc:creator>Xiaoyi Liu</dc:creator>
+      <dc:creator>Yanqi Yang</dc:creator>
+      <dc:creator>Zewen Ye</dc:creator>
+      <dc:creator>Yuhang Zeng</dc:creator>
+      <dc:creator>Ao Shen</dc:creator>
+      <dc:creator>Rui Huang</dc:creator>
+      <dc:creator>Wei Cong</dc:creator>
+      <dc:creator>Xuecheng Zou</dc:creator>
+      <dc:creator>Mingyu Gao</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Jiuyang Liu, Qinjun Li, Yunqian Luo, Hongbin Zhang, Jiongjia Lu, Shupei Fan, Jianhao Ye, Yang Liu, Xiaoyi Liu, Yanqi Yang, Zewen Ye, Yuhang Zeng
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jiuyang Liu, Qinjun Li, Yunqian Luo, Hongbin Zhang, Jiongjia Lu, Shupei Fan, Jianhao Ye, Yang Liu, Xiaoyi Liu, Yanqi Yang, Zewen Ye, Yuhang Zeng, Ao Shen, Rui Huang, Wei Cong, Xuecheng Zou, Mingyu Gao<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756059">DOI 10.1145/3725843.3756059</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756059</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TAIDL: Tensor Accelerator ISA Definition Language with Auto-generation of Scalable Test Oracles</title>
+      <link>https://doi.org/10.1145/3725843.3756075</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756075</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Devansh Jain</dc:creator>
+      <dc:creator>Marco Frigo</dc:creator>
+      <dc:creator>Jai Arora</dc:creator>
+      <dc:creator>Akash Pardeshi</dc:creator>
+      <dc:creator>Zhihao Wang</dc:creator>
+      <dc:creator>Krut Patel</dc:creator>
+      <dc:creator>Charith Mendis</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Devansh Jain, Marco Frigo, Jai Arora, Akash Pardeshi, Zhihao Wang, Krut Patel, Charith Mendis
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Devansh Jain, Marco Frigo, Jai Arora, Akash Pardeshi, Zhihao Wang, Krut Patel, Charith Mendis<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756075">DOI 10.1145/3725843.3756075</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756075</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Symbiotic Task Scheduling and Data Prefetching</title>
+      <link>https://doi.org/10.1145/3725843.3756031</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756031</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Gilead Posluns</dc:creator>
+      <dc:creator>Mark C. Jeffrey</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Gilead Posluns, Mark C. Jeffrey
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Gilead Posluns, Mark C. Jeffrey<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756031">DOI 10.1145/3725843.3756031</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756031</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SymbFuzz: Symbolic Execution Guided Hardware Fuzzing</title>
+      <link>https://doi.org/10.1145/3725843.3756131</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756131</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Samit Shahnawaz Miftah</dc:creator>
+      <dc:creator>Amisha Srivastava</dc:creator>
+      <dc:creator>Hyunmin Kim</dc:creator>
+      <dc:creator>Shiyi Wei</dc:creator>
+      <dc:creator>Kanad Basu</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Samit Shahnawaz Miftah, Amisha Srivastava, Hyunmin Kim, Shiyi Wei, Kanad Basu
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Samit Shahnawaz Miftah, Amisha Srivastava, Hyunmin Kim, Shiyi Wei, Kanad Basu<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756131">DOI 10.1145/3725843.3756131</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756131</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Swift and Trustworthy Large-Scale GPU Simulation with Fine-Grained Error Modeling and Hierarchical Clustering</title>
+      <link>https://doi.org/10.1145/3725843.3757107</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3757107</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Euijun Chung</dc:creator>
+      <dc:creator>Seonjin Na</dc:creator>
+      <dc:creator>Sung Ha Kang</dc:creator>
+      <dc:creator>Hyesoon Kim</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Euijun Chung, Seonjin Na, Sung Ha Kang, Hyesoon Kim
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Euijun Chung, Seonjin Na, Sung Ha Kang, Hyesoon Kim<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3757107">DOI 10.1145/3725843.3757107</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3757107</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SuperSFQ: A Hardware Design to Realize High-Frequency Superconducting Processors</title>
+      <link>https://doi.org/10.1145/3725843.3756024</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756024</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Junhyuk Choi</dc:creator>
+      <dc:creator>Juwon Hong</dc:creator>
+      <dc:creator>Junpyo Kim</dc:creator>
+      <dc:creator>Jungmin Cho</dc:creator>
+      <dc:creator>Hyeonseong Jeong</dc:creator>
+      <dc:creator>Dongmoon Min</dc:creator>
+      <dc:creator>Masamitsu Tanaka</dc:creator>
+      <dc:creator>Koji Inoue</dc:creator>
+      <dc:creator>Jangwoo Kim</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Junhyuk Choi, Juwon Hong, Junpyo Kim, Jungmin Cho, Hyeonseong Jeong, Dongmoon Min, Masamitsu Tanaka, Koji Inoue, Jangwoo Kim
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Junhyuk Choi, Juwon Hong, Junpyo Kim, Jungmin Cho, Hyeonseong Jeong, Dongmoon Min, Masamitsu Tanaka, Koji Inoue, Jangwoo Kim<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756024">DOI 10.1145/3725843.3756024</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756024</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SuperMesh: Energy-Efficient Collective Communications for Accelerators</title>
+      <link>https://doi.org/10.1145/3725843.3756085</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756085</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Sabuj Laskar</dc:creator>
+      <dc:creator>Pranati Majhi</dc:creator>
+      <dc:creator>Abdullah Muzahid</dc:creator>
+      <dc:creator>Eun Jung Kim</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Sabuj Laskar, Pranati Majhi, Abdullah Muzahid, Eun Jung Kim
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sabuj Laskar, Pranati Majhi, Abdullah Muzahid, Eun Jung Kim<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756085">DOI 10.1145/3725843.3756085</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756085</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>StreamTensor: Make Tensors Stream in Dataflow Accelerators for LLMs</title>
+      <link>https://doi.org/10.1145/3725843.3762817</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3762817</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Hanchen Ye</dc:creator>
+      <dc:creator>Deming Chen</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Hanchen Ye, Deming Chen
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hanchen Ye, Deming Chen<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3762817">DOI 10.1145/3725843.3762817</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3762817</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Stratum: System-Hardware Co-Design with Tiered Monolithic 3D-Stackable DRAM for Efficient MoE Serving</title>
+      <link>https://doi.org/10.1145/3725843.3756043</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756043</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Yue Pan</dc:creator>
+      <dc:creator>Zihan Xia</dc:creator>
+      <dc:creator>Po-Kai Hsu</dc:creator>
+      <dc:creator>Lanxiang Hu</dc:creator>
+      <dc:creator>Hyungyo Kim</dc:creator>
+      <dc:creator>Janak Sharda</dc:creator>
+      <dc:creator>Minxuan Zhou</dc:creator>
+      <dc:creator>Nam Sung Kim</dc:creator>
+      <dc:creator>Shimeng Yu</dc:creator>
+      <dc:creator>Tajana Rosing</dc:creator>
+      <dc:creator>Mingu Kang</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Yue Pan, Zihan Xia, Po-Kai Hsu, Lanxiang Hu, Hyungyo Kim, Janak Sharda, Minxuan Zhou, Nam Sung Kim, Shimeng Yu, Tajana Rosing, Mingu Kang
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yue Pan, Zihan Xia, Po-Kai Hsu, Lanxiang Hu, Hyungyo Kim, Janak Sharda, Minxuan Zhou, Nam Sung Kim, Shimeng Yu, Tajana Rosing, Mingu Kang<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756043">DOI 10.1145/3725843.3756043</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756043</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Sonar: A Hardware Fuzzing Framework to Uncover Contention Side Channels in Processors</title>
+      <link>https://doi.org/10.1145/3725843.3756136</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756136</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Kanqi Zhang</dc:creator>
+      <dc:creator>Peinan Li</dc:creator>
+      <dc:creator>Miao Li</dc:creator>
+      <dc:creator>Xin Tian</dc:creator>
+      <dc:creator>Zelong Du</dc:creator>
+      <dc:creator>Quanchen Liu</dc:creator>
+      <dc:creator>Yongqiang Lyu</dc:creator>
+      <dc:creator>Yu Jiang</dc:creator>
+      <dc:creator>Dan Meng</dc:creator>
+      <dc:creator>Rui Hou</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Kanqi Zhang, Peinan Li, Miao Li, Xin Tian, Zelong Du, Quanchen Liu, Yongqiang Lyu, Yu Jiang, Dan Meng, Rui Hou
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kanqi Zhang, Peinan Li, Miao Li, Xin Tian, Zelong Du, Quanchen Liu, Yongqiang Lyu, Yu Jiang, Dan Meng, Rui Hou<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756136">DOI 10.1145/3725843.3756136</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756136</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Software Prefetch Multicast: Sharer-Exposed Prefetching for Bandwidth Efficiency in Manycore Processors</title>
+      <link>https://doi.org/10.1145/3725843.3756049</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756049</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Yanhua Chen</dc:creator>
+      <dc:creator>Jiong Feng</dc:creator>
+      <dc:creator>Zhe Wang</dc:creator>
+      <dc:creator>Christopher J. Hughes</dc:creator>
+      <dc:creator>Jiayi Huang</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Yanhua Chen, Jiong Feng, Zhe Wang, Christopher J. Hughes, Jiayi Huang
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yanhua Chen, Jiong Feng, Zhe Wang, Christopher J. Hughes, Jiayi Huang<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756049">DOI 10.1145/3725843.3756049</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756049</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SoftWalker: Supporting Software Page Table Walk for Irregular GPU Applications</title>
+      <link>https://doi.org/10.1145/3725843.3756056</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756056</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Sungbin Jang</dc:creator>
+      <dc:creator>Junhyeok Park</dc:creator>
+      <dc:creator>Yongho Lee</dc:creator>
+      <dc:creator>Osang Kwon</dc:creator>
+      <dc:creator>Donghyun Kim</dc:creator>
+      <dc:creator>Juyoung Seok</dc:creator>
+      <dc:creator>Seokin Hong</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Sungbin Jang, Junhyeok Park, Yongho Lee, Osang Kwon, Donghyun Kim, Juyoung Seok, Seokin Hong
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sungbin Jang, Junhyeok Park, Yongho Lee, Osang Kwon, Donghyun Kim, Juyoung Seok, Seokin Hong<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756056">DOI 10.1145/3725843.3756056</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756056</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SMX: Heterogeneous Architecture for Universal Sequence Alignment Acceleration</title>
+      <link>https://doi.org/10.1145/3725843.3756018</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756018</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Max Doblas</dc:creator>
+      <dc:creator>Po Jui Shih</dc:creator>
+      <dc:creator>Oscar Lostes-Cazorla</dc:creator>
+      <dc:creator>Miquel Moreto</dc:creator>
+      <dc:creator>Christopher Batten</dc:creator>
+      <dc:creator>Santiago Marco-Sola</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Max Doblas, Po Jui Shih, Oscar Lostes-Cazorla, Miquel Moreto, Christopher Batten, Santiago Marco-Sola
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Max Doblas, Po Jui Shih, Oscar Lostes-Cazorla, Miquel Moreto, Christopher Batten, Santiago Marco-Sola<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756018">DOI 10.1145/3725843.3756018</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756018</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SmartPIR: A Private Information Retrieval System using Computational Storage Devices</title>
+      <link>https://doi.org/10.1145/3725843.3756060</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756060</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Zehao Chen</dc:creator>
+      <dc:creator>Honghui You</dc:creator>
+      <dc:creator>Qian Wei</dc:creator>
+      <dc:creator>Hang Lu</dc:creator>
+      <dc:creator>Lei Ju</dc:creator>
+      <dc:creator>Zhaoyan Shen</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Zehao Chen, Honghui You, Qian Wei, Hang Lu, Lei Ju, Zhaoyan Shen
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zehao Chen, Honghui You, Qian Wei, Hang Lu, Lei Ju, Zhaoyan Shen<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756060">DOI 10.1145/3725843.3756060</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756060</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SkipReduce: (Interconnection) Network Sparsity to Accelerate Distributed Machine Learning</title>
+      <link>https://doi.org/10.1145/3725843.3756092</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756092</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Hans Kasan</dc:creator>
+      <dc:creator>Dennis Abts</dc:creator>
+      <dc:creator>Jungwook Choi</dc:creator>
+      <dc:creator>John Kim</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Hans Kasan, Dennis Abts, Jungwook Choi, John Kim
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hans Kasan, Dennis Abts, Jungwook Choi, John Kim<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756092">DOI 10.1145/3725843.3756092</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756092</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ShadowBinding: Realizing Effective Microarchitectures for In-Core Secure Speculation Schemes</title>
+      <link>https://doi.org/10.1145/3725843.3756074</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756074</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Amund Bergland Kvalsvik</dc:creator>
+      <dc:creator>Magnus Själander</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Amund Bergland Kvalsvik, Magnus Själander
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Amund Bergland Kvalsvik, Magnus Själander<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756074">DOI 10.1145/3725843.3756074</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756074</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SHADOW: Simultaneous Multi-Threading Architecture with Asymmetric Threads</title>
+      <link>https://doi.org/10.1145/3725843.3756070</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756070</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Ishita Chaturvedi</dc:creator>
+      <dc:creator>Bhargav Reddy Godala</dc:creator>
+      <dc:creator>Abiram Gangavaram</dc:creator>
+      <dc:creator>Daniel Flyer</dc:creator>
+      <dc:creator>Tyler Sorensen</dc:creator>
+      <dc:creator>Tor M. Aamodt</dc:creator>
+      <dc:creator>David I. August</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Ishita Chaturvedi, Bhargav Reddy Godala, Abiram Gangavaram, Daniel Flyer, Tyler Sorensen, Tor M. Aamodt, David I. August
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ishita Chaturvedi, Bhargav Reddy Godala, Abiram Gangavaram, Daniel Flyer, Tyler Sorensen, Tor M. Aamodt, David I. August<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756070">DOI 10.1145/3725843.3756070</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756070</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Security and Performance Implications of GPU Cache Eviction Priority Hints</title>
+      <link>https://doi.org/10.1145/3725843.3756116</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756116</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Qizhong Wang</dc:creator>
+      <dc:creator>Xiangyue Huang</dc:creator>
+      <dc:creator>Yanan Guo</dc:creator>
+      <dc:creator>Yuanchao Xu</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Qizhong Wang, Xiangyue Huang, Yanan Guo, Yuanchao Xu
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Qizhong Wang, Xiangyue Huang, Yanan Guo, Yuanchao Xu<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756116">DOI 10.1145/3725843.3756116</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756116</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SeaCache: Efficient and Adaptive Caching for Sparse Accelerators</title>
+      <link>https://doi.org/10.1145/3725843.3756040</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756040</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Xintong Li</dc:creator>
+      <dc:creator>Jinchen Jiang</dc:creator>
+      <dc:creator>Mingyu Gao</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Xintong Li, Jinchen Jiang, Mingyu Gao
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xintong Li, Jinchen Jiang, Mingyu Gao<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756040">DOI 10.1145/3725843.3756040</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756040</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>S-DMA: Sparse Diffusion Models Acceleration via Spatiality-Aware Prediction and Dimension-Adaptive Dataflow</title>
+      <link>https://doi.org/10.1145/3725843.3756046</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756046</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Zihan Zou</dc:creator>
+      <dc:creator>Xinming Yan</dc:creator>
+      <dc:creator>Shun Zhang</dc:creator>
+      <dc:creator>Peng Zheng</dc:creator>
+      <dc:creator>Guang Yang</dc:creator>
+      <dc:creator>Hao Cai</dc:creator>
+      <dc:creator>Bo Liu</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Zihan Zou, Xinming Yan, Shun Zhang, Peng Zheng, Guang Yang, Hao Cai, Bo Liu
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zihan Zou, Xinming Yan, Shun Zhang, Peng Zheng, Guang Yang, Hao Cai, Bo Liu<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756046">DOI 10.1145/3725843.3756046</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756046</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>RTGS: Real-Time 3D Gaussian Splatting SLAM via Multi-Level Redundancy Reduction</title>
+      <link>https://doi.org/10.1145/3725843.3756099</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756099</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Leshu Li</dc:creator>
+      <dc:creator>Jiayin Qin</dc:creator>
+      <dc:creator>Jie Peng</dc:creator>
+      <dc:creator>Zishen Wan</dc:creator>
+      <dc:creator>Huaizhi Qu</dc:creator>
+      <dc:creator>Ye Han</dc:creator>
+      <dc:creator>Pingqing Zheng</dc:creator>
+      <dc:creator>Hongsen Zhang</dc:creator>
+      <dc:creator>Yu Cao</dc:creator>
+      <dc:creator>Tianlong Chen</dc:creator>
+      <dc:creator>Yang (Katie) Zhao</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Leshu Li, Jiayin Qin, Jie Peng, Zishen Wan, Huaizhi Qu, Ye Han, Pingqing Zheng, Hongsen Zhang, Yu Cao, Tianlong Chen, Yang (Katie) Zhao
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Leshu Li, Jiayin Qin, Jie Peng, Zishen Wan, Huaizhi Qu, Ye Han, Pingqing Zheng, Hongsen Zhang, Yu Cao, Tianlong Chen, Yang (Katie) Zhao<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756099">DOI 10.1145/3725843.3756099</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756099</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>RICH Prefetcher: Storing Rich Information in Memory to Trade Capacity and Bandwidth for Latency Hiding</title>
+      <link>https://doi.org/10.1145/3725843.3756081</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756081</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Ningzhi Ai</dc:creator>
+      <dc:creator>Wenjian He</dc:creator>
+      <dc:creator>Hu He</dc:creator>
+      <dc:creator>Jing Xia</dc:creator>
+      <dc:creator>Heng Liao</dc:creator>
+      <dc:creator>Guowei Zhang</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Ningzhi Ai, Wenjian He, Hu He, Jing Xia, Heng Liao, Guowei Zhang
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ningzhi Ai, Wenjian He, Hu He, Jing Xia, Heng Liao, Guowei Zhang<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756081">DOI 10.1145/3725843.3756081</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756081</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Rethinking Tiling and Dataflow for SpMM Acceleration: A Graph Transformation Framework</title>
+      <link>https://doi.org/10.1145/3725843.3756128</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756128</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Amir Ghazizadeh Ahsaei</dc:creator>
+      <dc:creator>Lingxiang Yin</dc:creator>
+      <dc:creator>Shilin Tian</dc:creator>
+      <dc:creator>Fangzhou Ye</dc:creator>
+      <dc:creator>Fan Yao</dc:creator>
+      <dc:creator>Hao Zheng</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Amir Ghazizadeh Ahsaei, Lingxiang Yin, Shilin Tian, Fangzhou Ye, Fan Yao, Hao Zheng
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Amir Ghazizadeh Ahsaei, Lingxiang Yin, Shilin Tian, Fangzhou Ye, Fan Yao, Hao Zheng<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756128">DOI 10.1145/3725843.3756128</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756128</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ReGate: Enabling Power Gating in Neural Processing Units</title>
+      <link>https://doi.org/10.1145/3725843.3756038</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756038</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Yuqi Xue</dc:creator>
+      <dc:creator>Jian Huang</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Yuqi Xue, Jian Huang
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yuqi Xue, Jian Huang<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756038">DOI 10.1145/3725843.3756038</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756038</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>REACT3D: Real-time Edge Accelerator for Incremental Training in 3D Gaussian Splatting based SLAM Systems</title>
+      <link>https://doi.org/10.1145/3725843.3756109</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756109</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Hongyi Wang</dc:creator>
+      <dc:creator>Zhenhua Zhu</dc:creator>
+      <dc:creator>Tianchen Zhao</dc:creator>
+      <dc:creator>Yunfei Xiang</dc:creator>
+      <dc:creator>Zehao Wang</dc:creator>
+      <dc:creator>Jincheng Yu</dc:creator>
+      <dc:creator>Huazhong Yang</dc:creator>
+      <dc:creator>Yuan Xie</dc:creator>
+      <dc:creator>Yu Wang</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Hongyi Wang, Zhenhua Zhu, Tianchen Zhao, Yunfei Xiang, Zehao Wang, Jincheng Yu, Huazhong Yang, Yuan Xie, Yu Wang
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hongyi Wang, Zhenhua Zhu, Tianchen Zhao, Yunfei Xiang, Zehao Wang, Jincheng Yu, Huazhong Yang, Yuan Xie, Yu Wang<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756109">DOI 10.1145/3725843.3756109</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756109</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Re-architecting End-host Networking with CXL: Coherence, Memory, and Offloading</title>
+      <link>https://doi.org/10.1145/3725843.3756102</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756102</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Houxiang Ji</dc:creator>
+      <dc:creator>Yifan Yuan</dc:creator>
+      <dc:creator>Yang Zhou</dc:creator>
+      <dc:creator>Ipoom Jeong</dc:creator>
+      <dc:creator>Ren Wang</dc:creator>
+      <dc:creator>Saksham Agarwal</dc:creator>
+      <dc:creator>Nam Sung Kim</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Houxiang Ji, Yifan Yuan, Yang Zhou, Ipoom Jeong, Ren Wang, Saksham Agarwal, Nam Sung Kim
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Houxiang Ji, Yifan Yuan, Yang Zhou, Ipoom Jeong, Ren Wang, Saksham Agarwal, Nam Sung Kim<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756102">DOI 10.1145/3725843.3756102</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756102</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>RayN: Ray Tracing Acceleration with Near-memory Computing</title>
+      <link>https://doi.org/10.1145/3725843.3756067</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756067</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Mohammadreza Saed</dc:creator>
+      <dc:creator>Prashant J. Nair</dc:creator>
+      <dc:creator>Tor M. Aamodt</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Mohammadreza Saed, Prashant J. Nair, Tor M. Aamodt
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mohammadreza Saed, Prashant J. Nair, Tor M. Aamodt<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756067">DOI 10.1145/3725843.3756067</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756067</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Rasengan: A Transition Hamiltonian-based Approximation Algorithm for Solving Constrained Binary Optimization Problems</title>
+      <link>https://doi.org/10.1145/3725843.3756107</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756107</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Qifan Jiang</dc:creator>
+      <dc:creator>Liqiang Lu</dc:creator>
+      <dc:creator>Debin Xiang</dc:creator>
+      <dc:creator>Tianyao Chu</dc:creator>
+      <dc:creator>Tianze Zhu</dc:creator>
+      <dc:creator>Jingwen Leng</dc:creator>
+      <dc:creator>Yun Liang</dc:creator>
+      <dc:creator>Xiaoming Sun</dc:creator>
+      <dc:creator>Jianwei Yin</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Qifan Jiang, Liqiang Lu, Debin Xiang, Tianyao Chu, Tianze Zhu, Jingwen Leng, Yun Liang, Xiaoming Sun, Jianwei Yin
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Qifan Jiang, Liqiang Lu, Debin Xiang, Tianyao Chu, Tianze Zhu, Jingwen Leng, Yun Liang, Xiaoming Sun, Jianwei Yin<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756107">DOI 10.1145/3725843.3756107</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756107</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Quartz: A Reconfigurable, Distributed-Memory Accelerator for Sparse Applications</title>
+      <link>https://doi.org/10.1145/3725843.3756035</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756035</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Courtney Golden</dc:creator>
+      <dc:creator>Axel Feldmann</dc:creator>
+      <dc:creator>Joel Emer</dc:creator>
+      <dc:creator>Daniel Sanchez</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Courtney Golden, Axel Feldmann, Joel Emer, Daniel Sanchez
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Courtney Golden, Axel Feldmann, Joel Emer, Daniel Sanchez<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756035">DOI 10.1145/3725843.3756035</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756035</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>PyTorchSim: A Comprehensive, Fast, and Accurate NPU Simulation Framework</title>
+      <link>https://doi.org/10.1145/3725843.3756045</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756045</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Wonhyuk Yang</dc:creator>
+      <dc:creator>Yunseon Shin</dc:creator>
+      <dc:creator>Okkyun Woo</dc:creator>
+      <dc:creator>Geonwoo Park</dc:creator>
+      <dc:creator>Hyungkyu Ham</dc:creator>
+      <dc:creator>Jeehoon Kang</dc:creator>
+      <dc:creator>Jongse Park</dc:creator>
+      <dc:creator>Gwangsun Kim</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Wonhyuk Yang, Yunseon Shin, Okkyun Woo, Geonwoo Park, Hyungkyu Ham, Jeehoon Kang, Jongse Park, Gwangsun Kim
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wonhyuk Yang, Yunseon Shin, Okkyun Woo, Geonwoo Park, Hyungkyu Ham, Jeehoon Kang, Jongse Park, Gwangsun Kim<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756045">DOI 10.1145/3725843.3756045</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756045</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>PolymorPIC: Embedding Polymorphic Processing-in-Cache in RISC-V based Processor for Full-stack Efficient AI Inference</title>
+      <link>https://doi.org/10.1145/3725843.3756066</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756066</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Cheng Zou</dc:creator>
+      <dc:creator>Ziling Wei</dc:creator>
+      <dc:creator>Jun Yan Lee</dc:creator>
+      <dc:creator>Chen Nie</dc:creator>
+      <dc:creator>Kang You</dc:creator>
+      <dc:creator>Zhezhi He</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Cheng Zou, Ziling Wei, Jun Yan Lee, Chen Nie, Kang You, Zhezhi He
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Cheng Zou, Ziling Wei, Jun Yan Lee, Chen Nie, Kang You, Zhezhi He<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756066">DOI 10.1145/3725843.3756066</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756066</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>PointISA: ISA-Extensions for Efficient Point Cloud Analytics via Architecture and Algorithm Co-Design</title>
+      <link>https://doi.org/10.1145/3725843.3756122</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756122</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Meng Han</dc:creator>
+      <dc:creator>Liang Wang</dc:creator>
+      <dc:creator>Limin Xiao</dc:creator>
+      <dc:creator>Hao Zhang</dc:creator>
+      <dc:creator>Bowen Jiang</dc:creator>
+      <dc:creator>Xilong Xie</dc:creator>
+      <dc:creator>Jianfeng Zhu</dc:creator>
+      <dc:creator>Shaojun Wei</dc:creator>
+      <dc:creator>Leibo Liu</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Meng Han, Liang Wang, Limin Xiao, Hao Zhang, Bowen Jiang, Xilong Xie, Jianfeng Zhu, Shaojun Wei, Leibo Liu
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Meng Han, Liang Wang, Limin Xiao, Hao Zhang, Bowen Jiang, Xilong Xie, Jianfeng Zhu, Shaojun Wei, Leibo Liu<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756122">DOI 10.1145/3725843.3756122</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756122</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Pimba: A Processing-in-Memory Acceleration for Post-Transformer Large Language Model Serving</title>
+      <link>https://doi.org/10.1145/3725843.3756121</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756121</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Wonung Kim</dc:creator>
+      <dc:creator>Yubin Lee</dc:creator>
+      <dc:creator>Yoonsung Kim</dc:creator>
+      <dc:creator>Jinwoo Hwang</dc:creator>
+      <dc:creator>Seongryong Oh</dc:creator>
+      <dc:creator>Jiyong Jung</dc:creator>
+      <dc:creator>Aziz Huseynov</dc:creator>
+      <dc:creator>Woong Gyu Park</dc:creator>
+      <dc:creator>Chang Hyun Park</dc:creator>
+      <dc:creator>Divya Mahajan</dc:creator>
+      <dc:creator>Jongse Park</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Wonung Kim, Yubin Lee, Yoonsung Kim, Jinwoo Hwang, Seongryong Oh, Jiyong Jung, Aziz Huseynov, Woong Gyu Park, Chang Hyun Park, Divya Mahajan, Jongse Park
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wonung Kim, Yubin Lee, Yoonsung Kim, Jinwoo Hwang, Seongryong Oh, Jiyong Jung, Aziz Huseynov, Woong Gyu Park, Chang Hyun Park, Divya Mahajan, Jongse Park<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756121">DOI 10.1145/3725843.3756121</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756121</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>PIM-CCA: An Efficient PIM Architecture with Optimized Integration of Configurable Functional Units</title>
+      <link>https://doi.org/10.1145/3725843.3756034</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756034</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Jeehyun Kim</dc:creator>
+      <dc:creator>Donghyeon Kim</dc:creator>
+      <dc:creator>Seokwon Kang</dc:creator>
+      <dc:creator>Bongjoon Hyun</dc:creator>
+      <dc:creator>Inho Lee</dc:creator>
+      <dc:creator>Yongjun Park</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Jeehyun Kim, Donghyeon Kim, Seokwon Kang, Bongjoon Hyun, Inho Lee, Yongjun Park
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jeehyun Kim, Donghyeon Kim, Seokwon Kang, Bongjoon Hyun, Inho Lee, Yongjun Park<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756034">DOI 10.1145/3725843.3756034</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756034</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ORCHES: Orchestrated Test-Time-Compute-based LLM Reasoning on Collaborative GPU-PIM HEterogeneous System</title>
+      <link>https://doi.org/10.1145/3725843.3756039</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756039</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Sixu Li</dc:creator>
+      <dc:creator>Yuzhou Chen</dc:creator>
+      <dc:creator>Chaojian Li</dc:creator>
+      <dc:creator>Yonggan Fu</dc:creator>
+      <dc:creator>Zheng Wang</dc:creator>
+      <dc:creator>Zhongzhi Yu</dc:creator>
+      <dc:creator>Haoran You</dc:creator>
+      <dc:creator>Zhifan Ye</dc:creator>
+      <dc:creator>Wei Zhou</dc:creator>
+      <dc:creator>Yongan Zhang</dc:creator>
+      <dc:creator>Yingyan (Celine) Lin</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Sixu Li, Yuzhou Chen, Chaojian Li, Yonggan Fu, Zheng Wang, Zhongzhi Yu, Haoran You, Zhifan Ye, Wei Zhou, Yongan Zhang, Yingyan (Celine) Lin
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sixu Li, Yuzhou Chen, Chaojian Li, Yonggan Fu, Zheng Wang, Zhongzhi Yu, Haoran You, Zhifan Ye, Wei Zhou, Yongan Zhang, Yingyan (Celine) Lin<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756039">DOI 10.1145/3725843.3756039</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756039</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Optimizing All-to-All Collective Communication with Fault Tolerance on Torus Networks</title>
+      <link>https://doi.org/10.1145/3725843.3756057</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756057</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Le Qin</dc:creator>
+      <dc:creator>Junwei Cui</dc:creator>
+      <dc:creator>Weilin Cai</dc:creator>
+      <dc:creator>Meng Niu</dc:creator>
+      <dc:creator>Yan Yang</dc:creator>
+      <dc:creator>Jiayi Huang</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Le Qin, Junwei Cui, Weilin Cai, Meng Niu, Yan Yang, Jiayi Huang
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Le Qin, Junwei Cui, Weilin Cai, Meng Niu, Yan Yang, Jiayi Huang<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756057">DOI 10.1145/3725843.3756057</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756057</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>OneAdapt: Resource-Adaptive Compilation of Measurement-Based Quantum Computing for Photonic Hardware</title>
+      <link>https://doi.org/10.1145/3725843.3756100</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756100</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Hezi Zhang</dc:creator>
+      <dc:creator>Jixuan Ruan</dc:creator>
+      <dc:creator>Dean Tullsen</dc:creator>
+      <dc:creator>Yufei Ding</dc:creator>
+      <dc:creator>Ang Li</dc:creator>
+      <dc:creator>Travis Humble</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Hezi Zhang, Jixuan Ruan, Dean Tullsen, Yufei Ding, Ang Li, Travis Humble
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hezi Zhang, Jixuan Ruan, Dean Tullsen, Yufei Ding, Ang Li, Travis Humble<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756100">DOI 10.1145/3725843.3756100</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756100</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>One Flew over the Stack Engine’s Nest: Practical Microarchitectural Attacks on the Stack Engine</title>
+      <link>https://doi.org/10.1145/3725843.3756058</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756058</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Silvan Niederer</dc:creator>
+      <dc:creator>Sandro Rüegge</dc:creator>
+      <dc:creator>Ali Hajiabadi</dc:creator>
+      <dc:creator>Kaveh Razavi</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Silvan Niederer, Sandro Rüegge, Ali Hajiabadi, Kaveh Razavi
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Silvan Niederer, Sandro Rüegge, Ali Hajiabadi, Kaveh Razavi<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756058">DOI 10.1145/3725843.3756058</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756058</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>OmniSim: Simulating Hardware with C Speed and RTL Accuracy for High-Level Synthesis Designs</title>
+      <link>https://doi.org/10.1145/3725843.3756033</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756033</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Rishov Sarkar</dc:creator>
+      <dc:creator>Cong Hao</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Rishov Sarkar, Cong Hao
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Rishov Sarkar, Cong Hao<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756033">DOI 10.1145/3725843.3756033</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756033</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>OASIS: A Commercial High Performance Terminal AI Processor Supporting RISC-V Tensor Extension Instructions</title>
+      <link>https://doi.org/10.1145/3725843.3756054</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756054</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Peng Gao</dc:creator>
+      <dc:creator>Yang Liu</dc:creator>
+      <dc:creator>Haonan Sun</dc:creator>
+      <dc:creator>Jiang Jiang</dc:creator>
+      <dc:creator>Jun Wang</dc:creator>
+      <dc:creator>Zonghui Hong</dc:creator>
+      <dc:creator>Jiali Qu</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Peng Gao, Yang Liu, Haonan Sun, Jiang Jiang, Jun Wang, Zonghui Hong, Jiali Qu
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Peng Gao, Yang Liu, Haonan Sun, Jiang Jiang, Jun Wang, Zonghui Hong, Jiali Qu<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756054">DOI 10.1145/3725843.3756054</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756054</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Nexus Machine: An Energy-Efficient Active Message Inspired Reconfigurable Architecture</title>
+      <link>https://doi.org/10.1145/3725843.3756091</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756091</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Rohan Juneja</dc:creator>
+      <dc:creator>Pranav Dangi</dc:creator>
+      <dc:creator>Thilini Kaushalya Bandara</dc:creator>
+      <dc:creator>Tulika Mitra</dc:creator>
+      <dc:creator>Li-Shiuan Peh</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Rohan Juneja, Pranav Dangi, Thilini Kaushalya Bandara, Tulika Mitra, Li-Shiuan Peh
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Rohan Juneja, Pranav Dangi, Thilini Kaushalya Bandara, Tulika Mitra, Li-Shiuan Peh<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756091">DOI 10.1145/3725843.3756091</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756091</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>NetZIP: Algorithm/Hardware Co-design of In-network Lossless Compression for Distributed Large Model Training</title>
+      <link>https://doi.org/10.1145/3725843.3756079</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756079</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Jinghan Huang</dc:creator>
+      <dc:creator>Hyungyo Kim</dc:creator>
+      <dc:creator>Nachuan Wang</dc:creator>
+      <dc:creator>Jaeyoung Kang</dc:creator>
+      <dc:creator>Hrishi Shah</dc:creator>
+      <dc:creator>Eun Kyung Lee</dc:creator>
+      <dc:creator>Minjia Zhang</dc:creator>
+      <dc:creator>Fan Lai</dc:creator>
+      <dc:creator>Nam Sung Kim</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Jinghan Huang, Hyungyo Kim, Nachuan Wang, Jaeyoung Kang, Hrishi Shah, Eun Kyung Lee, Minjia Zhang, Fan Lai, Nam Sung Kim
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jinghan Huang, Hyungyo Kim, Nachuan Wang, Jaeyoung Kang, Hrishi Shah, Eun Kyung Lee, Minjia Zhang, Fan Lai, Nam Sung Kim<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756079">DOI 10.1145/3725843.3756079</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756079</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>NetSparse: In-Network Acceleration of Distributed Sparse Kernels</title>
+      <link>https://doi.org/10.1145/3725843.3756076</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756076</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Gerasimos Gerogiannis</dc:creator>
+      <dc:creator>Dimitrios Merkouriadis</dc:creator>
+      <dc:creator>Charles Block</dc:creator>
+      <dc:creator>Annus Zulfiqar</dc:creator>
+      <dc:creator>Filippos Tofalos</dc:creator>
+      <dc:creator>Muhammad Shahbaz</dc:creator>
+      <dc:creator>Josep Torrellas</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Gerasimos Gerogiannis, Dimitrios Merkouriadis, Charles Block, Annus Zulfiqar, Filippos Tofalos, Muhammad Shahbaz, Josep Torrellas
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Gerasimos Gerogiannis, Dimitrios Merkouriadis, Charles Block, Annus Zulfiqar, Filippos Tofalos, Muhammad Shahbaz, Josep Torrellas<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756076">DOI 10.1145/3725843.3756076</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756076</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MX+: Pushing the Limits of Microscaling Formats for Efficient Large Language Model Serving</title>
+      <link>https://doi.org/10.1145/3725843.3756118</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756118</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Jungi Lee</dc:creator>
+      <dc:creator>Junyong Park</dc:creator>
+      <dc:creator>Soohyun Cha</dc:creator>
+      <dc:creator>Jaehoon Cho</dc:creator>
+      <dc:creator>Jaewoong Sim</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Jungi Lee, Junyong Park, Soohyun Cha, Jaehoon Cho, Jaewoong Sim
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jungi Lee, Junyong Park, Soohyun Cha, Jaehoon Cho, Jaewoong Sim<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756118">DOI 10.1145/3725843.3756118</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756118</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MUSS-TI: Multi-level Shuttle Scheduling for Large-Scale Entanglement Module Linked Trapped-Ion</title>
+      <link>https://doi.org/10.1145/3725843.3756129</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756129</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Xian Wu</dc:creator>
+      <dc:creator>Chenghong Zhu</dc:creator>
+      <dc:creator>Jingbo Wang</dc:creator>
+      <dc:creator>Xin Wang</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Xian Wu, Chenghong Zhu, Jingbo Wang, Xin Wang
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xian Wu, Chenghong Zhu, Jingbo Wang, Xin Wang<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756129">DOI 10.1145/3725843.3756129</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756129</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Multi-Stream Squash Reuse for Control-Independent Processors</title>
+      <link>https://doi.org/10.1145/3725843.3762248</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3762248</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Qingxuan Kang</dc:creator>
+      <dc:creator>Trevor E. Carlson</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Qingxuan Kang, Trevor E. Carlson
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Qingxuan Kang, Trevor E. Carlson<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3762248">DOI 10.1145/3725843.3762248</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3762248</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Multi-Dimensional ML-Pipeline Optimization in Cost-Effective Disaggregated Datacenter</title>
+      <link>https://doi.org/10.1145/3725843.3756088</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756088</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Pingyi Huo</dc:creator>
+      <dc:creator>Anusha Devulapally</dc:creator>
+      <dc:creator>Hasan Al Maruf</dc:creator>
+      <dc:creator>Nandhini Chandramoorthy</dc:creator>
+      <dc:creator>Meena Arunachalam</dc:creator>
+      <dc:creator>Gulsum Gudukbay Akbulut</dc:creator>
+      <dc:creator>Mahmut T Kandemir</dc:creator>
+      <dc:creator>Vijaykrishnan Narayanan</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Pingyi Huo, Anusha Devulapally, Hasan Al Maruf, Nandhini Chandramoorthy, Meena Arunachalam, Gulsum Gudukbay Akbulut, Mahmut T Kandemir, Vijaykrishnan Narayanan
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Pingyi Huo, Anusha Devulapally, Hasan Al Maruf, Nandhini Chandramoorthy, Meena Arunachalam, Gulsum Gudukbay Akbulut, Mahmut T Kandemir, Vijaykrishnan Narayanan<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756088">DOI 10.1145/3725843.3756088</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756088</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Misam: Machine Learning Assisted Dataflow Selection in Accelerators for Sparse Matrix Multiplication</title>
+      <link>https://doi.org/10.1145/3725843.3756126</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756126</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Sanjali Yadav</dc:creator>
+      <dc:creator>Amirmahdi Namjoo</dc:creator>
+      <dc:creator>Bahar Asgari</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Sanjali Yadav, Amirmahdi Namjoo, Bahar Asgari
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sanjali Yadav, Amirmahdi Namjoo, Bahar Asgari<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756126">DOI 10.1145/3725843.3756126</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756126</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MINDFUL: Safe, Implantable, Large-Scale Brain-Computer Interfaces from a System-Level Design Perspective</title>
+      <link>https://doi.org/10.1145/3725843.3756032</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756032</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Guy Eichler</dc:creator>
+      <dc:creator>Yatin Gilhotra</dc:creator>
+      <dc:creator>Nanyu Zeng</dc:creator>
+      <dc:creator>Martha Kim</dc:creator>
+      <dc:creator>Kenneth Shepard</dc:creator>
+      <dc:creator>Luca Carloni</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Guy Eichler, Yatin Gilhotra, Nanyu Zeng, Martha Kim, Kenneth Shepard, Luca Carloni
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Guy Eichler, Yatin Gilhotra, Nanyu Zeng, Martha Kim, Kenneth Shepard, Luca Carloni<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756032">DOI 10.1145/3725843.3756032</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756032</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Micro-MAMA: Multi-Agent Reinforcement Learning for Multicore Prefetching</title>
+      <link>https://doi.org/10.1145/3725843.3756096</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756096</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Charles Block</dc:creator>
+      <dc:creator>Gerasimos Gerogiannis</dc:creator>
+      <dc:creator>Josep Torrellas</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Charles Block, Gerasimos Gerogiannis, Josep Torrellas
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Charles Block, Gerasimos Gerogiannis, Josep Torrellas<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756096">DOI 10.1145/3725843.3756096</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756096</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MHE-TPE: Multi-Operand High-Radix Encoder for Mixed-Precision Fixed-Point Tensor Processing Engines</title>
+      <link>https://doi.org/10.1145/3725843.3756101</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756101</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Qizhe Wu</dc:creator>
+      <dc:creator>Jinyi Zhou</dc:creator>
+      <dc:creator>Zhanhe Hu</dc:creator>
+      <dc:creator>Zhichen Zeng</dc:creator>
+      <dc:creator>Huawen Liang</dc:creator>
+      <dc:creator>Jiuru Zhu</dc:creator>
+      <dc:creator>Linfeng Tao</dc:creator>
+      <dc:creator>Xin Zhang</dc:creator>
+      <dc:creator>Zekang Cheng</dc:creator>
+      <dc:creator>Letian Zhao</dc:creator>
+      <dc:creator>Wei Yuan</dc:creator>
+      <dc:creator>Xiaotian Wang</dc:creator>
+      <dc:creator>Xi Jin</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Qizhe Wu, Jinyi Zhou, Zhanhe Hu, Zhichen Zeng, Huawen Liang, Jiuru Zhu, Linfeng Tao, Xin Zhang, Zekang Cheng, Letian Zhao, Wei Yuan, Xiaotian Wang
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Qizhe Wu, Jinyi Zhou, Zhanhe Hu, Zhichen Zeng, Huawen Liang, Jiuru Zhu, Linfeng Tao, Xin Zhang, Zekang Cheng, Letian Zhao, Wei Yuan, Xiaotian Wang, Xi Jin<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756101">DOI 10.1145/3725843.3756101</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756101</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MCBP: A Memory-Compute Efficient LLM Inference Accelerator Leveraging Bit-Slice-enabled Sparsity and Repetitiveness</title>
+      <link>https://doi.org/10.1145/3725843.3756037</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756037</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Huizheng Wang</dc:creator>
+      <dc:creator>Zichuan Wang</dc:creator>
+      <dc:creator>Zhiheng Yue</dc:creator>
+      <dc:creator>Yousheng Long</dc:creator>
+      <dc:creator>Taiquan Wei</dc:creator>
+      <dc:creator>Jianxun Yang</dc:creator>
+      <dc:creator>Yang Wang</dc:creator>
+      <dc:creator>Chao Li</dc:creator>
+      <dc:creator>Shaojun Wei</dc:creator>
+      <dc:creator>Yang Hu</dc:creator>
+      <dc:creator>Shouyi Yin</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Huizheng Wang, Zichuan Wang, Zhiheng Yue, Yousheng Long, Taiquan Wei, Jianxun Yang, Yang Wang, Chao Li, Shaojun Wei, Yang Hu, Shouyi Yin
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Huizheng Wang, Zichuan Wang, Zhiheng Yue, Yousheng Long, Taiquan Wei, Jianxun Yang, Yang Wang, Chao Li, Shaojun Wei, Yang Hu, Shouyi Yin<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756037">DOI 10.1145/3725843.3756037</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756037</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>LoopFrog: In-Core Hint-Based Loop Parallelization</title>
+      <link>https://doi.org/10.1145/3725843.3756051</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756051</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Marton Erdos</dc:creator>
+      <dc:creator>Utpal Bora</dc:creator>
+      <dc:creator>Akshay Bhosale</dc:creator>
+      <dc:creator>Bob Lytton</dc:creator>
+      <dc:creator>Ali M. Zaidi</dc:creator>
+      <dc:creator>Alexandra W. Chadwick</dc:creator>
+      <dc:creator>Yuxin Guo</dc:creator>
+      <dc:creator>Giacomo Gabrielli</dc:creator>
+      <dc:creator>Timothy M. Jones</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Marton Erdos, Utpal Bora, Akshay Bhosale, Bob Lytton, Ali M. Zaidi, Alexandra W. Chadwick, Yuxin Guo, Giacomo Gabrielli, Timothy M. Jones
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Marton Erdos, Utpal Bora, Akshay Bhosale, Bob Lytton, Ali M. Zaidi, Alexandra W. Chadwick, Yuxin Guo, Giacomo Gabrielli, Timothy M. Jones<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756051">DOI 10.1145/3725843.3756051</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756051</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>LongSight: Compute-Enabled Memory to Accelerate Large-Context LLMs via Sparse Attention</title>
+      <link>https://doi.org/10.1145/3725843.3756062</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3725843.3756062</guid>
+      <pubDate>Fri, 17 Oct 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-10-17</dc:date>
+      <dc:creator>Derrick Quinn</dc:creator>
+      <dc:creator>E. Ezgi Yücel</dc:creator>
+      <dc:creator>Jinkwon Kim</dc:creator>
+      <dc:creator>José F. Martínez</dc:creator>
+      <dc:creator>Mohammad Alian</dc:creator>
+      <category>IEEE/ACM International Symposium on Microarchitecture</category>
+      <description>Authors: Derrick Quinn, E. Ezgi Yücel, Jinkwon Kim, José F. Martínez, Mohammad Alian
+IEEE/ACM International Symposium on Microarchitecture — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Derrick Quinn, E. Ezgi Yücel, Jinkwon Kim, José F. Martínez, Mohammad Alian<br/><strong>Venue:</strong> IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3725843.3756062">DOI 10.1145/3725843.3756062</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3725843.3756062</prism:doi>
+      <sec:venue>IEEE/ACM International Symposium on Microarchitecture</sec:venue>
+      <sec:acronym>MICRO</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+  </channel>
+</rss>

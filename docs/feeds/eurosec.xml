@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>European Workshop on Systems Security (EuroSec) — Research Papers</title>
+    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <description>Individual research papers from European Workshop on Systems Security (a security/systems/software research workshop), aggregated by the Security Research Papers aggregator.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/eurosec.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>hwdbg: Debugging Hardware Like Software</title>
+      <link>urn:secrss:t:736cf6ba44401c4a</link>
+      <guid isPermaLink="false">urn:secrss:t:736cf6ba44401c4a</guid>
+      <pubDate>Sat, 01 Mar 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-03</dc:date>
+      <dc:creator>Karvandi, Mohammad Sina</dc:creator>
+      <dc:creator>Meghdadizanjani, Soroush</dc:creator>
+      <dc:creator>Khalaj Monfared, Saleh</dc:creator>
+      <dc:creator>van der Kouwe, Erik</dc:creator>
+      <dc:creator>Slowinska, Asia</dc:creator>
+      <category>European Workshop on Systems Security</category>
+      <description>Authors: Karvandi, Mohammad Sina, Meghdadizanjani, Soroush, Khalaj Monfared, Saleh, van der Kouwe, Erik, Slowinska, Asia
+European Workshop on Systems Security — 2025 — Workshop paper — ACM / Springer
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Karvandi, Mohammad Sina, Meghdadizanjani, Soroush, Khalaj Monfared, Saleh, van der Kouwe, Erik, Slowinska, Asia<br/><strong>Venue:</strong> European Workshop on Systems Security (EuroSec), 2025, Workshop paper<br/><strong>Publisher:</strong> ACM / Springer<br/><strong>Published in:</strong> EuroSec 2025</p>]]></content:encoded>
+      <sec:venue>European Workshop on Systems Security</sec:venue>
+      <sec:acronym>EuroSec</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM / Springer</sec:publisher>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Enviral: Fuzzing the Environment for Evasive Malware Analysis</title>
+      <link>https://download.vusec.net/papers/enviral_eurosec23.pdf</link>
+      <guid isPermaLink="true">https://download.vusec.net/papers/enviral_eurosec23.pdf</guid>
+      <pubDate>Sat, 01 Apr 2023 12:00:00 +0000</pubDate>
+      <dc:date>2023-04</dc:date>
+      <dc:creator>Gorter, Floris</dc:creator>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <dc:creator>van der Kouwe, Erik</dc:creator>
+      <category>European Workshop on Systems Security</category>
+      <description>Authors: Gorter, Floris, Giuffrida, Cristiano, van der Kouwe, Erik
+European Workshop on Systems Security — 2023 — Workshop paper — ACM / Springer
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Gorter, Floris, Giuffrida, Cristiano, van der Kouwe, Erik<br/><strong>Venue:</strong> European Workshop on Systems Security (EuroSec), 2023, Workshop paper<br/><strong>Publisher:</strong> ACM / Springer<br/><strong>Published in:</strong> EuroSec</p>
+<p><a href="https://download.vusec.net/papers/enviral_eurosec23.pdf">PDF</a> &#183; <a href="https://download.vusec.net/papers/enviral_eurosec23.pdf">Paper page</a></p>]]></content:encoded>
+      <sec:venue>European Workshop on Systems Security</sec:venue>
+      <sec:acronym>EuroSec</sec:acronym>
+      <sec:year>2023</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM / Springer</sec:publisher>
+      <sec:pdf>https://download.vusec.net/papers/enviral_eurosec23.pdf</sec:pdf>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>On the Effectiveness of Same-Domain Memory Deduplication</title>
+      <link>https://download.vusec.net/papers/dedupestreturns_eurosec22.pdf</link>
+      <guid isPermaLink="true">https://download.vusec.net/papers/dedupestreturns_eurosec22.pdf</guid>
+      <pubDate>Fri, 01 Apr 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-04</dc:date>
+      <dc:creator>Costi, Andreas</dc:creator>
+      <dc:creator>Johannesmeyer, Brian</dc:creator>
+      <dc:creator>Bosman, Erik</dc:creator>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <dc:creator>Bos, Herbert</dc:creator>
+      <category>European Workshop on Systems Security</category>
+      <description>Authors: Costi, Andreas, Johannesmeyer, Brian, Bosman, Erik, Giuffrida, Cristiano, Bos, Herbert
+European Workshop on Systems Security — 2022 — Workshop paper — ACM / Springer
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Costi, Andreas, Johannesmeyer, Brian, Bosman, Erik, Giuffrida, Cristiano, Bos, Herbert<br/><strong>Venue:</strong> European Workshop on Systems Security (EuroSec), 2022, Workshop paper<br/><strong>Publisher:</strong> ACM / Springer<br/><strong>Published in:</strong> EuroSec</p>
+<p><a href="https://download.vusec.net/papers/dedupestreturns_eurosec22.pdf">PDF</a> &#183; <a href="https://download.vusec.net/papers/dedupestreturns_eurosec22.pdf">Paper page</a></p>]]></content:encoded>
+      <sec:venue>European Workshop on Systems Security</sec:venue>
+      <sec:acronym>EuroSec</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM / Springer</sec:publisher>
+      <sec:pdf>https://download.vusec.net/papers/dedupestreturns_eurosec22.pdf</sec:pdf>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>CollabFuzz: A Framework for Collaborative Fuzzing</title>
+      <link>https://download.vusec.net/papers/collabfuzz_eurosec21.pdf</link>
+      <guid isPermaLink="true">https://download.vusec.net/papers/collabfuzz_eurosec21.pdf</guid>
+      <pubDate>Thu, 01 Apr 2021 12:00:00 +0000</pubDate>
+      <dc:date>2021-04</dc:date>
+      <dc:creator>Österlund, Sebastian</dc:creator>
+      <dc:creator>Geretto, Elia</dc:creator>
+      <dc:creator>Jemmett, Andrea</dc:creator>
+      <dc:creator>Güler, Emre</dc:creator>
+      <dc:creator>Görz, Philipp</dc:creator>
+      <dc:creator>Holz, Thorsten</dc:creator>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <dc:creator>Bos, Herbert</dc:creator>
+      <category>European Workshop on Systems Security</category>
+      <description>Authors: Österlund, Sebastian, Geretto, Elia, Jemmett, Andrea, Güler, Emre, Görz, Philipp, Holz, Thorsten, Giuffrida, Cristiano, Bos, Herbert
+European Workshop on Systems Security — 2021 — Workshop paper — ACM / Springer
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Österlund, Sebastian, Geretto, Elia, Jemmett, Andrea, Güler, Emre, Görz, Philipp, Holz, Thorsten, Giuffrida, Cristiano, Bos, Herbert<br/><strong>Venue:</strong> European Workshop on Systems Security (EuroSec), 2021, Workshop paper<br/><strong>Publisher:</strong> ACM / Springer<br/><strong>Published in:</strong> EuroSec</p>
+<p><a href="https://download.vusec.net/papers/collabfuzz_eurosec21.pdf">PDF</a> &#183; <a href="https://download.vusec.net/papers/collabfuzz_eurosec21.pdf">Paper page</a></p>]]></content:encoded>
+      <sec:venue>European Workshop on Systems Security</sec:venue>
+      <sec:acronym>EuroSec</sec:acronym>
+      <sec:year>2021</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM / Springer</sec:publisher>
+      <sec:pdf>https://download.vusec.net/papers/collabfuzz_eurosec21.pdf</sec:pdf>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>PANDAcap: A Framework for Streamlining Collection of Full-System Traces</title>
+      <link>https://download.vusec.net/papers/pandacap-eurosec20.pdf</link>
+      <guid isPermaLink="true">https://download.vusec.net/papers/pandacap-eurosec20.pdf</guid>
+      <pubDate>Wed, 01 Apr 2020 12:00:00 +0000</pubDate>
+      <dc:date>2020-04</dc:date>
+      <dc:creator>Stamatogiannakis, Manolis</dc:creator>
+      <dc:creator>Bos, Herbert</dc:creator>
+      <dc:creator>Groth, Paul</dc:creator>
+      <category>European Workshop on Systems Security</category>
+      <category domain="keywords">PANDA</category>
+      <category domain="keywords">dataset</category>
+      <category domain="keywords">docker</category>
+      <category domain="keywords">framework</category>
+      <description>Authors: Stamatogiannakis, Manolis, Bos, Herbert, Groth, Paul
+European Workshop on Systems Security — 2020 — Workshop paper — ACM / Springer
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Stamatogiannakis, Manolis, Bos, Herbert, Groth, Paul<br/><strong>Venue:</strong> European Workshop on Systems Security (EuroSec), 2020, Workshop paper<br/><strong>Publisher:</strong> ACM / Springer<br/><strong>Published in:</strong> EuroSec<br/><strong>Keywords:</strong> PANDA, dataset, docker, framework</p>
+<p><a href="https://download.vusec.net/papers/pandacap-eurosec20.pdf">PDF</a> &#183; <a href="https://download.vusec.net/papers/pandacap-eurosec20.pdf">Paper page</a></p>]]></content:encoded>
+      <sec:venue>European Workshop on Systems Security</sec:venue>
+      <sec:acronym>EuroSec</sec:acronym>
+      <sec:year>2020</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM / Springer</sec:publisher>
+      <sec:pdf>https://download.vusec.net/papers/pandacap-eurosec20.pdf</sec:pdf>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Towards Automated Vulnerability Scanning of Network Servers</title>
+      <link>https://download.vusec.net/papers/scanning_eurosec18.pdf</link>
+      <guid isPermaLink="true">https://download.vusec.net/papers/scanning_eurosec18.pdf</guid>
+      <pubDate>Sun, 01 Apr 2018 12:00:00 +0000</pubDate>
+      <dc:date>2018-04</dc:date>
+      <dc:creator>Schagen, Nathan</dc:creator>
+      <dc:creator>Koen, Koening</dc:creator>
+      <dc:creator>Bos, Herbert</dc:creator>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <category>European Workshop on Systems Security</category>
+      <description>Authors: Schagen, Nathan, Koen, Koening, Bos, Herbert, Giuffrida, Cristiano
+European Workshop on Systems Security — 2018 — Workshop paper — ACM / Springer
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Schagen, Nathan, Koen, Koening, Bos, Herbert, Giuffrida, Cristiano<br/><strong>Venue:</strong> European Workshop on Systems Security (EuroSec), 2018, Workshop paper<br/><strong>Publisher:</strong> ACM / Springer<br/><strong>Published in:</strong> EuroSec</p>
+<p><a href="https://download.vusec.net/papers/scanning_eurosec18.pdf">PDF</a> &#183; <a href="https://download.vusec.net/papers/scanning_eurosec18.pdf">Paper page</a></p>]]></content:encoded>
+      <sec:venue>European Workshop on Systems Security</sec:venue>
+      <sec:acronym>EuroSec</sec:acronym>
+      <sec:year>2018</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM / Springer</sec:publisher>
+      <sec:pdf>https://download.vusec.net/papers/scanning_eurosec18.pdf</sec:pdf>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>RevAnC: A Framework for Reverse Engineering Hardware Page Table Caches</title>
+      <link>https://download.vusec.net/papers/revanc_eurosec17.pdf</link>
+      <guid isPermaLink="true">https://download.vusec.net/papers/revanc_eurosec17.pdf</guid>
+      <pubDate>Sat, 01 Apr 2017 12:00:00 +0000</pubDate>
+      <dc:date>2017-04</dc:date>
+      <dc:creator>van Schaik, Stephan</dc:creator>
+      <dc:creator>Razavi, Kaveh</dc:creator>
+      <dc:creator>Gras, Ben</dc:creator>
+      <dc:creator>Bos, Herbert</dc:creator>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <category>European Workshop on Systems Security</category>
+      <description>Authors: van Schaik, Stephan, Razavi, Kaveh, Gras, Ben, Bos, Herbert, Giuffrida, Cristiano
+European Workshop on Systems Security — 2017 — Workshop paper — ACM / Springer
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> van Schaik, Stephan, Razavi, Kaveh, Gras, Ben, Bos, Herbert, Giuffrida, Cristiano<br/><strong>Venue:</strong> European Workshop on Systems Security (EuroSec), 2017, Workshop paper<br/><strong>Publisher:</strong> ACM / Springer<br/><strong>Published in:</strong> EuroSec</p>
+<p><a href="https://download.vusec.net/papers/revanc_eurosec17.pdf">PDF</a> &#183; <a href="https://download.vusec.net/papers/revanc_eurosec17.pdf">Paper page</a></p>]]></content:encoded>
+      <sec:venue>European Workshop on Systems Security</sec:venue>
+      <sec:acronym>EuroSec</sec:acronym>
+      <sec:year>2017</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM / Springer</sec:publisher>
+      <sec:pdf>https://download.vusec.net/papers/revanc_eurosec17.pdf</sec:pdf>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Off-the-shelf Embedded Devices As Platforms for Security Research</title>
+      <link>http://www.sharcs-project.eu/m/documents/papers/a01-cojocar.pdf</link>
+      <guid isPermaLink="true">http://www.sharcs-project.eu/m/documents/papers/a01-cojocar.pdf</guid>
+      <pubDate>Sat, 01 Apr 2017 12:00:00 +0000</pubDate>
+      <dc:date>2017-04</dc:date>
+      <dc:creator>Cojocar, Lucian</dc:creator>
+      <dc:creator>Razavi, Kaveh</dc:creator>
+      <dc:creator>Bos, Herbert</dc:creator>
+      <category>European Workshop on Systems Security</category>
+      <description>Authors: Cojocar, Lucian, Razavi, Kaveh, Bos, Herbert
+European Workshop on Systems Security — 2017 — Workshop paper — ACM / Springer
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Cojocar, Lucian, Razavi, Kaveh, Bos, Herbert<br/><strong>Venue:</strong> European Workshop on Systems Security (EuroSec), 2017, Workshop paper<br/><strong>Publisher:</strong> ACM / Springer<br/><strong>Published in:</strong> EuroSec</p>
+<p><a href="http://www.sharcs-project.eu/m/documents/papers/a01-cojocar.pdf">PDF</a> &#183; <a href="http://www.sharcs-project.eu/m/documents/papers/a01-cojocar.pdf">Paper page</a></p>]]></content:encoded>
+      <sec:venue>European Workshop on Systems Security</sec:venue>
+      <sec:acronym>EuroSec</sec:acronym>
+      <sec:year>2017</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM / Springer</sec:publisher>
+      <sec:pdf>http://www.sharcs-project.eu/m/documents/papers/a01-cojocar.pdf</sec:pdf>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>Fast and Generic Metadata Management with Mid-Fat Pointers</title>
+      <link>https://download.vusec.net/papers/midfat_eurosec17.pdf</link>
+      <guid isPermaLink="true">https://download.vusec.net/papers/midfat_eurosec17.pdf</guid>
+      <pubDate>Sat, 01 Apr 2017 12:00:00 +0000</pubDate>
+      <dc:date>2017-04</dc:date>
+      <dc:creator>Kroes, Taddeus</dc:creator>
+      <dc:creator>Koning, Koen</dc:creator>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <dc:creator>Bos, Herbert</dc:creator>
+      <dc:creator>van der Kouwe, Erik</dc:creator>
+      <category>European Workshop on Systems Security</category>
+      <description>Authors: Kroes, Taddeus, Koning, Koen, Giuffrida, Cristiano, Bos, Herbert, van der Kouwe, Erik
+European Workshop on Systems Security — 2017 — Workshop paper — ACM / Springer
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kroes, Taddeus, Koning, Koen, Giuffrida, Cristiano, Bos, Herbert, van der Kouwe, Erik<br/><strong>Venue:</strong> European Workshop on Systems Security (EuroSec), 2017, Workshop paper<br/><strong>Publisher:</strong> ACM / Springer<br/><strong>Published in:</strong> EuroSec</p>
+<p><a href="https://download.vusec.net/papers/midfat_eurosec17.pdf">PDF</a> &#183; <a href="https://download.vusec.net/papers/midfat_eurosec17.pdf">Paper page</a></p>]]></content:encoded>
+      <sec:venue>European Workshop on Systems Security</sec:venue>
+      <sec:acronym>EuroSec</sec:acronym>
+      <sec:year>2017</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM / Springer</sec:publisher>
+      <sec:pdf>https://download.vusec.net/papers/midfat_eurosec17.pdf</sec:pdf>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>METAlloc: Efficient and Comprehensive Metadata Management for Software Security Hardening</title>
+      <link>https://download.vusec.net/papers/eurosec-2016.pdf</link>
+      <guid isPermaLink="true">https://download.vusec.net/papers/eurosec-2016.pdf</guid>
+      <pubDate>Fri, 01 Apr 2016 12:00:00 +0000</pubDate>
+      <dc:date>2016-04</dc:date>
+      <dc:creator>Haller, Istvan</dc:creator>
+      <dc:creator>van der Kouwe, Erik</dc:creator>
+      <dc:creator>Giuffrida, Cristiano</dc:creator>
+      <dc:creator>Bos, Herbert</dc:creator>
+      <category>European Workshop on Systems Security</category>
+      <description>Authors: Haller, Istvan, van der Kouwe, Erik, Giuffrida, Cristiano, Bos, Herbert
+European Workshop on Systems Security — 2016 — Workshop paper — ACM / Springer
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Haller, Istvan, van der Kouwe, Erik, Giuffrida, Cristiano, Bos, Herbert<br/><strong>Venue:</strong> European Workshop on Systems Security (EuroSec), 2016, Workshop paper<br/><strong>Publisher:</strong> ACM / Springer<br/><strong>Published in:</strong> EuroSec</p>
+<p><a href="https://download.vusec.net/papers/eurosec-2016.pdf">PDF</a> &#183; <a href="https://download.vusec.net/papers/eurosec-2016.pdf">Paper page</a></p>]]></content:encoded>
+      <sec:venue>European Workshop on Systems Security</sec:venue>
+      <sec:acronym>EuroSec</sec:acronym>
+      <sec:year>2016</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM / Springer</sec:publisher>
+      <sec:pdf>https://download.vusec.net/papers/eurosec-2016.pdf</sec:pdf>
+      <sec:source>vusec</sec:source>
+    </item>
+    <item>
+      <title>On measuring the impact of DDoS botnets</title>
+      <link>https://pdfs.semanticscholar.org/8055/6ab16deb6e5ac3c60426f38b27f6c65c0945.pdf</link>
+      <guid isPermaLink="true">https://pdfs.semanticscholar.org/8055/6ab16deb6e5ac3c60426f38b27f6c65c0945.pdf</guid>
+      <pubDate>Mon, 01 Sep 2014 12:00:00 +0000</pubDate>
+      <dc:date>2014-09</dc:date>
+      <dc:creator>Welzel, Arne</dc:creator>
+      <dc:creator>Rossow, Christian</dc:creator>
+      <dc:creator>Bos, Herbert</dc:creator>
+      <category>European Workshop on Systems Security</category>
+      <description>Authors: Welzel, Arne, Rossow, Christian, Bos, Herbert
+European Workshop on Systems Security — 2014 — Workshop paper — ACM / Springer
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Welzel, Arne, Rossow, Christian, Bos, Herbert<br/><strong>Venue:</strong> European Workshop on Systems Security (EuroSec), 2014, Workshop paper<br/><strong>Publisher:</strong> ACM / Springer<br/><strong>Published in:</strong> EuroSec</p>
+<p><a href="https://pdfs.semanticscholar.org/8055/6ab16deb6e5ac3c60426f38b27f6c65c0945.pdf">PDF</a> &#183; <a href="https://pdfs.semanticscholar.org/8055/6ab16deb6e5ac3c60426f38b27f6c65c0945.pdf">Paper page</a></p>]]></content:encoded>
+      <sec:venue>European Workshop on Systems Security</sec:venue>
+      <sec:acronym>EuroSec</sec:acronym>
+      <sec:year>2014</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM / Springer</sec:publisher>
+      <sec:pdf>https://pdfs.semanticscholar.org/8055/6ab16deb6e5ac3c60426f38b27f6c65c0945.pdf</sec:pdf>
+      <sec:source>vusec</sec:source>
+    </item>
+  </channel>
+</rss>

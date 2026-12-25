@@ -1,0 +1,1379 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>IFIP International Information Security Conference (IFIP SEC) — Research Papers</title>
+    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <description>Individual research papers from IFIP International Information Security Conference (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/ifip-sec.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>VulnArrow: Data-Driven Vulnerability Root-Cause Analysis with Differential Sample Generation</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_21</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_21</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Hongwei Li</dc:creator>
+      <dc:creator>Wenmeng Zhang</dc:creator>
+      <dc:creator>Yongjun Wang</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Hongwei Li, Wenmeng Zhang, Yongjun Wang
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hongwei Li, Wenmeng Zhang, Yongjun Wang<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_21">DOI 10.1007/978-3-032-27993-4_21</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_21</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Unsupervised Graph Learning For Insider Threat Detection</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_2</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_2</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Simon Bertrand</dc:creator>
+      <dc:creator>Pascal Germain</dc:creator>
+      <dc:creator>Nadia Tawbi</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Simon Bertrand, Pascal Germain, Nadia Tawbi
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Simon Bertrand, Pascal Germain, Nadia Tawbi<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_2">DOI 10.1007/978-3-032-27993-4_2</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_2</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Threat Model-Driven Test Framework for Security and Privacy of Agentic LLM Applications</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_6</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_6</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Mario Raciti</dc:creator>
+      <dc:creator>Giampaolo Bella</dc:creator>
+      <dc:creator>Dimitri Van Landuyt</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Mario Raciti, Giampaolo Bella, Dimitri Van Landuyt
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mario Raciti, Giampaolo Bella, Dimitri Van Landuyt<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_6">DOI 10.1007/978-3-032-27993-4_6</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_6</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Hidden Risk of Auto-generated OpenAPI Specifications: An Analysis of WordPress Plugins and Lightweight Specification Correction</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_23</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_23</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Ohiremen Grace Oluwabunmi</dc:creator>
+      <dc:creator>Beom Heyn Kim</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Ohiremen Grace Oluwabunmi, Beom Heyn Kim
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ohiremen Grace Oluwabunmi, Beom Heyn Kim<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_23">DOI 10.1007/978-3-032-27993-4_23</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_23</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Systematic Integration of Digital Twins and Constrained LLMs for Interpretable Cyber-Physical Anomaly Detection</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_14</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_14</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Konstantinos E. Kampourakis</dc:creator>
+      <dc:creator>Vasileios Gkioulos</dc:creator>
+      <dc:creator>Sokratis Katsikas</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Konstantinos E. Kampourakis, Vasileios Gkioulos, Sokratis Katsikas
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Konstantinos E. Kampourakis, Vasileios Gkioulos, Sokratis Katsikas<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_14">DOI 10.1007/978-3-032-27993-4_14</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_14</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Shape Before You Build: Secure Cryptographic Code Generation via Prompt Optimization</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_12</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_12</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Zihan Ni</dc:creator>
+      <dc:creator>Jialiang Dong</dc:creator>
+      <dc:creator>Runtao He</dc:creator>
+      <dc:creator>Nan Sun</dc:creator>
+      <dc:creator>Willy Susilo</dc:creator>
+      <dc:creator>Surya Nepal</dc:creator>
+      <dc:creator>Siqi Ma</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Zihan Ni, Jialiang Dong, Runtao He, Nan Sun, Willy Susilo, Surya Nepal, Siqi Ma
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zihan Ni, Jialiang Dong, Runtao He, Nan Sun, Willy Susilo, Surya Nepal, Siqi Ma<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_12">DOI 10.1007/978-3-032-27993-4_12</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_12</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Robustness Analysis of Translation Tampering in Multi-sensor Object Detection</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_16</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_16</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Mahdieh Safarzadehvahed</dc:creator>
+      <dc:creator>Mohammad Zulkernine</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Mahdieh Safarzadehvahed, Mohammad Zulkernine
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mahdieh Safarzadehvahed, Mohammad Zulkernine<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_16">DOI 10.1007/978-3-032-27993-4_16</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_16</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Revealing Power Imbalances in Data Privacy: A Privacy Privilege Model</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_35</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_35</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>May Alhajri</dc:creator>
+      <dc:creator>Carsten Rudolph</dc:creator>
+      <dc:creator>Gillian Oliver</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: May Alhajri, Carsten Rudolph, Gillian Oliver
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> May Alhajri, Carsten Rudolph, Gillian Oliver<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_35">DOI 10.1007/978-3-032-27993-4_35</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_35</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Resource-Bounded Early Identification of Encrypted Video Traffic at Line Rate</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_28</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_28</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Chong Chen</dc:creator>
+      <dc:creator>Lizhi Peng</dc:creator>
+      <dc:creator>Liang Jiao</dc:creator>
+      <dc:creator>Rui Li</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Chong Chen, Lizhi Peng, Liang Jiao, Rui Li
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Chong Chen, Lizhi Peng, Liang Jiao, Rui Li<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_28">DOI 10.1007/978-3-032-27993-4_28</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_28</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Reinforcement Learning-Based Optimal Firewall Placement and Configuration (RL_OFPC)</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_31</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_31</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Zahra S. Torabi</dc:creator>
+      <dc:creator>David Eyers</dc:creator>
+      <dc:creator>Veronica Liesaputra</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Zahra S. Torabi, David Eyers, Veronica Liesaputra
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zahra S. Torabi, David Eyers, Veronica Liesaputra<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_31">DOI 10.1007/978-3-032-27993-4_31</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_31</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Privacy-Preserving Clinical Data De-Identification and Evaluation Framework Using Synthetic Data</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_34</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_34</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Ebenezer Addo-Maclean</dc:creator>
+      <dc:creator>Hatem Ahriz</dc:creator>
+      <dc:creator>Muhammad Shadi Hajar</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Ebenezer Addo-Maclean, Hatem Ahriz, Muhammad Shadi Hajar
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ebenezer Addo-Maclean, Hatem Ahriz, Muhammad Shadi Hajar<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_34">DOI 10.1007/978-3-032-27993-4_34</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_34</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Pepper: High-Bandwidth and Scalable Anonymous Broadcast with Cryptographic Privacy</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_11</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_11</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Chenghao Li</dc:creator>
+      <dc:creator>Xianghang Mi</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Chenghao Li, Xianghang Mi
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Chenghao Li, Xianghang Mi<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_11">DOI 10.1007/978-3-032-27993-4_11</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_11</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>PatMine: Advancing Cloud Security Through Graph-Based Context-Aware Access Pattern Mining</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_38</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_38</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Vakkalagadda Satya Sai Prakash</dc:creator>
+      <dc:creator>Srinivas Reddy Gopu</dc:creator>
+      <dc:creator>Rajidi Satish Reddy</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Vakkalagadda Satya Sai Prakash, Srinivas Reddy Gopu, Rajidi Satish Reddy
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Vakkalagadda Satya Sai Prakash, Srinivas Reddy Gopu, Rajidi Satish Reddy<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_38">DOI 10.1007/978-3-032-27993-4_38</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_38</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Parser Instrumentation for Semantic-Aware Applicative Intrusion Detection</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_25</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_25</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Grégor Quetel</dc:creator>
+      <dc:creator>Pierre-François Gimenez</dc:creator>
+      <dc:creator>Thomas Robert</dc:creator>
+      <dc:creator>Laurent Pautet</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Grégor Quetel, Pierre-François Gimenez, Thomas Robert, Laurent Pautet
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Grégor Quetel, Pierre-François Gimenez, Thomas Robert, Laurent Pautet<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_25">DOI 10.1007/978-3-032-27993-4_25</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_25</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Parameter-Efficient LLMs for Flow-Based Intrusion Detection</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_4</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_4</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Mamdouh Muhammad</dc:creator>
+      <dc:creator>Anton Wunsch</dc:creator>
+      <dc:creator>Loui Al Sardy</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Mamdouh Muhammad, Anton Wunsch, Loui Al Sardy
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mamdouh Muhammad, Anton Wunsch, Loui Al Sardy<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_4">DOI 10.1007/978-3-032-27993-4_4</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_4</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ONE-MS-1: A Micro-Services Based Network Traffic Dataset</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_7</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_7</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Pedro R. Tomas</dc:creator>
+      <dc:creator>Jorge Proença</dc:creator>
+      <dc:creator>Tomás Dias</dc:creator>
+      <dc:creator>Luis Rosa</dc:creator>
+      <dc:creator>Luis Cordeiro</dc:creator>
+      <dc:creator>Tarik Taleb</dc:creator>
+      <dc:creator>Tiago Cruz</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Pedro R. Tomas, Jorge Proença, Tomás Dias, Luis Rosa, Luis Cordeiro, Tarik Taleb, Tiago Cruz
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Pedro R. Tomas, Jorge Proença, Tomás Dias, Luis Rosa, Luis Cordeiro, Tarik Taleb, Tiago Cruz<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_7">DOI 10.1007/978-3-032-27993-4_7</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_7</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MLLM-IGDD: Instance-Guided Deepfake Detection via Multimodal Large Language Models</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_8</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_8</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Yanfei Tong</dc:creator>
+      <dc:creator>Yiran He</dc:creator>
+      <dc:creator>Yun Cao</dc:creator>
+      <dc:creator>Yuqi Pang</dc:creator>
+      <dc:creator>Meineng Zhu</dc:creator>
+      <dc:creator>Xiaohui Kuang</dc:creator>
+      <dc:creator>Zhendong Wu</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Yanfei Tong, Yiran He, Yun Cao, Yuqi Pang, Meineng Zhu, Xiaohui Kuang, Zhendong Wu
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yanfei Tong, Yiran He, Yun Cao, Yuqi Pang, Meineng Zhu, Xiaohui Kuang, Zhendong Wu<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_8">DOI 10.1007/978-3-032-27993-4_8</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_8</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>MCTS-VUL: Self-training Large Language Models via Monte Carlo Tree Search for Vulnerability Detection</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_9</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_9</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Jujie Wang</dc:creator>
+      <dc:creator>Kangfeng Zheng</dc:creator>
+      <dc:creator>Bin Wu</dc:creator>
+      <dc:creator>Chunhua Wu</dc:creator>
+      <dc:creator>Yulin Yao</dc:creator>
+      <dc:creator>Jiaqi Gao</dc:creator>
+      <dc:creator>Minjiao Yang</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Jujie Wang, Kangfeng Zheng, Bin Wu, Chunhua Wu, Yulin Yao, Jiaqi Gao, Minjiao Yang
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jujie Wang, Kangfeng Zheng, Bin Wu, Chunhua Wu, Yulin Yao, Jiaqi Gao, Minjiao Yang<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_9">DOI 10.1007/978-3-032-27993-4_9</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_9</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Is This Mission Possible? A Study on Developer Challenges in Using Generative AI for Secure Software Development in Industry</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_1</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_1</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Sathwik Amburi</dc:creator>
+      <dc:creator>Tiago Gasiba</dc:creator>
+      <dc:creator>Tobias Fertig</dc:creator>
+      <dc:creator>Ulrike Lechner</dc:creator>
+      <dc:creator>Maria Pinto-Albuquerque</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Sathwik Amburi, Tiago Gasiba, Tobias Fertig, Ulrike Lechner, Maria Pinto-Albuquerque
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sathwik Amburi, Tiago Gasiba, Tobias Fertig, Ulrike Lechner, Maria Pinto-Albuquerque<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_1">DOI 10.1007/978-3-032-27993-4_1</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_1</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ICSSPulse: A Modular LLM-Assisted Platform for Industrial Control System Penetration Testing</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_17</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_17</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Michail Takaronis</dc:creator>
+      <dc:creator>Athanasia Kollarou</dc:creator>
+      <dc:creator>Vyron Kampourakis</dc:creator>
+      <dc:creator>Vasileios Gkioulos</dc:creator>
+      <dc:creator>Sokratis Katsikas</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Michail Takaronis, Athanasia Kollarou, Vyron Kampourakis, Vasileios Gkioulos, Sokratis Katsikas
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Michail Takaronis, Athanasia Kollarou, Vyron Kampourakis, Vasileios Gkioulos, Sokratis Katsikas<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_17">DOI 10.1007/978-3-032-27993-4_17</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_17</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Hop-Decayed Influence: New Vulnerabilities of Structural Auxiliary Indexing in GraphRAG Pipelines with LLM</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_24</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_24</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Jisung Park</dc:creator>
+      <dc:creator>John Le</dc:creator>
+      <dc:creator>Heath Cooper</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Jisung Park, John Le, Heath Cooper
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jisung Park, John Le, Heath Cooper<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_24">DOI 10.1007/978-3-032-27993-4_24</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_24</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Homogeneous Control of Security Functions via Cross-Domain Delegation</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_37</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_37</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Nicola Poidomani</dc:creator>
+      <dc:creator>Daniele Canavese</dc:creator>
+      <dc:creator>Daniele Bringhenti</dc:creator>
+      <dc:creator>Fulvio Valenza</dc:creator>
+      <dc:creator>Matteo Repetto</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Nicola Poidomani, Daniele Canavese, Daniele Bringhenti, Fulvio Valenza, Matteo Repetto
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Nicola Poidomani, Daniele Canavese, Daniele Bringhenti, Fulvio Valenza, Matteo Repetto<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_37">DOI 10.1007/978-3-032-27993-4_37</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_37</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>HASAC: Energy Adaptive Secure Firmware Updates for Critical IoT Systems</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_13</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_13</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Sayon Duttagupta</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Sayon Duttagupta
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sayon Duttagupta<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_13">DOI 10.1007/978-3-032-27993-4_13</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_13</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Feature-Selective Representation Misdirection for Machine Unlearning</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_3</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_3</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Taozhao Chen</dc:creator>
+      <dc:creator>Linghan Huang</dc:creator>
+      <dc:creator>Kim-Kwang Raymond Choo</dc:creator>
+      <dc:creator>Huaming Chen</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Taozhao Chen, Linghan Huang, Kim-Kwang Raymond Choo, Huaming Chen
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Taozhao Chen, Linghan Huang, Kim-Kwang Raymond Choo, Huaming Chen<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_3">DOI 10.1007/978-3-032-27993-4_3</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_3</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Evaluation Framework for Multi-Channel Spoofing Detection Through Redesign of the ReMASC Corpus</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_27</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_27</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Takuo Yamaguchi</dc:creator>
+      <dc:creator>Sayaka Shiota</dc:creator>
+      <dc:creator>Naohiro Tawara</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Takuo Yamaguchi, Sayaka Shiota, Naohiro Tawara
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Takuo Yamaguchi, Sayaka Shiota, Naohiro Tawara<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_27">DOI 10.1007/978-3-032-27993-4_27</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_27</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Developing Security Metrics for Automated Compliance Checking</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_20</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_20</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Immanuel Kunz</dc:creator>
+      <dc:creator>Nico Haas</dc:creator>
+      <dc:creator>Angelika Schneider</dc:creator>
+      <dc:creator>Christian Banse</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Immanuel Kunz, Nico Haas, Angelika Schneider, Christian Banse
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Immanuel Kunz, Nico Haas, Angelika Schneider, Christian Banse<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_20">DOI 10.1007/978-3-032-27993-4_20</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_20</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Cross-Network Transfer Learning for Cryptocurrency Fraud Detection</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_18</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_18</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Denizhan Dalgıç</dc:creator>
+      <dc:creator>Şerif Bahtiyar</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Denizhan Dalgıç, Şerif Bahtiyar
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Denizhan Dalgıç, Şerif Bahtiyar<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_18">DOI 10.1007/978-3-032-27993-4_18</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_18</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Cross-Modal Geometric Regularization for Multivariate Cybersecurity Anomaly Detection</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_15</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_15</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Sourav Rai</dc:creator>
+      <dc:creator>Christophe Rodrigues</dc:creator>
+      <dc:creator>Thomas Czernichow</dc:creator>
+      <dc:creator>Damien Lescos</dc:creator>
+      <dc:creator>Nga Nguyen</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Sourav Rai, Christophe Rodrigues, Thomas Czernichow, Damien Lescos, Nga Nguyen
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sourav Rai, Christophe Rodrigues, Thomas Czernichow, Damien Lescos, Nga Nguyen<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_15">DOI 10.1007/978-3-032-27993-4_15</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_15</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Convolutional Auto-Encoder-Based Finger Vein Spoof Generation and Detection</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_39</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_39</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Kashif Shaheed</dc:creator>
+      <dc:creator>Umair Ul Hassan</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Kashif Shaheed, Umair Ul Hassan
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kashif Shaheed, Umair Ul Hassan<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_39">DOI 10.1007/978-3-032-27993-4_39</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_39</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Clovery: Identifying Affected Versions in C/C++ Public Security Vulnerability Reports</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_19</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_19</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Duyeong Kim</dc:creator>
+      <dc:creator>Jimin Kang</dc:creator>
+      <dc:creator>Yeonhee Kim</dc:creator>
+      <dc:creator>Seunghoon Woo</dc:creator>
+      <dc:creator>Heejo Lee</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Duyeong Kim, Jimin Kang, Yeonhee Kim, Seunghoon Woo, Heejo Lee
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Duyeong Kim, Jimin Kang, Yeonhee Kim, Seunghoon Woo, Heejo Lee<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_19">DOI 10.1007/978-3-032-27993-4_19</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_19</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>BRIDG-Q: Barren-Plateau-Resilient Initialisation with Data-Aware LLM-Generated Quantum Circuits</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_30</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_30</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Ngoc Nhi Nguyen</dc:creator>
+      <dc:creator>Thai T. Vu</dc:creator>
+      <dc:creator>John Le</dc:creator>
+      <dc:creator>Hoa Khanh Dam</dc:creator>
+      <dc:creator>Dung Hoang Duong</dc:creator>
+      <dc:creator>Dinh Thai Hoang</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Ngoc Nhi Nguyen, Thai T. Vu, John Le, Hoa Khanh Dam, Dung Hoang Duong, Dinh Thai Hoang
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ngoc Nhi Nguyen, Thai T. Vu, John Le, Hoa Khanh Dam, Dung Hoang Duong, Dinh Thai Hoang<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_30">DOI 10.1007/978-3-032-27993-4_30</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_30</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>BFA-Shield: A Resilient Collaborative Defense Framework for DNNs Against Bit-Flip Attacks</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_26</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_26</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Jianing Wang</dc:creator>
+      <dc:creator>Xue Tian</dc:creator>
+      <dc:creator>Hongxia Ma</dc:creator>
+      <dc:creator>Jing Yu</dc:creator>
+      <dc:creator>Chi Chen</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Jianing Wang, Xue Tian, Hongxia Ma, Jing Yu, Chi Chen
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jianing Wang, Xue Tian, Hongxia Ma, Jing Yu, Chi Chen<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_26">DOI 10.1007/978-3-032-27993-4_26</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_26</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>AutoSecGPU: Lightweight GPU-TEE Made Practical with Automatic Evidence Generation</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_33</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_33</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Fengyuan Yu</dc:creator>
+      <dc:creator>Chenlin Huang</dc:creator>
+      <dc:creator>Renyu Yang</dc:creator>
+      <dc:creator>Hua Cheng</dc:creator>
+      <dc:creator>Yan Ding</dc:creator>
+      <dc:creator>Yuncong Ma</dc:creator>
+      <dc:creator>Keming Wang</dc:creator>
+      <dc:creator>Zhihang Zhang</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Fengyuan Yu, Chenlin Huang, Renyu Yang, Hua Cheng, Yan Ding, Yuncong Ma, Keming Wang, Zhihang Zhang
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Fengyuan Yu, Chenlin Huang, Renyu Yang, Hua Cheng, Yan Ding, Yuncong Ma, Keming Wang, Zhihang Zhang<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_33">DOI 10.1007/978-3-032-27993-4_33</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_33</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>APART: Access Policy-AwaRe LLM Fine-Tuning</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_5</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_5</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Nouha Oualha</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Nouha Oualha
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Nouha Oualha<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_5">DOI 10.1007/978-3-032-27993-4_5</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_5</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>An Acceleration Framework for Privacy-Preserving Neural Network Inference Using Fully Homomorphic Encryption</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_10</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_10</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Fanqi Kong</dc:creator>
+      <dc:creator>Ziming Zhao</dc:creator>
+      <dc:creator>Yongheng Li</dc:creator>
+      <dc:creator>Jing Wen</dc:creator>
+      <dc:creator>Shaoling Liang</dc:creator>
+      <dc:creator>Baohua Huang</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Fanqi Kong, Ziming Zhao, Yongheng Li, Jing Wen, Shaoling Liang, Baohua Huang
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Fanqi Kong, Ziming Zhao, Yongheng Li, Jing Wen, Shaoling Liang, Baohua Huang<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_10">DOI 10.1007/978-3-032-27993-4_10</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_10</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>AMPhitryon: Efficient Small Data Compression for Low-Bandwidth Covert Channels</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_32</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_32</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Steffen Wendzel</dc:creator>
+      <dc:creator>Sebastian Zillien</dc:creator>
+      <dc:creator>Sebastian Zander</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Steffen Wendzel, Sebastian Zillien, Sebastian Zander
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Steffen Wendzel, Sebastian Zillien, Sebastian Zander<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_32">DOI 10.1007/978-3-032-27993-4_32</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_32</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>AlertSAGE: Semantic-Aware Alert Graph Embedding for Cybersecurity Incident Discovery</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_29</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_29</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Shuang Jiang</dc:creator>
+      <dc:creator>Zhicheng Liu</dc:creator>
+      <dc:creator>Yijing Wang</dc:creator>
+      <dc:creator>Zhihao Zhang</dc:creator>
+      <dc:creator>Han Wang</dc:creator>
+      <dc:creator>Yueyue Hu</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Shuang Jiang, Zhicheng Liu, Yijing Wang, Zhihao Zhang, Han Wang, Yueyue Hu
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shuang Jiang, Zhicheng Liu, Yijing Wang, Zhihao Zhang, Han Wang, Yueyue Hu<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_29">DOI 10.1007/978-3-032-27993-4_29</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_29</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Adaptive Attribute Inference Attack: Exploiting Privacy Risks Under Adversarial Perturbations</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_36</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_36</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Xinyu Liu</dc:creator>
+      <dc:creator>Yanrong Lu</dc:creator>
+      <dc:creator>Aohan Sun</dc:creator>
+      <dc:creator>Wencheng Yang</dc:creator>
+      <dc:creator>Yan Li</dc:creator>
+      <dc:creator>Michael N. Johnstone</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Xinyu Liu, Yanrong Lu, Aohan Sun, Wencheng Yang, Yan Li, Michael N. Johnstone
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xinyu Liu, Yanrong Lu, Aohan Sun, Wencheng Yang, Yan Li, Michael N. Johnstone<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_36">DOI 10.1007/978-3-032-27993-4_36</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_36</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A Categorical Data Watermarking Scheme via Multi-attribute Joint Distribution Preservation</title>
+      <link>https://doi.org/10.1007/978-3-032-27993-4_22</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-27993-4_22</guid>
+      <dc:date>2026</dc:date>
+      <dc:creator>Hongxia Ma</dc:creator>
+      <dc:creator>Jing Yu</dc:creator>
+      <dc:creator>Shuguang Yuan</dc:creator>
+      <dc:creator>Jianing Wang</dc:creator>
+      <dc:creator>Chi Chen</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Hongxia Ma, Jing Yu, Shuguang Yuan, Jianing Wang, Chi Chen
+IFIP International Information Security Conference — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hongxia Ma, Jing Yu, Shuguang Yuan, Jianing Wang, Chi Chen<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-27993-4_22">DOI 10.1007/978-3-032-27993-4_22</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-27993-4_22</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>You Still have to Study On the Security of LLM Generated Code</title>
+      <link>https://doi.org/10.1007/978-3-031-92886-4_8</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-92886-4_8</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Andreas Schaad</dc:creator>
+      <dc:creator>Stefan Götz</dc:creator>
+      <dc:creator>Dominik Binder</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Andreas Schaad, Stefan Götz, Dominik Binder
+IFIP International Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Andreas Schaad, Stefan Götz, Dominik Binder<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-92886-4_8">DOI 10.1007/978-3-031-92886-4_8</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-92886-4_8</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>“We’ve Met Some Problems”: Developers’ Issues with Privacy-Preserving Computation Techniques on Stack Overflow</title>
+      <link>https://doi.org/10.1007/978-3-031-92882-6_4</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-92882-6_4</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Patrick Kühtreiber</dc:creator>
+      <dc:creator>Sabrina Heimermann</dc:creator>
+      <dc:creator>Sebastian Schillinger</dc:creator>
+      <dc:creator>Delphine Reinhardt</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Patrick Kühtreiber, Sabrina Heimermann, Sebastian Schillinger, Delphine Reinhardt
+IFIP International Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Patrick Kühtreiber, Sabrina Heimermann, Sebastian Schillinger, Delphine Reinhardt<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-92882-6_4">DOI 10.1007/978-3-031-92882-6_4</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-92882-6_4</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Update at Your Own Risk: Analysis and Recommendations for Update-Related Vulnerabilities</title>
+      <link>https://doi.org/10.1007/978-3-031-92886-4_7</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-92886-4_7</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Ahmad B. Usman</dc:creator>
+      <dc:creator>Mikael Asplund</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Ahmad B. Usman, Mikael Asplund
+IFIP International Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ahmad B. Usman, Mikael Asplund<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-92886-4_7">DOI 10.1007/978-3-031-92886-4_7</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-92886-4_7</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Uncovering Robot Joint-Level Controller Actions from Encrypted Network Traffic</title>
+      <link>https://doi.org/10.1007/978-3-031-92882-6_9</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-92882-6_9</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Cheng Tang</dc:creator>
+      <dc:creator>Diogo Barradas</dc:creator>
+      <dc:creator>Urs Hengartner</dc:creator>
+      <dc:creator>Yue Hu</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Cheng Tang, Diogo Barradas, Urs Hengartner, Yue Hu
+IFIP International Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Cheng Tang, Diogo Barradas, Urs Hengartner, Yue Hu<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-92882-6_9">DOI 10.1007/978-3-031-92882-6_9</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-92882-6_9</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards a Lightweight and Privacy-Friendly Architecture for Online Advertising</title>
+      <link>https://doi.org/10.1007/978-3-031-92886-4_2</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-92886-4_2</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Maximilian Wittig</dc:creator>
+      <dc:creator>Doğan Kesdoğan</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Maximilian Wittig, Doğan Kesdoğan
+IFIP International Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Maximilian Wittig, Doğan Kesdoğan<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-92886-4_2">DOI 10.1007/978-3-031-92886-4_2</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-92886-4_2</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Time is Money: A Temporal Model of Cybersecurity</title>
+      <link>https://doi.org/10.1007/978-3-031-92886-4_6</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-92886-4_6</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Zoltán Ádám Mann</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Zoltán Ádám Mann
+IFIP International Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zoltán Ádám Mann<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-92886-4_6">DOI 10.1007/978-3-031-92886-4_6</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-92886-4_6</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Time-Aware Face Anti-spoofing with Rotation Invariant Local Binary Patterns and Deep Learning</title>
+      <link>https://doi.org/10.1007/978-3-031-92886-4_18</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-92886-4_18</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Moritz Finke</dc:creator>
+      <dc:creator>Alexandra Dmitrienko</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Moritz Finke, Alexandra Dmitrienko
+IFIP International Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Moritz Finke, Alexandra Dmitrienko<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-92886-4_18">DOI 10.1007/978-3-031-92886-4_18</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-92886-4_18</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Security Metrics for False Data Injection in Smart Grids</title>
+      <link>https://doi.org/10.1007/978-3-031-92886-4_14</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-92886-4_14</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Moritz Volkmann</dc:creator>
+      <dc:creator>Sascha Kaven</dc:creator>
+      <dc:creator>Volker Skwarek</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Moritz Volkmann, Sascha Kaven, Volker Skwarek
+IFIP International Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Moritz Volkmann, Sascha Kaven, Volker Skwarek<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-92886-4_14">DOI 10.1007/978-3-031-92886-4_14</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-92886-4_14</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SAVA Deployment for Spoofed Source Attacks</title>
+      <link>https://doi.org/10.1007/978-3-031-92882-6_16</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-92882-6_16</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Wenjie Yang</dc:creator>
+      <dc:creator>Yong Tang</dc:creator>
+      <dc:creator>Wenyong Wang</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Wenjie Yang, Yong Tang, Wenyong Wang
+IFIP International Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wenjie Yang, Yong Tang, Wenyong Wang<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-92882-6_16">DOI 10.1007/978-3-031-92882-6_16</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-92882-6_16</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SAFARI: A Scalable Air-Gapped Framework for Automated Ransomware Investigation</title>
+      <link>https://doi.org/10.1007/978-3-031-92882-6_15</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-92882-6_15</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Tommaso Compagnucci</dc:creator>
+      <dc:creator>Franco Callegati</dc:creator>
+      <dc:creator>Saverio Giallorenzo</dc:creator>
+      <dc:creator>Andrea Melis</dc:creator>
+      <dc:creator>Simone Melloni</dc:creator>
+      <dc:creator>Alessandro Vannini</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Tommaso Compagnucci, Franco Callegati, Saverio Giallorenzo, Andrea Melis, Simone Melloni, Alessandro Vannini
+IFIP International Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tommaso Compagnucci, Franco Callegati, Saverio Giallorenzo, Andrea Melis, Simone Melloni, Alessandro Vannini<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-92882-6_15">DOI 10.1007/978-3-031-92882-6_15</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-92882-6_15</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SAAFL: Secure Aggregation for Label-Aware Federated Learning</title>
+      <link>https://doi.org/10.1007/978-3-031-92882-6_3</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-92882-6_3</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Aftab Akram</dc:creator>
+      <dc:creator>Harry N. H. Pham</dc:creator>
+      <dc:creator>Melek Önen</dc:creator>
+      <dc:creator>Clémentine Gritti</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Aftab Akram, Harry N. H. Pham, Melek Önen, Clémentine Gritti
+IFIP International Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Aftab Akram, Harry N. H. Pham, Melek Önen, Clémentine Gritti<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-92882-6_3">DOI 10.1007/978-3-031-92882-6_3</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-92882-6_3</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Rubber Ducky Station: Advancing HID Attacks with Visual Data Exfiltration</title>
+      <link>https://doi.org/10.1007/978-3-031-92882-6_7</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-92882-6_7</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>August See</dc:creator>
+      <dc:creator>Thimo Grußendorf</dc:creator>
+      <dc:creator>Jona Laudan</dc:creator>
+      <dc:creator>Mathias Fischer</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: August See, Thimo Grußendorf, Jona Laudan, Mathias Fischer
+IFIP International Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> August See, Thimo Grußendorf, Jona Laudan, Mathias Fischer<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-92882-6_7">DOI 10.1007/978-3-031-92882-6_7</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-92882-6_7</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>PrivTru: A Privacy-by-Design Data Trustee Minimizing Information Leakage</title>
+      <link>https://doi.org/10.1007/978-3-031-92882-6_8</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-92882-6_8</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Lukas Gehring</dc:creator>
+      <dc:creator>Florian Tschorsch</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Lukas Gehring, Florian Tschorsch
+IFIP International Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Lukas Gehring, Florian Tschorsch<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-92882-6_8">DOI 10.1007/978-3-031-92882-6_8</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-92882-6_8</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Post-processing in Local Differential Privacy: An Extensive Evaluation and Benchmark Platform</title>
+      <link>https://doi.org/10.1007/978-3-031-92882-6_6</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-92882-6_6</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Alireza Khodaie</dc:creator>
+      <dc:creator>Berkay Kemal Balioglu</dc:creator>
+      <dc:creator>M. Emre Gursoy</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Alireza Khodaie, Berkay Kemal Balioglu, M. Emre Gursoy
+IFIP International Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Alireza Khodaie, Berkay Kemal Balioglu, M. Emre Gursoy<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-92882-6_6">DOI 10.1007/978-3-031-92882-6_6</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-92882-6_6</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>LSAST: Enhancing Cybersecurity Through LLM-Supported Static Application Security Testing</title>
+      <link>https://doi.org/10.1007/978-3-031-92882-6_12</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-92882-6_12</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Mete Keltek</dc:creator>
+      <dc:creator>Rong Hu</dc:creator>
+      <dc:creator>Mohammadreza Fani Sani</dc:creator>
+      <dc:creator>Ziyue Li</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Mete Keltek, Rong Hu, Mohammadreza Fani Sani, Ziyue Li
+IFIP International Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mete Keltek, Rong Hu, Mohammadreza Fani Sani, Ziyue Li<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-92882-6_12">DOI 10.1007/978-3-031-92882-6_12</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-92882-6_12</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Lightweight and Persistent Remote Attestation: Leveraging a Continuous Chain of Trust in Software Integrity Measurements</title>
+      <link>https://doi.org/10.1007/978-3-031-92882-6_17</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-92882-6_17</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Florian Kohnhäuser</dc:creator>
+      <dc:creator>Nicolas Coppik</dc:creator>
+      <dc:creator>Christian Göttel</dc:creator>
+      <dc:creator>Sören Finster</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Florian Kohnhäuser, Nicolas Coppik, Christian Göttel, Sören Finster
+IFIP International Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Florian Kohnhäuser, Nicolas Coppik, Christian Göttel, Sören Finster<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-92882-6_17">DOI 10.1007/978-3-031-92882-6_17</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-92882-6_17</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Impact Analysis of Sybil Attacks in the Tor Network</title>
+      <link>https://doi.org/10.1007/978-3-031-92886-4_13</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-92886-4_13</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Christoph Sendner</dc:creator>
+      <dc:creator>Dominik Schreider</dc:creator>
+      <dc:creator>Alexandra Dmitrienko</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Christoph Sendner, Dominik Schreider, Alexandra Dmitrienko
+IFIP International Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Christoph Sendner, Dominik Schreider, Alexandra Dmitrienko<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-92886-4_13">DOI 10.1007/978-3-031-92886-4_13</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-92886-4_13</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Identifying and Analyzing Vulnerabilities and Exploits in On-Premises Kubernetes</title>
+      <link>https://doi.org/10.1007/978-3-031-92886-4_11</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-92886-4_11</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Sunny Chowdhury</dc:creator>
+      <dc:creator>Florian Freund</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Sunny Chowdhury, Florian Freund
+IFIP International Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sunny Chowdhury, Florian Freund<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-92886-4_11">DOI 10.1007/978-3-031-92886-4_11</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-92886-4_11</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>How Stealthy is Stealthy? Studying the Efficacy of Black-Box Adversarial Attacks in the Real World</title>
+      <link>https://doi.org/10.1007/978-3-031-92886-4_10</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-92886-4_10</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Francesco Panebianco</dc:creator>
+      <dc:creator>Mario D’Onghia</dc:creator>
+      <dc:creator>Stefano Zanero</dc:creator>
+      <dc:creator>Michele Carminati</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Francesco Panebianco, Mario D’Onghia, Stefano Zanero, Michele Carminati
+IFIP International Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Francesco Panebianco, Mario D’Onghia, Stefano Zanero, Michele Carminati<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-92886-4_10">DOI 10.1007/978-3-031-92886-4_10</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-92886-4_10</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Generating and Attacking Passwords with Misspellings by Leveraging Homophones</title>
+      <link>https://doi.org/10.1007/978-3-031-92886-4_5</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-92886-4_5</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Shiva Houshmand</dc:creator>
+      <dc:creator>Smita Ghosh</dc:creator>
+      <dc:creator>Jared Maeyama</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Shiva Houshmand, Smita Ghosh, Jared Maeyama
+IFIP International Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shiva Houshmand, Smita Ghosh, Jared Maeyama<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-92886-4_5">DOI 10.1007/978-3-031-92886-4_5</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-92886-4_5</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Future-Proof Asynchronous IoT Backups: An Evaluation of Secure IoT Data Recovery Considering Post-Quantum Threats</title>
+      <link>https://doi.org/10.1007/978-3-031-92886-4_3</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-031-92886-4_3</guid>
+      <dc:date>2025</dc:date>
+      <dc:creator>Dmytro Shvets</dc:creator>
+      <dc:creator>Edona Fasllija</dc:creator>
+      <dc:creator>Jakob Heher</dc:creator>
+      <dc:creator>Stefan More</dc:creator>
+      <category>IFIP International Information Security Conference</category>
+      <description>Authors: Dmytro Shvets, Edona Fasllija, Jakob Heher, Stefan More
+IFIP International Information Security Conference — 2025 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Dmytro Shvets, Edona Fasllija, Jakob Heher, Stefan More<br/><strong>Venue:</strong> IFIP International Information Security Conference (IFIP SEC), 2025, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-031-92886-4_3">DOI 10.1007/978-3-031-92886-4_3</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-031-92886-4_3</prism:doi>
+      <sec:venue>IFIP International Information Security Conference</sec:venue>
+      <sec:acronym>IFIP SEC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+  </channel>
+</rss>
