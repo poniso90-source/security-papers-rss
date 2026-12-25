@@ -8,7 +8,7 @@ project:
   base_url: "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss"
   # Contact address sent to Crossref/OpenAlex (polite pool => better rate limits).
   # Replace with your real address; it is never published into the RSS output.
-  contact_email: "your-email@example.org"
+  contact_email: "poniso900@gmail.com"
 
 fetch:
   politeness_delay_ms: 150       # minimum gap between requests to the same host
