@@ -1,8 +1,8 @@
 {
-  "last_run": "2026-12-24T17:05:15Z",
-  "last_crossref_run": "2026-12-24T17:05:15Z",
+  "last_run": "2026-12-25T10:44:30Z",
+  "last_crossref_run": "2026-12-25T10:44:30Z",
   "_last_venue_count": 49,
-  "_last_new_count": 0,
+  "_last_new_count": 14731,
   "runs": [
     {
       "ts": "2026-12-24T16:05:15Z",
@@ -73,6 +73,11 @@
       "ts": "2026-12-24T17:05:15Z",
       "venues": 49,
       "new": 0
+    },
+    {
+      "ts": "2026-12-25T10:44:30Z",
+      "venues": 49,
+      "new": 14731
     }
   ]
 }

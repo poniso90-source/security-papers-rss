@@ -2,13 +2,151 @@
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>ACM Workshop on Formal Methods in Security Engineering (FMSE) — Research Papers</title>
-    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <link>https://poniso90-source.github.io/security-papers-rss/</link>
     <description>Individual research papers from ACM Workshop on Formal Methods in Security Engineering (a security/systems/software research workshop), aggregated by the Security Research Papers aggregator.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:44:32 +0000</lastBuildDate>
     <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
     <ttl>60</ttl>
-    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/fmse.xml" rel="self" type="application/rss+xml"/>
-
+    <atom:link href="https://poniso90-source.github.io/security-papers-rss/feeds/fmse.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Towards provable secure neighbor discovery in wireless networks</title>
+      <link>https://doi.org/10.1145/1456396.1456400</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/1456396.1456400</guid>
+      <pubDate>Mon, 27 Oct 2008 12:00:00 +0000</pubDate>
+      <dc:date>2008-10-27</dc:date>
+      <dc:creator>Marcin Poturalski</dc:creator>
+      <dc:creator>Panos Papadimitratos</dc:creator>
+      <dc:creator>Jean-Pierre Hubaux</dc:creator>
+      <category>ACM Workshop on Formal Methods in Security Engineering</category>
+      <description>Authors: Marcin Poturalski, Panos Papadimitratos, Jean-Pierre Hubaux
+ACM Workshop on Formal Methods in Security Engineering — 2008 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Marcin Poturalski, Panos Papadimitratos, Jean-Pierre Hubaux<br/><strong>Venue:</strong> ACM Workshop on Formal Methods in Security Engineering (FMSE), 2008, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/1456396.1456400">DOI 10.1145/1456396.1456400</a></p>]]></content:encoded>
+      <prism:doi>10.1145/1456396.1456400</prism:doi>
+      <sec:venue>ACM Workshop on Formal Methods in Security Engineering</sec:venue>
+      <sec:acronym>FMSE</sec:acronym>
+      <sec:year>2008</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Stale-safe security properties for group-based secure information sharing</title>
+      <link>https://doi.org/10.1145/1456396.1456402</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/1456396.1456402</guid>
+      <pubDate>Mon, 27 Oct 2008 12:00:00 +0000</pubDate>
+      <dc:date>2008-10-27</dc:date>
+      <dc:creator>Ram Krishnan</dc:creator>
+      <dc:creator>Jianwei Niu</dc:creator>
+      <dc:creator>Ravi Sandhu</dc:creator>
+      <dc:creator>William H. Winsborough</dc:creator>
+      <category>ACM Workshop on Formal Methods in Security Engineering</category>
+      <description>Authors: Ram Krishnan, Jianwei Niu, Ravi Sandhu, William H. Winsborough
+ACM Workshop on Formal Methods in Security Engineering — 2008 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ram Krishnan, Jianwei Niu, Ravi Sandhu, William H. Winsborough<br/><strong>Venue:</strong> ACM Workshop on Formal Methods in Security Engineering (FMSE), 2008, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/1456396.1456402">DOI 10.1145/1456396.1456402</a></p>]]></content:encoded>
+      <prism:doi>10.1145/1456396.1456402</prism:doi>
+      <sec:venue>ACM Workshop on Formal Methods in Security Engineering</sec:venue>
+      <sec:acronym>FMSE</sec:acronym>
+      <sec:year>2008</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Minimal backups of cryptographic protocol runs</title>
+      <link>https://doi.org/10.1145/1456396.1456398</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/1456396.1456398</guid>
+      <pubDate>Mon, 27 Oct 2008 12:00:00 +0000</pubDate>
+      <dc:date>2008-10-27</dc:date>
+      <dc:creator>Jay A. McCarthy</dc:creator>
+      <dc:creator>Shriram Krishnamurthi</dc:creator>
+      <category>ACM Workshop on Formal Methods in Security Engineering</category>
+      <description>Authors: Jay A. McCarthy, Shriram Krishnamurthi
+ACM Workshop on Formal Methods in Security Engineering — 2008 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jay A. McCarthy, Shriram Krishnamurthi<br/><strong>Venue:</strong> ACM Workshop on Formal Methods in Security Engineering (FMSE), 2008, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/1456396.1456398">DOI 10.1145/1456396.1456398</a></p>]]></content:encoded>
+      <prism:doi>10.1145/1456396.1456398</prism:doi>
+      <sec:venue>ACM Workshop on Formal Methods in Security Engineering</sec:venue>
+      <sec:acronym>FMSE</sec:acronym>
+      <sec:year>2008</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Local abstract verification and refinement of security protocols</title>
+      <link>https://doi.org/10.1145/1456396.1456399</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/1456396.1456399</guid>
+      <pubDate>Mon, 27 Oct 2008 12:00:00 +0000</pubDate>
+      <dc:date>2008-10-27</dc:date>
+      <dc:creator>Ti Zhou</dc:creator>
+      <dc:creator>Mengjun Li</dc:creator>
+      <dc:creator>Zhoujun Li</dc:creator>
+      <category>ACM Workshop on Formal Methods in Security Engineering</category>
+      <description>Authors: Ti Zhou, Mengjun Li, Zhoujun Li
+ACM Workshop on Formal Methods in Security Engineering — 2008 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ti Zhou, Mengjun Li, Zhoujun Li<br/><strong>Venue:</strong> ACM Workshop on Formal Methods in Security Engineering (FMSE), 2008, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/1456396.1456399">DOI 10.1145/1456396.1456399</a></p>]]></content:encoded>
+      <prism:doi>10.1145/1456396.1456399</prism:doi>
+      <sec:venue>ACM Workshop on Formal Methods in Security Engineering</sec:venue>
+      <sec:acronym>FMSE</sec:acronym>
+      <sec:year>2008</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Formal analysis of SAML 2.0 web browser single sign-on</title>
+      <link>https://doi.org/10.1145/1456396.1456397</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/1456396.1456397</guid>
+      <pubDate>Mon, 27 Oct 2008 12:00:00 +0000</pubDate>
+      <dc:date>2008-10-27</dc:date>
+      <dc:creator>Alessandro Armando</dc:creator>
+      <dc:creator>Roberto Carbone</dc:creator>
+      <dc:creator>Luca Compagna</dc:creator>
+      <dc:creator>Jorge Cuellar</dc:creator>
+      <dc:creator>Llanos Tobarra</dc:creator>
+      <category>ACM Workshop on Formal Methods in Security Engineering</category>
+      <description>Authors: Alessandro Armando, Roberto Carbone, Luca Compagna, Jorge Cuellar, Llanos Tobarra
+ACM Workshop on Formal Methods in Security Engineering — 2008 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Alessandro Armando, Roberto Carbone, Luca Compagna, Jorge Cuellar, Llanos Tobarra<br/><strong>Venue:</strong> ACM Workshop on Formal Methods in Security Engineering (FMSE), 2008, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/1456396.1456397">DOI 10.1145/1456396.1456397</a></p>]]></content:encoded>
+      <prism:doi>10.1145/1456396.1456397</prism:doi>
+      <sec:venue>ACM Workshop on Formal Methods in Security Engineering</sec:venue>
+      <sec:acronym>FMSE</sec:acronym>
+      <sec:year>2008</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A formal security policy for xenon</title>
+      <link>https://doi.org/10.1145/1456396.1456401</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/1456396.1456401</guid>
+      <pubDate>Mon, 27 Oct 2008 12:00:00 +0000</pubDate>
+      <dc:date>2008-10-27</dc:date>
+      <dc:creator>John McDermott</dc:creator>
+      <dc:creator>Leo Freitas</dc:creator>
+      <category>ACM Workshop on Formal Methods in Security Engineering</category>
+      <description>Authors: John McDermott, Leo Freitas
+ACM Workshop on Formal Methods in Security Engineering — 2008 — Workshop paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> John McDermott, Leo Freitas<br/><strong>Venue:</strong> ACM Workshop on Formal Methods in Security Engineering (FMSE), 2008, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/1456396.1456401">DOI 10.1145/1456396.1456401</a></p>]]></content:encoded>
+      <prism:doi>10.1145/1456396.1456401</prism:doi>
+      <sec:venue>ACM Workshop on Formal Methods in Security Engineering</sec:venue>
+      <sec:acronym>FMSE</sec:acronym>
+      <sec:year>2008</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
   </channel>
 </rss>

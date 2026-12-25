@@ -2,13 +2,13 @@
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>ACM SIGPLAN Symposium on Principles of Programming Languages (POPL) — Research Papers</title>
-    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <link>https://poniso90-source.github.io/security-papers-rss/</link>
     <description>Individual research papers from ACM SIGPLAN Symposium on Principles of Programming Languages (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:44:32 +0000</lastBuildDate>
     <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
     <ttl>60</ttl>
-    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/popl.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://poniso90-source.github.io/security-papers-rss/feeds/popl.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Zoo: A Framework for the Verification of Concurrent OCaml 5 Programs using Separation Logic</title>
       <link>https://doi.org/10.1145/3776701</link>
@@ -477,6 +477,29 @@
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>Quantum Circuits Are Just a Phase</title>
+      <link>https://doi.org/10.1145/3776731</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3776731</guid>
+      <pubDate>Thu, 08 Jan 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-01-08</dc:date>
+      <dc:creator>Chris Heunen</dc:creator>
+      <dc:creator>Louis Lemonnier</dc:creator>
+      <dc:creator>Christopher McNally</dc:creator>
+      <dc:creator>Alex Rice</dc:creator>
+      <category>ACM SIGPLAN Symposium on Principles of Programming Languages</category>
+      <description>Quantum programs today are written at a low level of abstraction—quantum circuits akin to assembly languages—and the unitary parts of even advanced quantum programming languages essentially function as circuit description languages. This state of affairs impedes scalability, clarity, and support for higher-level reasoning. More abstract and expressive quantum programming constructs are needed. To this end, we introduce a simple syntax for generating unitaries from “just a phase”; we combine a (global) phase operation that captures phase shifts with a quantum analogue of the “if let” construct that captures subspace selection via pattern matching. This minimal language lifts the focus from gates to eigendecomposition, conjugation, and controlled unitaries; common building blocks in quantum algorithm design. We demonstrate several aspects of the expressive power of our language in several ways. Firstly, we establish that our representation is universal by deriving a universal quantum gate set. Secondly, we show that important quantum algorithms can be expressed naturally and concisely, including Grover’s search algorithm, Hamiltonian simulation, Quantum Fourier Transform, Quantum Signal Processing, and the Quantum Eigenvalue Transformation. Furthermore, we give clean denotational semantics grounded in categorical quantum mechanics. Finally, we implement a prototype compiler that efficiently translates terms of our language to quantum circuits, and prove that it is sound with respect to these semantics. Collectively, these contributions show that this construct offers a principled and practical step toward more abstract and structured quantum programming.</description>
+      <content:encoded><![CDATA[<p>Quantum programs today are written at a low level of abstraction—quantum circuits akin to assembly languages—and the unitary parts of even advanced quantum programming languages essentially function as circuit description languages. This state of affairs impedes scalability, clarity, and support for higher-level reasoning. More abstract and expressive quantum programming constructs are needed. To this end, we introduce a simple syntax for generating unitaries from “just a phase”; we combine a (global) phase operation that captures phase shifts with a quantum analogue of the “if let” construct that captures subspace selection via pattern matching. This minimal language lifts the focus from gates to eigendecomposition, conjugation, and controlled unitaries; common building blocks in quantum algorithm design. We demonstrate several aspects of the expressive power of our language in several ways. Firstly, we establish that our representation is universal by deriving a universal quantum gate set. Secondly, we show that important quantum algorithms can be expressed naturally and concisely, including Grover’s search algorithm, Hamiltonian simulation, Quantum Fourier Transform, Quantum Signal Processing, and the Quantum Eigenvalue Transformation. Furthermore, we give clean denotational semantics grounded in categorical quantum mechanics. Finally, we implement a prototype compiler that efficiently translates terms of our language to quantum circuits, and prove that it is sound with respect to these semantics. Collectively, these contributions show that this construct offers a principled and practical step toward more abstract and structured quantum programming.</p>
+<p><strong>Authors:</strong> Chris Heunen, Louis Lemonnier, Christopher McNally, Alex Rice<br/><strong>Venue:</strong> ACM SIGPLAN Symposium on Principles of Programming Languages (POPL), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
+<p><a href="https://doi.org/10.1145/3776731">DOI 10.1145/3776731</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3776731</prism:doi>
+      <sec:venue>ACM SIGPLAN Symposium on Principles of Programming Languages</sec:venue>
+      <sec:acronym>POPL</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>Probabilistic Programming with Vectorized Programmable Inference</title>
       <link>https://doi.org/10.1145/3776729</link>
       <guid isPermaLink="true">https://doi.org/10.1145/3776729</guid>
@@ -499,6 +522,28 @@
 <p><strong>Authors:</strong> McCoy R. Becker, Mathieu Huot, George Matheos, Xiaoyan Wang, Karen Chung, Colin Smith, Sam Ritchie, Rif A. Saurous, Alexander K. Lew, Martin C. Rinard, Vikash K. Mansinghka<br/><strong>Venue:</strong> ACM SIGPLAN Symposium on Principles of Programming Languages (POPL), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
 <p><a href="https://doi.org/10.1145/3776729">DOI 10.1145/3776729</a></p>]]></content:encoded>
       <prism:doi>10.1145/3776729</prism:doi>
+      <sec:venue>ACM SIGPLAN Symposium on Principles of Programming Languages</sec:venue>
+      <sec:acronym>POPL</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Probabilistic Concurrent Reasoning in Outcome Logic: Independence, Conditioning, and Invariants</title>
+      <link>https://doi.org/10.1145/3776651</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3776651</guid>
+      <pubDate>Thu, 08 Jan 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-01-08</dc:date>
+      <dc:creator>Noam Zilberstein</dc:creator>
+      <dc:creator>Alexandra Silva</dc:creator>
+      <dc:creator>Joseph Tassarotti</dc:creator>
+      <category>ACM SIGPLAN Symposium on Principles of Programming Languages</category>
+      <description>Although randomization has long been used in distributed computing, formal methods for reasoning aboutprobabilistic concurrent programs have lagged behind. No existing program logics can express specificationsabout the full distributions of outcomes resulting from programs that are both probabilistic and concurrent. To address this, we introduce Probabilistic Concurrent Outcome Logic ( pcOL), which incorporates ideas fromconcurrent and probabilistic separation logics into Outcome Logic to introduce new compositional reasoningprinciples. At its core, pcOL reinterprets the rules of Concurrent Separation Logic in a setting where separationmodels probabilistic independence, so as to compositionally describe joint distributions over variables inconcurrent threads. Reasoning about outcomes also proves crucial, as case analysis is often necessary to deriveprecise information about threads that rely on randomized shared state. We demonstrate pcOL on a variety ofexamples, including to prove almost sure termination of unbounded loops.</description>
+      <content:encoded><![CDATA[<p>Although randomization has long been used in distributed computing, formal methods for reasoning aboutprobabilistic concurrent programs have lagged behind. No existing program logics can express specificationsabout the full distributions of outcomes resulting from programs that are both probabilistic and concurrent. To address this, we introduce Probabilistic Concurrent Outcome Logic ( pcOL), which incorporates ideas fromconcurrent and probabilistic separation logics into Outcome Logic to introduce new compositional reasoningprinciples. At its core, pcOL reinterprets the rules of Concurrent Separation Logic in a setting where separationmodels probabilistic independence, so as to compositionally describe joint distributions over variables inconcurrent threads. Reasoning about outcomes also proves crucial, as case analysis is often necessary to deriveprecise information about threads that rely on randomized shared state. We demonstrate pcOL on a variety ofexamples, including to prove almost sure termination of unbounded loops.</p>
+<p><strong>Authors:</strong> Noam Zilberstein, Alexandra Silva, Joseph Tassarotti<br/><strong>Venue:</strong> ACM SIGPLAN Symposium on Principles of Programming Languages (POPL), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
+<p><a href="https://doi.org/10.1145/3776651">DOI 10.1145/3776651</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3776651</prism:doi>
       <sec:venue>ACM SIGPLAN Symposium on Principles of Programming Languages</sec:venue>
       <sec:acronym>POPL</sec:acronym>
       <sec:year>2026</sec:year>
@@ -574,6 +619,27 @@
 <p><strong>Authors:</strong> Parosh Aziz Abdulla, Yu-Fang Chen, Michal Hečko, Lukáš Holík, Ondřej Lengál, Jyun-Ao Lin, Ramanathan S. Thinniyam<br/><strong>Venue:</strong> ACM SIGPLAN Symposium on Principles of Programming Languages (POPL), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
 <p><a href="https://doi.org/10.1145/3776712">DOI 10.1145/3776712</a></p>]]></content:encoded>
       <prism:doi>10.1145/3776712</prism:doi>
+      <sec:venue>ACM SIGPLAN Symposium on Principles of Programming Languages</sec:venue>
+      <sec:acronym>POPL</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Parameterized Infinite-State Reactive Synthesis</title>
+      <link>https://doi.org/10.1145/3776726</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3776726</guid>
+      <pubDate>Thu, 08 Jan 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-01-08</dc:date>
+      <dc:creator>Benedikt Maderbacher</dc:creator>
+      <dc:creator>Roderick Bloem</dc:creator>
+      <category>ACM SIGPLAN Symposium on Principles of Programming Languages</category>
+      <description>We propose a method to synthesize a parameterized infinite-state system that can be instantiated for different parameter values. The specification is given in a parameterized temporal logic that allows for data variables as well as parameters that encode properties of the environment. Our synthesis method runs in a counterexample guided loopconsisting of four steps: (1) we synthesize concrete systems for some small parameter instantiations using existing techniques. (2) We generalize the concrete systems into a parameterized program. (3) We create a proof candidate consisting of an invariant and a ranking function. (4) We check the proof candidate for consistency with the program. If the proof succeeds, the parameterized program is valid. Otherwise, we identify a parameter value for which it fails and add a new concrete instance to step one. To generalize programs and create proof candidates, we use a combination of anti-unification and syntax-guided synthesis to express the differences between the programs as a function of the parameters. We evaluate our approach on new examples and examples from the literature that are manually parameterized.</description>
+      <content:encoded><![CDATA[<p>We propose a method to synthesize a parameterized infinite-state system that can be instantiated for different parameter values. The specification is given in a parameterized temporal logic that allows for data variables as well as parameters that encode properties of the environment. Our synthesis method runs in a counterexample guided loopconsisting of four steps: (1) we synthesize concrete systems for some small parameter instantiations using existing techniques. (2) We generalize the concrete systems into a parameterized program. (3) We create a proof candidate consisting of an invariant and a ranking function. (4) We check the proof candidate for consistency with the program. If the proof succeeds, the parameterized program is valid. Otherwise, we identify a parameter value for which it fails and add a new concrete instance to step one. To generalize programs and create proof candidates, we use a combination of anti-unification and syntax-guided synthesis to express the differences between the programs as a function of the parameters. We evaluate our approach on new examples and examples from the literature that are manually parameterized.</p>
+<p><strong>Authors:</strong> Benedikt Maderbacher, Roderick Bloem<br/><strong>Venue:</strong> ACM SIGPLAN Symposium on Principles of Programming Languages (POPL), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
+<p><a href="https://doi.org/10.1145/3776726">DOI 10.1145/3776726</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3776726</prism:doi>
       <sec:venue>ACM SIGPLAN Symposium on Principles of Programming Languages</sec:venue>
       <sec:acronym>POPL</sec:acronym>
       <sec:year>2026</sec:year>
@@ -696,6 +762,29 @@
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>Network Change Validation with Relational NetKAT</title>
+      <link>https://doi.org/10.1145/3776656</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3776656</guid>
+      <pubDate>Thu, 08 Jan 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-01-08</dc:date>
+      <dc:creator>Han Xu</dc:creator>
+      <dc:creator>Zachary Kincaid</dc:creator>
+      <dc:creator>Ratul Mahajan</dc:creator>
+      <dc:creator>David Walker</dc:creator>
+      <category>ACM SIGPLAN Symposium on Principles of Programming Languages</category>
+      <description>Relational NetKAT (RN) is a new specification language for network change validation. Engineers use RN to specify intended changes by providing a trace relation R, which maps existing packet traces in the pre-change network to intended packet traces in the post-change network. The intended set of traces may then be checked against the actual post-change traces to uncover errors in implementation. Trace relations are constructed compositionally from a language of combinators that include trace insertion, trace deletion, and packet transformation, as well as regular operators for concatenation, union, and iteration of relations. We provide algorithms for converting trace relations into a new form of NetKAT transducer and also for constructing an automaton that recognizes the image of a NetKAT automaton under a NetKAT transducer. These algorithms, together with existing decision procedures for NetKAT automaton equivalence, suﬃce for validating network changes. We provide a denotational semantics for our specification language, prove our compilation algorithms correct, implement a tool for network change validation, and evaluate it on a set of benchmarks drawn from a production network and Amazon’s Batfish toolkit.</description>
+      <content:encoded><![CDATA[<p>Relational NetKAT (RN) is a new specification language for network change validation. Engineers use RN to specify intended changes by providing a trace relation R, which maps existing packet traces in the pre-change network to intended packet traces in the post-change network. The intended set of traces may then be checked against the actual post-change traces to uncover errors in implementation. Trace relations are constructed compositionally from a language of combinators that include trace insertion, trace deletion, and packet transformation, as well as regular operators for concatenation, union, and iteration of relations. We provide algorithms for converting trace relations into a new form of NetKAT transducer and also for constructing an automaton that recognizes the image of a NetKAT automaton under a NetKAT transducer. These algorithms, together with existing decision procedures for NetKAT automaton equivalence, suﬃce for validating network changes. We provide a denotational semantics for our specification language, prove our compilation algorithms correct, implement a tool for network change validation, and evaluate it on a set of benchmarks drawn from a production network and Amazon’s Batfish toolkit.</p>
+<p><strong>Authors:</strong> Han Xu, Zachary Kincaid, Ratul Mahajan, David Walker<br/><strong>Venue:</strong> ACM SIGPLAN Symposium on Principles of Programming Languages (POPL), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
+<p><a href="https://doi.org/10.1145/3776656">DOI 10.1145/3776656</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3776656</prism:doi>
+      <sec:venue>ACM SIGPLAN Symposium on Principles of Programming Languages</sec:venue>
+      <sec:acronym>POPL</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>Miri: Practical Undefined Behavior Detection for Rust</title>
       <link>https://doi.org/10.1145/3776690</link>
       <guid isPermaLink="true">https://doi.org/10.1145/3776690</guid>
@@ -736,6 +825,26 @@
 <p><strong>Authors:</strong> Xu Xue, Chen Cui, Shengyi Jiang, Bruno C. d. S. Oliveira<br/><strong>Venue:</strong> ACM SIGPLAN Symposium on Principles of Programming Languages (POPL), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
 <p><a href="https://doi.org/10.1145/3776653">DOI 10.1145/3776653</a></p>]]></content:encoded>
       <prism:doi>10.1145/3776653</prism:doi>
+      <sec:venue>ACM SIGPLAN Symposium on Principles of Programming Languages</sec:venue>
+      <sec:acronym>POPL</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Let Generalization, Polymorphic Recursion, and Variable Minimization in Boolean-Kinded Type Systems</title>
+      <link>https://doi.org/10.1145/3776644</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3776644</guid>
+      <pubDate>Thu, 08 Jan 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-01-08</dc:date>
+      <dc:creator>Joseph A. Zullo</dc:creator>
+      <category>ACM SIGPLAN Symposium on Principles of Programming Languages</category>
+      <description>Recent research has demonstrated the effectiveness of extending the Hindley-Milner (HM) type system with Boolean kinds to support type inference for a wide variety of features. However, the means to support classic type system provisions such as local let generalization and polymorphic recursion is either limited or unknown for such extensions. This paper contributes procedures for equational generalization and semiunification in arbitrary Boolean rings, enabling let generalization and polymorphic recursion in Boolean-kinded type inference. Additionally, methods to minimize the number of bound Boolean type variables are developed to keep types small in these systems. Boolean-kinded HM extensions are exemplified with nullable reference types, and how to use the developed procedures to support let generalization and polymorphic recursion is outlined.</description>
+      <content:encoded><![CDATA[<p>Recent research has demonstrated the effectiveness of extending the Hindley-Milner (HM) type system with Boolean kinds to support type inference for a wide variety of features. However, the means to support classic type system provisions such as local let generalization and polymorphic recursion is either limited or unknown for such extensions. This paper contributes procedures for equational generalization and semiunification in arbitrary Boolean rings, enabling let generalization and polymorphic recursion in Boolean-kinded type inference. Additionally, methods to minimize the number of bound Boolean type variables are developed to keep types small in these systems. Boolean-kinded HM extensions are exemplified with nullable reference types, and how to use the developed procedures to support let generalization and polymorphic recursion is outlined.</p>
+<p><strong>Authors:</strong> Joseph A. Zullo<br/><strong>Venue:</strong> ACM SIGPLAN Symposium on Principles of Programming Languages (POPL), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
+<p><a href="https://doi.org/10.1145/3776644">DOI 10.1145/3776644</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3776644</prism:doi>
       <sec:venue>ACM SIGPLAN Symposium on Principles of Programming Languages</sec:venue>
       <sec:acronym>POPL</sec:acronym>
       <sec:year>2026</sec:year>
@@ -1007,6 +1116,30 @@
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>Foundational Multi-Modal Program Verifiers</title>
+      <link>https://doi.org/10.1145/3776719</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3776719</guid>
+      <pubDate>Thu, 08 Jan 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-01-08</dc:date>
+      <dc:creator>Vladimir Gladshtein</dc:creator>
+      <dc:creator>George Pîrlea</dc:creator>
+      <dc:creator>Qiyuan Zhao</dc:creator>
+      <dc:creator>Vitaly Kurin</dc:creator>
+      <dc:creator>Ilya Sergey</dc:creator>
+      <category>ACM SIGPLAN Symposium on Principles of Programming Languages</category>
+      <description>Multi-modal program verification is a process of validating code against its specification using both dynamic and symbolic techniques, and proving its correctness by a combination of automated and interactive machine-assisted tools. In order to be trustworthy, such verification tools must themselves come with formal soundness proofs, establishing that any program verified in them against a certain specification does not violate the specification’s statement when executed. Verification tools that are proven sound in a general-purpose proof assistant with a small trusted core are commonly referred to as foundational. We present a framework that facilitates and streamlines construction of program verifiers that are both foundational and multi-modal. Our approach adopts the well-known idea of monadic shallow embedding of an executable program semantics into the programming language of a theorem prover based on higher-order logic, in our case, the Lean proof assistant. We provide a library of monad transformers for such semantics, encoding a variety of computational effects, including state, divergence, exceptions, and non-determinism. The key theoretical innovation of our work are monad transformer algebras that enable automated derivation of the respective sound verification condition generators. We show that proofs of the resulting verification conditions enjoy automation using off-the-shelf SMT solvers and allow for an interactive proof mode when automation fails. To demonstrate versatility of our framework, we instantiated it to embed two foundational multi-modal verifiers into Lean for reasoning about (1) distributed protocol safety and (2) Dafny-style specifications of imperative programs, and used them to mechanically verify a number of non-trivial case studies.</description>
+      <content:encoded><![CDATA[<p>Multi-modal program verification is a process of validating code against its specification using both dynamic and symbolic techniques, and proving its correctness by a combination of automated and interactive machine-assisted tools. In order to be trustworthy, such verification tools must themselves come with formal soundness proofs, establishing that any program verified in them against a certain specification does not violate the specification’s statement when executed. Verification tools that are proven sound in a general-purpose proof assistant with a small trusted core are commonly referred to as foundational. We present a framework that facilitates and streamlines construction of program verifiers that are both foundational and multi-modal. Our approach adopts the well-known idea of monadic shallow embedding of an executable program semantics into the programming language of a theorem prover based on higher-order logic, in our case, the Lean proof assistant. We provide a library of monad transformers for such semantics, encoding a variety of computational effects, including state, divergence, exceptions, and non-determinism. The key theoretical innovation of our work are monad transformer algebras that enable automated derivation of the respective sound verification condition generators. We show that proofs of the resulting verification conditions enjoy automation using off-the-shelf SMT solvers and allow for an interactive proof mode when automation fails. To demonstrate versatility of our framework, we instantiated it to embed two foundational multi-modal verifiers into Lean for reasoning about (1) distributed protocol safety and (2) Dafny-style specifications of imperative programs, and used them to mechanically verify a number of non-trivial case studies.</p>
+<p><strong>Authors:</strong> Vladimir Gladshtein, George Pîrlea, Qiyuan Zhao, Vitaly Kurin, Ilya Sergey<br/><strong>Venue:</strong> ACM SIGPLAN Symposium on Principles of Programming Languages (POPL), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
+<p><a href="https://doi.org/10.1145/3776719">DOI 10.1145/3776719</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3776719</prism:doi>
+      <sec:venue>ACM SIGPLAN Symposium on Principles of Programming Languages</sec:venue>
+      <sec:acronym>POPL</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>Formal Verification for JavaScript Regular Expressions: A Proven Mechanized Semantics and Its Applications</title>
       <link>https://doi.org/10.1145/3776710</link>
       <guid isPermaLink="true">https://doi.org/10.1145/3776710</guid>
@@ -1021,6 +1154,29 @@
 <p><strong>Authors:</strong> Aurèle Barrière, Victor Deng, Clément Pit-Claudel<br/><strong>Venue:</strong> ACM SIGPLAN Symposium on Principles of Programming Languages (POPL), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
 <p><a href="https://doi.org/10.1145/3776710">DOI 10.1145/3776710</a></p>]]></content:encoded>
       <prism:doi>10.1145/3776710</prism:doi>
+      <sec:venue>ACM SIGPLAN Symposium on Principles of Programming Languages</sec:venue>
+      <sec:acronym>POPL</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Extensible Data Types with Ad-Hoc Polymorphism</title>
+      <link>https://doi.org/10.1145/3776662</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3776662</guid>
+      <pubDate>Thu, 08 Jan 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-01-08</dc:date>
+      <dc:creator>Matthew Toohey</dc:creator>
+      <dc:creator>Yanning Chen</dc:creator>
+      <dc:creator>Ara Jamalzadeh</dc:creator>
+      <dc:creator>Ningning Xie</dc:creator>
+      <category>ACM SIGPLAN Symposium on Principles of Programming Languages</category>
+      <description>This paper proposes a novel language design that combines extensible data types, implemented through row types and row polymorphism, with ad-hoc polymorphism, implemented through type classes. Our design introduces several new constructs and constraints useful for generic operations over rows. We formalize our design in a source calculus λ ρ ⇒, which elaborates into a target calculus F ω ⊗⊕. We prove that the target calculus is type-safe and that the elaboration is sound, thus establishing the soundness of λ ρ ⇒. All proofs are mechanized in the Lean 4 proof assistant. Furthermore, we evaluate our type system using the Brown Benchmark for Table Types, demonstrating the utility of extensible rows with type classes for table types.</description>
+      <content:encoded><![CDATA[<p>This paper proposes a novel language design that combines extensible data types, implemented through row types and row polymorphism, with ad-hoc polymorphism, implemented through type classes. Our design introduces several new constructs and constraints useful for generic operations over rows. We formalize our design in a source calculus λ ρ ⇒, which elaborates into a target calculus F ω ⊗⊕. We prove that the target calculus is type-safe and that the elaboration is sound, thus establishing the soundness of λ ρ ⇒. All proofs are mechanized in the Lean 4 proof assistant. Furthermore, we evaluate our type system using the Brown Benchmark for Table Types, demonstrating the utility of extensible rows with type classes for table types.</p>
+<p><strong>Authors:</strong> Matthew Toohey, Yanning Chen, Ara Jamalzadeh, Ningning Xie<br/><strong>Venue:</strong> ACM SIGPLAN Symposium on Principles of Programming Languages (POPL), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
+<p><a href="https://doi.org/10.1145/3776662">DOI 10.1145/3776662</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3776662</prism:doi>
       <sec:venue>ACM SIGPLAN Symposium on Principles of Programming Languages</sec:venue>
       <sec:acronym>POPL</sec:acronym>
       <sec:year>2026</sec:year>
@@ -1202,162 +1358,6 @@
 <p><strong>Authors:</strong> Arthur Azevedo de Amorim, Amal Ahmed, Marco Gaboardi<br/><strong>Venue:</strong> ACM SIGPLAN Symposium on Principles of Programming Languages (POPL), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
 <p><a href="https://doi.org/10.1145/3776730">DOI 10.1145/3776730</a></p>]]></content:encoded>
       <prism:doi>10.1145/3776730</prism:doi>
-      <sec:venue>ACM SIGPLAN Symposium on Principles of Programming Languages</sec:venue>
-      <sec:acronym>POPL</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Counting and Sampling Traces in Regular Languages</title>
-      <link>https://doi.org/10.1145/3776723</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3776723</guid>
-      <pubDate>Thu, 08 Jan 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-01-08</dc:date>
-      <dc:creator>Alexis de Colnet</dc:creator>
-      <dc:creator>Kuldeep S. Meel</dc:creator>
-      <dc:creator>Umang Mathur</dc:creator>
-      <category>ACM SIGPLAN Symposium on Principles of Programming Languages</category>
-      <description>In this work, we study the fundamental problems of counting and sampling traces that a regular language touches. Formally, one fixes the alphabet Σ and an independence relation 𝕀 ⊆ Σ × Σ. The computational problems we address take as input a regular language L over Σ, presented as a finite automaton with m states, together with a natural number n (presented in unary). For the counting problem, the output is the number of Mazurkiewicz traces (induced by 𝕀) that intersect the n th slice L n = L ∩ Σ n, i.e., traces that have at least one linearization in L n. For the sampling problem, the output is a trace drawn from a distribution that is approximately uniform over all such traces. These problems are motivated by applications such as bounded model checking based on partial-order reduction, where an a priori estimate of the size of the state space can significantly improve usability, as well as testing approaches for concurrent programs that use partial-order-aware random sampling, where uniform exploration is desirable for effective bug detection. We first show that the counting problem is #P-hard even when the automaton accepting the language L is deterministic, which is in sharp contrast to the corresponding problem for counting the words of a DFA, which is solvable in polynomial time. We then show that the counting problem remains in the class #P for both NFAs and DFAs, independent of whether L is trace-closed. Finally, our main contributions are a fully polynomial-time randomized approximation scheme (FPRAS) that, with high probability, estimates the desired count within a specified accuracy parameter, and a fully polynomial-time almost uniform sampler (FPAUS) that generates traces while ensuring that the distribution induced on them is approximately uniform with high probability.</description>
-      <content:encoded><![CDATA[<p>In this work, we study the fundamental problems of counting and sampling traces that a regular language touches. Formally, one fixes the alphabet Σ and an independence relation 𝕀 ⊆ Σ × Σ. The computational problems we address take as input a regular language L over Σ, presented as a finite automaton with m states, together with a natural number n (presented in unary). For the counting problem, the output is the number of Mazurkiewicz traces (induced by 𝕀) that intersect the n th slice L n = L ∩ Σ n, i.e., traces that have at least one linearization in L n. For the sampling problem, the output is a trace drawn from a distribution that is approximately uniform over all such traces. These problems are motivated by applications such as bounded model checking based on partial-order reduction, where an a priori estimate of the size of the state space can significantly improve usability, as well as testing approaches for concurrent programs that use partial-order-aware random sampling, where uniform exploration is desirable for effective bug detection. We first show that the counting problem is #P-hard even when the automaton accepting the language L is deterministic, which is in sharp contrast to the corresponding problem for counting the words of a DFA, which is solvable in polynomial time. We then show that the counting problem remains in the class #P for both NFAs and DFAs, independent of whether L is trace-closed. Finally, our main contributions are a fully polynomial-time randomized approximation scheme (FPRAS) that, with high probability, estimates the desired count within a specified accuracy parameter, and a fully polynomial-time almost uniform sampler (FPAUS) that generates traces while ensuring that the distribution induced on them is approximately uniform with high probability.</p>
-<p><strong>Authors:</strong> Alexis de Colnet, Kuldeep S. Meel, Umang Mathur<br/><strong>Venue:</strong> ACM SIGPLAN Symposium on Principles of Programming Languages (POPL), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
-<p><a href="https://doi.org/10.1145/3776723">DOI 10.1145/3776723</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3776723</prism:doi>
-      <sec:venue>ACM SIGPLAN Symposium on Principles of Programming Languages</sec:venue>
-      <sec:acronym>POPL</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Context-Free-Language Reachability for Almost-Commuting Transition Systems</title>
-      <link>https://doi.org/10.1145/3776686</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3776686</guid>
-      <pubDate>Thu, 08 Jan 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-01-08</dc:date>
-      <dc:creator>Nikhil Pimpalkhare</dc:creator>
-      <dc:creator>Zachary Kincaid</dc:creator>
-      <dc:creator>Thomas Reps</dc:creator>
-      <category>ACM SIGPLAN Symposium on Principles of Programming Languages</category>
-      <description>We extend the scope of context-free-language (CFL) reachability to a new class of infinite-state systems. Parikh's Theorem is a useful tool for solving CFL-reachability problems for transition systems that consist of commuting transition relations. It implies that the image of a context-free language under a homomorphism into a commutative monoid is semi-linear, and that there is a linear-time algorithm for constructing a Presburger arithmetic formula that represents it. However, for many transition systems of interest, transitions do not commute. In this paper, we introduce almost-commuting transition systems, which pair finite-state control with commutative components, but which are in general not commutative. We extend Parikh's theorem to show that the image of a context-free language under a homomorphism into an almost-commuting monoid is semi-linear and that there is a polynomial-time algorithm for constructing a Presburger arithmetic formula that represents it. This result yields a general framework for solving CFL-reachability problems over almost commuting transition systems. We describe several examples of systems within this class. Finally, we examine closure properties of almost-commuting monoids that can be used to modularly compose almost-commuting transition systems while remaining in the class.</description>
-      <content:encoded><![CDATA[<p>We extend the scope of context-free-language (CFL) reachability to a new class of infinite-state systems. Parikh's Theorem is a useful tool for solving CFL-reachability problems for transition systems that consist of commuting transition relations. It implies that the image of a context-free language under a homomorphism into a commutative monoid is semi-linear, and that there is a linear-time algorithm for constructing a Presburger arithmetic formula that represents it. However, for many transition systems of interest, transitions do not commute. In this paper, we introduce almost-commuting transition systems, which pair finite-state control with commutative components, but which are in general not commutative. We extend Parikh's theorem to show that the image of a context-free language under a homomorphism into an almost-commuting monoid is semi-linear and that there is a polynomial-time algorithm for constructing a Presburger arithmetic formula that represents it. This result yields a general framework for solving CFL-reachability problems over almost commuting transition systems. We describe several examples of systems within this class. Finally, we examine closure properties of almost-commuting monoids that can be used to modularly compose almost-commuting transition systems while remaining in the class.</p>
-<p><strong>Authors:</strong> Nikhil Pimpalkhare, Zachary Kincaid, Thomas Reps<br/><strong>Venue:</strong> ACM SIGPLAN Symposium on Principles of Programming Languages (POPL), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
-<p><a href="https://doi.org/10.1145/3776686">DOI 10.1145/3776686</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3776686</prism:doi>
-      <sec:venue>ACM SIGPLAN Symposium on Principles of Programming Languages</sec:venue>
-      <sec:acronym>POPL</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Consistent Updates for Scalable Microservices</title>
-      <link>https://doi.org/10.1145/3776700</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3776700</guid>
-      <pubDate>Thu, 08 Jan 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-01-08</dc:date>
-      <dc:creator>Devora Chait-Roth</dc:creator>
-      <dc:creator>Kedar S. Namjoshi</dc:creator>
-      <dc:creator>Thomas Wies</dc:creator>
-      <category>ACM SIGPLAN Symposium on Principles of Programming Languages</category>
-      <description>Online services are commonly implemented with a scalable microservice architecture, where isomorphic workers process client requests, recording persistent state in a backend data store. To maintain service, modifications to service functionality must be made on the fly - i.e., as the service continues to process client requests - but doing so is challenging. The central difficulty is that of avoiding inconsistencies from mixed-mode operation, caused by workers of current and new versions interacting via the data store. Some update methods avoid mixed-mode altogether, but only at the cost of substantial inefficiency - by doubling resources (memory and compute), or by halving throughput. The alternative is an uncontrolled “rolling” update, which runs the risk of serious service failures arising from inconsistent mixed-mode behavior. Ideally, it should appear to every client that a service update takes effect atomically; this ensures that a client is not exposed to inconsistent mixed-mode behavior. In this paper, we introduce a framework that formalizes this intuition and develop foundational theory for reasoning about update consistency. We apply this theory to derive the first algorithms that guarantee consistency for mixed-mode updates. The algorithms rely on semantic properties of service actions, such as commutativity. We show that this is unavoidable, by proving that any semantically oblivious mixed-mode update method must allow inconsistencies.</description>
-      <content:encoded><![CDATA[<p>Online services are commonly implemented with a scalable microservice architecture, where isomorphic workers process client requests, recording persistent state in a backend data store. To maintain service, modifications to service functionality must be made on the fly - i.e., as the service continues to process client requests - but doing so is challenging. The central difficulty is that of avoiding inconsistencies from mixed-mode operation, caused by workers of current and new versions interacting via the data store. Some update methods avoid mixed-mode altogether, but only at the cost of substantial inefficiency - by doubling resources (memory and compute), or by halving throughput. The alternative is an uncontrolled “rolling” update, which runs the risk of serious service failures arising from inconsistent mixed-mode behavior. Ideally, it should appear to every client that a service update takes effect atomically; this ensures that a client is not exposed to inconsistent mixed-mode behavior. In this paper, we introduce a framework that formalizes this intuition and develop foundational theory for reasoning about update consistency. We apply this theory to derive the first algorithms that guarantee consistency for mixed-mode updates. The algorithms rely on semantic properties of service actions, such as commutativity. We show that this is unavoidable, by proving that any semantically oblivious mixed-mode update method must allow inconsistencies.</p>
-<p><strong>Authors:</strong> Devora Chait-Roth, Kedar S. Namjoshi, Thomas Wies<br/><strong>Venue:</strong> ACM SIGPLAN Symposium on Principles of Programming Languages (POPL), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
-<p><a href="https://doi.org/10.1145/3776700">DOI 10.1145/3776700</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3776700</prism:doi>
-      <sec:venue>ACM SIGPLAN Symposium on Principles of Programming Languages</sec:venue>
-      <sec:acronym>POPL</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Compiling to Linear Neurons</title>
-      <link>https://doi.org/10.1145/3776677</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3776677</guid>
-      <pubDate>Thu, 08 Jan 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-01-08</dc:date>
-      <dc:creator>Joey Velez-Ginorio</dc:creator>
-      <dc:creator>Nada Amin</dc:creator>
-      <dc:creator>Konrad Kording</dc:creator>
-      <dc:creator>Steve Zdancewic</dc:creator>
-      <category>ACM SIGPLAN Symposium on Principles of Programming Languages</category>
-      <description>We don’t program neural networks directly. Instead, we rely on an indirect style where learning algorithms, like gradient descent, determine a neural network’s function by learning from data. This indirect style is often a virtue; it empowers us to solve problems that were previously impossible. But it lacks discrete structure. We can’t compile most algorithms into a neural network—even if these algorithms could help the network learn. This limitation occurs because discrete algorithms are not obviously differentiable, making them incompatible with the gradient-based learning algorithms that determine a neural network’s function. To address this, we introduce Cajal ( ⊸, 𝟚): a typed, higher-order and linear programming language intended to be a minimal vehicle for exploring a direct style of programming neural networks. We prove Cajal ( ⊸, 𝟚) programs compile to linear neurons, allowing discrete algorithms to be expressed in a differentiable form compatible with gradient-based learning. With our implementation of Cajal ( ⊸, 𝟚), we conduct several experiments where we link these linear neurons against other neural networks to determine part of their function prior to learning. Linking with these neurons allows networks to learn faster, with greater data-efficiency, and in a way that’s easier to debug. A key lesson is that linear programming languages provide a path towards directly programming neural networks, enabling a rich interplay between learning and the discrete structures of ordinary programming.</description>
-      <content:encoded><![CDATA[<p>We don’t program neural networks directly. Instead, we rely on an indirect style where learning algorithms, like gradient descent, determine a neural network’s function by learning from data. This indirect style is often a virtue; it empowers us to solve problems that were previously impossible. But it lacks discrete structure. We can’t compile most algorithms into a neural network—even if these algorithms could help the network learn. This limitation occurs because discrete algorithms are not obviously differentiable, making them incompatible with the gradient-based learning algorithms that determine a neural network’s function. To address this, we introduce Cajal ( ⊸, 𝟚): a typed, higher-order and linear programming language intended to be a minimal vehicle for exploring a direct style of programming neural networks. We prove Cajal ( ⊸, 𝟚) programs compile to linear neurons, allowing discrete algorithms to be expressed in a differentiable form compatible with gradient-based learning. With our implementation of Cajal ( ⊸, 𝟚), we conduct several experiments where we link these linear neurons against other neural networks to determine part of their function prior to learning. Linking with these neurons allows networks to learn faster, with greater data-efficiency, and in a way that’s easier to debug. A key lesson is that linear programming languages provide a path towards directly programming neural networks, enabling a rich interplay between learning and the discrete structures of ordinary programming.</p>
-<p><strong>Authors:</strong> Joey Velez-Ginorio, Nada Amin, Konrad Kording, Steve Zdancewic<br/><strong>Venue:</strong> ACM SIGPLAN Symposium on Principles of Programming Languages (POPL), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
-<p><a href="https://doi.org/10.1145/3776677">DOI 10.1145/3776677</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3776677</prism:doi>
-      <sec:venue>ACM SIGPLAN Symposium on Principles of Programming Languages</sec:venue>
-      <sec:acronym>POPL</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Coco: Corecursion with Compositional Heterogeneous Productivity</title>
-      <link>https://doi.org/10.1145/3776733</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3776733</guid>
-      <pubDate>Thu, 08 Jan 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-01-08</dc:date>
-      <dc:creator>Jaewoo Kim</dc:creator>
-      <dc:creator>Yeonwoo Nam</dc:creator>
-      <dc:creator>Chung-Kil Hur</dc:creator>
-      <category>ACM SIGPLAN Symposium on Principles of Programming Languages</category>
-      <description>Contemporary proof assistants impose restrictive syntactic guardedness conditions that reject many valid corecursive definitions. Existing approaches to overcome these restrictions present a fundamental trade-off between coverage and automation. We present Compositional Heterogeneous Productivity (CHP), a theoretical framework that unifies high automation with extensive coverage for corecursive definitions. CHP introduces heterogeneous productivity applicable to functions with diverse domain and codomain types, including non-coinductive types. Its key innovation is compositionality: the productivity of composite functions is systematically computed from their components, enabling modular reasoning about complex corecursive patterns. Building on CHP, we develop Coco, a corecursion library for Rocq that provides extensive automation for productivity computation and fixed-point generation.</description>
-      <content:encoded><![CDATA[<p>Contemporary proof assistants impose restrictive syntactic guardedness conditions that reject many valid corecursive definitions. Existing approaches to overcome these restrictions present a fundamental trade-off between coverage and automation. We present Compositional Heterogeneous Productivity (CHP), a theoretical framework that unifies high automation with extensive coverage for corecursive definitions. CHP introduces heterogeneous productivity applicable to functions with diverse domain and codomain types, including non-coinductive types. Its key innovation is compositionality: the productivity of composite functions is systematically computed from their components, enabling modular reasoning about complex corecursive patterns. Building on CHP, we develop Coco, a corecursion library for Rocq that provides extensive automation for productivity computation and fixed-point generation.</p>
-<p><strong>Authors:</strong> Jaewoo Kim, Yeonwoo Nam, Chung-Kil Hur<br/><strong>Venue:</strong> ACM SIGPLAN Symposium on Principles of Programming Languages (POPL), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
-<p><a href="https://doi.org/10.1145/3776733">DOI 10.1145/3776733</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3776733</prism:doi>
-      <sec:venue>ACM SIGPLAN Symposium on Principles of Programming Languages</sec:venue>
-      <sec:acronym>POPL</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Classical Notions of Computation and the Hasegawa-Thielecke Theorem</title>
-      <link>https://doi.org/10.1145/3776715</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3776715</guid>
-      <pubDate>Thu, 08 Jan 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-01-08</dc:date>
-      <dc:creator>Éléonore Mangel</dc:creator>
-      <dc:creator>Paul-André Melliès</dc:creator>
-      <dc:creator>Guillaume Munch-Maccagnoni</dc:creator>
-      <category>ACM SIGPLAN Symposium on Principles of Programming Languages</category>
-      <description>In the spirit of the Curry-Howard correspondence between proofs and programs, we define and study a syntax and semantics for classical logic equipped with a computationally involutive negation, using a polarised effect calculus, the linear classical L -calculus. A main challenge in designing a denotational semantics for the calculus is to accommodate both call-by-value and call-by-name evaluation strategies, which leads to a failure of associativity of composition. In order to tackle this issue, we define a notion of adjunction between graph morphisms on non-associative categories, which we use to formulate polarized and non-associative notions of symmetric monoidal closed duploid and of dialogue duploid. We show that they provide a direct style counterpart to adjunction models: linear effect adjunctions for the (linear) call-by-push-value calculus and dialogue chiralities for linear continuations, respectively. In particular, we show that the syntax of the linear classical L -calculus can be interpreted in any dialogue duploid, and that it defines in fact a syntactic dialogue duploid. As an application, we establish, by semantic as well as syntactic means, the Hasegawa-Thielecke theorem, which states that the notions of central map and of thunkable map coincide in any dialogue duploid (in particular, for any double negation monad on a symmetric monoidal category).</description>
-      <content:encoded><![CDATA[<p>In the spirit of the Curry-Howard correspondence between proofs and programs, we define and study a syntax and semantics for classical logic equipped with a computationally involutive negation, using a polarised effect calculus, the linear classical L -calculus. A main challenge in designing a denotational semantics for the calculus is to accommodate both call-by-value and call-by-name evaluation strategies, which leads to a failure of associativity of composition. In order to tackle this issue, we define a notion of adjunction between graph morphisms on non-associative categories, which we use to formulate polarized and non-associative notions of symmetric monoidal closed duploid and of dialogue duploid. We show that they provide a direct style counterpart to adjunction models: linear effect adjunctions for the (linear) call-by-push-value calculus and dialogue chiralities for linear continuations, respectively. In particular, we show that the syntax of the linear classical L -calculus can be interpreted in any dialogue duploid, and that it defines in fact a syntactic dialogue duploid. As an application, we establish, by semantic as well as syntactic means, the Hasegawa-Thielecke theorem, which states that the notions of central map and of thunkable map coincide in any dialogue duploid (in particular, for any double negation monad on a symmetric monoidal category).</p>
-<p><strong>Authors:</strong> Éléonore Mangel, Paul-André Melliès, Guillaume Munch-Maccagnoni<br/><strong>Venue:</strong> ACM SIGPLAN Symposium on Principles of Programming Languages (POPL), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
-<p><a href="https://doi.org/10.1145/3776715">DOI 10.1145/3776715</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3776715</prism:doi>
-      <sec:venue>ACM SIGPLAN Symposium on Principles of Programming Languages</sec:venue>
-      <sec:acronym>POPL</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>ChopChop: A Programmable Framework for Semantically Constraining the Output of Language Models</title>
-      <link>https://doi.org/10.1145/3776708</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3776708</guid>
-      <pubDate>Thu, 08 Jan 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-01-08</dc:date>
-      <dc:creator>Shaan Nagy</dc:creator>
-      <dc:creator>Timothy Zhou</dc:creator>
-      <dc:creator>Nadia Polikarpova</dc:creator>
-      <dc:creator>Loris D'Antoni</dc:creator>
-      <category>ACM SIGPLAN Symposium on Principles of Programming Languages</category>
-      <description>Language models (LMs) can generate code but cannot guarantee its correctness—often producing outputs that violate type safety, program invariants, or other semantic properties. Constrained decoding offers a solution by restricting generation to only produce programs that satisfy user-defined properties. However, existing methods are either limited to syntactic constraints or rely on brittle, ad hoc encodings of semantic properties over token sequences rather than program structure. We present ChopChop, the first programmable framework for constraining the output of LMs with respect to semantic properties. ChopChop introduces a principled way to construct constrained decoders based on analyzing the space of programs a prefix represents. It formulates this analysis as a realizability problem which is solved via coinduction, connecting token-level generation with structural reasoning over programs. We demonstrate ChopChop ’s generality by using it to enforce (1) equivalence to a reference program and (2) type safety. Across a range of models and tasks, ChopChop improves success rates while maintaining practical decoding latency.</description>
-      <content:encoded><![CDATA[<p>Language models (LMs) can generate code but cannot guarantee its correctness—often producing outputs that violate type safety, program invariants, or other semantic properties. Constrained decoding offers a solution by restricting generation to only produce programs that satisfy user-defined properties. However, existing methods are either limited to syntactic constraints or rely on brittle, ad hoc encodings of semantic properties over token sequences rather than program structure. We present ChopChop, the first programmable framework for constraining the output of LMs with respect to semantic properties. ChopChop introduces a principled way to construct constrained decoders based on analyzing the space of programs a prefix represents. It formulates this analysis as a realizability problem which is solved via coinduction, connecting token-level generation with structural reasoning over programs. We demonstrate ChopChop ’s generality by using it to enforce (1) equivalence to a reference program and (2) type safety. Across a range of models and tasks, ChopChop improves success rates while maintaining practical decoding latency.</p>
-<p><strong>Authors:</strong> Shaan Nagy, Timothy Zhou, Nadia Polikarpova, Loris D'Antoni<br/><strong>Venue:</strong> ACM SIGPLAN Symposium on Principles of Programming Languages (POPL), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
-<p><a href="https://doi.org/10.1145/3776708">DOI 10.1145/3776708</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3776708</prism:doi>
       <sec:venue>ACM SIGPLAN Symposium on Principles of Programming Languages</sec:venue>
       <sec:acronym>POPL</sec:acronym>
       <sec:year>2026</sec:year>

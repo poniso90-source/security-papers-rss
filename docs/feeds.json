@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-24T17:05:38Z",
-  "base_url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/",
-  "main_feed": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/main.xml",
-  "opml": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds.opml",
+  "generated_at": "2026-12-25T10:44:32Z",
+  "base_url": "https://poniso90-source.github.io/security-papers-rss/",
+  "main_feed": "https://poniso90-source.github.io/security-papers-rss/feeds/main.xml",
+  "opml": "https://poniso90-source.github.io/security-papers-rss/feeds.opml",
   "feeds": [
     {
       "id": "main",
       "name": "All venues — comprehensive feed",
       "acronym": "ALL",
       "kind": "main",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/main.xml",
-      "paper_count": 39498,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/main.xml",
+      "paper_count": 54229,
       "cap": 300
     },
     {
@@ -18,8 +18,8 @@
       "name": "IEEE Symposium on Security and Privacy",
       "acronym": "IEEE S&P",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/sp.xml",
-      "paper_count": 1364,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/sp.xml",
+      "paper_count": 1931,
       "cap": 60
     },
     {
@@ -27,8 +27,8 @@
       "name": "USENIX Security Symposium",
       "acronym": "USENIX Security",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/usenix-security.xml",
-      "paper_count": 2347,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/usenix-security.xml",
+      "paper_count": 2580,
       "cap": 60
     },
     {
@@ -36,8 +36,8 @@
       "name": "ACM Conference on Computer and Communications Security",
       "acronym": "ACM CCS",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/ccs.xml",
-      "paper_count": 2443,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/ccs.xml",
+      "paper_count": 3464,
       "cap": 60
     },
     {
@@ -45,7 +45,7 @@
       "name": "Network and Distributed System Security Symposium",
       "acronym": "NDSS",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/ndss.xml",
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/ndss.xml",
       "paper_count": 974,
       "cap": 60
     },
@@ -54,8 +54,8 @@
       "name": "ACM Asia Conference on Computer and Communications Security",
       "acronym": "AsiaCCS",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/asiaccs.xml",
-      "paper_count": 1081,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/asiaccs.xml",
+      "paper_count": 1409,
       "cap": 60
     },
     {
@@ -63,8 +63,8 @@
       "name": "European Symposium on Research in Computer Security",
       "acronym": "ESORICS",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/esorics.xml",
-      "paper_count": 859,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/esorics.xml",
+      "paper_count": 1199,
       "cap": 60
     },
     {
@@ -72,8 +72,8 @@
       "name": "ACM Conference on Data and Application Security and Privacy",
       "acronym": "CODASPY",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/codaspy.xml",
-      "paper_count": 535,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/codaspy.xml",
+      "paper_count": 686,
       "cap": 60
     },
     {
@@ -81,8 +81,8 @@
       "name": "Annual Computer Security Applications Conference",
       "acronym": "ACSAC",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/acsac.xml",
-      "paper_count": 768,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/acsac.xml",
+      "paper_count": 1065,
       "cap": 60
     },
     {
@@ -90,8 +90,8 @@
       "name": "International Symposium on Research in Attacks, Intrusions and Defenses",
       "acronym": "RAID",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/raid.xml",
-      "paper_count": 233,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/raid.xml",
+      "paper_count": 255,
       "cap": 60
     },
     {
@@ -99,8 +99,8 @@
       "name": "Privacy Enhancing Technologies Symposium",
       "acronym": "PETS",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/pets.xml",
-      "paper_count": 944,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/pets.xml",
+      "paper_count": 1062,
       "cap": 60
     },
     {
@@ -108,8 +108,8 @@
       "name": "IEEE European Symposium on Security and Privacy",
       "acronym": "EuroS&P",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/eurosp.xml",
-      "paper_count": 1096,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/eurosp.xml",
+      "paper_count": 1172,
       "cap": 60
     },
     {
@@ -117,8 +117,8 @@
       "name": "Conference on Detection of Intrusions and Malware, and Vulnerability Assessment",
       "acronym": "DIMVA",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/dimva.xml",
-      "paper_count": 221,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/dimva.xml",
+      "paper_count": 297,
       "cap": 60
     },
     {
@@ -126,7 +126,7 @@
       "name": "Symposium on Usable Privacy and Security",
       "acronym": "SOUPS",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/soups.xml",
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/soups.xml",
       "paper_count": 100,
       "cap": 60
     },
@@ -135,8 +135,8 @@
       "name": "ACM Symposium on Access Control Models and Technologies",
       "acronym": "SACMAT",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/sacmat.xml",
-      "paper_count": 311,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/sacmat.xml",
+      "paper_count": 520,
       "cap": 60
     },
     {
@@ -144,8 +144,8 @@
       "name": "ACM Conference on Security and Privacy in Wireless and Mobile Networks",
       "acronym": "WiSec",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/wisec.xml",
-      "paper_count": 565,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/wisec.xml",
+      "paper_count": 724,
       "cap": 60
     },
     {
@@ -153,8 +153,8 @@
       "name": "International Conference on Security and Privacy in Communication Networks",
       "acronym": "SecureComm",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/securecomm.xml",
-      "paper_count": 821,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/securecomm.xml",
+      "paper_count": 957,
       "cap": 60
     },
     {
@@ -162,8 +162,8 @@
       "name": "IEEE International Conference on Trust, Security and Privacy in Computing and Communications",
       "acronym": "TrustCom",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/trustcom.xml",
-      "paper_count": 1962,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/trustcom.xml",
+      "paper_count": 3157,
       "cap": 60
     },
     {
@@ -171,8 +171,8 @@
       "name": "International Conference on Information and Communications Security",
       "acronym": "ICICS",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/icics.xml",
-      "paper_count": 664,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/icics.xml",
+      "paper_count": 909,
       "cap": 60
     },
     {
@@ -180,8 +180,8 @@
       "name": "Information Security Conference",
       "acronym": "ISC",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/isc.xml",
-      "paper_count": 549,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/isc.xml",
+      "paper_count": 1735,
       "cap": 60
     },
     {
@@ -189,8 +189,8 @@
       "name": "IFIP International Information Security Conference",
       "acronym": "IFIP SEC",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/ifip-sec.xml",
-      "paper_count": 381,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/ifip-sec.xml",
+      "paper_count": 422,
       "cap": 60
     },
     {
@@ -198,8 +198,8 @@
       "name": "ACM Symposium on Operating Systems Principles",
       "acronym": "SOSP",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/sosp.xml",
-      "paper_count": 351,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/sosp.xml",
+      "paper_count": 438,
       "cap": 60
     },
     {
@@ -207,8 +207,8 @@
       "name": "USENIX Symposium on Operating Systems Design and Implementation",
       "acronym": "OSDI",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/osdi.xml",
-      "paper_count": 453,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/osdi.xml",
+      "paper_count": 500,
       "cap": 60
     },
     {
@@ -216,8 +216,8 @@
       "name": "USENIX Annual Technical Conference",
       "acronym": "USENIX ATC",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/usenix-atc.xml",
-      "paper_count": 447,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/usenix-atc.xml",
+      "paper_count": 605,
       "cap": 60
     },
     {
@@ -225,8 +225,8 @@
       "name": "European Conference on Computer Systems",
       "acronym": "EuroSys",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/eurosys.xml",
-      "paper_count": 431,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/eurosys.xml",
+      "paper_count": 690,
       "cap": 60
     },
     {
@@ -234,8 +234,8 @@
       "name": "ACM International Conference on Architectural Support for Programming Languages and Operating Systems",
       "acronym": "ASPLOS",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/asplos.xml",
-      "paper_count": 1302,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/asplos.xml",
+      "paper_count": 1626,
       "cap": 60
     },
     {
@@ -243,8 +243,8 @@
       "name": "International Symposium on Computer Architecture",
       "acronym": "ISCA",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/isca.xml",
-      "paper_count": 1562,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/isca.xml",
+      "paper_count": 2333,
       "cap": 60
     },
     {
@@ -252,8 +252,8 @@
       "name": "IEEE/ACM International Symposium on Microarchitecture",
       "acronym": "MICRO",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/micro.xml",
-      "paper_count": 962,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/micro.xml",
+      "paper_count": 1283,
       "cap": 60
     },
     {
@@ -261,8 +261,8 @@
       "name": "ACM SIGPLAN Conference on Programming Language Design and Implementation",
       "acronym": "PLDI",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/pldi.xml",
-      "paper_count": 837,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/pldi.xml",
+      "paper_count": 1264,
       "cap": 60
     },
     {
@@ -270,8 +270,8 @@
       "name": "ACM SIGPLAN Symposium on Principles of Programming Languages",
       "acronym": "POPL",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/popl.xml",
-      "paper_count": 812,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/popl.xml",
+      "paper_count": 1262,
       "cap": 60
     },
     {
@@ -279,8 +279,8 @@
       "name": "ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications",
       "acronym": "OOPSLA",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/oopsla.xml",
-      "paper_count": 758,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/oopsla.xml",
+      "paper_count": 838,
       "cap": 60
     },
     {
@@ -288,8 +288,8 @@
       "name": "International Conference on Software Engineering",
       "acronym": "ICSE",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/icse.xml",
-      "paper_count": 5910,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/icse.xml",
+      "paper_count": 7926,
       "cap": 60
     },
     {
@@ -297,8 +297,8 @@
       "name": "ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)",
       "acronym": "FSE",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/fse.xml",
-      "paper_count": 989,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/fse.xml",
+      "paper_count": 2569,
       "cap": 60
     },
     {
@@ -306,8 +306,8 @@
       "name": "International Conference on Automated Software Engineering",
       "acronym": "ASE",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/ase.xml",
-      "paper_count": 2420,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/ase.xml",
+      "paper_count": 3309,
       "cap": 60
     },
     {
@@ -315,8 +315,8 @@
       "name": "ACM SIGSOFT International Symposium on Software Testing and Analysis",
       "acronym": "ISSTA",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/issta.xml",
-      "paper_count": 692,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/issta.xml",
+      "paper_count": 1032,
       "cap": 60
     },
     {
@@ -324,8 +324,8 @@
       "name": "International Conference on Software Analysis, Evolution and Reengineering",
       "acronym": "SANER",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/saner.xml",
-      "paper_count": 1029,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/saner.xml",
+      "paper_count": 1105,
       "cap": 60
     },
     {
@@ -333,8 +333,8 @@
       "name": "International Conference on Mining Software Repositories",
       "acronym": "MSR",
       "kind": "conference",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/msr.xml",
-      "paper_count": 1047,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/msr.xml",
+      "paper_count": 1372,
       "cap": 60
     },
     {
@@ -342,7 +342,7 @@
       "name": "USENIX Workshop on Offensive Technologies",
       "acronym": "WOOT",
       "kind": "workshop",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/woot.xml",
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/woot.xml",
       "paper_count": 67,
       "cap": 60
     },
@@ -351,7 +351,7 @@
       "name": "European Workshop on Systems Security",
       "acronym": "EuroSec",
       "kind": "workshop",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/eurosec.xml",
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/eurosec.xml",
       "paper_count": 11,
       "cap": 60
     },
@@ -360,7 +360,7 @@
       "name": "Workshop on Free and Open Communications on the Internet",
       "acronym": "FOCI",
       "kind": "workshop",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/foci.xml",
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/foci.xml",
       "paper_count": 52,
       "cap": 60
     },
@@ -369,8 +369,8 @@
       "name": "Workshop on Cyber Security Experimentation and Test",
       "acronym": "CSET",
       "kind": "workshop",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/cset.xml",
-      "paper_count": 33,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/cset.xml",
+      "paper_count": 34,
       "cap": 60
     },
     {
@@ -378,7 +378,7 @@
       "name": "NDSS Workshop on Binary Analysis Research",
       "acronym": "BAR",
       "kind": "workshop",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/ndss-bar.xml",
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/ndss-bar.xml",
       "paper_count": 28,
       "cap": 60
     },
@@ -387,7 +387,7 @@
       "name": "NDSS Workshop on Measurements, Attacks, and Defenses for the Web",
       "acronym": "MADWeb",
       "kind": "workshop",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/ndss-madweb.xml",
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/ndss-madweb.xml",
       "paper_count": 34,
       "cap": 60
     },
@@ -396,8 +396,8 @@
       "name": "ACM Workshop on Artificial Intelligence and Security",
       "acronym": "AISec",
       "kind": "workshop",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/aisec.xml",
-      "paper_count": 221,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/aisec.xml",
+      "paper_count": 248,
       "cap": 60
     },
     {
@@ -405,8 +405,8 @@
       "name": "ACM Workshop on Privacy in the Electronic Society",
       "acronym": "WPES",
       "kind": "workshop",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/wpes.xml",
-      "paper_count": 216,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/wpes.xml",
+      "paper_count": 352,
       "cap": 60
     },
     {
@@ -414,7 +414,7 @@
       "name": "ACM Workshop on Security and Privacy Analytics",
       "acronym": "SPMA",
       "kind": "workshop",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/spma.xml",
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/spma.xml",
       "paper_count": 133,
       "cap": 60
     },
@@ -423,8 +423,8 @@
       "name": "ACM Workshop on Moving Target Defense",
       "acronym": "MTD",
       "kind": "workshop",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/mtd.xml",
-      "paper_count": 105,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/mtd.xml",
+      "paper_count": 116,
       "cap": 60
     },
     {
@@ -432,8 +432,8 @@
       "name": "ACM Workshop on Formal Methods in Security Engineering",
       "acronym": "FMSE",
       "kind": "workshop",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/fmse.xml",
-      "paper_count": 0,
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/fmse.xml",
+      "paper_count": 6,
       "cap": 60
     },
     {
@@ -441,7 +441,7 @@
       "name": "Workshop on Hot Topics in Operating Systems",
       "acronym": "HotOS",
       "kind": "workshop",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/hotos.xml",
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/hotos.xml",
       "paper_count": 148,
       "cap": 60
     },
@@ -450,7 +450,7 @@
       "name": "VUSec — Systems and Network Security Group (VU Amsterdam)",
       "acronym": "VUSec",
       "kind": "group",
-      "url": "https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/vusec.xml",
+      "url": "https://poniso90-source.github.io/security-papers-rss/feeds/vusec.xml",
       "paper_count": 230,
       "cap": 60
     }

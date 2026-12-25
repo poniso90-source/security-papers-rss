@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-24T17:05:15Z",
+  "generated_at": "2026-12-25T10:44:30Z",
   "venues": [
     {
       "id": "acsac",
       "name": "Annual Computer Security Applications Conference",
       "acronym": "ACSAC",
       "kind": "conference",
-      "paper_count": 768,
+      "paper_count": 1065,
       "min_year": 2006,
       "max_year": 2025,
       "with_abstract": 539,
-      "with_doi": 758,
+      "with_doi": 1055,
       "with_pdf": 246
     },
     {
@@ -18,11 +18,11 @@
       "name": "ACM Workshop on Artificial Intelligence and Security",
       "acronym": "AISec",
       "kind": "workshop",
-      "paper_count": 221,
-      "min_year": 2015,
+      "paper_count": 248,
+      "min_year": 2010,
       "max_year": 2026,
       "with_abstract": 127,
-      "with_doi": 221,
+      "with_doi": 248,
       "with_pdf": 60
     },
     {
@@ -30,11 +30,11 @@
       "name": "International Conference on Automated Software Engineering",
       "acronym": "ASE",
       "kind": "conference",
-      "paper_count": 2420,
-      "min_year": 2015,
+      "paper_count": 3309,
+      "min_year": 2008,
       "max_year": 2026,
       "with_abstract": 0,
-      "with_doi": 2420,
+      "with_doi": 3309,
       "with_pdf": 1
     },
     {
@@ -42,11 +42,11 @@
       "name": "ACM Asia Conference on Computer and Communications Security",
       "acronym": "AsiaCCS",
       "kind": "conference",
-      "paper_count": 1081,
-      "min_year": 2012,
+      "paper_count": 1409,
+      "min_year": 2008,
       "max_year": 2026,
       "with_abstract": 1,
-      "with_doi": 1080,
+      "with_doi": 1408,
       "with_pdf": 1
     },
     {
@@ -54,11 +54,11 @@
       "name": "ACM International Conference on Architectural Support for Programming Languages and Operating Systems",
       "acronym": "ASPLOS",
       "kind": "conference",
-      "paper_count": 1302,
-      "min_year": 2013,
+      "paper_count": 1626,
+      "min_year": 2008,
       "max_year": 2027,
       "with_abstract": 0,
-      "with_doi": 1298,
+      "with_doi": 1623,
       "with_pdf": 5
     },
     {
@@ -66,11 +66,11 @@
       "name": "ACM Conference on Computer and Communications Security",
       "acronym": "ACM CCS",
       "kind": "conference",
-      "paper_count": 2443,
-      "min_year": 2015,
+      "paper_count": 3464,
+      "min_year": 2008,
       "max_year": 2026,
       "with_abstract": 1,
-      "with_doi": 2435,
+      "with_doi": 3456,
       "with_pdf": 13
     },
     {
@@ -78,11 +78,11 @@
       "name": "ACM Conference on Data and Application Security and Privacy",
       "acronym": "CODASPY",
       "kind": "conference",
-      "paper_count": 535,
-      "min_year": 2014,
+      "paper_count": 686,
+      "min_year": 2011,
       "max_year": 2026,
       "with_abstract": 0,
-      "with_doi": 533,
+      "with_doi": 684,
       "with_pdf": 4
     },
     {
@@ -90,11 +90,11 @@
       "name": "Workshop on Cyber Security Experimentation and Test",
       "acronym": "CSET",
       "kind": "workshop",
-      "paper_count": 33,
+      "paper_count": 34,
       "min_year": 2021,
       "max_year": 2024,
       "with_abstract": 0,
-      "with_doi": 33,
+      "with_doi": 34,
       "with_pdf": 0
     },
     {
@@ -102,11 +102,11 @@
       "name": "Conference on Detection of Intrusions and Malware, and Vulnerability Assessment",
       "acronym": "DIMVA",
       "kind": "conference",
-      "paper_count": 221,
-      "min_year": 2012,
+      "paper_count": 297,
+      "min_year": 2009,
       "max_year": 2025,
       "with_abstract": 1,
-      "with_doi": 217,
+      "with_doi": 295,
       "with_pdf": 7
     },
     {
@@ -114,11 +114,11 @@
       "name": "European Symposium on Research in Computer Security",
       "acronym": "ESORICS",
       "kind": "conference",
-      "paper_count": 859,
-      "min_year": 2015,
+      "paper_count": 1199,
+      "min_year": 2008,
       "max_year": 2026,
       "with_abstract": 2,
-      "with_doi": 859,
+      "with_doi": 1199,
       "with_pdf": 1
     },
     {
@@ -138,11 +138,11 @@
       "name": "IEEE European Symposium on Security and Privacy",
       "acronym": "EuroS&P",
       "kind": "conference",
-      "paper_count": 1096,
+      "paper_count": 1172,
       "min_year": 2016,
       "max_year": 2026,
       "with_abstract": 0,
-      "with_doi": 1096,
+      "with_doi": 1172,
       "with_pdf": 10
     },
     {
@@ -150,11 +150,11 @@
       "name": "European Conference on Computer Systems",
       "acronym": "EuroSys",
       "kind": "conference",
-      "paper_count": 431,
+      "paper_count": 690,
       "min_year": 2006,
       "max_year": 2026,
       "with_abstract": 0,
-      "with_doi": 424,
+      "with_doi": 683,
       "with_pdf": 7
     },
     {
@@ -162,11 +162,11 @@
       "name": "ACM Workshop on Formal Methods in Security Engineering",
       "acronym": "FMSE",
       "kind": "workshop",
-      "paper_count": 0,
-      "min_year": null,
-      "max_year": null,
+      "paper_count": 6,
+      "min_year": 2008,
+      "max_year": 2008,
       "with_abstract": 0,
-      "with_doi": 0,
+      "with_doi": 6,
       "with_pdf": 0
     },
     {
@@ -186,11 +186,11 @@
       "name": "ACM International Conference on the Foundations of Software Engineering (ESEC/FSE)",
       "acronym": "FSE",
       "kind": "conference",
-      "paper_count": 989,
-      "min_year": 2018,
-      "max_year": 2023,
+      "paper_count": 2569,
+      "min_year": 2008,
+      "max_year": 2026,
       "with_abstract": 0,
-      "with_doi": 989,
+      "with_doi": 2569,
       "with_pdf": 0
     },
     {
@@ -210,11 +210,11 @@
       "name": "International Conference on Information and Communications Security",
       "acronym": "ICICS",
       "kind": "conference",
-      "paper_count": 664,
-      "min_year": 2015,
+      "paper_count": 909,
+      "min_year": 2008,
       "max_year": 2026,
       "with_abstract": 0,
-      "with_doi": 664,
+      "with_doi": 909,
       "with_pdf": 0
     },
     {
@@ -222,11 +222,11 @@
       "name": "International Conference on Software Engineering",
       "acronym": "ICSE",
       "kind": "conference",
-      "paper_count": 5910,
-      "min_year": 2015,
+      "paper_count": 7926,
+      "min_year": 2008,
       "max_year": 2026,
       "with_abstract": 0,
-      "with_doi": 5910,
+      "with_doi": 7926,
       "with_pdf": 0
     },
     {
@@ -234,11 +234,11 @@
       "name": "IFIP International Information Security Conference",
       "acronym": "IFIP SEC",
       "kind": "conference",
-      "paper_count": 381,
-      "min_year": 2015,
+      "paper_count": 422,
+      "min_year": 2014,
       "max_year": 2026,
       "with_abstract": 2,
-      "with_doi": 381,
+      "with_doi": 422,
       "with_pdf": 0
     },
     {
@@ -246,11 +246,11 @@
       "name": "Information Security Conference",
       "acronym": "ISC",
       "kind": "conference",
-      "paper_count": 549,
-      "min_year": 2015,
+      "paper_count": 1735,
+      "min_year": 2008,
       "max_year": 2026,
       "with_abstract": 0,
-      "with_doi": 549,
+      "with_doi": 1735,
       "with_pdf": 0
     },
     {
@@ -258,11 +258,11 @@
       "name": "International Symposium on Computer Architecture",
       "acronym": "ISCA",
       "kind": "conference",
-      "paper_count": 1562,
-      "min_year": 2015,
+      "paper_count": 2333,
+      "min_year": 2008,
       "max_year": 2026,
       "with_abstract": 0,
-      "with_doi": 1562,
+      "with_doi": 2333,
       "with_pdf": 0
     },
     {
@@ -270,11 +270,11 @@
       "name": "ACM SIGSOFT International Symposium on Software Testing and Analysis",
       "acronym": "ISSTA",
       "kind": "conference",
-      "paper_count": 692,
-      "min_year": 2015,
+      "paper_count": 1032,
+      "min_year": 2008,
       "max_year": 2025,
       "with_abstract": 0,
-      "with_doi": 692,
+      "with_doi": 1032,
       "with_pdf": 0
     },
     {
@@ -282,11 +282,11 @@
       "name": "IEEE/ACM International Symposium on Microarchitecture",
       "acronym": "MICRO",
       "kind": "conference",
-      "paper_count": 962,
-      "min_year": 2015,
+      "paper_count": 1283,
+      "min_year": 2008,
       "max_year": 2025,
       "with_abstract": 0,
-      "with_doi": 962,
+      "with_doi": 1283,
       "with_pdf": 0
     },
     {
@@ -294,11 +294,11 @@
       "name": "International Conference on Mining Software Repositories",
       "acronym": "MSR",
       "kind": "conference",
-      "paper_count": 1047,
-      "min_year": 2015,
+      "paper_count": 1372,
+      "min_year": 2008,
       "max_year": 2026,
       "with_abstract": 0,
-      "with_doi": 1047,
+      "with_doi": 1372,
       "with_pdf": 0
     },
     {
@@ -306,11 +306,11 @@
       "name": "ACM Workshop on Moving Target Defense",
       "acronym": "MTD",
       "kind": "workshop",
-      "paper_count": 105,
-      "min_year": 2015,
+      "paper_count": 116,
+      "min_year": 2014,
       "max_year": 2023,
       "with_abstract": 0,
-      "with_doi": 105,
+      "with_doi": 116,
       "with_pdf": 0
     },
     {
@@ -354,11 +354,11 @@
       "name": "ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications",
       "acronym": "OOPSLA",
       "kind": "conference",
-      "paper_count": 758,
+      "paper_count": 838,
       "min_year": 2015,
       "max_year": 2026,
-      "with_abstract": 652,
-      "with_doi": 757,
+      "with_abstract": 732,
+      "with_doi": 837,
       "with_pdf": 2
     },
     {
@@ -366,23 +366,23 @@
       "name": "USENIX Symposium on Operating Systems Design and Implementation",
       "acronym": "OSDI",
       "kind": "conference",
-      "paper_count": 453,
+      "paper_count": 500,
       "min_year": 2004,
       "max_year": 2026,
-      "with_abstract": 451,
+      "with_abstract": 498,
       "with_doi": 0,
-      "with_pdf": 449
+      "with_pdf": 496
     },
     {
       "id": "pets",
       "name": "Privacy Enhancing Technologies Symposium",
       "acronym": "PETS",
       "kind": "conference",
-      "paper_count": 944,
+      "paper_count": 1062,
       "min_year": 2015,
       "max_year": 2026,
-      "with_abstract": 934,
-      "with_doi": 944,
+      "with_abstract": 1052,
+      "with_doi": 1062,
       "with_pdf": 0
     },
     {
@@ -390,11 +390,11 @@
       "name": "ACM SIGPLAN Conference on Programming Language Design and Implementation",
       "acronym": "PLDI",
       "kind": "conference",
-      "paper_count": 837,
-      "min_year": 2015,
+      "paper_count": 1264,
+      "min_year": 2008,
       "max_year": 2026,
-      "with_abstract": 326,
-      "with_doi": 835,
+      "with_abstract": 366,
+      "with_doi": 1262,
       "with_pdf": 4
     },
     {
@@ -402,11 +402,11 @@
       "name": "ACM SIGPLAN Symposium on Principles of Programming Languages",
       "acronym": "POPL",
       "kind": "conference",
-      "paper_count": 812,
-      "min_year": 2015,
+      "paper_count": 1262,
+      "min_year": 2008,
       "max_year": 2026,
-      "with_abstract": 613,
-      "with_doi": 812,
+      "with_abstract": 674,
+      "with_doi": 1262,
       "with_pdf": 2
     },
     {
@@ -414,11 +414,11 @@
       "name": "International Symposium on Research in Attacks, Intrusions and Defenses",
       "acronym": "RAID",
       "kind": "conference",
-      "paper_count": 233,
+      "paper_count": 255,
       "min_year": 2005,
       "max_year": 2025,
       "with_abstract": 0,
-      "with_doi": 226,
+      "with_doi": 248,
       "with_pdf": 9
     },
     {
@@ -426,11 +426,11 @@
       "name": "ACM Symposium on Access Control Models and Technologies",
       "acronym": "SACMAT",
       "kind": "conference",
-      "paper_count": 311,
-      "min_year": 2015,
+      "paper_count": 520,
+      "min_year": 2008,
       "max_year": 2026,
       "with_abstract": 0,
-      "with_doi": 311,
+      "with_doi": 520,
       "with_pdf": 0
     },
     {
@@ -438,11 +438,11 @@
       "name": "International Conference on Software Analysis, Evolution and Reengineering",
       "acronym": "SANER",
       "kind": "conference",
-      "paper_count": 1029,
+      "paper_count": 1105,
       "min_year": 2017,
       "max_year": 2026,
       "with_abstract": 0,
-      "with_doi": 1029,
+      "with_doi": 1105,
       "with_pdf": 0
     },
     {
@@ -450,11 +450,11 @@
       "name": "International Conference on Security and Privacy in Communication Networks",
       "acronym": "SecureComm",
       "kind": "conference",
-      "paper_count": 821,
-      "min_year": 2015,
+      "paper_count": 957,
+      "min_year": 2009,
       "max_year": 2026,
       "with_abstract": 0,
-      "with_doi": 821,
+      "with_doi": 957,
       "with_pdf": 0
     },
     {
@@ -462,11 +462,11 @@
       "name": "ACM Symposium on Operating Systems Principles",
       "acronym": "SOSP",
       "kind": "conference",
-      "paper_count": 351,
-      "min_year": 2015,
+      "paper_count": 438,
+      "min_year": 2009,
       "max_year": 2026,
       "with_abstract": 0,
-      "with_doi": 351,
+      "with_doi": 438,
       "with_pdf": 1
     },
     {
@@ -486,11 +486,11 @@
       "name": "IEEE Symposium on Security and Privacy",
       "acronym": "IEEE S&P",
       "kind": "conference",
-      "paper_count": 1364,
-      "min_year": 2012,
+      "paper_count": 1931,
+      "min_year": 2008,
       "max_year": 2027,
       "with_abstract": 682,
-      "with_doi": 1353,
+      "with_doi": 1928,
       "with_pdf": 325
     },
     {
@@ -510,11 +510,11 @@
       "name": "IEEE International Conference on Trust, Security and Privacy in Computing and Communications",
       "acronym": "TrustCom",
       "kind": "conference",
-      "paper_count": 1962,
-      "min_year": 2018,
+      "paper_count": 3157,
+      "min_year": 2011,
       "max_year": 2025,
       "with_abstract": 0,
-      "with_doi": 1962,
+      "with_doi": 3157,
       "with_pdf": 0
     },
     {
@@ -522,24 +522,24 @@
       "name": "USENIX Annual Technical Conference",
       "acronym": "USENIX ATC",
       "kind": "conference",
-      "paper_count": 447,
+      "paper_count": 605,
       "min_year": 2012,
       "max_year": 2025,
-      "with_abstract": 444,
+      "with_abstract": 603,
       "with_doi": 0,
-      "with_pdf": 439
+      "with_pdf": 587
     },
     {
       "id": "usenix-security",
       "name": "USENIX Security Symposium",
       "acronym": "USENIX Security",
       "kind": "conference",
-      "paper_count": 2347,
+      "paper_count": 2580,
       "min_year": 2012,
       "max_year": 2027,
-      "with_abstract": 2333,
+      "with_abstract": 2568,
       "with_doi": 0,
-      "with_pdf": 2311
+      "with_pdf": 2525
     },
     {
       "id": "vusec",
@@ -558,11 +558,11 @@
       "name": "ACM Conference on Security and Privacy in Wireless and Mobile Networks",
       "acronym": "WiSec",
       "kind": "conference",
-      "paper_count": 565,
-      "min_year": 2015,
+      "paper_count": 724,
+      "min_year": 2008,
       "max_year": 2026,
       "with_abstract": 0,
-      "with_doi": 565,
+      "with_doi": 724,
       "with_pdf": 0
     },
     {
@@ -582,11 +582,11 @@
       "name": "ACM Workshop on Privacy in the Electronic Society",
       "acronym": "WPES",
       "kind": "workshop",
-      "paper_count": 216,
-      "min_year": 2015,
+      "paper_count": 352,
+      "min_year": 2008,
       "max_year": 2026,
       "with_abstract": 0,
-      "with_doi": 216,
+      "with_doi": 352,
       "with_pdf": 0
     }
   ]

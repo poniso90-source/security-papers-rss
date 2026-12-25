@@ -2,13 +2,13 @@
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Security Research Papers — All Venues</title>
-    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <link>https://poniso90-source.github.io/security-papers-rss/</link>
     <description>Individual research papers from security conferences and workshops (S&amp;P, USENIX Security, CCS, NDSS, ESORICS, ACSAC, RAID, PETS, EuroS&amp;P, ...), systems and software engineering venues (SOSP, OSDI, ATC, EuroSys, ASPLOS, ISCA, MICRO, PLDI, POPL, OOPSLA, ICSE, FSE, ASE, ISSTA, SANER, MSR, ...), co-located workshops, and groups like VUSec. One item per paper.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:05:37 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:44:32 +0000</lastBuildDate>
     <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
     <ttl>60</ttl>
-    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/main.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://poniso90-source.github.io/security-papers-rss/feeds/main.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>TAGSan: Efficient Sanitization with Byte-granular Memory Tagging</title>
       <link>urn:secrss:t:0dddb1bdcb4d7977</link>
@@ -1933,6 +1933,53 @@ ACM Conference on Computer and Communications Security — 2026 — Conference p
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>ZEE200: Zero Knowledge for Everything and Everyone @ 200 KHz</title>
+      <link>https://doi.org/10.1145/3830454.3832670</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832670</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Sunghyeon Jo</dc:creator>
+      <dc:creator>Vladimir Kolesnikov</dc:creator>
+      <dc:creator>Yibin Yang</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Sunghyeon Jo, Vladimir Kolesnikov, Yibin Yang
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sunghyeon Jo, Vladimir Kolesnikov, Yibin Yang<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3832670">DOI 10.1145/3830454.3832670</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3832670</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Your Synthetic Image Is a Confession: Trojaning Image-to-Image Generative Models for Private Input Reconstruction</title>
+      <link>https://doi.org/10.1145/3830454.3846606</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846606</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Haolin Yuan</dc:creator>
+      <dc:creator>Alison Rebman</dc:creator>
+      <dc:creator>John Aucott</dc:creator>
+      <dc:creator>Yinzhi Cao</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Haolin Yuan, Alison Rebman, John Aucott, Yinzhi Cao
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Haolin Yuan, Alison Rebman, John Aucott, Yinzhi Cao<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3846606">DOI 10.1145/3830454.3846606</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3846606</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>Your Space is My Zone: Demystifying the Security Risks of AI-Powered Applications on Pre-Trained Model Hubs</title>
       <link>https://doi.org/10.1145/3830454.3832746</link>
       <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832746</guid>
@@ -1980,6 +2027,31 @@ ACM Conference on Computer and Communications Security — 2026 — Conference p
       <content:encoded><![CDATA[<p><strong>Authors:</strong> Santosh Gokul Narayanan, Giovanni Paladino, Chuqi Zhang, Sangho Lee, Zhenkai Liang, Adil Ahmad<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
 <p><a href="https://doi.org/10.1145/3830454.3846577">DOI 10.1145/3830454.3846577</a></p>]]></content:encoded>
       <prism:doi>10.1145/3830454.3846577</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>You Can't Talk Your Way Out of Cyber Extortion: An Empirical Study of Ransomware Negotiations</title>
+      <link>https://doi.org/10.1145/3830454.3832611</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832611</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Tom Meurs</dc:creator>
+      <dc:creator>Edward Cartwright</dc:creator>
+      <dc:creator>Anna Cartwright</dc:creator>
+      <dc:creator>Harold Houba</dc:creator>
+      <dc:creator>Daniel W. Woods</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Tom Meurs, Edward Cartwright, Anna Cartwright, Harold Houba, Daniel W. Woods
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tom Meurs, Edward Cartwright, Anna Cartwright, Harold Houba, Daniel W. Woods<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3832611">DOI 10.1145/3830454.3832611</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3832611</prism:doi>
       <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
       <sec:acronym>ACM CCS</sec:acronym>
       <sec:year>2026</sec:year>
@@ -2204,6 +2276,38 @@ ACM Conference on Computer and Communications Security — 2026 — Conference p
       <content:encoded><![CDATA[<p><strong>Authors:</strong> Yuhan Zhao, Dalin He, Wei Cheng, Yuejun Liu, Jingdian Ming, Yongbin Zhou<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
 <p><a href="https://doi.org/10.1145/3830454.3846766">DOI 10.1145/3830454.3846766</a></p>]]></content:encoded>
       <prism:doi>10.1145/3830454.3846766</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>When Grammar Guides the Attack: Uncovering Control-Plane Vulnerabilities in LLMs with Structured Output</title>
+      <link>https://doi.org/10.1145/3830454.3832624</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832624</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Shuoming Zhang</dc:creator>
+      <dc:creator>Jiacheng Zhao</dc:creator>
+      <dc:creator>Hanyuan Dong</dc:creator>
+      <dc:creator>Ruiyuan Xu</dc:creator>
+      <dc:creator>Zhicheng Li</dc:creator>
+      <dc:creator>Yangyu Zhang</dc:creator>
+      <dc:creator>Shuaijiang Li</dc:creator>
+      <dc:creator>Yuan Wen</dc:creator>
+      <dc:creator>Chunwei Xia</dc:creator>
+      <dc:creator>Zheng Wang</dc:creator>
+      <dc:creator>Xiaobing Feng</dc:creator>
+      <dc:creator>Huimin Cui</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Shuoming Zhang, Jiacheng Zhao, Hanyuan Dong, Ruiyuan Xu, Zhicheng Li, Yangyu Zhang, Shuaijiang Li, Yuan Wen, Chunwei Xia, Zheng Wang, Xiaobing Feng, Huimin Cui
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shuoming Zhang, Jiacheng Zhao, Hanyuan Dong, Ruiyuan Xu, Zhicheng Li, Yangyu Zhang, Shuaijiang Li, Yuan Wen, Chunwei Xia, Zheng Wang, Xiaobing Feng, Huimin Cui<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3832624">DOI 10.1145/3830454.3832624</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3832624</prism:doi>
       <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
       <sec:acronym>ACM CCS</sec:acronym>
       <sec:year>2026</sec:year>
@@ -2541,6 +2645,32 @@ ACM Conference on Computer and Communications Security — 2026 — Conference p
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>VUnitFuzz: Decoupling PHP Sink Verification from Monolithic Execution for Taint-Style Vulnerability Detection</title>
+      <link>https://doi.org/10.1145/3830454.3846756</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846756</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Youkun Shi</dc:creator>
+      <dc:creator>Yuan Zhang</dc:creator>
+      <dc:creator>Tianhao Bai</dc:creator>
+      <dc:creator>Jiarun Dai</dc:creator>
+      <dc:creator>Fengyu Liu</dc:creator>
+      <dc:creator>Xiapu Luo</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Youkun Shi, Yuan Zhang, Tianhao Bai, Jiarun Dai, Fengyu Liu, Xiapu Luo
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Youkun Shi, Yuan Zhang, Tianhao Bai, Jiarun Dai, Fengyu Liu, Xiapu Luo<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3846756">DOI 10.1145/3830454.3846756</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3846756</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>VeriPRAC: Verifiable Formal Contracts for Secure Per Row Activation Counting</title>
       <link>https://doi.org/10.1145/3830454.3832626</link>
       <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832626</guid>
@@ -2728,6 +2858,28 @@ ACM Conference on Computer and Communications Security — 2026 — Conference p
       <content:encoded><![CDATA[<p><strong>Authors:</strong> Ben Fisch, Zeyu Liu, Eran Tromer, Yunhao Wang<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
 <p><a href="https://doi.org/10.1145/3830454.3832692">DOI 10.1145/3830454.3832692</a></p>]]></content:encoded>
       <prism:doi>10.1145/3830454.3832692</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Understanding Website Passkey Policies and User Communication</title>
+      <link>https://doi.org/10.1145/3830454.3846566</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846566</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Karthik Ramakrishnan</dc:creator>
+      <dc:creator>Frank Li</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Karthik Ramakrishnan, Frank Li
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Karthik Ramakrishnan, Frank Li<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3846566">DOI 10.1145/3830454.3846566</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3846566</prism:doi>
       <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
       <sec:acronym>ACM CCS</sec:acronym>
       <sec:year>2026</sec:year>
@@ -2950,6 +3102,34 @@ ACM Conference on Computer and Communications Security — 2026 — Conference p
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>Turning Everyday Earphones into a Full-Duplex Speech Eavesdropping Platform via Zero-permission IMU</title>
+      <link>https://doi.org/10.1145/3830454.3832674</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832674</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Ming Gao</dc:creator>
+      <dc:creator>Ayijiaken Amantai</dc:creator>
+      <dc:creator>Yichen Dai</dc:creator>
+      <dc:creator>Jia Lv</dc:creator>
+      <dc:creator>Kaiyan Cui</dc:creator>
+      <dc:creator>Jinsong Han</dc:creator>
+      <dc:creator>Minhao Cui</dc:creator>
+      <dc:creator>Fu Xiao</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Ming Gao, Ayijiaken Amantai, Yichen Dai, Jia Lv, Kaiyan Cui, Jinsong Han, Minhao Cui, Fu Xiao
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ming Gao, Ayijiaken Amantai, Yichen Dai, Jia Lv, Kaiyan Cui, Jinsong Han, Minhao Cui, Fu Xiao<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3832674">DOI 10.1145/3830454.3832674</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3832674</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>TurboRetry: Mitigating Large-Scale QUIC Handshake Floods with Off-the-Shelf DPU Offloading</title>
       <link>https://doi.org/10.1145/3830454.3832585</link>
       <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832585</guid>
@@ -3100,6 +3280,32 @@ ACM Conference on Computer and Communications Security — 2026 — Conference p
       <sec:acronym>AISec</sec:acronym>
       <sec:year>2026</sec:year>
       <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TriMatch: Detecting Linux Kernel Memory Bugs with 3D Object-Aware Symmetry Checking</title>
+      <link>https://doi.org/10.1145/3830454.3846675</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846675</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Zilin Guan</dc:creator>
+      <dc:creator>Jianhao Xu</dc:creator>
+      <dc:creator>Dawei Feng</dc:creator>
+      <dc:creator>Kangjie Lu</dc:creator>
+      <dc:creator>Bing Mao</dc:creator>
+      <dc:creator>Guang Cheng</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Zilin Guan, Jianhao Xu, Dawei Feng, Kangjie Lu, Bing Mao, Guang Cheng
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zilin Guan, Jianhao Xu, Dawei Feng, Kangjie Lu, Bing Mao, Guang Cheng<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3846675">DOI 10.1145/3830454.3846675</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3846675</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
       <sec:publisher>ACM</sec:publisher>
       <sec:source>crossref</sec:source>
     </item>
@@ -3569,6 +3775,29 @@ ACM Conference on Computer and Communications Security — 2026 — Conference p
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>Thinking Dangerously: How Reasoning Training Dilutes Safety in Language Models</title>
+      <link>https://doi.org/10.1145/3830454.3846783</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846783</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Dongxin Guo</dc:creator>
+      <dc:creator>Jikun Wu</dc:creator>
+      <dc:creator>Siu Ming Yiu</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Dongxin Guo, Jikun Wu, Siu Ming Yiu
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Dongxin Guo, Jikun Wu, Siu Ming Yiu<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3846783">DOI 10.1145/3830454.3846783</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3846783</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>"They don't care about this": A Systematic Study of TEE Build Reproducibility in the Wild</title>
       <link>https://doi.org/10.1145/3830454.3846792</link>
       <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846792</guid>
@@ -4006,6 +4235,80 @@ ACM Conference on Computer and Communications Security — 2026 — Conference p
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>TACITA: Threshold Aggregation without Client Interaction</title>
+      <link>https://doi.org/10.1145/3830454.3832744</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832744</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Varun Madathil</dc:creator>
+      <dc:creator>Arthur Lazzaretti</dc:creator>
+      <dc:creator>Zeyu Liu</dc:creator>
+      <dc:creator>Charalampos Papamanthou</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Varun Madathil, Arthur Lazzaretti, Zeyu Liu, Charalampos Papamanthou
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Varun Madathil, Arthur Lazzaretti, Zeyu Liu, Charalampos Papamanthou<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3832744">DOI 10.1145/3830454.3832744</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3832744</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>"Tab, Tab, Bug": Security Pitfalls of Next Edit Suggestions in AI-Integrated IDEs</title>
+      <link>https://doi.org/10.1145/3830454.3846699</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846699</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Yunlong Lyu</dc:creator>
+      <dc:creator>Yixuan Tang</dc:creator>
+      <dc:creator>Peng Chen</dc:creator>
+      <dc:creator>Tian Dong</dc:creator>
+      <dc:creator>Xinyu Wang</dc:creator>
+      <dc:creator>Zhiqiang Dong</dc:creator>
+      <dc:creator>Hao Chen</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Yunlong Lyu, Yixuan Tang, Peng Chen, Tian Dong, Xinyu Wang, Zhiqiang Dong, Hao Chen
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yunlong Lyu, Yixuan Tang, Peng Chen, Tian Dong, Xinyu Wang, Zhiqiang Dong, Hao Chen<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3846699">DOI 10.1145/3830454.3846699</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3846699</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>T ap S py: Semantic Usage Analysis and Triangulated Risk Assessment of Session Replay in Mobile Apps</title>
+      <link>https://doi.org/10.1145/3830454.3832570</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832570</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Jiawei Guo</dc:creator>
+      <dc:creator>Zongze Li</dc:creator>
+      <dc:creator>Haipeng Cai</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Jiawei Guo, Zongze Li, Haipeng Cai
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jiawei Guo, Zongze Li, Haipeng Cai<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3832570">DOI 10.1145/3830454.3832570</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3832570</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>Systematic Security and Privacy Auditing of the Android Ecosystem via Automated System-Level Re-Hosting</title>
       <link>https://doi.org/10.1145/3830454.3846924</link>
       <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846924</guid>
@@ -4053,6 +4356,28 @@ ACM Conference on Computer and Communications Security — 2026 — Conference p
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>Symbolic Protocol Verification modulo XOR in ProVerif</title>
+      <link>https://doi.org/10.1145/3830454.3832733</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832733</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Vincent Cheval</dc:creator>
+      <dc:creator>Stéphanie Delaune</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Vincent Cheval, Stéphanie Delaune
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Vincent Cheval, Stéphanie Delaune<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3832733">DOI 10.1145/3830454.3832733</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3832733</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>Supporting Private and Efficient Consumer Requests to Data Brokers</title>
       <link>https://doi.org/10.1145/3847192.3847365</link>
       <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847365</guid>
@@ -4073,6 +4398,29 @@ ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper �
       <sec:acronym>WPES</sec:acronym>
       <sec:year>2026</sec:year>
       <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SubLogarithmic Linear Time SNARKs from Improved Sumcheck</title>
+      <link>https://doi.org/10.1145/3830454.3846706</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846706</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Sikhar Patranabis</dc:creator>
+      <dc:creator>Nitin Singh</dc:creator>
+      <dc:creator>Sayani Sinha</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Sikhar Patranabis, Nitin Singh, Sayani Sinha
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sikhar Patranabis, Nitin Singh, Sayani Sinha<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3846706">DOI 10.1145/3830454.3846706</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3846706</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
       <sec:publisher>ACM</sec:publisher>
       <sec:source>crossref</sec:source>
     </item>
@@ -4137,6 +4485,31 @@ ACM Conference on Computer and Communications Security — 2026 — Conference p
       <content:encoded><![CDATA[<p><strong>Authors:</strong> Zihui Gu, Peijia Zheng, Xiaochun Cao, Jiwu Huang<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
 <p><a href="https://doi.org/10.1145/3830454.3846744">DOI 10.1145/3830454.3846744</a></p>]]></content:encoded>
       <prism:doi>10.1145/3830454.3846744</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Stop My Dancing! Understanding, Detecting and Attributing Motion-Aware Deepfake Videos</title>
+      <link>https://doi.org/10.1145/3830454.3832634</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832634</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Fazhong Liu</dc:creator>
+      <dc:creator>Yan Meng</dc:creator>
+      <dc:creator>Tian Dong</dc:creator>
+      <dc:creator>Guoxing Chen</dc:creator>
+      <dc:creator>Haojin Zhu</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Fazhong Liu, Yan Meng, Tian Dong, Guoxing Chen, Haojin Zhu
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Fazhong Liu, Yan Meng, Tian Dong, Guoxing Chen, Haojin Zhu<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3832634">DOI 10.1145/3830454.3832634</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3832634</prism:doi>
       <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
       <sec:acronym>ACM CCS</sec:acronym>
       <sec:year>2026</sec:year>
@@ -4319,6 +4692,32 @@ ACM Conference on Computer and Communications Security — 2026 — Conference p
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>SpecStega: Provably Secure Linguistic Steganography Based on Speculative Sampling in Asymmetric Resource Scenarios</title>
+      <link>https://doi.org/10.1145/3830454.3832637</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832637</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Jun Jiang</dc:creator>
+      <dc:creator>Kejiang Chen</dc:creator>
+      <dc:creator>Yuang Qi</dc:creator>
+      <dc:creator>Jiawei Zhao</dc:creator>
+      <dc:creator>Weiming Zhang</dc:creator>
+      <dc:creator>Nenghai Yu</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Jun Jiang, Kejiang Chen, Yuang Qi, Jiawei Zhao, Weiming Zhang, Nenghai Yu
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jun Jiang, Kejiang Chen, Yuang Qi, Jiawei Zhao, Weiming Zhang, Nenghai Yu<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3832637">DOI 10.1145/3830454.3832637</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3832637</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>sPAR: (Somewhat) Practical Anonymous Router</title>
       <link>https://doi.org/10.1145/3830454.3846728</link>
       <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846728</guid>
@@ -4334,6 +4733,32 @@ ACM Conference on Computer and Communications Security — 2026 — Conference p
       <content:encoded><![CDATA[<p><strong>Authors:</strong> Debajyoti Das, Jeongeun Park, Hyewon Sung<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
 <p><a href="https://doi.org/10.1145/3830454.3846728">DOI 10.1145/3830454.3846728</a></p>]]></content:encoded>
       <prism:doi>10.1145/3830454.3846728</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Sound Debloating of Redundant Checks in Zero-Knowledge Machine-Learning Circuits</title>
+      <link>https://doi.org/10.1145/3830454.3846774</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846774</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Zhantong Xue</dc:creator>
+      <dc:creator>Pingchuan Ma</dc:creator>
+      <dc:creator>Zhaoyu Wang</dc:creator>
+      <dc:creator>Yuguang Zhou</dc:creator>
+      <dc:creator>Huaijin Wang</dc:creator>
+      <dc:creator>Shuai Wang</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Zhantong Xue, Pingchuan Ma, Zhaoyu Wang, Yuguang Zhou, Huaijin Wang, Shuai Wang
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhantong Xue, Pingchuan Ma, Zhaoyu Wang, Yuguang Zhou, Huaijin Wang, Shuai Wang<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3846774">DOI 10.1145/3830454.3846774</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3846774</prism:doi>
       <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
       <sec:acronym>ACM CCS</sec:acronym>
       <sec:year>2026</sec:year>
@@ -4404,6 +4829,27 @@ ACM Conference on Computer and Communications Security — 2026 — Conference p
       <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhenyu Ren, Yanbo Zhang, Boya Liu, Mo Li<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
 <p><a href="https://doi.org/10.1145/3830454.3832734">DOI 10.1145/3830454.3832734</a></p>]]></content:encoded>
       <prism:doi>10.1145/3830454.3832734</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Snapshots of TEE-Based Encrypted Databases Leak Plaintext Histograms via Dendrochronology</title>
+      <link>https://doi.org/10.1145/3830454.3846542</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846542</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Zachary Espiritu</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Zachary Espiritu
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zachary Espiritu<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3846542">DOI 10.1145/3830454.3846542</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3846542</prism:doi>
       <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
       <sec:acronym>ACM CCS</sec:acronym>
       <sec:year>2026</sec:year>
@@ -4794,6 +5240,51 @@ ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper �
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>Selective Fine-Tuning for Targeted and Robust Concept Unlearning</title>
+      <link>https://doi.org/10.1145/3830454.3846806</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846806</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Mansi Mansi</dc:creator>
+      <dc:creator>Avinash Kori</dc:creator>
+      <dc:creator>Francesca Toni</dc:creator>
+      <dc:creator>Soteris Demetriou</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Mansi Mansi, Avinash Kori, Francesca Toni, Soteris Demetriou
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mansi Mansi, Avinash Kori, Francesca Toni, Soteris Demetriou<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3846806">DOI 10.1145/3830454.3846806</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3846806</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Securing Software in the Age of Large Language Models</title>
+      <link>https://doi.org/10.1145/3830454.3846938</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846938</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Varun Gadey</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Varun Gadey
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Varun Gadey<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3846938">DOI 10.1145/3830454.3846938</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3846938</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>Secrecy in Squirrel and the Post-Compromise Security of a Ratchet</title>
       <link>https://doi.org/10.1145/3830454.3846607</link>
       <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846607</guid>
@@ -4976,6 +5467,32 @@ ACM Conference on Computer and Communications Security — 2026 — Conference p
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>RustGo: Fairly Directed Greybox Fuzzing for Enforcing Rust Memory Safety</title>
+      <link>https://doi.org/10.1145/3830454.3832621</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832621</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Dongyeon Yu</dc:creator>
+      <dc:creator>Jiun Min</dc:creator>
+      <dc:creator>Yewan Na</dc:creator>
+      <dc:creator>Mijung Kim</dc:creator>
+      <dc:creator>Taegyu Kim</dc:creator>
+      <dc:creator>Yuseok Jeon</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Dongyeon Yu, Jiun Min, Yewan Na, Mijung Kim, Taegyu Kim, Yuseok Jeon
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Dongyeon Yu, Jiun Min, Yewan Na, Mijung Kim, Taegyu Kim, Yuseok Jeon<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3832621">DOI 10.1145/3830454.3832621</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3832621</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>RT-MD: Host-Centric Real-Time Detection of Multi-Domain DNS Data Exfiltration</title>
       <link>https://doi.org/10.1145/3830454.3832620</link>
       <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832620</guid>
@@ -5023,6 +5540,29 @@ ACM Conference on Computer and Communications Security — 2026 — Conference p
       <content:encoded><![CDATA[<p><strong>Authors:</strong> Jiangrui Yu, Baosheng Zhang, Liang Kong, Lin Ding, Yi Chen, Ye Yu, Mingzhe Zhang, Meng Li<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
 <p><a href="https://doi.org/10.1145/3830454.3846549">DOI 10.1145/3830454.3846549</a></p>]]></content:encoded>
       <prism:doi>10.1145/3830454.3846549</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Rogue: Updatable Matrix Lookup Arguments and Applications to Verifiable Databases</title>
+      <link>https://doi.org/10.1145/3830454.3832695</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832695</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Christodoulos Pappas</dc:creator>
+      <dc:creator>Zhuo Cai</dc:creator>
+      <dc:creator>Dimitrios Papadopoulos</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Christodoulos Pappas, Zhuo Cai, Dimitrios Papadopoulos
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Christodoulos Pappas, Zhuo Cai, Dimitrios Papadopoulos<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3832695">DOI 10.1145/3830454.3832695</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3832695</prism:doi>
       <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
       <sec:acronym>ACM CCS</sec:acronym>
       <sec:year>2026</sec:year>
@@ -5080,6 +5620,34 @@ ACM Conference on Computer and Communications Security — 2026 — Conference p
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>Robust Estimation of Sparse Numerical Vectors under Local Differential Privacy</title>
+      <link>https://doi.org/10.1145/3830454.3832729</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832729</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Puning Zhao</dc:creator>
+      <dc:creator>Zhikun Zhang</dc:creator>
+      <dc:creator>Shaowei Wang</dc:creator>
+      <dc:creator>Sheng Yue</dc:creator>
+      <dc:creator>Bangzhou Xin</dc:creator>
+      <dc:creator>Tianhang Zheng</dc:creator>
+      <dc:creator>Pengfei Zhang</dc:creator>
+      <dc:creator>Xiaochun Cao</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Puning Zhao, Zhikun Zhang, Shaowei Wang, Sheng Yue, Bangzhou Xin, Tianhang Zheng, Pengfei Zhang, Xiaochun Cao
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Puning Zhao, Zhikun Zhang, Shaowei Wang, Sheng Yue, Bangzhou Xin, Tianhang Zheng, Pengfei Zhang, Xiaochun Cao<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3832729">DOI 10.1145/3830454.3832729</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3832729</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>Robust Distributed Arrays: Provably Secure Networking for Data Availability Sampling</title>
       <link>https://doi.org/10.1145/3830454.3846772</link>
       <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846772</guid>
@@ -5104,6 +5672,57 @@ ACM Conference on Computer and Communications Security — 2026 — Conference p
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>Revisiting Shamir Secret Sharing for Threshold Fully Homomorphic Encryption</title>
+      <link>https://doi.org/10.1145/3830454.3832671</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832671</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Jiseung Kim</dc:creator>
+      <dc:creator>Seunghu Kim</dc:creator>
+      <dc:creator>Hyung Tae Lee</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Jiseung Kim, Seunghu Kim, Hyung Tae Lee
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jiseung Kim, Seunghu Kim, Hyung Tae Lee<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3832671">DOI 10.1145/3830454.3832671</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3832671</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Revisit Location Privacy Protection: A Service Failure Perspective</title>
+      <link>https://doi.org/10.1145/3830454.3846531</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846531</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Shaowei Wang</dc:creator>
+      <dc:creator>Han Wu</dc:creator>
+      <dc:creator>Yun Peng</dc:creator>
+      <dc:creator>Puning Zhao</dc:creator>
+      <dc:creator>Wenqi Ren</dc:creator>
+      <dc:creator>Changyu Dong</dc:creator>
+      <dc:creator>Jin Li</dc:creator>
+      <dc:creator>Jian Weng</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Shaowei Wang, Han Wu, Yun Peng, Puning Zhao, Wenqi Ren, Changyu Dong, Jin Li, Jian Weng
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Shaowei Wang, Han Wu, Yun Peng, Puning Zhao, Wenqi Ren, Changyu Dong, Jin Li, Jian Weng<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3846531">DOI 10.1145/3830454.3846531</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3846531</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>Rethinking the Security of DP-SGD: A Corrected Analysis of Differentially Private Machine Learning</title>
       <link>https://doi.org/10.1145/3830454.3846735</link>
       <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846735</guid>
@@ -5120,6 +5739,32 @@ ACM Conference on Computer and Communications Security — 2026 — Conference p
       <content:encoded><![CDATA[<p><strong>Authors:</strong> Wenhao Wang, Shujie Cui, Hui Cui, Xingliang Yuan<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
 <p><a href="https://doi.org/10.1145/3830454.3846735">DOI 10.1145/3830454.3846735</a></p>]]></content:encoded>
       <prism:doi>10.1145/3830454.3846735</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Rethinking Isolation in RPKI: Cross-Publication-Origin Attacks on RPKI Validation</title>
+      <link>https://doi.org/10.1145/3830454.3846546</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846546</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Qi Wang</dc:creator>
+      <dc:creator>Jianjun Chen</dc:creator>
+      <dc:creator>TaoFei Guo</dc:creator>
+      <dc:creator>Minghao Zhang</dc:creator>
+      <dc:creator>Yuheng Zhang</dc:creator>
+      <dc:creator>Jingcheng Yang</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Qi Wang, Jianjun Chen, TaoFei Guo, Minghao Zhang, Yuheng Zhang, Jingcheng Yang
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Qi Wang, Jianjun Chen, TaoFei Guo, Minghao Zhang, Yuheng Zhang, Jingcheng Yang<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3846546">DOI 10.1145/3830454.3846546</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3846546</prism:doi>
       <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
       <sec:acronym>ACM CCS</sec:acronym>
       <sec:year>2026</sec:year>
@@ -5261,6 +5906,106 @@ ACM Conference on Computer and Communications Security — 2026 — Conference p
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>Relect: Single Secret Leader Election via FHE with Reduced Computation and Communication and Transparent Setup</title>
+      <link>https://doi.org/10.1145/3830454.3832638</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832638</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Haofei Liang</dc:creator>
+      <dc:creator>Zeyu Liu</dc:creator>
+      <dc:creator>Yunhao Wang</dc:creator>
+      <dc:creator>Xiang Xie</dc:creator>
+      <dc:creator>Yu Yu</dc:creator>
+      <dc:creator>Fan Zhang</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Haofei Liang, Zeyu Liu, Yunhao Wang, Xiang Xie, Yu Yu, Fan Zhang
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Haofei Liang, Zeyu Liu, Yunhao Wang, Xiang Xie, Yu Yu, Fan Zhang<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3832638">DOI 10.1145/3830454.3832638</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3832638</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Refinement-based Verification of Cryptographic Protocols with Quantitative Values</title>
+      <link>https://doi.org/10.1145/3830454.3846732</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846732</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Itsaka Rakotonirina</dc:creator>
+      <dc:creator>Javier Gomez-Martinez</dc:creator>
+      <dc:creator>Aoxuan Li</dc:creator>
+      <dc:creator>Pedro Moreno-Sanchez</dc:creator>
+      <dc:creator>Clara Schneidewind</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Itsaka Rakotonirina, Javier Gomez-Martinez, Aoxuan Li, Pedro Moreno-Sanchez, Clara Schneidewind
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Itsaka Rakotonirina, Javier Gomez-Martinez, Aoxuan Li, Pedro Moreno-Sanchez, Clara Schneidewind<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3846732">DOI 10.1145/3830454.3846732</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3846732</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Redefining Grey-Box Deobfuscation through Context-Aware Program Synthesis, and Application to MBA</title>
+      <link>https://doi.org/10.1145/3830454.3846695</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846695</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Vidal Attias</dc:creator>
+      <dc:creator>Grégoire Menguy</dc:creator>
+      <dc:creator>Nicolas Bellec</dc:creator>
+      <dc:creator>Sébastien Bardin</dc:creator>
+      <dc:creator>Jean-Yves Marion</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Vidal Attias, Grégoire Menguy, Nicolas Bellec, Sébastien Bardin, Jean-Yves Marion
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Vidal Attias, Grégoire Menguy, Nicolas Bellec, Sébastien Bardin, Jean-Yves Marion<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3846695">DOI 10.1145/3830454.3846695</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3846695</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Recovering Process Variables from Industrial Network Traffic via Search-Based Optimization</title>
+      <link>https://doi.org/10.1145/3830454.3846584</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846584</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Chuan Sheng</dc:creator>
+      <dc:creator>Shan Jiang</dc:creator>
+      <dc:creator>Jianming Zhao</dc:creator>
+      <dc:creator>Yu Yao</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Chuan Sheng, Shan Jiang, Jianming Zhao, Yu Yao
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Chuan Sheng, Shan Jiang, Jianming Zhao, Yu Yao<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3846584">DOI 10.1145/3830454.3846584</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3846584</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>Recovering GTP-U Secrets behind NAT for Practical 5G Network Attacks</title>
       <link>https://doi.org/10.1145/3847192.3847360</link>
       <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847360</guid>
@@ -5279,6 +6024,34 @@ ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper �
       <sec:acronym>WPES</sec:acronym>
       <sec:year>2026</sec:year>
       <sec:type>Workshop paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>ReasoningBomb: A Stealthy Denial-of-Service Attack by Inducing Pathologically Long Reasoning in Large Reasoning Models</title>
+      <link>https://doi.org/10.1145/3830454.3832659</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832659</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Xiaogeng Liu</dc:creator>
+      <dc:creator>Xinyan Wang</dc:creator>
+      <dc:creator>Yechao Zhang</dc:creator>
+      <dc:creator>Sanjay Kariyappa</dc:creator>
+      <dc:creator>Chong Xiang</dc:creator>
+      <dc:creator>Muhao Chen</dc:creator>
+      <dc:creator>G. Edward Suh</dc:creator>
+      <dc:creator>Chaowei Xiao</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Xiaogeng Liu, Xinyan Wang, Yechao Zhang, Sanjay Kariyappa, Chong Xiang, Muhao Chen, G. Edward Suh, Chaowei Xiao
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiaogeng Liu, Xinyan Wang, Yechao Zhang, Sanjay Kariyappa, Chong Xiang, Muhao Chen, G. Edward Suh, Chaowei Xiao<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3832659">DOI 10.1145/3830454.3832659</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3832659</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
       <sec:publisher>ACM</sec:publisher>
       <sec:source>crossref</sec:source>
     </item>
@@ -5758,6 +6531,84 @@ ACM Conference on Computer and Communications Security — 2026 — Conference p
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>PRISM: Efficient zkSNARKs for RNS-Based Homomorphic Encryption</title>
+      <link>https://doi.org/10.1145/3830454.3846611</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846611</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Zhelei Zhou</dc:creator>
+      <dc:creator>Yun Li</dc:creator>
+      <dc:creator>Zhaomin Yang</dc:creator>
+      <dc:creator>Cheng Hong</dc:creator>
+      <dc:creator>Tao Wei</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Zhelei Zhou, Yun Li, Zhaomin Yang, Cheng Hong, Tao Wei
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhelei Zhou, Yun Li, Zhaomin Yang, Cheng Hong, Tao Wei<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3846611">DOI 10.1145/3830454.3846611</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3846611</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>PriMobiBench: Characterizing Visual Privacy Leakage in VLM-Driven Mobile GUI Agents</title>
+      <link>https://doi.org/10.1145/3830454.3846776</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846776</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Qihang Cen</dc:creator>
+      <dc:creator>Tianshuo Cong</dc:creator>
+      <dc:creator>Da Song</dc:creator>
+      <dc:creator>Xinlei He</dc:creator>
+      <dc:creator>Jiaxing Song</dc:creator>
+      <dc:creator>Ke Xu</dc:creator>
+      <dc:creator>Qi Li</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Qihang Cen, Tianshuo Cong, Da Song, Xinlei He, Jiaxing Song, Ke Xu, Qi Li
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Qihang Cen, Tianshuo Cong, Da Song, Xinlei He, Jiaxing Song, Ke Xu, Qi Li<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3846776">DOI 10.1145/3830454.3846776</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3846776</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Preprocessed Private Function Evaluation: Achieving Sublinear Online Complexity for Lookup Tables</title>
+      <link>https://doi.org/10.1145/3830454.3832657</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832657</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Tanping Zhou</dc:creator>
+      <dc:creator>Xiaoyi Wang</dc:creator>
+      <dc:creator>Yi Qu</dc:creator>
+      <dc:creator>Wenchao Liu</dc:creator>
+      <dc:creator>Long Chen</dc:creator>
+      <dc:creator>Zhenfeng Zhang</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Tanping Zhou, Xiaoyi Wang, Yi Qu, Wenchao Liu, Long Chen, Zhenfeng Zhang
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tanping Zhou, Xiaoyi Wang, Yi Qu, Wenchao Liu, Long Chen, Zhenfeng Zhang<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3832657">DOI 10.1145/3830454.3832657</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3832657</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>Prefix Consensus For Censorship Resistant BFT</title>
       <link>https://doi.org/10.1145/3830454.3832749</link>
       <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832749</guid>
@@ -5865,6 +6716,28 @@ ACM Conference on Computer and Communications Security — 2026 — Conference p
       <content:encoded><![CDATA[<p><strong>Authors:</strong> Jihwan Park, Jiyeon Lee<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
 <p><a href="https://doi.org/10.1145/3830454.3846438">DOI 10.1145/3830454.3846438</a></p>]]></content:encoded>
       <prism:doi>10.1145/3830454.3846438</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>POSTER: Universal Defensive Perturbations: A Cluster-Based Ensemble Defense</title>
+      <link>https://doi.org/10.1145/3830454.3846454</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846454</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Reeshav Chowdhury</dc:creator>
+      <dc:creator>Ayantika Chatterjee</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Reeshav Chowdhury, Ayantika Chatterjee
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Reeshav Chowdhury, Ayantika Chatterjee<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3846454">DOI 10.1145/3830454.3846454</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3846454</prism:doi>
       <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
       <sec:acronym>ACM CCS</sec:acronym>
       <sec:year>2026</sec:year>
@@ -6228,6 +7101,52 @@ ACM Conference on Computer and Communications Security — 2026 — Conference p
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>POSTER: Realistic Enough for What? Metrion: A Multidimensional Framework for Evaluating Cyber Environments</title>
+      <link>https://doi.org/10.1145/3830454.3846443</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846443</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Maria Rigaki</dc:creator>
+      <dc:creator>Yinuo Du</dc:creator>
+      <dc:creator>Carlos A. Catania</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Maria Rigaki, Yinuo Du, Carlos A. Catania
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Maria Rigaki, Yinuo Du, Carlos A. Catania<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3846443">DOI 10.1145/3830454.3846443</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3846443</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>POSTER: Privacy as Permissible Operations: An ABAC Framework for Policy–Law Compliance</title>
+      <link>https://doi.org/10.1145/3830454.3846439</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846439</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Ajay Kumar Dhakar</dc:creator>
+      <dc:creator>Arunesh Sinha</dc:creator>
+      <dc:creator>Shamik Sural</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Ajay Kumar Dhakar, Arunesh Sinha, Shamik Sural
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ajay Kumar Dhakar, Arunesh Sinha, Shamik Sural<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3846439">DOI 10.1145/3830454.3846439</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3846439</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>POSTER: Post-Quantum UAV-UAV Authentication with PUF-Rooted LMS</title>
       <link>https://doi.org/10.1145/3830454.3846459</link>
       <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846459</guid>
@@ -6265,6 +7184,30 @@ ACM Conference on Computer and Communications Security — 2026 — Conference p
       <content:encoded><![CDATA[<p><strong>Authors:</strong> Sheng-Fang Yang, Cheng-Te Li<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
 <p><a href="https://doi.org/10.1145/3830454.3846418">DOI 10.1145/3830454.3846418</a></p>]]></content:encoded>
       <prism:doi>10.1145/3830454.3846418</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>POSTER: Neurotechnology and Privacy: Understanding User Perspectives on Brain-Computer Interface Data Collection and Use</title>
+      <link>https://doi.org/10.1145/3830454.3846410</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846410</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Vanessa Susewind</dc:creator>
+      <dc:creator>Sven Feldmann</dc:creator>
+      <dc:creator>Emiram Kablo</dc:creator>
+      <dc:creator>Patricia Arias-Cabarcos</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Vanessa Susewind, Sven Feldmann, Emiram Kablo, Patricia Arias-Cabarcos
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Vanessa Susewind, Sven Feldmann, Emiram Kablo, Patricia Arias-Cabarcos<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3846410">DOI 10.1145/3830454.3846410</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3846410</prism:doi>
       <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
       <sec:acronym>ACM CCS</sec:acronym>
       <sec:year>2026</sec:year>
@@ -6409,6 +7352,32 @@ ACM Conference on Computer and Communications Security — 2026 — Conference p
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>POSTER: ForensicsSAM: Conditional Feature Correction for Adversarially Robust Image Forgery Detection and Localization</title>
+      <link>https://doi.org/10.1145/3830454.3846430</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846430</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Rongxuan Peng</dc:creator>
+      <dc:creator>Shunquan Tan</dc:creator>
+      <dc:creator>Xianbo Mo</dc:creator>
+      <dc:creator>Changsheng Chen</dc:creator>
+      <dc:creator>Alex C. Kot</dc:creator>
+      <dc:creator>Jiwu Huang</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Rongxuan Peng, Shunquan Tan, Xianbo Mo, Changsheng Chen, Alex C. Kot, Jiwu Huang
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Rongxuan Peng, Shunquan Tan, Xianbo Mo, Changsheng Chen, Alex C. Kot, Jiwu Huang<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3846430">DOI 10.1145/3830454.3846430</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3846430</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>POSTER: Fingerprinting WebAssembly Applications in Trusted Execution Environments via File-System Interactions</title>
       <link>https://doi.org/10.1145/3830454.3846455</link>
       <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846455</guid>
@@ -6425,6 +7394,28 @@ ACM Conference on Computer and Communications Security — 2026 — Conference p
       <content:encoded><![CDATA[<p><strong>Authors:</strong> Alessio Pavoni, Julen Bohoyo-Bengoetxea, Marc Sánchez-Artigas, Eduard Marin<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
 <p><a href="https://doi.org/10.1145/3830454.3846455">DOI 10.1145/3830454.3846455</a></p>]]></content:encoded>
       <prism:doi>10.1145/3830454.3846455</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>POSTER: FedWM-Guard: Thwarting Imagination Poisoning in Federated World Model-based Autonomous Driving</title>
+      <link>https://doi.org/10.1145/3830454.3846449</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846449</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Sheng Liu</dc:creator>
+      <dc:creator>Panos Papadimitratos</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Sheng Liu, Panos Papadimitratos
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sheng Liu, Panos Papadimitratos<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3846449">DOI 10.1145/3830454.3846449</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3846449</prism:doi>
       <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
       <sec:acronym>ACM CCS</sec:acronym>
       <sec:year>2026</sec:year>
@@ -6501,6 +7492,29 @@ ACM Conference on Computer and Communications Security — 2026 — Conference p
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>POSTER: Defending Against LLM-based Cyberattack Agents via Safeguard-Oriented Decoys</title>
+      <link>https://doi.org/10.1145/3830454.3846423</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846423</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-11-14</dc:date>
+      <dc:creator>Meryem Malak Dif</dc:creator>
+      <dc:creator>Eric Wagner</dc:creator>
+      <dc:creator>Vincent Lenders</dc:creator>
+      <category>ACM Conference on Computer and Communications Security</category>
+      <description>Authors: Meryem Malak Dif, Eric Wagner, Vincent Lenders
+ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Meryem Malak Dif, Eric Wagner, Vincent Lenders<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3846423">DOI 10.1145/3830454.3846423</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3846423</prism:doi>
+      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
+      <sec:acronym>ACM CCS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>POSTER: Congesting Distributed AI Workloads within the Host Network</title>
       <link>https://doi.org/10.1145/3830454.3846436</link>
       <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846436</guid>
@@ -6525,1019 +7539,21 @@ ACM Conference on Computer and Communications Security — 2026 — Conference p
       <sec:source>crossref</sec:source>
     </item>
     <item>
-      <title>POSTER: Can Federated GANs Be Trusted? Mode Collapse as a Security Weakness and Its Mitigation in Edge Intrusion Detection</title>
-      <link>https://doi.org/10.1145/3830454.3846424</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846424</guid>
+      <title>POSTER: Collaboration Fingerprinting Reveals What Adaptive Multi-Agent LLM Systems Process on the Wire</title>
+      <link>https://doi.org/10.1145/3830454.3846427</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846427</guid>
       <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
       <dc:date>2026-11-14</dc:date>
-      <dc:creator>Zeseya Sharmin</dc:creator>
-      <dc:creator>Yong Xiang</dc:creator>
-      <dc:creator>Feifei Chen</dc:creator>
-      <dc:creator>Md Palash Uddin</dc:creator>
+      <dc:creator>Marlena Flüh</dc:creator>
+      <dc:creator>Klaus Wehrle</dc:creator>
+      <dc:creator>Jan Pennekamp</dc:creator>
       <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Zeseya Sharmin, Yong Xiang, Feifei Chen, Md Palash Uddin
+      <description>Authors: Marlena Flüh, Klaus Wehrle, Jan Pennekamp
 ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
 (Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zeseya Sharmin, Yong Xiang, Feifei Chen, Md Palash Uddin<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3846424">DOI 10.1145/3830454.3846424</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3846424</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>POSTER: Breaking Biometric Permanence: Towards Revocable Optical Fingerprints for Mobile Authentication</title>
-      <link>https://doi.org/10.1145/3830454.3846412</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846412</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Hasky Fynn</dc:creator>
-      <dc:creator>Deniz Acikbas</dc:creator>
-      <dc:creator>Xiao Zhang</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Hasky Fynn, Deniz Acikbas, Xiao Zhang
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hasky Fynn, Deniz Acikbas, Xiao Zhang<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3846412">DOI 10.1145/3830454.3846412</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3846412</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>POSTER: Beyond a Single Benign Class: What Functional Categories of Benign Software Reveal About Static Malware Detection</title>
-      <link>https://doi.org/10.1145/3830454.3846425</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846425</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Viktor Medvedev</dc:creator>
-      <dc:creator>Juozas Dautartas</dc:creator>
-      <dc:creator>Juozapas Rokas Čypas</dc:creator>
-      <dc:creator>Olga Kurasova</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Viktor Medvedev, Juozas Dautartas, Juozapas Rokas Čypas, Olga Kurasova
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Viktor Medvedev, Juozas Dautartas, Juozapas Rokas Čypas, Olga Kurasova<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3846425">DOI 10.1145/3830454.3846425</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3846425</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>POSTER: Auditable and Fault-Tolerant Choreographic Cloud Services via Distributed Effects</title>
-      <link>https://doi.org/10.1145/3830454.3846461</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846461</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Alex Ionescu</dc:creator>
-      <dc:creator>Alejandro Russo</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Alex Ionescu, Alejandro Russo
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Alex Ionescu, Alejandro Russo<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3846461">DOI 10.1145/3830454.3846461</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3846461</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>POSTER: Assessing Open-Source Large Language Models for Leaked File Classification</title>
-      <link>https://doi.org/10.1145/3830454.3846446</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846446</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Panagiotis Pallis</dc:creator>
-      <dc:creator>Xenofontas Dimitropoulos</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Panagiotis Pallis, Xenofontas Dimitropoulos
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Panagiotis Pallis, Xenofontas Dimitropoulos<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3846446">DOI 10.1145/3830454.3846446</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3846446</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>POSTER: AEGIS: A Framework for Human-Centered Explainable AI in Concept Drift Triage for Network Intrusion Detection</title>
-      <link>https://doi.org/10.1145/3830454.3846440</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846440</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Muhammad Nadeem Yousaf</dc:creator>
-      <dc:creator>George Daniel O'Mahony</dc:creator>
-      <dc:creator>Frederick William Creedon</dc:creator>
-      <dc:creator>Donna O'Shea</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Muhammad Nadeem Yousaf, George Daniel O'Mahony, Frederick William Creedon, Donna O'Shea
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Muhammad Nadeem Yousaf, George Daniel O'Mahony, Frederick William Creedon, Donna O'Shea<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3846440">DOI 10.1145/3830454.3846440</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3846440</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>POSTER: Adaptive Evasion of Tree-Based BGP Path Hijacking Detectors</title>
-      <link>https://doi.org/10.1145/3830454.3846444</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846444</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Ilias Chanis</dc:creator>
-      <dc:creator>Shahrooz Pouryousef</dc:creator>
-      <dc:creator>Muoi Tran</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Ilias Chanis, Shahrooz Pouryousef, Muoi Tran
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ilias Chanis, Shahrooz Pouryousef, Muoi Tran<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3846444">DOI 10.1145/3830454.3846444</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3846444</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>POSTER: A Preliminary Study of LLM Distillation Inference</title>
-      <link>https://doi.org/10.1145/3830454.3846416</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846416</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Edward Chen</dc:creator>
-      <dc:creator>Yuntao Du</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Edward Chen, Yuntao Du
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Edward Chen, Yuntao Du<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3846416">DOI 10.1145/3830454.3846416</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3846416</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>POSTER: A Kinematic Root of Trust for Laser-Linked Satellites: Authentication via Delta-v Bounds over Time</title>
-      <link>https://doi.org/10.1145/3830454.3846413</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846413</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Leon Birkel</dc:creator>
-      <dc:creator>Mohammad Hamad</dc:creator>
-      <dc:creator>Sebastian Steinhorst</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Leon Birkel, Mohammad Hamad, Sebastian Steinhorst
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Leon Birkel, Mohammad Hamad, Sebastian Steinhorst<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3846413">DOI 10.1145/3830454.3846413</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3846413</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>POSTER: A Context-Consistent Attack Exploiting the Inspection--Execution Gap in Code-Executing Agents</title>
-      <link>https://doi.org/10.1145/3830454.3846448</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846448</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Pei Yan</dc:creator>
-      <dc:creator>Wenbo Guo</dc:creator>
-      <dc:creator>Xianbo Mo</dc:creator>
-      <dc:creator>Shunquan Tan</dc:creator>
-      <dc:creator>Jiwu Huang</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Pei Yan, Wenbo Guo, Xianbo Mo, Shunquan Tan, Jiwu Huang
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Pei Yan, Wenbo Guo, Xianbo Mo, Shunquan Tan, Jiwu Huang<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3846448">DOI 10.1145/3830454.3846448</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3846448</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Post-Signing Privacy for Signatures and Source-Verifiable Systems</title>
-      <link>https://doi.org/10.1145/3830454.3846935</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846935</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Ying-Teng Chen</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Ying-Teng Chen
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ying-Teng Chen<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3846935">DOI 10.1145/3830454.3846935</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3846935</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Post-Quantum Private Set Intersection for Small Sets</title>
-      <link>https://doi.org/10.1145/3830454.3846535</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846535</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Junxin Liu</dc:creator>
-      <dc:creator>Mike Rosulek</dc:creator>
-      <dc:creator>Ni Trieu</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Junxin Liu, Mike Rosulek, Ni Trieu
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Junxin Liu, Mike Rosulek, Ni Trieu<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3846535">DOI 10.1145/3830454.3846535</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3846535</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Position Matters: Feature Inversion Attacks in ViT Split Inference with Token Reduction and Shuffling</title>
-      <link>https://doi.org/10.1145/3847352.3848089</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3847352.3848089</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Stefano Leggio</dc:creator>
-      <dc:creator>Giulio Rossolini</dc:creator>
-      <dc:creator>Alessandro Biondi</dc:creator>
-      <category>ACM Workshop on Artificial Intelligence and Security</category>
-      <category domain="keywords">Adversarial Robustness in Machine Learning</category>
-      <category domain="keywords">Privacy-Preserving Technologies in Data</category>
-      <category domain="keywords">Security and Verification in Computing</category>
-      <description>Vision Transformers (ViTs) are increasingly used in split-inference systems, where edge devices transmit intermediate token representations to a remote cloud. In this setting, token reduction lowers computation and communication costs, while token shuffling disrupts the spatial organization of the transmitted tokens, potentially limiting information leakage. However, their privacy benefits remain unclear against feature inversion attacks, which attempt to reconstruct the input from the transmitted embeddings. In this work, we show that, despite disrupting the spatial structure required by conventional reconstruction attacks, transmitted token embeddings retain substantial positional information. Based on this observation, we introduce the Spatially Aligned Reconstruction Attack (SARA), a unified pipeline that predicts token positions, restores their spatial layout, reconstructs missing embeddings using a feature-space masked autoencoder, and recovers the input image. Our results demonstrate that token shuffling provides only apparent privacy, as SARA largely reconstructs the original token organization. Token reduction offers stronger protection, but significant leakage persists when the retained tokens preserve sufficient semantic and positional information. Finally, we introduce a lightweight edge-side defense that removes positional embeddings and progressively adapts the edge-side transformer blocks through knowledge distillation. It substantially reduces attack performance against SARA, while preserving downstream task accuracy and requiring no changes to the cloud-side model.</description>
-      <content:encoded><![CDATA[<p>Vision Transformers (ViTs) are increasingly used in split-inference systems, where edge devices transmit intermediate token representations to a remote cloud. In this setting, token reduction lowers computation and communication costs, while token shuffling disrupts the spatial organization of the transmitted tokens, potentially limiting information leakage. However, their privacy benefits remain unclear against feature inversion attacks, which attempt to reconstruct the input from the transmitted embeddings. In this work, we show that, despite disrupting the spatial structure required by conventional reconstruction attacks, transmitted token embeddings retain substantial positional information. Based on this observation, we introduce the Spatially Aligned Reconstruction Attack (SARA), a unified pipeline that predicts token positions, restores their spatial layout, reconstructs missing embeddings using a feature-space masked autoencoder, and recovers the input image. Our results demonstrate that token shuffling provides only apparent privacy, as SARA largely reconstructs the original token organization. Token reduction offers stronger protection, but significant leakage persists when the retained tokens preserve sufficient semantic and positional information. Finally, we introduce a lightweight edge-side defense that removes positional embeddings and progressively adapts the edge-side transformer blocks through knowledge distillation. It substantially reduces attack performance against SARA, while preserving downstream task accuracy and requiring no changes to the cloud-side model.</p>
-<p><strong>Authors:</strong> Stefano Leggio, Giulio Rossolini, Alessandro Biondi<br/><strong>Venue:</strong> ACM Workshop on Artificial Intelligence and Security (AISec), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM<br/><strong>Keywords:</strong> Adversarial Robustness in Machine Learning, Privacy-Preserving Technologies in Data, Security and Verification in Computing</p>
-<p><a href="https://doi.org/10.1145/3847352.3848089">DOI 10.1145/3847352.3848089</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3847352.3848089</prism:doi>
-      <sec:venue>ACM Workshop on Artificial Intelligence and Security</sec:venue>
-      <sec:acronym>AISec</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Workshop paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>PolyVoice: Exploiting Cluster-Level Vulnerabilities for One-to-Many Impersonation in Speaker Verification Systems</title>
-      <link>https://doi.org/10.1145/3830454.3832636</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832636</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Yunjie Ge</dc:creator>
-      <dc:creator>Jinlong Jiang</dc:creator>
-      <dc:creator>Yuchen Liu</dc:creator>
-      <dc:creator>Huayi Duan</dc:creator>
-      <dc:creator>Shenyi Zhang</dc:creator>
-      <dc:creator>Lingchen Zhao</dc:creator>
-      <dc:creator>Chao Shen</dc:creator>
-      <dc:creator>Qian Wang</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Yunjie Ge, Jinlong Jiang, Yuchen Liu, Huayi Duan, Shenyi Zhang, Lingchen Zhao, Chao Shen, Qian Wang
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yunjie Ge, Jinlong Jiang, Yuchen Liu, Huayi Duan, Shenyi Zhang, Lingchen Zhao, Chao Shen, Qian Wang<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3832636">DOI 10.1145/3830454.3832636</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3832636</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Plug 'n' Pray: Agentic LLM-based Detection of Potential Log File Exposures in Third-Party Content Management System Plugins</title>
-      <link>https://doi.org/10.1145/3847352.3848121</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3847352.3848121</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Sebastian Neef</dc:creator>
-      <category>ACM Workshop on Artificial Intelligence and Security</category>
-      <category domain="keywords">Web Application Security Vulnerabilities</category>
-      <category domain="keywords">Information and Cyber Security</category>
-      <category domain="keywords">Software Testing and Debugging Techniques</category>
-      <description>Content Management Systems (CMS), such as WordPress, power a large share of the web (∼ 58%), and their extensibility through third-party plugins is a major source of their popularity as well as of their attack surface. One high-impact weakness that remains understudied is log file exposure by CMS plugins, which create log files for debugging or other purposes. If these files are insufficiently secured, they can disclose sensitive information (e.g. credentials, personal data) which has led to website compromises in the past. In this work, we present an agentic, LLM-based framework that automatically detects potential log file exposures in plugins of the most popular CMS (WordPress). Our agent analyzes each plugin by performing static and dynamic analysis. We evaluated our approach on the 300 most-installed WordPress plugins (about 0.6% of all), which together account for over 250M active installations, i.e. 75% of all active installations in the official plugin ecosystem. We manually validated each finding, reproducing 79 of 81 findings from 62 plugins. We observed that several protective measures appear to be implemented that we classify as creation-control (e.g. manual log activation) and access-control (e.g. deny rules in .htaccess ). However, we find that multi-layered protection is required, but not always present. From these results we derive a taxonomy of log file path and protection patterns and deduce a set of best practices for developers to securely handle them. Finally, our study corroborates that agentic LLMs are an useful tool for security analysis.</description>
-      <content:encoded><![CDATA[<p>Content Management Systems (CMS), such as WordPress, power a large share of the web (∼ 58%), and their extensibility through third-party plugins is a major source of their popularity as well as of their attack surface. One high-impact weakness that remains understudied is log file exposure by CMS plugins, which create log files for debugging or other purposes. If these files are insufficiently secured, they can disclose sensitive information (e.g. credentials, personal data) which has led to website compromises in the past. In this work, we present an agentic, LLM-based framework that automatically detects potential log file exposures in plugins of the most popular CMS (WordPress). Our agent analyzes each plugin by performing static and dynamic analysis. We evaluated our approach on the 300 most-installed WordPress plugins (about 0.6% of all), which together account for over 250M active installations, i.e. 75% of all active installations in the official plugin ecosystem. We manually validated each finding, reproducing 79 of 81 findings from 62 plugins. We observed that several protective measures appear to be implemented that we classify as creation-control (e.g. manual log activation) and access-control (e.g. deny rules in .htaccess ). However, we find that multi-layered protection is required, but not always present. From these results we derive a taxonomy of log file path and protection patterns and deduce a set of best practices for developers to securely handle them. Finally, our study corroborates that agentic LLMs are an useful tool for security analysis.</p>
-<p><strong>Authors:</strong> Sebastian Neef<br/><strong>Venue:</strong> ACM Workshop on Artificial Intelligence and Security (AISec), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM<br/><strong>Keywords:</strong> Web Application Security Vulnerabilities, Information and Cyber Security, Software Testing and Debugging Techniques</p>
-<p><a href="https://doi.org/10.1145/3847352.3848121">DOI 10.1145/3847352.3848121</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3847352.3848121</prism:doi>
-      <sec:venue>ACM Workshop on Artificial Intelligence and Security</sec:venue>
-      <sec:acronym>AISec</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Workshop paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>PkgScanArena: Benchmarking LLM-Based Package Scanners against Indirect Prompt Injection</title>
-      <link>https://doi.org/10.1145/3847352.3848096</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3847352.3848096</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Himadri Chowdhury</dc:creator>
-      <dc:creator>Ahmed Hatem</dc:creator>
-      <dc:creator>Joseph Khoury</dc:creator>
-      <category>ACM Workshop on Artificial Intelligence and Security</category>
-      <description>Authors: Himadri Chowdhury, Ahmed Hatem, Joseph Khoury
-ACM Workshop on Artificial Intelligence and Security — 2026 — Workshop paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Himadri Chowdhury, Ahmed Hatem, Joseph Khoury<br/><strong>Venue:</strong> ACM Workshop on Artificial Intelligence and Security (AISec), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3847352.3848096">DOI 10.1145/3847352.3848096</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3847352.3848096</prism:doi>
-      <sec:venue>ACM Workshop on Artificial Intelligence and Security</sec:venue>
-      <sec:acronym>AISec</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Workshop paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>PHPBench: Automated Generation of Verifiable and Hierarchical Benchmarks for PHP Web Fuzzing</title>
-      <link>https://doi.org/10.1145/3830454.3832672</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832672</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Youkun Shi</dc:creator>
-      <dc:creator>Yuan Zhang</dc:creator>
-      <dc:creator>Lei Zhang</dc:creator>
-      <dc:creator>Jiarun Dai</dc:creator>
-      <dc:creator>Tianhao Bai</dc:creator>
-      <dc:creator>Fengyu Liu</dc:creator>
-      <dc:creator>Bocheng Xiang</dc:creator>
-      <dc:creator>Xiapu Luo</dc:creator>
-      <dc:creator>Min Yang</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Youkun Shi, Yuan Zhang, Lei Zhang, Jiarun Dai, Tianhao Bai, Fengyu Liu, Bocheng Xiang, Xiapu Luo, Min Yang
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Youkun Shi, Yuan Zhang, Lei Zhang, Jiarun Dai, Tianhao Bai, Fengyu Liu, Bocheng Xiang, Xiapu Luo, Min Yang<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3832672">DOI 10.1145/3830454.3832672</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3832672</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>PhantomTac: Hijacking Robotic Tactile Systems with Deploy-and-forget Tags</title>
-      <link>https://doi.org/10.1145/3830454.3846657</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846657</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Binbin Zhang</dc:creator>
-      <dc:creator>Yifeng Zhang</dc:creator>
-      <dc:creator>Xiaomeng Chen</dc:creator>
-      <dc:creator>Dongyao Chen</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Binbin Zhang, Yifeng Zhang, Xiaomeng Chen, Dongyao Chen
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Binbin Zhang, Yifeng Zhang, Xiaomeng Chen, Dongyao Chen<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3846657">DOI 10.1145/3830454.3846657</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3846657</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>PhantomSeal: Proactive Deepfakes Defense with Identity/Context Protection and Forensic Tracing</title>
-      <link>https://doi.org/10.1145/3830454.3832581</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832581</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Liangqin Ren</dc:creator>
-      <dc:creator>Zeyan Liu</dc:creator>
-      <dc:creator>Ye Wang</dc:creator>
-      <dc:creator>Yuxin Chen</dc:creator>
-      <dc:creator>Fengjun Li</dc:creator>
-      <dc:creator>Bo Luo</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Liangqin Ren, Zeyan Liu, Ye Wang, Yuxin Chen, Fengjun Li, Bo Luo
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Liangqin Ren, Zeyan Liu, Ye Wang, Yuxin Chen, Fengjun Li, Bo Luo<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3832581">DOI 10.1145/3830454.3832581</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3832581</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>PersonaHate: A Scalable Persona-Based Data Synthesis Pipeline for Hate Speech Analysis</title>
-      <link>https://doi.org/10.1145/3830454.3846648</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846648</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Xinyu Zhang</dc:creator>
-      <dc:creator>Ziqing Yang</dc:creator>
-      <dc:creator>Michael Backes</dc:creator>
-      <dc:creator>Yang Zhang</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Xinyu Zhang, Ziqing Yang, Michael Backes, Yang Zhang
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xinyu Zhang, Ziqing Yang, Michael Backes, Yang Zhang<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3846648">DOI 10.1145/3830454.3846648</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3846648</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>"People can change, and patterns can be broken": Contextualizing Tradeoffs in Automated Decision-Making Systems</title>
-      <link>https://doi.org/10.1145/3830454.3846815</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846815</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Rabeya Bosri</dc:creator>
-      <dc:creator>Anna Harbluk Lorimer</dc:creator>
-      <dc:creator>Afrida Hossain</dc:creator>
-      <dc:creator>Vasisht Duddu</dc:creator>
-      <dc:creator>Bailey Kacsmar</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Rabeya Bosri, Anna Harbluk Lorimer, Afrida Hossain, Vasisht Duddu, Bailey Kacsmar
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Rabeya Bosri, Anna Harbluk Lorimer, Afrida Hossain, Vasisht Duddu, Bailey Kacsmar<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3846815">DOI 10.1145/3830454.3846815</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3846815</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Penetrating the Reality Wall: Long-Range and Through-Wall AR/VR Privacy Eavesdropping via Wireless Power Side Channel</title>
-      <link>https://doi.org/10.1145/3830454.3832587</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832587</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Tao Ni</dc:creator>
-      <dc:creator>Zehua Sun</dc:creator>
-      <dc:creator>Yihe Zhou</dc:creator>
-      <dc:creator>Yuefeng Du</dc:creator>
-      <dc:creator>Qingchuan Zhao</dc:creator>
-      <dc:creator>Cong Wang</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Tao Ni, Zehua Sun, Yihe Zhou, Yuefeng Du, Qingchuan Zhao, Cong Wang
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tao Ni, Zehua Sun, Yihe Zhou, Yuefeng Du, Qingchuan Zhao, Cong Wang<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3832587">DOI 10.1145/3830454.3832587</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3832587</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>PBFuzz: Agentic Directed Fuzzing for PoV Generation</title>
-      <link>https://doi.org/10.1145/3830454.3832663</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832663</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Haochen Zeng</dc:creator>
-      <dc:creator>Andrew Bao</dc:creator>
-      <dc:creator>Jiajun Cheng</dc:creator>
-      <dc:creator>Chengyu Song</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Haochen Zeng, Andrew Bao, Jiajun Cheng, Chengyu Song
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Haochen Zeng, Andrew Bao, Jiajun Cheng, Chengyu Song<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3832663">DOI 10.1145/3830454.3832663</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3832663</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>PatchAudit: Uncovering Faulty Security Patches and Lingering Zero-Days at Scale</title>
-      <link>https://doi.org/10.1145/3830454.3846785</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846785</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Zhengsong Zhang</dc:creator>
-      <dc:creator>Haipeng Cai</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Zhengsong Zhang, Haipeng Cai
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhengsong Zhang, Haipeng Cai<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3846785">DOI 10.1145/3830454.3846785</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3846785</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Papers, Peons, and Power: The Challenges of Implementing Privacy Regulations in a Developing Country</title>
-      <link>https://doi.org/10.1145/3830454.3846771</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846771</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Kenneth Thilakarathna</dc:creator>
-      <dc:creator>Dilanga Harshani</dc:creator>
-      <dc:creator>Nathan Malkin</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Kenneth Thilakarathna, Dilanga Harshani, Nathan Malkin
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kenneth Thilakarathna, Dilanga Harshani, Nathan Malkin<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3846771">DOI 10.1145/3830454.3846771</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3846771</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>PAPER: Privacy-Preserving Convolutional Neural Networks using Low-Degree Polynomial Approximations and Structural Optimizations on Leveled FHE</title>
-      <link>https://doi.org/10.1145/3830454.3846703</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846703</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Eduardo Chielle</dc:creator>
-      <dc:creator>Manaar Alam</dc:creator>
-      <dc:creator>Jinting Liu</dc:creator>
-      <dc:creator>Jovan Kascelan</dc:creator>
-      <dc:creator>Michail Maniatakos</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Eduardo Chielle, Manaar Alam, Jinting Liu, Jovan Kascelan, Michail Maniatakos
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Eduardo Chielle, Manaar Alam, Jinting Liu, Jovan Kascelan, Michail Maniatakos<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3846703">DOI 10.1145/3830454.3846703</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3846703</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>PaDEx: Addressing Mobile GPU MMIO Risks via P rohibition a nd D elayed Ex ecution</title>
-      <link>https://doi.org/10.1145/3830454.3846526</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846526</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Feifan Qian</dc:creator>
-      <dc:creator>Qihang Zhou</dc:creator>
-      <dc:creator>Nan Jiang</dc:creator>
-      <dc:creator>Yuanbo Zhao</dc:creator>
-      <dc:creator>Xiaolong Yan</dc:creator>
-      <dc:creator>Wenzhuo Cao</dc:creator>
-      <dc:creator>Shaowen Xu</dc:creator>
-      <dc:creator>Yong Liu</dc:creator>
-      <dc:creator>Zhenyu Song</dc:creator>
-      <dc:creator>Xiaoqi Jia</dc:creator>
-      <dc:creator>Shengzhi Zhang</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Feifan Qian, Qihang Zhou, Nan Jiang, Yuanbo Zhao, Xiaolong Yan, Wenzhuo Cao, Shaowen Xu, Yong Liu, Zhenyu Song, Xiaoqi Jia, Shengzhi Zhang
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Feifan Qian, Qihang Zhou, Nan Jiang, Yuanbo Zhao, Xiaolong Yan, Wenzhuo Cao, Shaowen Xu, Yong Liu, Zhenyu Song, Xiaoqi Jia, Shengzhi Zhang<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3846526">DOI 10.1145/3830454.3846526</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3846526</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>PackCNN: Adaptive Data Packing for BSGS-Based Privacy-Preserving Convolutional Neural Network Inference</title>
-      <link>https://doi.org/10.1145/3830454.3846737</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846737</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Kanyu Ye</dc:creator>
-      <dc:creator>Haoping Yang</dc:creator>
-      <dc:creator>Honghui You</dc:creator>
-      <dc:creator>Yusi Chen</dc:creator>
-      <dc:creator>Lei Ju</dc:creator>
-      <dc:creator>Zhuoran Ji</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Kanyu Ye, Haoping Yang, Honghui You, Yusi Chen, Lei Ju, Zhuoran Ji
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kanyu Ye, Haoping Yang, Honghui You, Yusi Chen, Lei Ju, Zhuoran Ji<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3846737">DOI 10.1145/3830454.3846737</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3846737</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Out of Tune: How Different Fine-Tuning Methods Affect Information Security</title>
-      <link>https://doi.org/10.1145/3847192.3847356</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3847192.3847356</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Joseph Moretto</dc:creator>
-      <dc:creator>Hunter Moore</dc:creator>
-      <category>ACM Workshop on Privacy in the Electronic Society</category>
-      <description>Authors: Joseph Moretto, Hunter Moore
-ACM Workshop on Privacy in the Electronic Society — 2026 — Workshop paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Joseph Moretto, Hunter Moore<br/><strong>Venue:</strong> ACM Workshop on Privacy in the Electronic Society (WPES), 2026, Workshop paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3847192.3847356">DOI 10.1145/3847192.3847356</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3847192.3847356</prism:doi>
-      <sec:venue>ACM Workshop on Privacy in the Electronic Society</sec:venue>
-      <sec:acronym>WPES</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Workshop paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Opaque Shader: Dynamic Code Execution on GPUs via Explicit Graphics APIs</title>
-      <link>https://doi.org/10.1145/3830454.3832608</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832608</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Hao Li</dc:creator>
-      <dc:creator>Yihong Hang</dc:creator>
-      <dc:creator>Yuan Xiao</dc:creator>
-      <dc:creator>Zhice Yang</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Hao Li, Yihong Hang, Yuan Xiao, Zhice Yang
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Hao Li, Yihong Hang, Yuan Xiao, Zhice Yang<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3832608">DOI 10.1145/3830454.3832608</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3832608</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>One Proof to Rule Them All: Practical, Sublinear Verification for Actively Secure MPC on ℤ 2 k with Dishonest Majority and a Dealer</title>
-      <link>https://doi.org/10.1145/3830454.3846562</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846562</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Andreas Brüggemann</dc:creator>
-      <dc:creator>Ariel Nof</dc:creator>
-      <dc:creator>Thomas Schneider</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Andreas Brüggemann, Ariel Nof, Thomas Schneider
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Andreas Brüggemann, Ariel Nof, Thomas Schneider<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3846562">DOI 10.1145/3830454.3846562</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3846562</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>One Leak Away: How Pretrained Model Exposure Amplifies Jailbreak Risks in Finetuned LLMs</title>
-      <link>https://doi.org/10.1145/3830454.3832745</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832745</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Yixin Tan</dc:creator>
-      <dc:creator>Yu Zhe</dc:creator>
-      <dc:creator>Rui Wen</dc:creator>
-      <dc:creator>Jun Sakuma</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Yixin Tan, Yu Zhe, Rui Wen, Jun Sakuma
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yixin Tan, Yu Zhe, Rui Wen, Jun Sakuma<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3832745">DOI 10.1145/3830454.3832745</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3832745</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>One Click to Leak: Characterizing the Real-World Usage and Threat Impact of MNO-based Single Sign-On Websites</title>
-      <link>https://doi.org/10.1145/3830454.3846782</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846782</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Jiasheng Huang</dc:creator>
-      <dc:creator>Mingxuan Liu</dc:creator>
-      <dc:creator>Pei Chen</dc:creator>
-      <dc:creator>Baojun Liu</dc:creator>
-      <dc:creator>Yiming Zhang</dc:creator>
-      <dc:creator>Geng Hong</dc:creator>
-      <dc:creator>Zhenrui Zhang</dc:creator>
-      <dc:creator>Hai Yang</dc:creator>
-      <dc:creator>Haixin Duan</dc:creator>
-      <dc:creator>Hui Jiang</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Jiasheng Huang, Mingxuan Liu, Pei Chen, Baojun Liu, Yiming Zhang, Geng Hong, Zhenrui Zhang, Hai Yang, Haixin Duan, Hui Jiang
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jiasheng Huang, Mingxuan Liu, Pei Chen, Baojun Liu, Yiming Zhang, Geng Hong, Zhenrui Zhang, Hai Yang, Haixin Duan, Hui Jiang<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3846782">DOI 10.1145/3830454.3846782</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3846782</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>On Threshold Fully Homomorphic Encryption with Synchronized Decryptors</title>
-      <link>https://doi.org/10.1145/3830454.3846764</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846764</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>François Colin de Verdière</dc:creator>
-      <dc:creator>Alain Passelègue</dc:creator>
-      <dc:creator>Damien Stehlé</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: François Colin de Verdière, Alain Passelègue, Damien Stehlé
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> François Colin de Verdière, Alain Passelègue, Damien Stehlé<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3846764">DOI 10.1145/3830454.3846764</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3846764</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>On the Same Track: Privacy Leaks in Electric Rail Transport via Magnetic Fields</title>
-      <link>https://doi.org/10.1145/3830454.3846554</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846554</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Stefan Czybik</dc:creator>
-      <dc:creator>Pia Hanfeld</dc:creator>
-      <dc:creator>Konrad Rieck</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Stefan Czybik, Pia Hanfeld, Konrad Rieck
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Stefan Czybik, Pia Hanfeld, Konrad Rieck<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3846554">DOI 10.1145/3830454.3846554</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3846554</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>On the Privacy Risks Caused by Images in Academic Papers</title>
-      <link>https://doi.org/10.1145/3830454.3846727</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846727</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Sze Yiu Chau</dc:creator>
-      <dc:creator>Jianyu Lu</dc:creator>
-      <dc:creator>Kin Man Leung</dc:creator>
-      <dc:creator>Chi Fung Kwan</dc:creator>
-      <dc:creator>Che Wei Tu</dc:creator>
-      <dc:creator>Tsz Ching Tsang</dc:creator>
-      <dc:creator>Xinzhong Zhang</dc:creator>
-      <dc:creator>Yee Chiu Chen</dc:creator>
-      <dc:creator>Zirui Kong</dc:creator>
-      <dc:creator>Youqian Zhang</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Sze Yiu Chau, Jianyu Lu, Kin Man Leung, Chi Fung Kwan, Che Wei Tu, Tsz Ching Tsang, Xinzhong Zhang, Yee Chiu Chen, Zirui Kong, Youqian Zhang
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sze Yiu Chau, Jianyu Lu, Kin Man Leung, Chi Fung Kwan, Che Wei Tu, Tsz Ching Tsang, Xinzhong Zhang, Yee Chiu Chen, Zirui Kong, Youqian Zhang<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3846727">DOI 10.1145/3830454.3846727</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3846727</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>On the Limits of Consensus under Dynamic Availability and Reconfiguration</title>
-      <link>https://doi.org/10.1145/3830454.3832597</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832597</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Javier Nieto</dc:creator>
-      <dc:creator>Joachim Neu</dc:creator>
-      <dc:creator>Ling Ren</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Javier Nieto, Joachim Neu, Ling Ren
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Javier Nieto, Joachim Neu, Ling Ren<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3832597">DOI 10.1145/3830454.3832597</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3832597</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>On the Communication Complexity of Sleepy Consensus</title>
-      <link>https://doi.org/10.1145/3830454.3846797</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846797</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Qiang Tang</dc:creator>
-      <dc:creator>Yuchen Ye</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Qiang Tang, Yuchen Ye
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Qiang Tang, Yuchen Ye<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3846797">DOI 10.1145/3830454.3846797</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3846797</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>On Identifying Sound Conditions for Frontrunning Resistance</title>
-      <link>https://doi.org/10.1145/3830454.3846677</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846677</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Sebastian Holler</dc:creator>
-      <dc:creator>Anna Piscitelli</dc:creator>
-      <dc:creator>Jannik Albrecht</dc:creator>
-      <dc:creator>Stephan Dübler</dc:creator>
-      <dc:creator>Ghassan Karame</dc:creator>
-      <dc:creator>Clara Schneidewind</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Sebastian Holler, Anna Piscitelli, Jannik Albrecht, Stephan Dübler, Ghassan Karame, Clara Schneidewind
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sebastian Holler, Anna Piscitelli, Jannik Albrecht, Stephan Dübler, Ghassan Karame, Clara Schneidewind<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3846677">DOI 10.1145/3830454.3846677</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3846677</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Omniscience for the Masses: New Threats in the Metaverse's Democratized World Creation</title>
-      <link>https://doi.org/10.1145/3830454.3846573</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846573</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Andrea Mengascini</dc:creator>
-      <dc:creator>Ryan Aurelio</dc:creator>
-      <dc:creator>Jason Polakis</dc:creator>
-      <dc:creator>Giancarlo Pellegrino</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Andrea Mengascini, Ryan Aurelio, Jason Polakis, Giancarlo Pellegrino
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Andrea Mengascini, Ryan Aurelio, Jason Polakis, Giancarlo Pellegrino<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3846573">DOI 10.1145/3830454.3846573</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3846573</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Olingo: Threshold Lattice Signatures with DKG and Identifiable Abort</title>
-      <link>https://doi.org/10.1145/3830454.3832660</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3832660</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Kamil Doruk Gur</dc:creator>
-      <dc:creator>Patrick Hough</dc:creator>
-      <dc:creator>Jonathan Katz</dc:creator>
-      <dc:creator>Caroline Sandsbråten</dc:creator>
-      <dc:creator>Tjerand Silde</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Kamil Doruk Gur, Patrick Hough, Jonathan Katz, Caroline Sandsbråten, Tjerand Silde
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kamil Doruk Gur, Patrick Hough, Jonathan Katz, Caroline Sandsbråten, Tjerand Silde<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3832660">DOI 10.1145/3830454.3832660</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3832660</prism:doi>
-      <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
-      <sec:acronym>ACM CCS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>NTPIR: Efficient Silent-Preprocessing PIR using NTRU</title>
-      <link>https://doi.org/10.1145/3830454.3846680</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3830454.3846680</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-11-14</dc:date>
-      <dc:creator>Zhihao Li</dc:creator>
-      <dc:creator>Cheng Hong</dc:creator>
-      <category>ACM Conference on Computer and Communications Security</category>
-      <description>Authors: Zhihao Li, Cheng Hong
-ACM Conference on Computer and Communications Security — 2026 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zhihao Li, Cheng Hong<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3830454.3846680">DOI 10.1145/3830454.3846680</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3830454.3846680</prism:doi>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Marlena Flüh, Klaus Wehrle, Jan Pennekamp<br/><strong>Venue:</strong> ACM Conference on Computer and Communications Security (ACM CCS), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3830454.3846427">DOI 10.1145/3830454.3846427</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3830454.3846427</prism:doi>
       <sec:venue>ACM Conference on Computer and Communications Security</sec:venue>
       <sec:acronym>ACM CCS</sec:acronym>
       <sec:year>2026</sec:year>

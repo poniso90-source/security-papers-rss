@@ -2,13 +2,13 @@
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Privacy Enhancing Technologies Symposium (PETS) — Research Papers</title>
-    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <link>https://poniso90-source.github.io/security-papers-rss/</link>
     <description>Individual research papers from Privacy Enhancing Technologies Symposium (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:44:32 +0000</lastBuildDate>
     <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
     <ttl>60</ttl>
-    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/pets.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://poniso90-source.github.io/security-papers-rss/feeds/pets.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Zero-Knowledge Proofs of Generalized Regular Expression Matching for Anonymized Email Verification</title>
       <link>https://doi.org/10.56553/popets-2026-0143</link>
@@ -267,6 +267,28 @@
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>The PET Paradox: How Amazon Instrumentalises PETs in Sidewalk to Entrench Its Infrastructural Power</title>
+      <link>https://doi.org/10.56553/popets-2026-0163</link>
+      <guid isPermaLink="true">https://doi.org/10.56553/popets-2026-0163</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Thijmen van Gend</dc:creator>
+      <dc:creator>Donald Jay Bertulfo</dc:creator>
+      <dc:creator>Seda Gürses</dc:creator>
+      <category>Privacy Enhancing Technologies Symposium</category>
+      <description>Privacy engineers originally conceptualised Privacy Enhancing Technologies (PETs) to pursue data minimisation, purpose limitation, and trust minimisation (avoiding single points of failure); thereby curbing corporate and state power over people. Through a review of Google and Apple applications, and an in-depth case study of cloud connectivity service Amazon Sidewalk, we show how companies with concentrated power over computational infrastructures implement PETs with paradoxical effects. These companies can deploy PETs on large swaths of devices – a huge benefit – while introducing new capabilities and expanding their control over devices, OSes, and applications. In doing so, these companies increase their informational, market and infrastructural power. To reveal how these paradoxes come to be, we apply a broader framework including how the design of PETs impacts (1) information flows, (2) consumer privacy, (3) infrastructural companies’ control over consumer devices, and (4) business-to-business (B2B) and -government (B2G) relationships implicated by these; focussing on (3) and (4). We analyse the consequences for information, market and infrastructural power asymmetries, that affect consumers, businesses, and governments, and shape the future implementation of PETs. For the Google and Apple cases, we rely on desk research. For our case study into Amazon Sidewalk, we conduct elite interviews with 8 of the 16 adopting manufacturers. We triangulate results with Amazon’s (technical) documentation and marketing as well as grey literature. We conclude by discussing how we should expand PET design and evaluation processes to avoid the paradoxical outcomes that these infrastructural players bring to being.</description>
+      <content:encoded><![CDATA[<p>Privacy engineers originally conceptualised Privacy Enhancing Technologies (PETs) to pursue data minimisation, purpose limitation, and trust minimisation (avoiding single points of failure); thereby curbing corporate and state power over people. Through a review of Google and Apple applications, and an in-depth case study of cloud connectivity service Amazon Sidewalk, we show how companies with concentrated power over computational infrastructures implement PETs with paradoxical effects. These companies can deploy PETs on large swaths of devices – a huge benefit – while introducing new capabilities and expanding their control over devices, OSes, and applications. In doing so, these companies increase their informational, market and infrastructural power. To reveal how these paradoxes come to be, we apply a broader framework including how the design of PETs impacts (1) information flows, (2) consumer privacy, (3) infrastructural companies’ control over consumer devices, and (4) business-to-business (B2B) and -government (B2G) relationships implicated by these; focussing on (3) and (4). We analyse the consequences for information, market and infrastructural power asymmetries, that affect consumers, businesses, and governments, and shape the future implementation of PETs. For the Google and Apple cases, we rely on desk research. For our case study into Amazon Sidewalk, we conduct elite interviews with 8 of the 16 adopting manufacturers. We triangulate results with Amazon’s (technical) documentation and marketing as well as grey literature. We conclude by discussing how we should expand PET design and evaluation processes to avoid the paradoxical outcomes that these infrastructural players bring to being.</p>
+<p><strong>Authors:</strong> Thijmen van Gend, Donald Jay Bertulfo, Seda Gürses<br/><strong>Venue:</strong> Privacy Enhancing Technologies Symposium (PETS), 2026, Journal paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium Advisory Board</p>
+<p><a href="https://doi.org/10.56553/popets-2026-0163">DOI 10.56553/popets-2026-0163</a></p>]]></content:encoded>
+      <prism:doi>10.56553/popets-2026-0163</prism:doi>
+      <sec:venue>Privacy Enhancing Technologies Symposium</sec:venue>
+      <sec:acronym>PETS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Journal paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium Advisory Board</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>“The city isn’t uploading me to TikTok”: Exploring Privacy Attitudes towards Data Collection in Urban Public Spaces</title>
       <link>https://doi.org/10.56553/popets-2026-0108</link>
       <guid isPermaLink="true">https://doi.org/10.56553/popets-2026-0108</guid>
@@ -330,6 +352,30 @@
 <p><strong>Authors:</strong> Akshaya Kumar, Carolina Ortega Pérez, Joseph Jaeger, Thomas Ristenpart, Michael Specter<br/><strong>Venue:</strong> Privacy Enhancing Technologies Symposium (PETS), 2026, Journal paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium Advisory Board</p>
 <p><a href="https://doi.org/10.56553/popets-2026-0113">DOI 10.56553/popets-2026-0113</a></p>]]></content:encoded>
       <prism:doi>10.56553/popets-2026-0113</prism:doi>
+      <sec:venue>Privacy Enhancing Technologies Symposium</sec:venue>
+      <sec:acronym>PETS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Journal paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium Advisory Board</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SoK: Metric Differential Privacy in Theory and Practice</title>
+      <link>https://doi.org/10.56553/popets-2026-0128</link>
+      <guid isPermaLink="true">https://doi.org/10.56553/popets-2026-0128</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Xinpeng Xie</dc:creator>
+      <dc:creator>Chenyang Yu</dc:creator>
+      <dc:creator>Yan Huang</dc:creator>
+      <dc:creator>Yang Cao</dc:creator>
+      <dc:creator>Chenxi Qiu</dc:creator>
+      <category>Privacy Enhancing Technologies Symposium</category>
+      <description>Metric Differential Privacy (mDP) extends classical differential privacy (DP) by replacing Hamming adjacency with application-aware distance metrics, which offers utility-preserving protection for structured and continuous data including locations, trajectories, images, and text embeddings. This Systematization of Knowledge (SoK) paper synthesizes a decade of progress (2013-2025), clarifying mDP's foundations and its connections to central and local DP, and surveying three principal mDP mechanism families: homogeneous distance mechanisms, non-homogeneous distance mechanisms, and optimized perturbation mechanisms. We organize applications across geo-location privacy, text and embeddings, image and voice protection, graphs and network telemetry, and federated/edge settings. We also surface open challenges, including robust composition and adversarial modeling, context-adaptive privacy, high-dimensional scalability, and principled geometry-aware trade-off bounds, and distill practical guidance for selecting metrics, mechanisms, and metrics of utility. The goal is a unified reference and roadmap for deploying scalable, utility-preserving metric privacy in real-world systems.</description>
+      <content:encoded><![CDATA[<p>Metric Differential Privacy (mDP) extends classical differential privacy (DP) by replacing Hamming adjacency with application-aware distance metrics, which offers utility-preserving protection for structured and continuous data including locations, trajectories, images, and text embeddings. This Systematization of Knowledge (SoK) paper synthesizes a decade of progress (2013-2025), clarifying mDP's foundations and its connections to central and local DP, and surveying three principal mDP mechanism families: homogeneous distance mechanisms, non-homogeneous distance mechanisms, and optimized perturbation mechanisms. We organize applications across geo-location privacy, text and embeddings, image and voice protection, graphs and network telemetry, and federated/edge settings. We also surface open challenges, including robust composition and adversarial modeling, context-adaptive privacy, high-dimensional scalability, and principled geometry-aware trade-off bounds, and distill practical guidance for selecting metrics, mechanisms, and metrics of utility. The goal is a unified reference and roadmap for deploying scalable, utility-preserving metric privacy in real-world systems.</p>
+<p><strong>Authors:</strong> Xinpeng Xie, Chenyang Yu, Yan Huang, Yang Cao, Chenxi Qiu<br/><strong>Venue:</strong> Privacy Enhancing Technologies Symposium (PETS), 2026, Journal paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium Advisory Board</p>
+<p><a href="https://doi.org/10.56553/popets-2026-0128">DOI 10.56553/popets-2026-0128</a></p>]]></content:encoded>
+      <prism:doi>10.56553/popets-2026-0128</prism:doi>
       <sec:venue>Privacy Enhancing Technologies Symposium</sec:venue>
       <sec:acronym>PETS</sec:acronym>
       <sec:year>2026</sec:year>
@@ -447,6 +493,27 @@
 <p><strong>Authors:</strong> Sanket Goutam, Hunter Kippen, Michael Grace, Amir Rahmati<br/><strong>Venue:</strong> Privacy Enhancing Technologies Symposium (PETS), 2026, Journal paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium Advisory Board</p>
 <p><a href="https://doi.org/10.56553/popets-2026-0150">DOI 10.56553/popets-2026-0150</a></p>]]></content:encoded>
       <prism:doi>10.56553/popets-2026-0150</prism:doi>
+      <sec:venue>Privacy Enhancing Technologies Symposium</sec:venue>
+      <sec:acronym>PETS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Journal paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium Advisory Board</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Privacy Pass is Anamorphic: Practical Consequences and Attacks in the Black-box Model</title>
+      <link>https://doi.org/10.56553/popets-2026-0135</link>
+      <guid isPermaLink="true">https://doi.org/10.56553/popets-2026-0135</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Mirosław Kutyłowski</dc:creator>
+      <dc:creator>Oliwer Sobolewski</dc:creator>
+      <category>Privacy Enhancing Technologies Symposium</category>
+      <description>Privacy Pass is a cryptographic scheme for issuing one-time anonymous authorization tokens, first designed as an anti-DDoS tool and an alternative to CAPTCHAs. It has attracted a lot of attention from the industry and is currently used and supported by the technological giants such as Cloudflare, Google and Apple. At the same time, Privacy Enhancing Technologies became the focus of European and non-European lawmakers (for example in the eIDAS 2.0 regulation and GDPR). Security and privacy by-design is now quite frequently a formal requirement. Privacy Pass could be used in that context as well as a lightweight solution for many application areas, e.g., for age verification. It is therefore imperative that Privacy Pass is analyzed in all possible aspects and adversarial models that are realistic, yet have not been considered during the design process. In this work, we first prove that the three most prominent variants of Privacy Pass are anamorphic. Then, we show that anamorphism of Privacy Pass makes it insecure in a model where user's device or client application is working against them (as it can be supplied by a malicious third party, the OS might be subverted or the device could be subverted). Due to anamorphism, the attacks on unlinkability remain undetectable even if an auditor is given all private keys used in the protocol, including the signer/issuer's private key. On the positive side, anamorphism can also be used to achieve a private metadata-like functionality and utilized, for example, for lawful deanonymization of malicious users, without reshaping Privacy Pass.</description>
+      <content:encoded><![CDATA[<p>Privacy Pass is a cryptographic scheme for issuing one-time anonymous authorization tokens, first designed as an anti-DDoS tool and an alternative to CAPTCHAs. It has attracted a lot of attention from the industry and is currently used and supported by the technological giants such as Cloudflare, Google and Apple. At the same time, Privacy Enhancing Technologies became the focus of European and non-European lawmakers (for example in the eIDAS 2.0 regulation and GDPR). Security and privacy by-design is now quite frequently a formal requirement. Privacy Pass could be used in that context as well as a lightweight solution for many application areas, e.g., for age verification. It is therefore imperative that Privacy Pass is analyzed in all possible aspects and adversarial models that are realistic, yet have not been considered during the design process. In this work, we first prove that the three most prominent variants of Privacy Pass are anamorphic. Then, we show that anamorphism of Privacy Pass makes it insecure in a model where user's device or client application is working against them (as it can be supplied by a malicious third party, the OS might be subverted or the device could be subverted). Due to anamorphism, the attacks on unlinkability remain undetectable even if an auditor is given all private keys used in the protocol, including the signer/issuer's private key. On the positive side, anamorphism can also be used to achieve a private metadata-like functionality and utilized, for example, for lawful deanonymization of malicious users, without reshaping Privacy Pass.</p>
+<p><strong>Authors:</strong> Mirosław Kutyłowski, Oliwer Sobolewski<br/><strong>Venue:</strong> Privacy Enhancing Technologies Symposium (PETS), 2026, Journal paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium Advisory Board</p>
+<p><a href="https://doi.org/10.56553/popets-2026-0135">DOI 10.56553/popets-2026-0135</a></p>]]></content:encoded>
+      <prism:doi>10.56553/popets-2026-0135</prism:doi>
       <sec:venue>Privacy Enhancing Technologies Symposium</sec:venue>
       <sec:acronym>PETS</sec:acronym>
       <sec:year>2026</sec:year>
@@ -579,6 +646,28 @@
 <p><strong>Authors:</strong> Sajjad Pourali, Mohammad Mannan<br/><strong>Venue:</strong> Privacy Enhancing Technologies Symposium (PETS), 2026, Journal paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium Advisory Board</p>
 <p><a href="https://doi.org/10.56553/popets-2026-0125">DOI 10.56553/popets-2026-0125</a></p>]]></content:encoded>
       <prism:doi>10.56553/popets-2026-0125</prism:doi>
+      <sec:venue>Privacy Enhancing Technologies Symposium</sec:venue>
+      <sec:acronym>PETS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Journal paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium Advisory Board</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Overcoming Language Barriers: Multilingual Analysis of the 2023 Swiss Privacy Law’s Impact</title>
+      <link>https://doi.org/10.56553/popets-2026-0141</link>
+      <guid isPermaLink="true">https://doi.org/10.56553/popets-2026-0141</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10</dc:date>
+      <dc:creator>Luka Nenadic</dc:creator>
+      <dc:creator>David Rodriguez</dc:creator>
+      <dc:creator>Joseph A. Calandrino</dc:creator>
+      <category>Privacy Enhancing Technologies Symposium</category>
+      <description>Policymakers enact and revise privacy laws expecting meaningful benefits for their people in practice. While scholarship has measured the real-world impact of some privacy regulations—the EU and California most notably—limited empirical evidence exists for many of the more than 140 countries that have implemented some form of privacy legislation. Switzerland, a multilingual country bordered almost entirely by EU states, is one such example. This paper analyzes the extent to which a 2023 alignment of Swiss privacy law with EU privacy regulation affected website privacy policies in Switzerland. To address Switzerland's unique multilingual culture, we develop an LLM-based pipeline that extracts legally relevant information as document-level labels in a single inference without requiring translation. On a benchmark of 120 expert-annotated privacy policies in German, French, Italian, and English, our pipeline achieves F1 scores above 0.90 for most pairs of languages and legally relevant disclosures. Applying this pipeline to privacy policies we collected from more than 35,000 Swiss- and EU-facing websites before and after the 2023 privacy law revision, we find significant increases in both mandatory and voluntary disclosures of data subject rights among Swiss privacy policies. In exploring the mechanisms driving increased disclosure rates, we discover heavy use of automated privacy policy generators and find that generated policies are associated with up to 15 percentage points higher disclosure rates. These results provide large-scale empirical evidence of how regulatory change and novel drafting technologies impact the content of privacy policies in a unique multilingual environment.</description>
+      <content:encoded><![CDATA[<p>Policymakers enact and revise privacy laws expecting meaningful benefits for their people in practice. While scholarship has measured the real-world impact of some privacy regulations—the EU and California most notably—limited empirical evidence exists for many of the more than 140 countries that have implemented some form of privacy legislation. Switzerland, a multilingual country bordered almost entirely by EU states, is one such example. This paper analyzes the extent to which a 2023 alignment of Swiss privacy law with EU privacy regulation affected website privacy policies in Switzerland. To address Switzerland's unique multilingual culture, we develop an LLM-based pipeline that extracts legally relevant information as document-level labels in a single inference without requiring translation. On a benchmark of 120 expert-annotated privacy policies in German, French, Italian, and English, our pipeline achieves F1 scores above 0.90 for most pairs of languages and legally relevant disclosures. Applying this pipeline to privacy policies we collected from more than 35,000 Swiss- and EU-facing websites before and after the 2023 privacy law revision, we find significant increases in both mandatory and voluntary disclosures of data subject rights among Swiss privacy policies. In exploring the mechanisms driving increased disclosure rates, we discover heavy use of automated privacy policy generators and find that generated policies are associated with up to 15 percentage points higher disclosure rates. These results provide large-scale empirical evidence of how regulatory change and novel drafting technologies impact the content of privacy policies in a unique multilingual environment.</p>
+<p><strong>Authors:</strong> Luka Nenadic, David Rodriguez, Joseph A. Calandrino<br/><strong>Venue:</strong> Privacy Enhancing Technologies Symposium (PETS), 2026, Journal paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium Advisory Board</p>
+<p><a href="https://doi.org/10.56553/popets-2026-0141">DOI 10.56553/popets-2026-0141</a></p>]]></content:encoded>
+      <prism:doi>10.56553/popets-2026-0141</prism:doi>
       <sec:venue>Privacy Enhancing Technologies Symposium</sec:venue>
       <sec:acronym>PETS</sec:acronym>
       <sec:year>2026</sec:year>
@@ -1237,6 +1326,27 @@
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>TraCS: Trajectory Collection in Continuous Space under Local Differential Privacy</title>
+      <link>https://doi.org/10.56553/popets-2026-0074</link>
+      <guid isPermaLink="true">https://doi.org/10.56553/popets-2026-0074</guid>
+      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07</dc:date>
+      <dc:creator>Ye Zheng</dc:creator>
+      <dc:creator>Yidan Hu</dc:creator>
+      <category>Privacy Enhancing Technologies Symposium</category>
+      <description>Trajectory collection is essential for location-based services, yet it can reveal highly sensitive information about users, such as daily routines and activities, raising serious privacy concerns. Local Differential Privacy (LDP) offers strong privacy guarantees for users even when the data collector is untrusted. However, existing trajectory collection methods under LDP are largely confined to discrete location spaces, where the size of the location space affects both privacy guarantees and trajectory utility. Moreover, many real-world applications, such as flying trajectories or wearable-sensor traces, naturally operate in continuous spaces, making these discrete-space methods inadequate. This paper shifts the focus from discrete to continuous spaces for trajectory collection under LDP. We propose two methods: TraCS-D, which perturbs the direction and distance of locations, and TraCS-C, which perturbs the Cartesian coordinates of locations. Both methods are theoretically and experimentally analyzed for trajectory utility in continuous spaces. TraCS can also be applied to discrete spaces by rounding perturbed locations to any discrete space embedded in the continuous space. In this case, the privacy and utility guarantees of TraCS are independent of the number of locations in the space, and each perturbation requires only Θ(1) time complexity. Evaluation results on discrete location spaces validate the efficiency advantage and demonstrate that TraCS outperforms state-of-the-art methods with improved trajectory utility, particularly for large privacy parameters.</description>
+      <content:encoded><![CDATA[<p>Trajectory collection is essential for location-based services, yet it can reveal highly sensitive information about users, such as daily routines and activities, raising serious privacy concerns. Local Differential Privacy (LDP) offers strong privacy guarantees for users even when the data collector is untrusted. However, existing trajectory collection methods under LDP are largely confined to discrete location spaces, where the size of the location space affects both privacy guarantees and trajectory utility. Moreover, many real-world applications, such as flying trajectories or wearable-sensor traces, naturally operate in continuous spaces, making these discrete-space methods inadequate. This paper shifts the focus from discrete to continuous spaces for trajectory collection under LDP. We propose two methods: TraCS-D, which perturbs the direction and distance of locations, and TraCS-C, which perturbs the Cartesian coordinates of locations. Both methods are theoretically and experimentally analyzed for trajectory utility in continuous spaces. TraCS can also be applied to discrete spaces by rounding perturbed locations to any discrete space embedded in the continuous space. In this case, the privacy and utility guarantees of TraCS are independent of the number of locations in the space, and each perturbation requires only Θ(1) time complexity. Evaluation results on discrete location spaces validate the efficiency advantage and demonstrate that TraCS outperforms state-of-the-art methods with improved trajectory utility, particularly for large privacy parameters.</p>
+<p><strong>Authors:</strong> Ye Zheng, Yidan Hu<br/><strong>Venue:</strong> Privacy Enhancing Technologies Symposium (PETS), 2026, Journal paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium Advisory Board</p>
+<p><a href="https://doi.org/10.56553/popets-2026-0074">DOI 10.56553/popets-2026-0074</a></p>]]></content:encoded>
+      <prism:doi>10.56553/popets-2026-0074</prism:doi>
+      <sec:venue>Privacy Enhancing Technologies Symposium</sec:venue>
+      <sec:acronym>PETS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Journal paper</sec:type>
+      <sec:publisher>Privacy Enhancing Technologies Symposium Advisory Board</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>Toward Transparent IoT Purchases: Understanding User Preferences for Privacy and Security Properties of IoT Devices</title>
       <link>https://doi.org/10.56553/popets-2026-0093</link>
       <guid isPermaLink="true">https://doi.org/10.56553/popets-2026-0093</guid>
@@ -1274,121 +1384,6 @@
 <p><strong>Authors:</strong> Victor Morel, Cristiana Santos, Pontus Carlsson, Joel Ahlinder, Romaric Duvignau<br/><strong>Venue:</strong> Privacy Enhancing Technologies Symposium (PETS), 2026, Journal paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium Advisory Board</p>
 <p><a href="https://doi.org/10.56553/popets-2026-0068">DOI 10.56553/popets-2026-0068</a></p>]]></content:encoded>
       <prism:doi>10.56553/popets-2026-0068</prism:doi>
-      <sec:venue>Privacy Enhancing Technologies Symposium</sec:venue>
-      <sec:acronym>PETS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Journal paper</sec:type>
-      <sec:publisher>Privacy Enhancing Technologies Symposium Advisory Board</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>The Masks We (Think We) Wear: Privacy Threats of Browser-Extension Wallets in the Web3 Ecosystem</title>
-      <link>https://doi.org/10.56553/popets-2026-0094</link>
-      <guid isPermaLink="true">https://doi.org/10.56553/popets-2026-0094</guid>
-      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-07</dc:date>
-      <dc:creator>Weihong Wang</dc:creator>
-      <dc:creator>Yana Dimova</dc:creator>
-      <dc:creator>Victor Vansteenkiste</dc:creator>
-      <dc:creator>Tom Van Goethem</dc:creator>
-      <dc:creator>Tom Van Cutsem</dc:creator>
-      <category>Privacy Enhancing Technologies Symposium</category>
-      <description>Cryptocurrency wallets are the primary interface for managing pseudonymous blockchain addresses, viewing balances, and interacting with Web3 applications. Although users typically assume that their addresses remain independent of each other unless intentionally revealed, modern wallets routinely communicate with both blockchain infrastructure and decentralized applications (dApps), generating network-side and web-side signals that may undermine this assumption. In this paper, we identify and formalize five privacy threats that arise directly from wallets interacting with the network and the web browser. Using large-scale dynamic measurements of 85 of the most popular Chrome Web Store browser-extension wallets (representing 35.16 million users), we observe that routine remote procedure call (RPC) operations leak structural links between a user's addresses; that the majority of Ethereum wallets implement permission revocation inconsistently and continue to expose previously revoked addresses across sessions; and that many wallets inject their provider interfaces into cross-origin iframes, enabling passive cross-site tracking beyond dApps and potentially real-world identity deanonymization without user interaction. Taken together, our results show that these wallet behaviors leak sensitive information that can be used to link multiple addresses to the same user, track wallet users across sessions and sites, and connect their browsing activity to their on-chain wealth. We discuss practical mitigations and show that many of these threats can be substantially reduced through improved wallet implementation, stronger privacy considerations in ecosystem standards, and stricter controls over provider exposure. Our results highlight the need for standardized, privacy-preserving wallet architectures and provide actionable guidance for strengthening user privacy in the emerging Web3 ecosystem.</description>
-      <content:encoded><![CDATA[<p>Cryptocurrency wallets are the primary interface for managing pseudonymous blockchain addresses, viewing balances, and interacting with Web3 applications. Although users typically assume that their addresses remain independent of each other unless intentionally revealed, modern wallets routinely communicate with both blockchain infrastructure and decentralized applications (dApps), generating network-side and web-side signals that may undermine this assumption. In this paper, we identify and formalize five privacy threats that arise directly from wallets interacting with the network and the web browser. Using large-scale dynamic measurements of 85 of the most popular Chrome Web Store browser-extension wallets (representing 35.16 million users), we observe that routine remote procedure call (RPC) operations leak structural links between a user's addresses; that the majority of Ethereum wallets implement permission revocation inconsistently and continue to expose previously revoked addresses across sessions; and that many wallets inject their provider interfaces into cross-origin iframes, enabling passive cross-site tracking beyond dApps and potentially real-world identity deanonymization without user interaction. Taken together, our results show that these wallet behaviors leak sensitive information that can be used to link multiple addresses to the same user, track wallet users across sessions and sites, and connect their browsing activity to their on-chain wealth. We discuss practical mitigations and show that many of these threats can be substantially reduced through improved wallet implementation, stronger privacy considerations in ecosystem standards, and stricter controls over provider exposure. Our results highlight the need for standardized, privacy-preserving wallet architectures and provide actionable guidance for strengthening user privacy in the emerging Web3 ecosystem.</p>
-<p><strong>Authors:</strong> Weihong Wang, Yana Dimova, Victor Vansteenkiste, Tom Van Goethem, Tom Van Cutsem<br/><strong>Venue:</strong> Privacy Enhancing Technologies Symposium (PETS), 2026, Journal paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium Advisory Board</p>
-<p><a href="https://doi.org/10.56553/popets-2026-0094">DOI 10.56553/popets-2026-0094</a></p>]]></content:encoded>
-      <prism:doi>10.56553/popets-2026-0094</prism:doi>
-      <sec:venue>Privacy Enhancing Technologies Symposium</sec:venue>
-      <sec:acronym>PETS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Journal paper</sec:type>
-      <sec:publisher>Privacy Enhancing Technologies Symposium Advisory Board</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>SoK: Multi-Perspective-Video-Anonymization</title>
-      <link>https://doi.org/10.56553/popets-2026-0084</link>
-      <guid isPermaLink="true">https://doi.org/10.56553/popets-2026-0084</guid>
-      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-07</dc:date>
-      <dc:creator>Islam Amar</dc:creator>
-      <dc:creator>Omar Moured</dc:creator>
-      <dc:creator>Simon Hanisch</dc:creator>
-      <dc:creator>Thorsten Strufe</dc:creator>
-      <category>Privacy Enhancing Technologies Symposium</category>
-      <description>Video data has become central in many modern systems, from public surveillance to autonomous vehicles, but its widespread use raises serious concerns about exposing people’s identities and behaviors. This survey takes a structured look at how recent research has tried to address these concerns through video anonymization. We conduct a systematic review of the literature and organize existing work into a taxonomy that separates different anonymization strategies, the visual regions they target, and the assumptions they make about the video setting. By examining these categories, we highlight how current methods approach privacy protection and where they tend to fall short. A consistent pattern across the field is that most studies are designed for single-view videos, even though many real environments involve multiple synchronized cameras. Only a handful of works consider this multi-perspective setting, revealing a clear disconnect between research and real-world needs. We also review the datasets and evaluation metrics commonly used in anonymization studies and show that they rarely capture multi-view complexity, underscoring the need for more representative benchmarks. Finally, we discuss the utility goals that anonymization methods aim to preserve and outline key gaps that future work must address to support practical, multi-camera video applications.</description>
-      <content:encoded><![CDATA[<p>Video data has become central in many modern systems, from public surveillance to autonomous vehicles, but its widespread use raises serious concerns about exposing people’s identities and behaviors. This survey takes a structured look at how recent research has tried to address these concerns through video anonymization. We conduct a systematic review of the literature and organize existing work into a taxonomy that separates different anonymization strategies, the visual regions they target, and the assumptions they make about the video setting. By examining these categories, we highlight how current methods approach privacy protection and where they tend to fall short. A consistent pattern across the field is that most studies are designed for single-view videos, even though many real environments involve multiple synchronized cameras. Only a handful of works consider this multi-perspective setting, revealing a clear disconnect between research and real-world needs. We also review the datasets and evaluation metrics commonly used in anonymization studies and show that they rarely capture multi-view complexity, underscoring the need for more representative benchmarks. Finally, we discuss the utility goals that anonymization methods aim to preserve and outline key gaps that future work must address to support practical, multi-camera video applications.</p>
-<p><strong>Authors:</strong> Islam Amar, Omar Moured, Simon Hanisch, Thorsten Strufe<br/><strong>Venue:</strong> Privacy Enhancing Technologies Symposium (PETS), 2026, Journal paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium Advisory Board</p>
-<p><a href="https://doi.org/10.56553/popets-2026-0084">DOI 10.56553/popets-2026-0084</a></p>]]></content:encoded>
-      <prism:doi>10.56553/popets-2026-0084</prism:doi>
-      <sec:venue>Privacy Enhancing Technologies Symposium</sec:venue>
-      <sec:acronym>PETS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Journal paper</sec:type>
-      <sec:publisher>Privacy Enhancing Technologies Symposium Advisory Board</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Secure and Privacy-Preserving Vertical Federated Learning</title>
-      <link>https://doi.org/10.56553/popets-2026-0099</link>
-      <guid isPermaLink="true">https://doi.org/10.56553/popets-2026-0099</guid>
-      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-07</dc:date>
-      <dc:creator>Shan Jin</dc:creator>
-      <dc:creator>Sai Rahul Rachuri</dc:creator>
-      <dc:creator>Yizhen Wang</dc:creator>
-      <dc:creator>Anderson C.A. Nascimento</dc:creator>
-      <dc:creator>Yiwei Cai</dc:creator>
-      <category>Privacy Enhancing Technologies Symposium</category>
-      <description>We propose a novel end-to-end privacy-preserving framework, instantiated by three efficient protocols for different deployment scenarios, covering both input and output privacy, for the vertically split scenario in federated learning (FL), where features are split across clients and labels are not shared by all parties. We do so by distributing the role of the aggregator in FL into multiple servers and having them run secure multiparty computation (MPC) protocols to perform model and feature aggregation and apply differential privacy (DP) to the final released model. While a naive solution would have the clients delegating the entirety of training to run in MPC between the servers, our optimized solution, which supports purely global and also global-local models updates with privacy-preserving, drastically reduces the amount of computation and communication performed using multiparty computation. The experimental results also show the effectiveness of our protocols.</description>
-      <content:encoded><![CDATA[<p>We propose a novel end-to-end privacy-preserving framework, instantiated by three efficient protocols for different deployment scenarios, covering both input and output privacy, for the vertically split scenario in federated learning (FL), where features are split across clients and labels are not shared by all parties. We do so by distributing the role of the aggregator in FL into multiple servers and having them run secure multiparty computation (MPC) protocols to perform model and feature aggregation and apply differential privacy (DP) to the final released model. While a naive solution would have the clients delegating the entirety of training to run in MPC between the servers, our optimized solution, which supports purely global and also global-local models updates with privacy-preserving, drastically reduces the amount of computation and communication performed using multiparty computation. The experimental results also show the effectiveness of our protocols.</p>
-<p><strong>Authors:</strong> Shan Jin, Sai Rahul Rachuri, Yizhen Wang, Anderson C.A. Nascimento, Yiwei Cai<br/><strong>Venue:</strong> Privacy Enhancing Technologies Symposium (PETS), 2026, Journal paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium Advisory Board</p>
-<p><a href="https://doi.org/10.56553/popets-2026-0099">DOI 10.56553/popets-2026-0099</a></p>]]></content:encoded>
-      <prism:doi>10.56553/popets-2026-0099</prism:doi>
-      <sec:venue>Privacy Enhancing Technologies Symposium</sec:venue>
-      <sec:acronym>PETS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Journal paper</sec:type>
-      <sec:publisher>Privacy Enhancing Technologies Symposium Advisory Board</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Revisiting the LiRA Membership Inference Attack Under Realistic Assumptions</title>
-      <link>https://doi.org/10.56553/popets-2026-0105</link>
-      <guid isPermaLink="true">https://doi.org/10.56553/popets-2026-0105</guid>
-      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-07</dc:date>
-      <dc:creator>Najeeb Jebreel</dc:creator>
-      <dc:creator>Mona Khalil</dc:creator>
-      <dc:creator>David Sánchez</dc:creator>
-      <dc:creator>Josep Domingo-Ferrer</dc:creator>
-      <category>Privacy Enhancing Technologies Symposium</category>
-      <description>Membership inference attacks (MIAs) have become the standard tool for evaluating privacy leakage in machine learning (ML). Among them, the Likelihood-Ratio Attack (LiRA) is widely regarded as the state of the art when sufficient shadow models are available. However, prior evaluations have often overstated the effectiveness of LiRA by attacking models overconfident on their training samples, calibrating thresholds on target data, assuming balanced membership priors, and/or overlooking attack reproducibility. We re-evaluate LiRA under a realistic protocol that (i) trains models using anti-overfitting (AOF) (and transfer learning (TL), when applicable) to reduce overconfidence as it would be desirable in production models; (ii) calibrates decision thresholds from shadow models and data rather than (usually unavailable) target data; (iii) measures positive predictive value (PPV, a.k.a. precision) under shadow-based thresholds and skewed - rather than unrealistically balanced - membership priors (pi &lt;= 10%); and (iv) quantifies per-sample membership reproducibility across different seeds and training variations. In this setting, we find that (a) AOF significantly weakens LiRA and TL further reduces the effectiveness of the attack, while improving model accuracy; (b) with shadow-based thresholds and skewed priors, LiRA's PPV often drops from near-perfect to substantially lower levels, especially under AOF/AOF+TL and for pi &lt;= 10%; and (c) LiRA's thresholded vulnerable sets at extremely low FPR exhibit poor reproducibility across runs, while likelihood ratio-based rankings are more stable. These results suggest that (i) LiRA, and likely weaker MIAs, are less effective than previously suggested, and their positive inferences can be less reliable under realistic settings; and (ii) for MIAs to serve as meaningful privacy auditing tools, their evaluation must reflect pragmatic training practices, feasible attacker assumptions, and reproducibility considerations. We release our code at: https://github.com/najeebjebreel/lira_analysis.</description>
-      <content:encoded><![CDATA[<p>Membership inference attacks (MIAs) have become the standard tool for evaluating privacy leakage in machine learning (ML). Among them, the Likelihood-Ratio Attack (LiRA) is widely regarded as the state of the art when sufficient shadow models are available. However, prior evaluations have often overstated the effectiveness of LiRA by attacking models overconfident on their training samples, calibrating thresholds on target data, assuming balanced membership priors, and/or overlooking attack reproducibility. We re-evaluate LiRA under a realistic protocol that (i) trains models using anti-overfitting (AOF) (and transfer learning (TL), when applicable) to reduce overconfidence as it would be desirable in production models; (ii) calibrates decision thresholds from shadow models and data rather than (usually unavailable) target data; (iii) measures positive predictive value (PPV, a.k.a. precision) under shadow-based thresholds and skewed - rather than unrealistically balanced - membership priors (pi &lt;= 10%); and (iv) quantifies per-sample membership reproducibility across different seeds and training variations. In this setting, we find that (a) AOF significantly weakens LiRA and TL further reduces the effectiveness of the attack, while improving model accuracy; (b) with shadow-based thresholds and skewed priors, LiRA's PPV often drops from near-perfect to substantially lower levels, especially under AOF/AOF+TL and for pi &lt;= 10%; and (c) LiRA's thresholded vulnerable sets at extremely low FPR exhibit poor reproducibility across runs, while likelihood ratio-based rankings are more stable. These results suggest that (i) LiRA, and likely weaker MIAs, are less effective than previously suggested, and their positive inferences can be less reliable under realistic settings; and (ii) for MIAs to serve as meaningful privacy auditing tools, their evaluation must reflect pragmatic training practices, feasible attacker assumptions, and reproducibility considerations. We release our code at: https://github.com/najeebjebreel/lira_analysis.</p>
-<p><strong>Authors:</strong> Najeeb Jebreel, Mona Khalil, David Sánchez, Josep Domingo-Ferrer<br/><strong>Venue:</strong> Privacy Enhancing Technologies Symposium (PETS), 2026, Journal paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium Advisory Board</p>
-<p><a href="https://doi.org/10.56553/popets-2026-0105">DOI 10.56553/popets-2026-0105</a></p>]]></content:encoded>
-      <prism:doi>10.56553/popets-2026-0105</prism:doi>
-      <sec:venue>Privacy Enhancing Technologies Symposium</sec:venue>
-      <sec:acronym>PETS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Journal paper</sec:type>
-      <sec:publisher>Privacy Enhancing Technologies Symposium Advisory Board</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Quantifying Classifier Utility under Local Differential Privacy</title>
-      <link>https://doi.org/10.56553/popets-2026-0103</link>
-      <guid isPermaLink="true">https://doi.org/10.56553/popets-2026-0103</guid>
-      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-07</dc:date>
-      <dc:creator>Ye Zheng</dc:creator>
-      <dc:creator>Yidan Hu</dc:creator>
-      <category>Privacy Enhancing Technologies Symposium</category>
-      <description>Local differential privacy (LDP) offers rigorous, quantifiable privacy guarantees for personal data by introducing perturbations at the data source. Understanding how these perturbations affect classifier utility is crucial for both designers and users. However, a general theoretical framework for quantifying this impact is lacking and also challenging, especially for complex or black-box classifiers. This paper presents a unified framework for theoretically quantifying classifier utility under LDP mechanisms. The key insight is that LDP perturbations are concentrated around the original data with a specific probability, allowing utility analysis to be reframed as robustness analysis within this concentrated region. Our framework thus connects the concentration properties of LDP mechanisms with the robustness of classifiers, treating LDP mechanisms as general distributional functions and classifiers as black boxes. This generality enables applicability to any LDP mechanism and classifier. A direct application of our utility quantification is guiding the selection of LDP mechanisms and privacy parameters for a given classifier. Notably, our analysis shows that a piecewise-based mechanism often yields better utility than alternatives in common scenarios. Beyond the core framework, we introduce two novel refinement techniques that further improve utility quantification. We then present case studies illustrating utility quantification for various combinations of LDP mechanisms and classifiers. Results demonstrate that our theoretical quantification closely matches empirical observations, particularly when classifiers operate in lower-dimensional input spaces.</description>
-      <content:encoded><![CDATA[<p>Local differential privacy (LDP) offers rigorous, quantifiable privacy guarantees for personal data by introducing perturbations at the data source. Understanding how these perturbations affect classifier utility is crucial for both designers and users. However, a general theoretical framework for quantifying this impact is lacking and also challenging, especially for complex or black-box classifiers. This paper presents a unified framework for theoretically quantifying classifier utility under LDP mechanisms. The key insight is that LDP perturbations are concentrated around the original data with a specific probability, allowing utility analysis to be reframed as robustness analysis within this concentrated region. Our framework thus connects the concentration properties of LDP mechanisms with the robustness of classifiers, treating LDP mechanisms as general distributional functions and classifiers as black boxes. This generality enables applicability to any LDP mechanism and classifier. A direct application of our utility quantification is guiding the selection of LDP mechanisms and privacy parameters for a given classifier. Notably, our analysis shows that a piecewise-based mechanism often yields better utility than alternatives in common scenarios. Beyond the core framework, we introduce two novel refinement techniques that further improve utility quantification. We then present case studies illustrating utility quantification for various combinations of LDP mechanisms and classifiers. Results demonstrate that our theoretical quantification closely matches empirical observations, particularly when classifiers operate in lower-dimensional input spaces.</p>
-<p><strong>Authors:</strong> Ye Zheng, Yidan Hu<br/><strong>Venue:</strong> Privacy Enhancing Technologies Symposium (PETS), 2026, Journal paper<br/><strong>Publisher:</strong> Privacy Enhancing Technologies Symposium Advisory Board</p>
-<p><a href="https://doi.org/10.56553/popets-2026-0103">DOI 10.56553/popets-2026-0103</a></p>]]></content:encoded>
-      <prism:doi>10.56553/popets-2026-0103</prism:doi>
       <sec:venue>Privacy Enhancing Technologies Symposium</sec:venue>
       <sec:acronym>PETS</sec:acronym>
       <sec:year>2026</sec:year>

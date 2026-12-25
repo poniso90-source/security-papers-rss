@@ -2,13 +2,13 @@
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA) — Research Papers</title>
-    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <link>https://poniso90-source.github.io/security-papers-rss/</link>
     <description>Individual research papers from ACM SIGSOFT International Symposium on Software Testing and Analysis (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:44:32 +0000</lastBuildDate>
     <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
     <ttl>60</ttl>
-    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/issta.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://poniso90-source.github.io/security-papers-rss/feeds/issta.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>XAVIER: Grammar-Based Testing for XML Injection Attacks</title>
       <link>https://doi.org/10.1145/3713081.3731736</link>
@@ -165,6 +165,29 @@ ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 �
       <content:encoded><![CDATA[<p><strong>Authors:</strong> Philipp Straubinger, Tim Greller, Gordon Fraser<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
 <p><a href="https://doi.org/10.1145/3713081.3731730">DOI 10.1145/3713081.3731730</a></p>]]></content:encoded>
       <prism:doi>10.1145/3713081.3731730</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>TBFV4J: An Automated Testing-Based Formal Verification Tool for Java</title>
+      <link>https://doi.org/10.1145/3713081.3731740</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731740</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Ai Liu</dc:creator>
+      <dc:creator>Yang Liu</dc:creator>
+      <dc:creator>Shaoying Liu</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Ai Liu, Yang Liu, Shaoying Liu
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ai Liu, Yang Liu, Shaoying Liu<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731740">DOI 10.1145/3713081.3731740</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731740</prism:doi>
       <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
       <sec:acronym>ISSTA</sec:acronym>
       <sec:year>2025</sec:year>
@@ -647,6 +670,32 @@ ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 �
       <content:encoded><![CDATA[<p><strong>Authors:</strong> Linhan Li, ThanhVu (Vu) Nguyen<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
 <p><a href="https://doi.org/10.1145/3713081.3731729">DOI 10.1145/3713081.3731729</a></p>]]></content:encoded>
       <prism:doi>10.1145/3713081.3731729</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Code2API: A Tool for Generating Reusable APIs from Stack Overflow Code Snippets</title>
+      <link>https://doi.org/10.1145/3713081.3731741</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3713081.3731741</guid>
+      <pubDate>Wed, 11 Jun 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-06-11</dc:date>
+      <dc:creator>Yubo Mai</dc:creator>
+      <dc:creator>Zhipeng Gao</dc:creator>
+      <dc:creator>Xing Hu</dc:creator>
+      <dc:creator>Lingfeng Bao</dc:creator>
+      <dc:creator>Jingyuan Chen</dc:creator>
+      <dc:creator>Jianling Sun</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Yubo Mai, Zhipeng Gao, Xing Hu, Lingfeng Bao, Jingyuan Chen, Jianling Sun
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2025 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yubo Mai, Zhipeng Gao, Xing Hu, Lingfeng Bao, Jingyuan Chen, Jianling Sun<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3713081.3731741">DOI 10.1145/3713081.3731741</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3713081.3731741</prism:doi>
       <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
       <sec:acronym>ISSTA</sec:acronym>
       <sec:year>2025</sec:year>
@@ -1165,6 +1214,32 @@ ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 �
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>Towards Automatic Oracle Prediction for AR Testing: Assessing Virtual Object Placement Quality under Real-World Scenes</title>
+      <link>https://doi.org/10.1145/3650212.3680315</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3680315</guid>
+      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-09-11</dc:date>
+      <dc:creator>Xiaoyi Yang</dc:creator>
+      <dc:creator>Yuxing Wang</dc:creator>
+      <dc:creator>Tahmid Rafi</dc:creator>
+      <dc:creator>Dongfang Liu</dc:creator>
+      <dc:creator>Xiaoyin Wang</dc:creator>
+      <dc:creator>Xueling Zhang</dc:creator>
+      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
+      <description>Authors: Xiaoyi Yang, Yuxing Wang, Tahmid Rafi, Dongfang Liu, Xiaoyin Wang, Xueling Zhang
+ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiaoyi Yang, Yuxing Wang, Tahmid Rafi, Dongfang Liu, Xiaoyin Wang, Xueling Zhang<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3650212.3680315">DOI 10.1145/3650212.3680315</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3650212.3680315</prism:doi>
+      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
+      <sec:acronym>ISSTA</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>Toward the Automated Localization of Buggy Mobile App UIs from Bug Descriptions</title>
       <link>https://doi.org/10.1145/3650212.3680357</link>
       <guid isPermaLink="true">https://doi.org/10.1145/3650212.3680357</guid>
@@ -1422,83 +1497,6 @@ ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 �
       <content:encoded><![CDATA[<p><strong>Authors:</strong> Jiashui Wang, Peng Qian, Xilin Huang, Xinlei Ying, Yan Chen, Shouling Ji, Jianhai Chen, Jundong Xie, Long Liu<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
 <p><a href="https://doi.org/10.1145/3650212.3680351">DOI 10.1145/3650212.3680351</a></p>]]></content:encoded>
       <prism:doi>10.1145/3650212.3680351</prism:doi>
-      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
-      <sec:acronym>ISSTA</sec:acronym>
-      <sec:year>2024</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Synthesizing Boxes Preconditions for Deep Neural Networks</title>
-      <link>https://doi.org/10.1145/3650212.3680393</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3680393</guid>
-      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
-      <dc:date>2024-09-11</dc:date>
-      <dc:creator>Zengyu Liu</dc:creator>
-      <dc:creator>Liqian Chen</dc:creator>
-      <dc:creator>Wanwei Liu</dc:creator>
-      <dc:creator>Ji Wang</dc:creator>
-      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
-      <description>Authors: Zengyu Liu, Liqian Chen, Wanwei Liu, Ji Wang
-ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zengyu Liu, Liqian Chen, Wanwei Liu, Ji Wang<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3650212.3680393">DOI 10.1145/3650212.3680393</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3650212.3680393</prism:doi>
-      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
-      <sec:acronym>ISSTA</sec:acronym>
-      <sec:year>2024</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Synthesis of Sound and Precise Storage Cost Bounds via Unsound Resource Analysis and Max-SMT</title>
-      <link>https://doi.org/10.1145/3650212.3680352</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3680352</guid>
-      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
-      <dc:date>2024-09-11</dc:date>
-      <dc:creator>Elvira Albert</dc:creator>
-      <dc:creator>Jesús Correas</dc:creator>
-      <dc:creator>Pablo Gordillo</dc:creator>
-      <dc:creator>Guillermo Román-Díez</dc:creator>
-      <dc:creator>Albert Rubio</dc:creator>
-      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
-      <description>Authors: Elvira Albert, Jesús Correas, Pablo Gordillo, Guillermo Román-Díez, Albert Rubio
-ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Elvira Albert, Jesús Correas, Pablo Gordillo, Guillermo Román-Díez, Albert Rubio<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3650212.3680352">DOI 10.1145/3650212.3680352</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3650212.3680352</prism:doi>
-      <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
-      <sec:acronym>ISSTA</sec:acronym>
-      <sec:year>2024</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Synthesis-Based Enhancement for GUI Test Case Migration</title>
-      <link>https://doi.org/10.1145/3650212.3680327</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3650212.3680327</guid>
-      <pubDate>Wed, 11 Sep 2024 12:00:00 +0000</pubDate>
-      <dc:date>2024-09-11</dc:date>
-      <dc:creator>Yakun Zhang</dc:creator>
-      <dc:creator>Qihao Zhu</dc:creator>
-      <dc:creator>Jiwei Yan</dc:creator>
-      <dc:creator>Chen Liu</dc:creator>
-      <dc:creator>Wenjie Zhang</dc:creator>
-      <dc:creator>Yifan Zhao</dc:creator>
-      <dc:creator>Dan Hao</dc:creator>
-      <dc:creator>Lu Zhang</dc:creator>
-      <category>ACM SIGSOFT International Symposium on Software Testing and Analysis</category>
-      <description>Authors: Yakun Zhang, Qihao Zhu, Jiwei Yan, Chen Liu, Wenjie Zhang, Yifan Zhao, Dan Hao, Lu Zhang
-ACM SIGSOFT International Symposium on Software Testing and Analysis — 2024 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yakun Zhang, Qihao Zhu, Jiwei Yan, Chen Liu, Wenjie Zhang, Yifan Zhao, Dan Hao, Lu Zhang<br/><strong>Venue:</strong> ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3650212.3680327">DOI 10.1145/3650212.3680327</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3650212.3680327</prism:doi>
       <sec:venue>ACM SIGSOFT International Symposium on Software Testing and Analysis</sec:venue>
       <sec:acronym>ISSTA</sec:acronym>
       <sec:year>2024</sec:year>

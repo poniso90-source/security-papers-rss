@@ -2,13 +2,13 @@
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI) — Research Papers</title>
-    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <link>https://poniso90-source.github.io/security-papers-rss/</link>
     <description>Individual research papers from ACM SIGPLAN Conference on Programming Language Design and Implementation (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:44:32 +0000</lastBuildDate>
     <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
     <ttl>60</ttl>
-    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/pldi.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://poniso90-source.github.io/security-papers-rss/feeds/pldi.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Weighted NetKAT: A Programming Language for Quantitative Network Verification</title>
       <link>https://doi.org/10.1145/3808318</link>
@@ -72,6 +72,29 @@
 <p><strong>Authors:</strong> Travis Hance, Laila Elbeheiry, Yusuke Matsushita, Derek Dreyer<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
 <p><a href="https://doi.org/10.1145/3808325">DOI 10.1145/3808325</a></p>]]></content:encoded>
       <prism:doi>10.1145/3808325</prism:doi>
+      <sec:venue>ACM SIGPLAN Conference on Programming Language Design and Implementation</sec:venue>
+      <sec:acronym>PLDI</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Versioned E-Graphs</title>
+      <link>https://doi.org/10.1145/3808249</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3808249</guid>
+      <pubDate>Mon, 08 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-08</dc:date>
+      <dc:creator>Jahrim Gabriele Cesario</dc:creator>
+      <dc:creator>George Zakhour</dc:creator>
+      <dc:creator>Pascal Weisenburger</dc:creator>
+      <dc:creator>Guido Salvaneschi</dc:creator>
+      <category>ACM SIGPLAN Conference on Programming Language Design and Implementation</category>
+      <description>E-Graphs are an efficient encoding for discovering and maintaining sets of equalities, commonly adopted in the context of formal proofs, program analysis, and optimization. In several scenarios, equalities may hold only conditionally, i.e., under certain assumptions. For example, in automated provers the proof is often split into multiple branches, such that each branch considers a different set of equalities. A limitation of traditional e-graphs is that they can only encode a single set of equalities at a time. Conditional equalities are then handled by maintaining multiple e-graphs, e.g., one for each branch in the proof, which is inefficient as equalities shared among branches are simply replicated many times. In this paper, we introduce versioned e-graphs, which efficiently encode multiple equivalence sets at the same time, maximizing shared information among them. We formalize for versioned e-graphs and prove their correctness. We evaluate our solution against widely-adopted solutions which maintain multiple e-graphs and show that versioned e-graphs are up to 5 − 30 % more memory efficient and up to 4 × faster depending on the case study, especially when solution spaces are large both in explored program terms and number of branches.</description>
+      <content:encoded><![CDATA[<p>E-Graphs are an efficient encoding for discovering and maintaining sets of equalities, commonly adopted in the context of formal proofs, program analysis, and optimization. In several scenarios, equalities may hold only conditionally, i.e., under certain assumptions. For example, in automated provers the proof is often split into multiple branches, such that each branch considers a different set of equalities. A limitation of traditional e-graphs is that they can only encode a single set of equalities at a time. Conditional equalities are then handled by maintaining multiple e-graphs, e.g., one for each branch in the proof, which is inefficient as equalities shared among branches are simply replicated many times. In this paper, we introduce versioned e-graphs, which efficiently encode multiple equivalence sets at the same time, maximizing shared information among them. We formalize for versioned e-graphs and prove their correctness. We evaluate our solution against widely-adopted solutions which maintain multiple e-graphs and show that versioned e-graphs are up to 5 − 30 % more memory efficient and up to 4 × faster depending on the case study, especially when solution spaces are large both in explored program terms and number of branches.</p>
+<p><strong>Authors:</strong> Jahrim Gabriele Cesario, George Zakhour, Pascal Weisenburger, Guido Salvaneschi<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
+<p><a href="https://doi.org/10.1145/3808249">DOI 10.1145/3808249</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3808249</prism:doi>
       <sec:venue>ACM SIGPLAN Conference on Programming Language Design and Implementation</sec:venue>
       <sec:acronym>PLDI</sec:acronym>
       <sec:year>2026</sec:year>
@@ -357,6 +380,29 @@
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>SureDistrib: Verifying Almost-Sure Termination of Composite Asynchronous Byzantine Protocols</title>
+      <link>https://doi.org/10.1145/3808293</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3808293</guid>
+      <pubDate>Mon, 08 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-08</dc:date>
+      <dc:creator>Longfei Qiu</dc:creator>
+      <dc:creator>Jingqi Xiao</dc:creator>
+      <dc:creator>Ji-Yong Shin</dc:creator>
+      <dc:creator>Zhong Shao</dc:creator>
+      <category>ACM SIGPLAN Conference on Programming Language Design and Implementation</category>
+      <description>Consensus algorithms play a central role in many distributed systems, including blockchains. The most practical consensus algorithms are based on the partial synchrony model. While partially synchronous protocols are relatively simple, they cannot maintain liveness when the message delivery latency is uncertain. Asynchronous protocols do not rely on bounded latency to maintain liveness, but they are much more difficult to understand and implement, being usually described as a composition of several layers of algorithms. Moreover, due to the FLP impossibility theorem, they only provide probabilistic liveness guarantees. These factors make the correctness of asynchronous protocols challenging to verify, and there have been liveness bugs in these protocols that remain unnoticed for years. We introduce SureDistrib, a formal framework for specifying and verifying probabilistic safety and liveness properties of asynchronous distributed protocols. Our framework supports specifying probabilistic algorithms that depend on other probabilistic functionalities, such as binary agreement algorithms depending on common coins. We define refinement relations for such systems, and prove composition lemmas that replace the underlay functionality with an implementation, so that the composed system refines the original system with an abstract underlay. Based on our framework, we give the first mechanized proof that an asynchronous byzantine fault-tolerant binary agreement algorithm terminates with probability 1 (“almost-sure termination”).</description>
+      <content:encoded><![CDATA[<p>Consensus algorithms play a central role in many distributed systems, including blockchains. The most practical consensus algorithms are based on the partial synchrony model. While partially synchronous protocols are relatively simple, they cannot maintain liveness when the message delivery latency is uncertain. Asynchronous protocols do not rely on bounded latency to maintain liveness, but they are much more difficult to understand and implement, being usually described as a composition of several layers of algorithms. Moreover, due to the FLP impossibility theorem, they only provide probabilistic liveness guarantees. These factors make the correctness of asynchronous protocols challenging to verify, and there have been liveness bugs in these protocols that remain unnoticed for years. We introduce SureDistrib, a formal framework for specifying and verifying probabilistic safety and liveness properties of asynchronous distributed protocols. Our framework supports specifying probabilistic algorithms that depend on other probabilistic functionalities, such as binary agreement algorithms depending on common coins. We define refinement relations for such systems, and prove composition lemmas that replace the underlay functionality with an implementation, so that the composed system refines the original system with an abstract underlay. Based on our framework, we give the first mechanized proof that an asynchronous byzantine fault-tolerant binary agreement algorithm terminates with probability 1 (“almost-sure termination”).</p>
+<p><strong>Authors:</strong> Longfei Qiu, Jingqi Xiao, Ji-Yong Shin, Zhong Shao<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
+<p><a href="https://doi.org/10.1145/3808293">DOI 10.1145/3808293</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3808293</prism:doi>
+      <sec:venue>ACM SIGPLAN Conference on Programming Language Design and Implementation</sec:venue>
+      <sec:acronym>PLDI</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>Supermartingales for Unique Fixed Points: A Unified Approach to Lower Bound Verification</title>
       <link>https://doi.org/10.1145/3808348</link>
       <guid isPermaLink="true">https://doi.org/10.1145/3808348</guid>
@@ -441,6 +487,27 @@
 <p><strong>Authors:</strong> A. R. Balasubramanian, Mohammad Hossein Khoshechin Jorshari, Rupak Majumdar, Umang Mathur, Minjian Zhang<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
 <p><a href="https://doi.org/10.1145/3808291">DOI 10.1145/3808291</a></p>]]></content:encoded>
       <prism:doi>10.1145/3808291</prism:doi>
+      <sec:venue>ACM SIGPLAN Conference on Programming Language Design and Implementation</sec:venue>
+      <sec:acronym>PLDI</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SSA without Dominance for Higher-Order Programs</title>
+      <link>https://doi.org/10.1145/3808286</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3808286</guid>
+      <pubDate>Mon, 08 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-08</dc:date>
+      <dc:creator>Roland Leißa</dc:creator>
+      <dc:creator>Johannes Max Griebler</dc:creator>
+      <category>ACM SIGPLAN Conference on Programming Language Design and Implementation</category>
+      <description>Dominance is a fundamental concept in compilers based on static single assignment (SSA) form. It underpins a wide range of analyses and transformations and defines a core property of SSA: every use must be dominated by its definition. We argue that this reliance on dominance has become increasingly problematic—both in terms of precision and applicability to modern higher-order languages. First, control flow overapproximates data flow, which makes dominance-based analyses inherently imprecise. Second, dominance is well-defined only for first-order control-flow graphs (CFGs). More critically, higher-order programs violate the assumptions underlying SSA and classic CFGs: without an explicit CFG, the very notion that all uses of a variable must be dominated by its definition loses meaning. We propose an alternative foundation based on free variables. In this view, ϕ -functions and function parameters directly express data dependencies, enabling analyses traditionally built on dominance while improving precision and naturally extending to higher-order programs. We further present an efficient technique for maintaining free-variable sets in a mutable intermediate representation (IR). For analyses requiring additional structure, we introduce the nesting tree —a relaxed analogue of the dominator tree constructed from variable dependencies rather than control flow. Our benchmarks demonstrate that the algorithms and data structures presented in this paper scale log-linearly with program size in practice.</description>
+      <content:encoded><![CDATA[<p>Dominance is a fundamental concept in compilers based on static single assignment (SSA) form. It underpins a wide range of analyses and transformations and defines a core property of SSA: every use must be dominated by its definition. We argue that this reliance on dominance has become increasingly problematic—both in terms of precision and applicability to modern higher-order languages. First, control flow overapproximates data flow, which makes dominance-based analyses inherently imprecise. Second, dominance is well-defined only for first-order control-flow graphs (CFGs). More critically, higher-order programs violate the assumptions underlying SSA and classic CFGs: without an explicit CFG, the very notion that all uses of a variable must be dominated by its definition loses meaning. We propose an alternative foundation based on free variables. In this view, ϕ -functions and function parameters directly express data dependencies, enabling analyses traditionally built on dominance while improving precision and naturally extending to higher-order programs. We further present an efficient technique for maintaining free-variable sets in a mutable intermediate representation (IR). For analyses requiring additional structure, we introduce the nesting tree —a relaxed analogue of the dominator tree constructed from variable dependencies rather than control flow. Our benchmarks demonstrate that the algorithms and data structures presented in this paper scale log-linearly with program size in practice.</p>
+<p><strong>Authors:</strong> Roland Leißa, Johannes Max Griebler<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
+<p><a href="https://doi.org/10.1145/3808286">DOI 10.1145/3808286</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3808286</prism:doi>
       <sec:venue>ACM SIGPLAN Conference on Programming Language Design and Implementation</sec:venue>
       <sec:acronym>PLDI</sec:acronym>
       <sec:year>2026</sec:year>
@@ -678,6 +745,28 @@
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>Restart and Refine: Scalable IFDS Taint Analysis across Memory Budgets</title>
+      <link>https://doi.org/10.1145/3808326</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3808326</guid>
+      <pubDate>Mon, 08 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-08</dc:date>
+      <dc:creator>Yujiang Gui</dc:creator>
+      <dc:creator>Yonggang Tao</dc:creator>
+      <dc:creator>Jingling Xue</dc:creator>
+      <category>ACM SIGPLAN Conference on Programming Language Design and Implementation</category>
+      <description>Taint analysis, widely used for bug and vulnerability detection, is typically formulated as a flow- and context-sensitive IFDS analysis. To achieve field sensitivity, IFDS models heap locations as k -limited access paths but suffers from cubic time and quadratic space complexity, leading to prohibitive costs under realistic memory budgets and frequent out-of-memory failures or timeouts. Existing improvements target scalability or precision under abundant memory but remain fragile under constrained resources. We present ReFine, an iterative restart-and-refinement framework that enables scalable IFDS taint analysis across diverse memory budgets. When memory is exhausted, ReFine reuses partial results from terminated runs as sound under-approximations to guide subsequent iterations. Each restart occurs at a partial-analysis point, where results are abstracted and refined by leveraging that taint propagation is monotonic under field extension—allowing longer access paths to be safely summarized by their prefixes. We formalize this process as a fixpoint computation over product semilattices and prove soundness, correctness, and termination. Evaluated on 31 real-world Android apps against a state-of-the-art IFDS taint analysis, ReFine wraps it in a restart-and-refinement framework, analyzing 5.0× more apps under 16 GB and 2.4× more under 800 GB, with up to 52.5× speedup. By turning partial analyses into progressive refinement, ReFine delivers sound, precise, and highly scalable IFDS taint analysis across diverse memory budgets.</description>
+      <content:encoded><![CDATA[<p>Taint analysis, widely used for bug and vulnerability detection, is typically formulated as a flow- and context-sensitive IFDS analysis. To achieve field sensitivity, IFDS models heap locations as k -limited access paths but suffers from cubic time and quadratic space complexity, leading to prohibitive costs under realistic memory budgets and frequent out-of-memory failures or timeouts. Existing improvements target scalability or precision under abundant memory but remain fragile under constrained resources. We present ReFine, an iterative restart-and-refinement framework that enables scalable IFDS taint analysis across diverse memory budgets. When memory is exhausted, ReFine reuses partial results from terminated runs as sound under-approximations to guide subsequent iterations. Each restart occurs at a partial-analysis point, where results are abstracted and refined by leveraging that taint propagation is monotonic under field extension—allowing longer access paths to be safely summarized by their prefixes. We formalize this process as a fixpoint computation over product semilattices and prove soundness, correctness, and termination. Evaluated on 31 real-world Android apps against a state-of-the-art IFDS taint analysis, ReFine wraps it in a restart-and-refinement framework, analyzing 5.0× more apps under 16 GB and 2.4× more under 800 GB, with up to 52.5× speedup. By turning partial analyses into progressive refinement, ReFine delivers sound, precise, and highly scalable IFDS taint analysis across diverse memory budgets.</p>
+<p><strong>Authors:</strong> Yujiang Gui, Yonggang Tao, Jingling Xue<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
+<p><a href="https://doi.org/10.1145/3808326">DOI 10.1145/3808326</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3808326</prism:doi>
+      <sec:venue>ACM SIGPLAN Conference on Programming Language Design and Implementation</sec:venue>
+      <sec:acronym>PLDI</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>Responsive Parallelism with Dynamic and First-Class Priorities</title>
       <link>https://doi.org/10.1145/3808334</link>
       <guid isPermaLink="true">https://doi.org/10.1145/3808334</guid>
@@ -692,6 +781,31 @@
 <p><strong>Authors:</strong> Marelle León, My Dinh, Stefan K. Muller<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
 <p><a href="https://doi.org/10.1145/3808334">DOI 10.1145/3808334</a></p>]]></content:encoded>
       <prism:doi>10.1145/3808334</prism:doi>
+      <sec:venue>ACM SIGPLAN Conference on Programming Language Design and Implementation</sec:venue>
+      <sec:acronym>PLDI</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Redundant Array Computation Elimination</title>
+      <link>https://doi.org/10.1145/3808327</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3808327</guid>
+      <pubDate>Mon, 08 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-08</dc:date>
+      <dc:creator>Zixuan Wang</dc:creator>
+      <dc:creator>Liang Yuan</dc:creator>
+      <dc:creator>Xianmeng Jiang</dc:creator>
+      <dc:creator>Kun Li</dc:creator>
+      <dc:creator>Junmin Xiao</dc:creator>
+      <dc:creator>Yunquan Zhang</dc:creator>
+      <category>ACM SIGPLAN Conference on Programming Language Design and Implementation</category>
+      <description>Redundancy elimination is a key optimization direction, and loop nests are the main optimization target in modern compilers. Previous work on redundancy elimination of array computations in loop nests either targets specific computation patterns or fails to recognize redundancies with complex structures. This paper proposes RACE (Redundant Array Computation Elimination), a hash-based technique that utilizes a novel two-level scheme to identify the data reuse between array references and the computation redundancies between expressions, enabling hierarchical redundancy detection beyond pattern-specific methods. It traverses the expression trees in loop nests to detect redundancies hierarchically in linear time and generates efficient code with optimized auxiliary arrays that store redundant computation results. Furthermore, RACE supports the expression reassociation with various aggressive strategies to improve the redundancy opportunities. Experimental results demonstrate the effectiveness of RACE.</description>
+      <content:encoded><![CDATA[<p>Redundancy elimination is a key optimization direction, and loop nests are the main optimization target in modern compilers. Previous work on redundancy elimination of array computations in loop nests either targets specific computation patterns or fails to recognize redundancies with complex structures. This paper proposes RACE (Redundant Array Computation Elimination), a hash-based technique that utilizes a novel two-level scheme to identify the data reuse between array references and the computation redundancies between expressions, enabling hierarchical redundancy detection beyond pattern-specific methods. It traverses the expression trees in loop nests to detect redundancies hierarchically in linear time and generates efficient code with optimized auxiliary arrays that store redundant computation results. Furthermore, RACE supports the expression reassociation with various aggressive strategies to improve the redundancy opportunities. Experimental results demonstrate the effectiveness of RACE.</p>
+<p><strong>Authors:</strong> Zixuan Wang, Liang Yuan, Xianmeng Jiang, Kun Li, Junmin Xiao, Yunquan Zhang<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
+<p><a href="https://doi.org/10.1145/3808327">DOI 10.1145/3808327</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3808327</prism:doi>
       <sec:venue>ACM SIGPLAN Conference on Programming Language Design and Implementation</sec:venue>
       <sec:acronym>PLDI</sec:acronym>
       <sec:year>2026</sec:year>
@@ -928,6 +1042,29 @@
 <p><strong>Authors:</strong> Shangkun Li, Jinming Ge, Diyuan Tao, Zeyu Li, Jiawei Liang, Linfeng Du, Jiang Xu, Wei Zhang, Cheng Tan<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
 <p><a href="https://doi.org/10.1145/3808285">DOI 10.1145/3808285</a></p>]]></content:encoded>
       <prism:doi>10.1145/3808285</prism:doi>
+      <sec:venue>ACM SIGPLAN Conference on Programming Language Design and Implementation</sec:venue>
+      <sec:acronym>PLDI</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Nested Inductive Types: Justified and Usable Nested Inductive Types in Lean and Rocq</title>
+      <link>https://doi.org/10.1145/3808322</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3808322</guid>
+      <pubDate>Mon, 08 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-08</dc:date>
+      <dc:creator>Thomas Lamiaux</dc:creator>
+      <dc:creator>Yannick Forster</dc:creator>
+      <dc:creator>Matthieu Sozeau</dc:creator>
+      <dc:creator>Nicolas Tabareau</dc:creator>
+      <category>ACM SIGPLAN Conference on Programming Language Design and Implementation</category>
+      <description>Inductive types are a fundamental abstraction mechanism in type theory and proof assistants, supporting the definition of data structures and rich specifications. Nested inductive types extend this mechanism by allowing constructors to use parametric types instantiated with the type being defined ( e.g., lists or trees of the type to be defined). They are widely used in large verification projects – including CompCert, Iris, Verinum, and MetaRocq – to express complex, structured specifications. Despite this widespread use, the treatment of nested inductive types in both Lean and Rocq is unsatisfactory. Lean rejects many practical definitions while Rocq accepts definitions for which no usable elimination principle can be defined. Neither system provides reliable automatic generation of elimination principles. As a result, developers must define custom eliminators by hand, leading to fragility, duplication, and significant proof engineering overhead. This paper introduces a novel validity criterion for nested inductive types that guarantees that they can be elaborated into well-formed mutual inductive types. Under this criterion, the elimination principle for the original nested definition is provably equivalent to that of its elaborated mutual form. Our condition strictly generalizes Lean ’s current check while ruling out exactly the problematic cases accepted in Rocq. Using this foundation, we give a systematic method for automatically generating correct elimination principles for nested inductive types, and we provide an implementation integrated into Rocq, along with an implementation plan for Lean.</description>
+      <content:encoded><![CDATA[<p>Inductive types are a fundamental abstraction mechanism in type theory and proof assistants, supporting the definition of data structures and rich specifications. Nested inductive types extend this mechanism by allowing constructors to use parametric types instantiated with the type being defined ( e.g., lists or trees of the type to be defined). They are widely used in large verification projects – including CompCert, Iris, Verinum, and MetaRocq – to express complex, structured specifications. Despite this widespread use, the treatment of nested inductive types in both Lean and Rocq is unsatisfactory. Lean rejects many practical definitions while Rocq accepts definitions for which no usable elimination principle can be defined. Neither system provides reliable automatic generation of elimination principles. As a result, developers must define custom eliminators by hand, leading to fragility, duplication, and significant proof engineering overhead. This paper introduces a novel validity criterion for nested inductive types that guarantees that they can be elaborated into well-formed mutual inductive types. Under this criterion, the elimination principle for the original nested definition is provably equivalent to that of its elaborated mutual form. Our condition strictly generalizes Lean ’s current check while ruling out exactly the problematic cases accepted in Rocq. Using this foundation, we give a systematic method for automatically generating correct elimination principles for nested inductive types, and we provide an implementation integrated into Rocq, along with an implementation plan for Lean.</p>
+<p><strong>Authors:</strong> Thomas Lamiaux, Yannick Forster, Matthieu Sozeau, Nicolas Tabareau<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
+<p><a href="https://doi.org/10.1145/3808322">DOI 10.1145/3808322</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3808322</prism:doi>
       <sec:venue>ACM SIGPLAN Conference on Programming Language Design and Implementation</sec:venue>
       <sec:acronym>PLDI</sec:acronym>
       <sec:year>2026</sec:year>
@@ -1243,164 +1380,20 @@
       <sec:source>crossref</sec:source>
     </item>
     <item>
-      <title>Hybrid Path-Sums for Hybrid Quantum Programs</title>
-      <link>https://doi.org/10.1145/3808314</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3808314</guid>
+      <title>Hyper Separation Logic</title>
+      <link>https://doi.org/10.1145/3808328</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3808328</guid>
       <pubDate>Mon, 08 Jun 2026 12:00:00 +0000</pubDate>
       <dc:date>2026-06-08</dc:date>
-      <dc:creator>Christophe Chareton</dc:creator>
-      <dc:creator>Jad Issa</dc:creator>
-      <dc:creator>Mathieu Nguyen</dc:creator>
-      <dc:creator>Nicolas Blanco</dc:creator>
-      <dc:creator>Sébastien Bardin</dc:creator>
+      <dc:creator>Trayan Gospodinov</dc:creator>
+      <dc:creator>Peter Müller</dc:creator>
+      <dc:creator>Thibault Dardinier</dc:creator>
       <category>ACM SIGPLAN Conference on Programming Language Design and Implementation</category>
-      <description>As quantum computing becomes an emerging reality, designing efficient quantum programming capabilities is becoming more and more important. Particularly, the debugging and validation of quantum programs is of paramount importance, as these programs are by definition hard to test. Static analysis and formal verification methods for quantum programs started to emerge a few years now, yet they often miss hybrid quantum/classical reasoning facilities with, e.g., generic quantum control, classical control and classical computation instructions. In this paper, we lay out the foundations of a framework for the automated formal verification of (full) hybrid quantum programs featuring both classical and quantum control, measurement and hybrid data structures. In particular, we propose: (1) a novel symbolic representation for describing and manipulating sets of hybrid quantum/classical states called Hybrid Path-Sums (HPS); (2) a set of rewriting rules providing a rich mechanism for simplifying and reasoning on these symbolic hybrid states, and (3) a core assertion language to specify equivalence of hybrid quantum programs, the satisfaction of properties on (parts of) hybrid states, and the extraction of probabilistic statements about the program behavior. We prove the correctness of the novel symbolic representation, of its rewriting system and of the specification system. Finally, we propose a full implementation of this framework as a dedicated symbolic execution engine for hybrid programs. We present an evaluation of a set of representative hybrid case-studies from the literature, showcasing the advantage of our approach and its efficiency compared to state-of-the-art solutions.</description>
-      <content:encoded><![CDATA[<p>As quantum computing becomes an emerging reality, designing efficient quantum programming capabilities is becoming more and more important. Particularly, the debugging and validation of quantum programs is of paramount importance, as these programs are by definition hard to test. Static analysis and formal verification methods for quantum programs started to emerge a few years now, yet they often miss hybrid quantum/classical reasoning facilities with, e.g., generic quantum control, classical control and classical computation instructions. In this paper, we lay out the foundations of a framework for the automated formal verification of (full) hybrid quantum programs featuring both classical and quantum control, measurement and hybrid data structures. In particular, we propose: (1) a novel symbolic representation for describing and manipulating sets of hybrid quantum/classical states called Hybrid Path-Sums (HPS); (2) a set of rewriting rules providing a rich mechanism for simplifying and reasoning on these symbolic hybrid states, and (3) a core assertion language to specify equivalence of hybrid quantum programs, the satisfaction of properties on (parts of) hybrid states, and the extraction of probabilistic statements about the program behavior. We prove the correctness of the novel symbolic representation, of its rewriting system and of the specification system. Finally, we propose a full implementation of this framework as a dedicated symbolic execution engine for hybrid programs. We present an evaluation of a set of representative hybrid case-studies from the literature, showcasing the advantage of our approach and its efficiency compared to state-of-the-art solutions.</p>
-<p><strong>Authors:</strong> Christophe Chareton, Jad Issa, Mathieu Nguyen, Nicolas Blanco, Sébastien Bardin<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
-<p><a href="https://doi.org/10.1145/3808314">DOI 10.1145/3808314</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3808314</prism:doi>
-      <sec:venue>ACM SIGPLAN Conference on Programming Language Design and Implementation</sec:venue>
-      <sec:acronym>PLDI</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Heterogeneous Dynamic Logic: Provability Modulo Program Theories</title>
-      <link>https://doi.org/10.1145/3808295</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3808295</guid>
-      <pubDate>Mon, 08 Jun 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-06-08</dc:date>
-      <dc:creator>Samuel Teuber</dc:creator>
-      <dc:creator>Mattias Ulbrich</dc:creator>
-      <dc:creator>André Platzer</dc:creator>
-      <dc:creator>Bernhard Beckert</dc:creator>
-      <category>ACM SIGPLAN Conference on Programming Language Design and Implementation</category>
-      <description>Formally specifying, let alone verifying, properties of systems involving multiple programming languages is inherently challenging. We introduce Heterogeneous Dynamic Logic (HDL), a framework for combining reasoning principles from distinct (dynamic) program logics in a modular and compositional way. HDL mirrors the architecture of satisfiability modulo theories (SMT): Individual dynamic logics, along with their calculi, are treated as dynamic theories that can be combined to reason about heterogeneous systems whose components are verified using different program logics. HDL provides two key operations: Lifting extends an individual dynamic theory with new program constructs (e.g., the havoc operation or regular programs) and automatically augments its calculus with sound reasoning principles for the new constructs; and Combination enables cross-language reasoning in a single modality via Heterogeneous Dynamic Theories, facilitating the reuse of existing proof infrastructure. By lifting combined theories with regular programs, we obtain heterogeneous control structures that allow us to reason about intertwined cross-language behavior. We formalize dynamic theories, their lifting and combination, and prove the soundness of all proof rules in Isabelle. We also introduce a proof rule combining deductive DL-based reasoning with reasoning principles from Kleene Algebras with Tests. Furthermore, we prove relative completeness theorems for lifting and combination: Under usual assumptions, reasoning about lifted or combined theories is no harder than reasoning about the constituent dynamic theories and their common first-order structure (i.e., the “data theory”). We demonstrate HDL’s value by verifying an automotive case study where a Java controller (formalized in Java dynamic logic) steers a plant model (formalized in differential dynamic logic).</description>
-      <content:encoded><![CDATA[<p>Formally specifying, let alone verifying, properties of systems involving multiple programming languages is inherently challenging. We introduce Heterogeneous Dynamic Logic (HDL), a framework for combining reasoning principles from distinct (dynamic) program logics in a modular and compositional way. HDL mirrors the architecture of satisfiability modulo theories (SMT): Individual dynamic logics, along with their calculi, are treated as dynamic theories that can be combined to reason about heterogeneous systems whose components are verified using different program logics. HDL provides two key operations: Lifting extends an individual dynamic theory with new program constructs (e.g., the havoc operation or regular programs) and automatically augments its calculus with sound reasoning principles for the new constructs; and Combination enables cross-language reasoning in a single modality via Heterogeneous Dynamic Theories, facilitating the reuse of existing proof infrastructure. By lifting combined theories with regular programs, we obtain heterogeneous control structures that allow us to reason about intertwined cross-language behavior. We formalize dynamic theories, their lifting and combination, and prove the soundness of all proof rules in Isabelle. We also introduce a proof rule combining deductive DL-based reasoning with reasoning principles from Kleene Algebras with Tests. Furthermore, we prove relative completeness theorems for lifting and combination: Under usual assumptions, reasoning about lifted or combined theories is no harder than reasoning about the constituent dynamic theories and their common first-order structure (i.e., the “data theory”). We demonstrate HDL’s value by verifying an automotive case study where a Java controller (formalized in Java dynamic logic) steers a plant model (formalized in differential dynamic logic).</p>
-<p><strong>Authors:</strong> Samuel Teuber, Mattias Ulbrich, André Platzer, Bernhard Beckert<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
-<p><a href="https://doi.org/10.1145/3808295">DOI 10.1145/3808295</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3808295</prism:doi>
-      <sec:venue>ACM SIGPLAN Conference on Programming Language Design and Implementation</sec:venue>
-      <sec:acronym>PLDI</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Hayroll: A Modular Wrapper for Translating C Macros and Conditional Compilation to Rust</title>
-      <link>https://doi.org/10.1145/3808276</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3808276</guid>
-      <pubDate>Mon, 08 Jun 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-06-08</dc:date>
-      <dc:creator>Haoran Peng</dc:creator>
-      <dc:creator>Baris Kasikci</dc:creator>
-      <dc:creator>Gilbert Louis Bernstein</dc:creator>
-      <dc:creator>Michael D. Ernst</dc:creator>
-      <category>ACM SIGPLAN Conference on Programming Language Design and Implementation</category>
-      <description>Previous C-to-Rust translators run the C preprocessor cpp on their input before translation. This discards configurability, and it loses programmer-defined abstractions expressed as C macros. We present Hayroll, a modular wrapper that makes C-to-Rust translation preprocessor-aware without modifying the underlying translator. Hayroll consists of two cooperating layers. The conditional compilation translation layer uses symbolic execution to derive activation conditions for each line of the source code. It splits the program into a set of configuration-specific translation tasks that together cover every line of code. These tasks are then passed independently to the macro translation layer. The macro translation layer classifies macros, annotates macro-expanded nodes with tags, and sends the code through the underlying translator. It then reconstructs C macros as Rust functions or macros by retrieving these tags from the translator’s output. Because the layers communicate only through task partitioning and source-code annotations, the underlying translator remains a black box; no invasive changes are required. Our implementation uses C2Rust, but the design is translator-agnostic. We evaluated Hayroll on CRUST-Bench, LibmCS, and zlib. Hayroll successfully reconstructs most syntactical macros and avoids configuration explosion through symbolic execution. Hayroll’s output passes the same tests as the underlying C-to-Rust transpiler. These results show that decoupled preprocessor analysis can restore configurability and abstraction to C-to-Rust translation in a practical and modular way.</description>
-      <content:encoded><![CDATA[<p>Previous C-to-Rust translators run the C preprocessor cpp on their input before translation. This discards configurability, and it loses programmer-defined abstractions expressed as C macros. We present Hayroll, a modular wrapper that makes C-to-Rust translation preprocessor-aware without modifying the underlying translator. Hayroll consists of two cooperating layers. The conditional compilation translation layer uses symbolic execution to derive activation conditions for each line of the source code. It splits the program into a set of configuration-specific translation tasks that together cover every line of code. These tasks are then passed independently to the macro translation layer. The macro translation layer classifies macros, annotates macro-expanded nodes with tags, and sends the code through the underlying translator. It then reconstructs C macros as Rust functions or macros by retrieving these tags from the translator’s output. Because the layers communicate only through task partitioning and source-code annotations, the underlying translator remains a black box; no invasive changes are required. Our implementation uses C2Rust, but the design is translator-agnostic. We evaluated Hayroll on CRUST-Bench, LibmCS, and zlib. Hayroll successfully reconstructs most syntactical macros and avoids configuration explosion through symbolic execution. Hayroll’s output passes the same tests as the underlying C-to-Rust transpiler. These results show that decoupled preprocessor analysis can restore configurability and abstraction to C-to-Rust translation in a practical and modular way.</p>
-<p><strong>Authors:</strong> Haoran Peng, Baris Kasikci, Gilbert Louis Bernstein, Michael D. Ernst<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
-<p><a href="https://doi.org/10.1145/3808276">DOI 10.1145/3808276</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3808276</prism:doi>
-      <sec:venue>ACM SIGPLAN Conference on Programming Language Design and Implementation</sec:venue>
-      <sec:acronym>PLDI</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>GradInf: Gradient Estimation as Probabilistic Inference</title>
-      <link>https://doi.org/10.1145/3808321</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3808321</guid>
-      <pubDate>Mon, 08 Jun 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-06-08</dc:date>
-      <dc:creator>Gaurav Arya</dc:creator>
-      <dc:creator>Mathieu Huot</dc:creator>
-      <dc:creator>Moritz Schauer</dc:creator>
-      <dc:creator>Alexander K. Lew</dc:creator>
-      <dc:creator>Feras A. Saad</dc:creator>
-      <category>ACM SIGPLAN Conference on Programming Language Design and Implementation</category>
-      <description>Gradient estimation —the task of computing the gradient of the expected value of a probabilistic program—has diverse applications in scientific computing, but is notoriously difficult because of issues such as highdimensional integration, discrete random choices, and complex stochastic dependencies. This article introduces gradient inference, a new approach to developing sound and efficient gradient estimators for probabilistic programs. Gradient inference rests on a formal reduction from a gradient estimation problem to a closely related probabilistic inference problem, whose solution can be differentiated to obtain a gradient estimator. This inference problem is obtained by applying two powerful statistical operations— coupling and factorization —to the input probabilistic program. Our reduction lets us leverage the rich toolkit of probabilistic inference algorithms to design novel gradient estimators that extend and improve upon existing methods. We introduce GradInf, a probabilistic programming system that facilitates the sound and automated implementation of gradient inference. GradInf is centered around programmable source-to-source transformations for coupling and factorizing higher-order probabilistic programs, whose soundness is proven in terms of a denotational semantics. Key to our development is the use of information-flow typing to allow random choices in a probabilistic program to be factored out and partially evaluated, which improves our ability to deploy sophisticated probabilistic inference algorithms. The resulting system offers practitioners a principled framework for designing gradient estimators. We apply GradInf to several challenging case studies, showing that it can express prominent gradient estimators from the literature and enables the construction of new state-of-the-art estimators that outperform the best existing baselines.</description>
-      <content:encoded><![CDATA[<p>Gradient estimation —the task of computing the gradient of the expected value of a probabilistic program—has diverse applications in scientific computing, but is notoriously difficult because of issues such as highdimensional integration, discrete random choices, and complex stochastic dependencies. This article introduces gradient inference, a new approach to developing sound and efficient gradient estimators for probabilistic programs. Gradient inference rests on a formal reduction from a gradient estimation problem to a closely related probabilistic inference problem, whose solution can be differentiated to obtain a gradient estimator. This inference problem is obtained by applying two powerful statistical operations— coupling and factorization —to the input probabilistic program. Our reduction lets us leverage the rich toolkit of probabilistic inference algorithms to design novel gradient estimators that extend and improve upon existing methods. We introduce GradInf, a probabilistic programming system that facilitates the sound and automated implementation of gradient inference. GradInf is centered around programmable source-to-source transformations for coupling and factorizing higher-order probabilistic programs, whose soundness is proven in terms of a denotational semantics. Key to our development is the use of information-flow typing to allow random choices in a probabilistic program to be factored out and partially evaluated, which improves our ability to deploy sophisticated probabilistic inference algorithms. The resulting system offers practitioners a principled framework for designing gradient estimators. We apply GradInf to several challenging case studies, showing that it can express prominent gradient estimators from the literature and enables the construction of new state-of-the-art estimators that outperform the best existing baselines.</p>
-<p><strong>Authors:</strong> Gaurav Arya, Mathieu Huot, Moritz Schauer, Alexander K. Lew, Feras A. Saad<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
-<p><a href="https://doi.org/10.1145/3808321">DOI 10.1145/3808321</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3808321</prism:doi>
-      <sec:venue>ACM SIGPLAN Conference on Programming Language Design and Implementation</sec:venue>
-      <sec:acronym>PLDI</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Fungible Memories for Automated Technology Mapping and Retargeting</title>
-      <link>https://doi.org/10.1145/3808294</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3808294</guid>
-      <pubDate>Mon, 08 Jun 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-06-08</dc:date>
-      <dc:creator>Zachary D. Sisco</dc:creator>
-      <dc:creator>Sijie Kong</dc:creator>
-      <dc:creator>Daniel Ruelas-Petrisko</dc:creator>
-      <dc:creator>Jingtao Xia</dc:creator>
-      <dc:creator>Julian Springer</dc:creator>
-      <dc:creator>Varun Rao</dc:creator>
-      <dc:creator>Spencer Wang</dc:creator>
-      <dc:creator>Gus Henry Smith</dc:creator>
-      <dc:creator>Ben Hardekopf</dc:creator>
-      <dc:creator>Jonathan Balkind</dc:creator>
-      <category>ACM SIGPLAN Conference on Programming Language Design and Implementation</category>
-      <description>During chip development, engineers must target different technologies, such as simulation and various ASIC and FPGA technologies. Conventionally, they split parts of the code (e.g., memories) into separate technology-specialized blocks implementing the same high-level behavior. This leads to brittle code, with multiple but subtly different blocks describing the same semantic behavior, harming verification, agility, and extensibility. We propose fungible memories, an HDL-level “write once, map anywhere” memory abstraction with rich enough semantics to automatically target all relevant technologies using a single generic interface. We incorporate fungible memories into a compiler called Memo. For designs without a specific technology mapping, we also present a memory decompiler which lifts memories from an existing gate-level design to Memo, enabling automated technology retargeting, which is a holy grail for digital designers. We present a structure-aware equality saturation technique which scales to netlists with millions of cells and identifies memories that the state of the art cannot. We demonstrate that Memo effectively targets backends across different technology platforms (simulation, ASIC, and FPGA) over a suite of representative designs, including a RISC-V multicore SoC.</description>
-      <content:encoded><![CDATA[<p>During chip development, engineers must target different technologies, such as simulation and various ASIC and FPGA technologies. Conventionally, they split parts of the code (e.g., memories) into separate technology-specialized blocks implementing the same high-level behavior. This leads to brittle code, with multiple but subtly different blocks describing the same semantic behavior, harming verification, agility, and extensibility. We propose fungible memories, an HDL-level “write once, map anywhere” memory abstraction with rich enough semantics to automatically target all relevant technologies using a single generic interface. We incorporate fungible memories into a compiler called Memo. For designs without a specific technology mapping, we also present a memory decompiler which lifts memories from an existing gate-level design to Memo, enabling automated technology retargeting, which is a holy grail for digital designers. We present a structure-aware equality saturation technique which scales to netlists with millions of cells and identifies memories that the state of the art cannot. We demonstrate that Memo effectively targets backends across different technology platforms (simulation, ASIC, and FPGA) over a suite of representative designs, including a RISC-V multicore SoC.</p>
-<p><strong>Authors:</strong> Zachary D. Sisco, Sijie Kong, Daniel Ruelas-Petrisko, Jingtao Xia, Julian Springer, Varun Rao, Spencer Wang, Gus Henry Smith, Ben Hardekopf, Jonathan Balkind<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
-<p><a href="https://doi.org/10.1145/3808294">DOI 10.1145/3808294</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3808294</prism:doi>
-      <sec:venue>ACM SIGPLAN Conference on Programming Language Design and Implementation</sec:venue>
-      <sec:acronym>PLDI</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Flow-Analysis-Based Closure Optimization</title>
-      <link>https://doi.org/10.1145/3808262</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3808262</guid>
-      <pubDate>Mon, 08 Jun 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-06-08</dc:date>
-      <dc:creator>John Reppy</dc:creator>
-      <dc:creator>Olin Shivers</dc:creator>
-      <dc:creator>Byron Zhong</dc:creator>
-      <category>ACM SIGPLAN Conference on Programming Language Design and Implementation</category>
-      <description>One of the key implementation challenges for higher-order functional languages is managing the representation of first-class function values. The standard approach to this problem is closure conversion, which is a compiler transformation that introduces an explicit data structure to represent the environment of a function value. Constructing the closure for a nested function usually involves copying data from the enclosing function’s closure. To avoid this copying, one might use linked representations, but that choice makes variable access slow and can introduce space leaks. Shao and Appel developed an effective closure converter that reduces copying and is safe-for-space, but their converter is based on a weak, first-order analysis. In this paper, we present a new safe-for-space closure converter that uses a higher-order flow analysis to inform closure-representation decisions. We describe how this information can be used to improve two aspects of closure optimization: sharing heap-allocated tuples of variables and spreading variables into argument registers. We have implemented our converter in the Standard ML of New Jersey system and demonstrated that it produces better code on average than the Shao and Appel converter, with significant performance gains for some benchmarks.</description>
-      <content:encoded><![CDATA[<p>One of the key implementation challenges for higher-order functional languages is managing the representation of first-class function values. The standard approach to this problem is closure conversion, which is a compiler transformation that introduces an explicit data structure to represent the environment of a function value. Constructing the closure for a nested function usually involves copying data from the enclosing function’s closure. To avoid this copying, one might use linked representations, but that choice makes variable access slow and can introduce space leaks. Shao and Appel developed an effective closure converter that reduces copying and is safe-for-space, but their converter is based on a weak, first-order analysis. In this paper, we present a new safe-for-space closure converter that uses a higher-order flow analysis to inform closure-representation decisions. We describe how this information can be used to improve two aspects of closure optimization: sharing heap-allocated tuples of variables and spreading variables into argument registers. We have implemented our converter in the Standard ML of New Jersey system and demonstrated that it produces better code on average than the Shao and Appel converter, with significant performance gains for some benchmarks.</p>
-<p><strong>Authors:</strong> John Reppy, Olin Shivers, Byron Zhong<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
-<p><a href="https://doi.org/10.1145/3808262">DOI 10.1145/3808262</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3808262</prism:doi>
-      <sec:venue>ACM SIGPLAN Conference on Programming Language Design and Implementation</sec:venue>
-      <sec:acronym>PLDI</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Fixed Parameter Tractable Linearizability Monitoring</title>
-      <link>https://doi.org/10.1145/3808315</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3808315</guid>
-      <pubDate>Mon, 08 Jun 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-06-08</dc:date>
-      <dc:creator>Zheng Han Lee</dc:creator>
-      <dc:creator>Umang Mathur</dc:creator>
-      <category>ACM SIGPLAN Conference on Programming Language Design and Implementation</category>
-      <description>We study the linearizability monitoring problem, which asks whether a given concurrent history of a data structure is equivalent to some sequential execution of the same data structure. In general, this problem is NP-hard, even for simple objects such as registers. Recent work has identified tractable cases for restricted classes of histories, notably unambiguous and differentiated histories. We revisit the tractability boundary from a fine-grained, parameterized perspective. We show that for a broad class of data structures — including stacks, queues, priority queues, and maps—linearizability monitoring is fixed-parameter tractable when parameterized by the number of processes. Concretely, we give an algorithm running in time O ( c k × poly( n)), where n is the history size, k is the number of processes, and 𝑐 is a constant, yielding efficient performance when k is small. Our approach reduces linearizability monitoring to a language reachability problem on graphs, which asks whether a labeled graph admits a path whose label sequence belongs to a fixed language L. We identify classes of languages that capture the sequential specifications of the above data structures and show that language reachability is efficiently solvable on the graph structures induced by concurrent histories. Our results complement prior hardness results and existing tractable subclasses, and provide a unified algorithmic framework. We implement our approach and demonstrate significant runtime improvements over existing algorithms, which exhibit exponential worst-case behavior.</description>
-      <content:encoded><![CDATA[<p>We study the linearizability monitoring problem, which asks whether a given concurrent history of a data structure is equivalent to some sequential execution of the same data structure. In general, this problem is NP-hard, even for simple objects such as registers. Recent work has identified tractable cases for restricted classes of histories, notably unambiguous and differentiated histories. We revisit the tractability boundary from a fine-grained, parameterized perspective. We show that for a broad class of data structures — including stacks, queues, priority queues, and maps—linearizability monitoring is fixed-parameter tractable when parameterized by the number of processes. Concretely, we give an algorithm running in time O ( c k × poly( n)), where n is the history size, k is the number of processes, and 𝑐 is a constant, yielding efficient performance when k is small. Our approach reduces linearizability monitoring to a language reachability problem on graphs, which asks whether a labeled graph admits a path whose label sequence belongs to a fixed language L. We identify classes of languages that capture the sequential specifications of the above data structures and show that language reachability is efficiently solvable on the graph structures induced by concurrent histories. Our results complement prior hardness results and existing tractable subclasses, and provide a unified algorithmic framework. We implement our approach and demonstrate significant runtime improvements over existing algorithms, which exhibit exponential worst-case behavior.</p>
-<p><strong>Authors:</strong> Zheng Han Lee, Umang Mathur<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
-<p><a href="https://doi.org/10.1145/3808315">DOI 10.1145/3808315</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3808315</prism:doi>
+      <description>Many important functional and security properties—including non-interference, determinism, and generalized non-interference (GNI)—are hyperproperties, i.e., properties relating multiple executions of a program. Existing separation logics allow one to reason about specific classes of hyperproperties, e.g., ∀∀-hyperproperties such as non-interference and ∃∃-properties such as non-determinism. However, they do not support quantifier alternation, which is for instance needed to express GNI. The only existing logic that can reason about such properties is Hyper Hoare Logic, but it does not support heap-manipulating programs and, thus, is not applicable to common imperative programs. This paper introduces Hyper Separation Logic (HSL), the first program logic that supports modular reasoning about hyperproperties with arbitrary quantifier alternation over programs that manipulate the heap. HSL generalizes Hyper Hoare Logic with a novel hyper separating conjunction that lifts the standard separating conjunction to sets of states, enabling a generalized frame rule for hyperproperties. We prove HSL sound in Isabelle/HOL and demonstrate its expressiveness for hyperproperties that lie beyond the reach of existing separation logics.</description>
+      <content:encoded><![CDATA[<p>Many important functional and security properties—including non-interference, determinism, and generalized non-interference (GNI)—are hyperproperties, i.e., properties relating multiple executions of a program. Existing separation logics allow one to reason about specific classes of hyperproperties, e.g., ∀∀-hyperproperties such as non-interference and ∃∃-properties such as non-determinism. However, they do not support quantifier alternation, which is for instance needed to express GNI. The only existing logic that can reason about such properties is Hyper Hoare Logic, but it does not support heap-manipulating programs and, thus, is not applicable to common imperative programs. This paper introduces Hyper Separation Logic (HSL), the first program logic that supports modular reasoning about hyperproperties with arbitrary quantifier alternation over programs that manipulate the heap. HSL generalizes Hyper Hoare Logic with a novel hyper separating conjunction that lifts the standard separating conjunction to sets of states, enabling a generalized frame rule for hyperproperties. We prove HSL sound in Isabelle/HOL and demonstrate its expressiveness for hyperproperties that lie beyond the reach of existing separation logics.</p>
+<p><strong>Authors:</strong> Trayan Gospodinov, Peter Müller, Thibault Dardinier<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
+<p><a href="https://doi.org/10.1145/3808328">DOI 10.1145/3808328</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3808328</prism:doi>
       <sec:venue>ACM SIGPLAN Conference on Programming Language Design and Implementation</sec:venue>
       <sec:acronym>PLDI</sec:acronym>
       <sec:year>2026</sec:year>

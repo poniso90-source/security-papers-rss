@@ -2,13 +2,13 @@
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>IEEE European Symposium on Security and Privacy (EuroS&amp;P) — Research Papers</title>
-    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <link>https://poniso90-source.github.io/security-papers-rss/</link>
     <description>Individual research papers from IEEE European Symposium on Security and Privacy (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:44:32 +0000</lastBuildDate>
     <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
     <ttl>60</ttl>
-    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/eurosp.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://poniso90-source.github.io/security-papers-rss/feeds/eurosp.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>XplainCVSS: Interpretable Machine Learning for Explainable CVSS Vulnerability Severity Prediction</title>
       <link>https://doi.org/10.1109/eurospw72509.2026.00040</link>
@@ -390,6 +390,78 @@ IEEE European Symposium on Security and Privacy — 2026 — Conference paper �
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>Towards Group-level Cybercriminal Profiling - Cultural Dimensions and Participation Roles in Dark Web Communities</title>
+      <link>https://doi.org/10.1109/eurospw72509.2026.00023</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/eurospw72509.2026.00023</guid>
+      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07</dc:date>
+      <dc:creator>Elizabeth Eardley</dc:creator>
+      <dc:creator>Simran Chandarana</dc:creator>
+      <dc:creator>Konstantinos Mersinas</dc:creator>
+      <category>IEEE European Symposium on Security and Privacy</category>
+      <description>Authors: Elizabeth Eardley, Simran Chandarana, Konstantinos Mersinas
+IEEE European Symposium on Security and Privacy — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Elizabeth Eardley, Simran Chandarana, Konstantinos Mersinas<br/><strong>Venue:</strong> IEEE European Symposium on Security and Privacy (EuroS&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/eurospw72509.2026.00023">DOI 10.1109/eurospw72509.2026.00023</a></p>]]></content:encoded>
+      <prism:doi>10.1109/eurospw72509.2026.00023</prism:doi>
+      <sec:venue>IEEE European Symposium on Security and Privacy</sec:venue>
+      <sec:acronym>EuroS&amp;P</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Explaining Classification Models in Security with Sparse Autoencoders</title>
+      <link>https://doi.org/10.1109/eurospw72509.2026.00041</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/eurospw72509.2026.00041</guid>
+      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07</dc:date>
+      <dc:creator>Nils Ole Breuer</dc:creator>
+      <dc:creator>Lorenz Linhardt</dc:creator>
+      <dc:creator>Philipp Normann</dc:creator>
+      <dc:creator>Daniel Arp</dc:creator>
+      <category>IEEE European Symposium on Security and Privacy</category>
+      <description>Authors: Nils Ole Breuer, Lorenz Linhardt, Philipp Normann, Daniel Arp
+IEEE European Symposium on Security and Privacy — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Nils Ole Breuer, Lorenz Linhardt, Philipp Normann, Daniel Arp<br/><strong>Venue:</strong> IEEE European Symposium on Security and Privacy (EuroS&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/eurospw72509.2026.00041">DOI 10.1109/eurospw72509.2026.00041</a></p>]]></content:encoded>
+      <prism:doi>10.1109/eurospw72509.2026.00041</prism:doi>
+      <sec:venue>IEEE European Symposium on Security and Privacy</sec:venue>
+      <sec:acronym>EuroS&amp;P</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Towards Deployable VCFI: Architectural Analysis and Cache-Optimized Verification</title>
+      <link>https://doi.org/10.1109/eurosp68448.2026.00082</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/eurosp68448.2026.00082</guid>
+      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07</dc:date>
+      <dc:creator>Pinghai Yuan</dc:creator>
+      <dc:creator>Hao Jiang</dc:creator>
+      <dc:creator>Zhixiang Lu</dc:creator>
+      <dc:creator>Fulong Chen</dc:creator>
+      <dc:creator>Zhenjiang Qian</dc:creator>
+      <category>IEEE European Symposium on Security and Privacy</category>
+      <description>Authors: Pinghai Yuan, Hao Jiang, Zhixiang Lu, Fulong Chen, Zhenjiang Qian
+IEEE European Symposium on Security and Privacy — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Pinghai Yuan, Hao Jiang, Zhixiang Lu, Fulong Chen, Zhenjiang Qian<br/><strong>Venue:</strong> IEEE European Symposium on Security and Privacy (EuroS&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/eurosp68448.2026.00082">DOI 10.1109/eurosp68448.2026.00082</a></p>]]></content:encoded>
+      <prism:doi>10.1109/eurosp68448.2026.00082</prism:doi>
+      <sec:venue>IEEE European Symposium on Security and Privacy</sec:venue>
+      <sec:acronym>EuroS&amp;P</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>Towards a Risk-Cost Model for Financial Adaptive Authentication</title>
       <link>https://doi.org/10.1109/eurospw72509.2026.00058</link>
       <guid isPermaLink="true">https://doi.org/10.1109/eurospw72509.2026.00058</guid>
@@ -564,6 +636,29 @@ IEEE European Symposium on Security and Privacy — 2026 — Conference paper �
       <content:encoded><![CDATA[<p><strong>Authors:</strong> Zeya Umayya, Manan Aggarwal, Manan Chugh, Mann Nariya, Yogesh Kaushik, Sambuddho Chakravarty<br/><strong>Venue:</strong> IEEE European Symposium on Security and Privacy (EuroS&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
 <p><a href="https://doi.org/10.1109/eurosp68448.2026.00091">DOI 10.1109/eurosp68448.2026.00091</a></p>]]></content:encoded>
       <prism:doi>10.1109/eurosp68448.2026.00091</prism:doi>
+      <sec:venue>IEEE European Symposium on Security and Privacy</sec:venue>
+      <sec:acronym>EuroS&amp;P</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Interlocutor Effect: Why LLMs Leak More Personal Data to Agents Than Humans</title>
+      <link>https://doi.org/10.1109/eurospw72509.2026.00008</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/eurospw72509.2026.00008</guid>
+      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07</dc:date>
+      <dc:creator>Faouzi El Yagoubi</dc:creator>
+      <dc:creator>Godwin Badu-Marfo</dc:creator>
+      <dc:creator>Ranwa Al Mallah</dc:creator>
+      <category>IEEE European Symposium on Security and Privacy</category>
+      <description>Authors: Faouzi El Yagoubi, Godwin Badu-Marfo, Ranwa Al Mallah
+IEEE European Symposium on Security and Privacy — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Faouzi El Yagoubi, Godwin Badu-Marfo, Ranwa Al Mallah<br/><strong>Venue:</strong> IEEE European Symposium on Security and Privacy (EuroS&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/eurospw72509.2026.00008">DOI 10.1109/eurospw72509.2026.00008</a></p>]]></content:encoded>
+      <prism:doi>10.1109/eurospw72509.2026.00008</prism:doi>
       <sec:venue>IEEE European Symposium on Security and Privacy</sec:venue>
       <sec:acronym>EuroS&amp;P</sec:acronym>
       <sec:year>2026</sec:year>
@@ -847,6 +942,30 @@ IEEE European Symposium on Security and Privacy — 2026 — Conference paper �
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>SoK: Honeypots &amp; LLMs, More Than the Sum of Their Parts?</title>
+      <link>https://doi.org/10.1109/eurosp68448.2026.00063</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/eurosp68448.2026.00063</guid>
+      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07</dc:date>
+      <dc:creator>Robert A. Bridges</dc:creator>
+      <dc:creator>Thomas R. Mitchell</dc:creator>
+      <dc:creator>Mauricio Muñoz</dc:creator>
+      <dc:creator>Ted Henriksson</dc:creator>
+      <category>IEEE European Symposium on Security and Privacy</category>
+      <description>Authors: Robert A. Bridges, Thomas R. Mitchell, Mauricio Muñoz, Ted Henriksson
+IEEE European Symposium on Security and Privacy — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Robert A. Bridges, Thomas R. Mitchell, Mauricio Muñoz, Ted Henriksson<br/><strong>Venue:</strong> IEEE European Symposium on Security and Privacy (EuroS&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/eurosp68448.2026.00063">DOI 10.1109/eurosp68448.2026.00063</a></p>]]></content:encoded>
+      <prism:doi>10.1109/eurosp68448.2026.00063</prism:doi>
+      <sec:venue>IEEE European Symposium on Security and Privacy</sec:venue>
+      <sec:acronym>EuroS&amp;P</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>SoK: Cybersecurity Assessment of Humanoid Ecosystem</title>
       <link>https://doi.org/10.1109/eurosp68448.2026.00030</link>
       <guid isPermaLink="true">https://doi.org/10.1109/eurosp68448.2026.00030</guid>
@@ -956,6 +1075,25 @@ IEEE European Symposium on Security and Privacy — 2026 — Conference paper �
       <content:encoded><![CDATA[<p><strong>Venue:</strong> IEEE European Symposium on Security and Privacy (EuroS&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
 <p><a href="https://doi.org/10.1109/eurospw72509.2026.00054">DOI 10.1109/eurospw72509.2026.00054</a></p>]]></content:encoded>
       <prism:doi>10.1109/eurospw72509.2026.00054</prism:doi>
+      <sec:venue>IEEE European Symposium on Security and Privacy</sec:venue>
+      <sec:acronym>EuroS&amp;P</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SeRIM 2026 Committees</title>
+      <link>https://doi.org/10.1109/eurospw72509.2026.00053</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/eurospw72509.2026.00053</guid>
+      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07</dc:date>
+      <category>IEEE European Symposium on Security and Privacy</category>
+      <description>IEEE European Symposium on Security and Privacy — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Venue:</strong> IEEE European Symposium on Security and Privacy (EuroS&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/eurospw72509.2026.00053">DOI 10.1109/eurospw72509.2026.00053</a></p>]]></content:encoded>
+      <prism:doi>10.1109/eurospw72509.2026.00053</prism:doi>
       <sec:venue>IEEE European Symposium on Security and Privacy</sec:venue>
       <sec:acronym>EuroS&amp;P</sec:acronym>
       <sec:year>2026</sec:year>
@@ -1202,6 +1340,29 @@ IEEE European Symposium on Security and Privacy — 2026 — Conference paper �
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>Risk Management Framework for LLM-Enabled Identity Tools: Mapping OWASP LLM Top 10 to NIST CSF 2.0</title>
+      <link>https://doi.org/10.1109/eurospw72509.2026.00057</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/eurospw72509.2026.00057</guid>
+      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-07</dc:date>
+      <dc:creator>Sanaa S. Mironov</dc:creator>
+      <dc:creator>Shahmir Rizvi</dc:creator>
+      <dc:creator>Behnam Shariati</dc:creator>
+      <category>IEEE European Symposium on Security and Privacy</category>
+      <description>Authors: Sanaa S. Mironov, Shahmir Rizvi, Behnam Shariati
+IEEE European Symposium on Security and Privacy — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sanaa S. Mironov, Shahmir Rizvi, Behnam Shariati<br/><strong>Venue:</strong> IEEE European Symposium on Security and Privacy (EuroS&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/eurospw72509.2026.00057">DOI 10.1109/eurospw72509.2026.00057</a></p>]]></content:encoded>
+      <prism:doi>10.1109/eurospw72509.2026.00057</prism:doi>
+      <sec:venue>IEEE European Symposium on Security and Privacy</sec:venue>
+      <sec:acronym>EuroS&amp;P</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>Revisiting the ETSI ITS Lifecycle with Certificateless Authorization Based on Group Signatures</title>
       <link>https://doi.org/10.1109/eurospw72509.2026.00052</link>
       <guid isPermaLink="true">https://doi.org/10.1109/eurospw72509.2026.00052</guid>
@@ -1219,187 +1380,6 @@ IEEE European Symposium on Security and Privacy — 2026 — Conference paper �
       <content:encoded><![CDATA[<p><strong>Authors:</strong> Riccardo Gennaro, Stefano Berlato, Alessandro Tomasi, Silvio Ranise, Florian Hahn<br/><strong>Venue:</strong> IEEE European Symposium on Security and Privacy (EuroS&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
 <p><a href="https://doi.org/10.1109/eurospw72509.2026.00052">DOI 10.1109/eurospw72509.2026.00052</a></p>]]></content:encoded>
       <prism:doi>10.1109/eurospw72509.2026.00052</prism:doi>
-      <sec:venue>IEEE European Symposium on Security and Privacy</sec:venue>
-      <sec:acronym>EuroS&amp;P</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>IEEE</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Revisiting Privacy Leakage in Machine Unlearning: Membership Inference Beyond the Forgotten Set</title>
-      <link>https://doi.org/10.1109/eurosp68448.2026.00044</link>
-      <guid isPermaLink="true">https://doi.org/10.1109/eurosp68448.2026.00044</guid>
-      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-07</dc:date>
-      <dc:creator>Jie Fu</dc:creator>
-      <dc:creator>Nima Naderloui</dc:creator>
-      <dc:creator>Da Zhong</dc:creator>
-      <dc:creator>Yuan Hong</dc:creator>
-      <dc:creator>Wendy Hui Wang</dc:creator>
-      <category>IEEE European Symposium on Security and Privacy</category>
-      <description>Authors: Jie Fu, Nima Naderloui, Da Zhong, Yuan Hong, Wendy Hui Wang
-IEEE European Symposium on Security and Privacy — 2026 — Conference paper — IEEE
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jie Fu, Nima Naderloui, Da Zhong, Yuan Hong, Wendy Hui Wang<br/><strong>Venue:</strong> IEEE European Symposium on Security and Privacy (EuroS&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
-<p><a href="https://doi.org/10.1109/eurosp68448.2026.00044">DOI 10.1109/eurosp68448.2026.00044</a></p>]]></content:encoded>
-      <prism:doi>10.1109/eurosp68448.2026.00044</prism:doi>
-      <sec:venue>IEEE European Symposium on Security and Privacy</sec:venue>
-      <sec:acronym>EuroS&amp;P</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>IEEE</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Revisiting Bluetooth Vulnerabilities in Automotive Infotainment Systems: A Remote Code Execution Case Study</title>
-      <link>https://doi.org/10.1109/eurospw72509.2026.00046</link>
-      <guid isPermaLink="true">https://doi.org/10.1109/eurospw72509.2026.00046</guid>
-      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-07</dc:date>
-      <dc:creator>Philippe Trébuchet</dc:creator>
-      <dc:creator>Guillaume Bouffard</dc:creator>
-      <category>IEEE European Symposium on Security and Privacy</category>
-      <description>Authors: Philippe Trébuchet, Guillaume Bouffard
-IEEE European Symposium on Security and Privacy — 2026 — Conference paper — IEEE
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Philippe Trébuchet, Guillaume Bouffard<br/><strong>Venue:</strong> IEEE European Symposium on Security and Privacy (EuroS&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
-<p><a href="https://doi.org/10.1109/eurospw72509.2026.00046">DOI 10.1109/eurospw72509.2026.00046</a></p>]]></content:encoded>
-      <prism:doi>10.1109/eurospw72509.2026.00046</prism:doi>
-      <sec:venue>IEEE European Symposium on Security and Privacy</sec:venue>
-      <sec:acronym>EuroS&amp;P</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>IEEE</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Rethinking Human Biometric Security Under Behavioral Copy and Robot Replay</title>
-      <link>https://doi.org/10.1109/eurosp68448.2026.00025</link>
-      <guid isPermaLink="true">https://doi.org/10.1109/eurosp68448.2026.00025</guid>
-      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-07</dc:date>
-      <dc:creator>Zeyu Deng</dc:creator>
-      <dc:creator>Zhen Meng</dc:creator>
-      <dc:creator>Long Huang</dc:creator>
-      <dc:creator>Yichi Zhang</dc:creator>
-      <dc:creator>Jingwei Zhang</dc:creator>
-      <dc:creator>Chen Wang</dc:creator>
-      <dc:creator>Emma Li</dc:creator>
-      <dc:creator>Philip G. Zhao</dc:creator>
-      <category>IEEE European Symposium on Security and Privacy</category>
-      <description>Authors: Zeyu Deng, Zhen Meng, Long Huang, Yichi Zhang, Jingwei Zhang, Chen Wang, Emma Li, Philip G. Zhao
-IEEE European Symposium on Security and Privacy — 2026 — Conference paper — IEEE
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zeyu Deng, Zhen Meng, Long Huang, Yichi Zhang, Jingwei Zhang, Chen Wang, Emma Li, Philip G. Zhao<br/><strong>Venue:</strong> IEEE European Symposium on Security and Privacy (EuroS&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
-<p><a href="https://doi.org/10.1109/eurosp68448.2026.00025">DOI 10.1109/eurosp68448.2026.00025</a></p>]]></content:encoded>
-      <prism:doi>10.1109/eurosp68448.2026.00025</prism:doi>
-      <sec:venue>IEEE European Symposium on Security and Privacy</sec:venue>
-      <sec:acronym>EuroS&amp;P</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>IEEE</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Re-Key-Free, Risky-Free: Adaptable Model Usage Control</title>
-      <link>https://doi.org/10.1109/eurosp68448.2026.00051</link>
-      <guid isPermaLink="true">https://doi.org/10.1109/eurosp68448.2026.00051</guid>
-      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-07</dc:date>
-      <dc:creator>Zihan Wang</dc:creator>
-      <dc:creator>Zhongkui Ma</dc:creator>
-      <dc:creator>Xinguo Feng</dc:creator>
-      <dc:creator>Chuan Yan</dc:creator>
-      <dc:creator>Dongge Liu</dc:creator>
-      <dc:creator>Ruoxi Sun</dc:creator>
-      <dc:creator>Derui Wang</dc:creator>
-      <dc:creator>Minhui Xue</dc:creator>
-      <dc:creator>Guangdong Bai</dc:creator>
-      <category>IEEE European Symposium on Security and Privacy</category>
-      <description>Authors: Zihan Wang, Zhongkui Ma, Xinguo Feng, Chuan Yan, Dongge Liu, Ruoxi Sun, Derui Wang, Minhui Xue, Guangdong Bai
-IEEE European Symposium on Security and Privacy — 2026 — Conference paper — IEEE
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zihan Wang, Zhongkui Ma, Xinguo Feng, Chuan Yan, Dongge Liu, Ruoxi Sun, Derui Wang, Minhui Xue, Guangdong Bai<br/><strong>Venue:</strong> IEEE European Symposium on Security and Privacy (EuroS&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
-<p><a href="https://doi.org/10.1109/eurosp68448.2026.00051">DOI 10.1109/eurosp68448.2026.00051</a></p>]]></content:encoded>
-      <prism:doi>10.1109/eurosp68448.2026.00051</prism:doi>
-      <sec:venue>IEEE European Symposium on Security and Privacy</sec:venue>
-      <sec:acronym>EuroS&amp;P</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>IEEE</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Quantifying Memory Cells Vulnerability for DRAM Security</title>
-      <link>https://doi.org/10.1109/eurosp68448.2026.00032</link>
-      <guid isPermaLink="true">https://doi.org/10.1109/eurosp68448.2026.00032</guid>
-      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-07</dc:date>
-      <dc:creator>Zilong Hu</dc:creator>
-      <dc:creator>Hongming Fei</dc:creator>
-      <dc:creator>Prosanta Gope</dc:creator>
-      <dc:creator>Jack Miskelly</dc:creator>
-      <dc:creator>Owen Millwood</dc:creator>
-      <dc:creator>Biplab Sikdar</dc:creator>
-      <category>IEEE European Symposium on Security and Privacy</category>
-      <description>Authors: Zilong Hu, Hongming Fei, Prosanta Gope, Jack Miskelly, Owen Millwood, Biplab Sikdar
-IEEE European Symposium on Security and Privacy — 2026 — Conference paper — IEEE
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Zilong Hu, Hongming Fei, Prosanta Gope, Jack Miskelly, Owen Millwood, Biplab Sikdar<br/><strong>Venue:</strong> IEEE European Symposium on Security and Privacy (EuroS&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
-<p><a href="https://doi.org/10.1109/eurosp68448.2026.00032">DOI 10.1109/eurosp68448.2026.00032</a></p>]]></content:encoded>
-      <prism:doi>10.1109/eurosp68448.2026.00032</prism:doi>
-      <sec:venue>IEEE European Symposium on Security and Privacy</sec:venue>
-      <sec:acronym>EuroS&amp;P</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>IEEE</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>PROF: Protected Order Flow in a Profit-Seeking World</title>
-      <link>https://doi.org/10.1109/eurosp68448.2026.00034</link>
-      <guid isPermaLink="true">https://doi.org/10.1109/eurosp68448.2026.00034</guid>
-      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-07</dc:date>
-      <dc:creator>Kushal Babel</dc:creator>
-      <dc:creator>Nerla Jean-Louis</dc:creator>
-      <dc:creator>Yan Ji</dc:creator>
-      <dc:creator>Ujval Misra</dc:creator>
-      <dc:creator>Mahimna Kelkar</dc:creator>
-      <dc:creator>Kosala Yapa Mudiyanselage</dc:creator>
-      <dc:creator>Andrew Miller</dc:creator>
-      <dc:creator>Ari Juels</dc:creator>
-      <category>IEEE European Symposium on Security and Privacy</category>
-      <description>Authors: Kushal Babel, Nerla Jean-Louis, Yan Ji, Ujval Misra, Mahimna Kelkar, Kosala Yapa Mudiyanselage, Andrew Miller, Ari Juels
-IEEE European Symposium on Security and Privacy — 2026 — Conference paper — IEEE
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kushal Babel, Nerla Jean-Louis, Yan Ji, Ujval Misra, Mahimna Kelkar, Kosala Yapa Mudiyanselage, Andrew Miller, Ari Juels<br/><strong>Venue:</strong> IEEE European Symposium on Security and Privacy (EuroS&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
-<p><a href="https://doi.org/10.1109/eurosp68448.2026.00034">DOI 10.1109/eurosp68448.2026.00034</a></p>]]></content:encoded>
-      <prism:doi>10.1109/eurosp68448.2026.00034</prism:doi>
-      <sec:venue>IEEE European Symposium on Security and Privacy</sec:venue>
-      <sec:acronym>EuroS&amp;P</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>IEEE</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Privacy at your Fingertips: Enabling Rapid Client-Side Operations in Fully Homomorphic Encryption</title>
-      <link>https://doi.org/10.1109/eurosp68448.2026.00017</link>
-      <guid isPermaLink="true">https://doi.org/10.1109/eurosp68448.2026.00017</guid>
-      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-07</dc:date>
-      <dc:creator>Aikata Aikata</dc:creator>
-      <dc:creator>Florian Krieger</dc:creator>
-      <dc:creator>Sujoy Sinha Roy</dc:creator>
-      <category>IEEE European Symposium on Security and Privacy</category>
-      <description>Authors: Aikata Aikata, Florian Krieger, Sujoy Sinha Roy
-IEEE European Symposium on Security and Privacy — 2026 — Conference paper — IEEE
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Aikata Aikata, Florian Krieger, Sujoy Sinha Roy<br/><strong>Venue:</strong> IEEE European Symposium on Security and Privacy (EuroS&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
-<p><a href="https://doi.org/10.1109/eurosp68448.2026.00017">DOI 10.1109/eurosp68448.2026.00017</a></p>]]></content:encoded>
-      <prism:doi>10.1109/eurosp68448.2026.00017</prism:doi>
       <sec:venue>IEEE European Symposium on Security and Privacy</sec:venue>
       <sec:acronym>EuroS&amp;P</sec:acronym>
       <sec:year>2026</sec:year>

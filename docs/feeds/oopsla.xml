@@ -2,13 +2,13 @@
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA) — Research Papers</title>
-    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <link>https://poniso90-source.github.io/security-papers-rss/</link>
     <description>Individual research papers from ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:44:32 +0000</lastBuildDate>
     <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
     <ttl>60</ttl>
-    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/oopsla.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://poniso90-source.github.io/security-papers-rss/feeds/oopsla.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>ZSafe: Proving the Safety of Proprietary Hardware Designs in Zero Knowledge</title>
       <link>https://doi.org/10.1145/3839517</link>
@@ -127,6 +127,29 @@
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>Validating Optimizing SMT Solvers via Cross-Theory Approximation</title>
+      <link>https://doi.org/10.1145/3839537</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3839537</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-01</dc:date>
+      <dc:creator>Maolin Sun</dc:creator>
+      <dc:creator>Fuqi Jia</dc:creator>
+      <dc:creator>Yibiao Yang</dc:creator>
+      <dc:creator>Yuming Zhou</dc:creator>
+      <category>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</category>
+      <description>Optimization Modulo Theories (OMT) extends Satisfiability Modulo Theories (SMT) by integrating logical reasoning with numerical optimization to address constrained optimization problems across diverse theories. Optimizing SMT solvers (also known as OMT solvers), designed to handle such problems, serve as foundational components in numerous applications within programming languages research and practice. However, despite their widespread adoption, OMT solvers are susceptible to subtle yet critical bugs that can silently mislead downstream applications by providing incorrect optimal solutions, potentially leading to severe consequences. Validating these solvers poses a fundamental challenge, as obtaining precise ground truth for optimal solutions is inherently difficult, particularly under complex or theory-specific objective functions. Moreover, existing SMT solver testing techniques are inadequate, as they fail to capture the intricate interplay between satisfiability checking and optimization reasoning in OMT. To overcome these challenges, we propose cross-theory approximation, a novel validation methodology that leverages the relationships between solution spaces of different logical theories. The key insight is that an optimal solution produced in one theory should maintain expected relationships when interpreted in another comparable theory's solution space. By defining these cross-theory consistency properties and comparing optimal solutions obtained through theory-specific transformations, we can detect discrepancies that indicate potential solver bugs. For instance, an integer-optimal solution should map cleanly into the broader real-arithmetic domain; deviations from this expected relationship signal incorrect optimization behavior. We implement this methodology in Iris, a practical framework for validating OMT solvers. When testing advanced OMT solvers, including Z3 and OptiMathSAT, Iris uncovered 24 previously unknown bugs, 20 of which were subsequently resolved by developers. Notably, most of our reported bugs are correctness issues, emphasizing the effectiveness of our approach in enhancing OMT solver reliability.</description>
+      <content:encoded><![CDATA[<p>Optimization Modulo Theories (OMT) extends Satisfiability Modulo Theories (SMT) by integrating logical reasoning with numerical optimization to address constrained optimization problems across diverse theories. Optimizing SMT solvers (also known as OMT solvers), designed to handle such problems, serve as foundational components in numerous applications within programming languages research and practice. However, despite their widespread adoption, OMT solvers are susceptible to subtle yet critical bugs that can silently mislead downstream applications by providing incorrect optimal solutions, potentially leading to severe consequences. Validating these solvers poses a fundamental challenge, as obtaining precise ground truth for optimal solutions is inherently difficult, particularly under complex or theory-specific objective functions. Moreover, existing SMT solver testing techniques are inadequate, as they fail to capture the intricate interplay between satisfiability checking and optimization reasoning in OMT. To overcome these challenges, we propose cross-theory approximation, a novel validation methodology that leverages the relationships between solution spaces of different logical theories. The key insight is that an optimal solution produced in one theory should maintain expected relationships when interpreted in another comparable theory's solution space. By defining these cross-theory consistency properties and comparing optimal solutions obtained through theory-specific transformations, we can detect discrepancies that indicate potential solver bugs. For instance, an integer-optimal solution should map cleanly into the broader real-arithmetic domain; deviations from this expected relationship signal incorrect optimization behavior. We implement this methodology in Iris, a practical framework for validating OMT solvers. When testing advanced OMT solvers, including Z3 and OptiMathSAT, Iris uncovered 24 previously unknown bugs, 20 of which were subsequently resolved by developers. Notably, most of our reported bugs are correctness issues, emphasizing the effectiveness of our approach in enhancing OMT solver reliability.</p>
+<p><strong>Authors:</strong> Maolin Sun, Fuqi Jia, Yibiao Yang, Yuming Zhou<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
+<p><a href="https://doi.org/10.1145/3839537">DOI 10.1145/3839537</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3839537</prism:doi>
+      <sec:venue>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</sec:venue>
+      <sec:acronym>OOPSLA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>Understanding Accelerator Compilers via Performance Profiling</title>
       <link>https://doi.org/10.1145/3839509</link>
       <guid isPermaLink="true">https://doi.org/10.1145/3839509</guid>
@@ -143,6 +166,27 @@
 <p><strong>Authors:</strong> Ayaka Yorihiro, Griffin Berlstein, Pedro Pontes García, Kevin Laeufer, Adrian Sampson<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
 <p><a href="https://doi.org/10.1145/3839509">DOI 10.1145/3839509</a></p>]]></content:encoded>
       <prism:doi>10.1145/3839509</prism:doi>
+      <sec:venue>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</sec:venue>
+      <sec:acronym>OOPSLA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Uncovering Hidden Memory Costs for Garbage Collection</title>
+      <link>https://doi.org/10.1145/3839473</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3839473</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-01</dc:date>
+      <dc:creator>Sudhanshu Agarwal</dc:creator>
+      <dc:creator>Saugata Ghose</dc:creator>
+      <category>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</category>
+      <description>Garbage collection is an essential part of modern managed languages, such as Java, that are used in billions of devices and in a large variety of settings. Multiple garbage collectors (GCs) have been developed over the last several decades, in an attempt to optimize across a complex design space that includes memory footprint for GC metadata, thread concurrency with the mutator (i.e., the application), performance, and the footprint of stale data. While aggregate runtime metrics have been used to guide modern GC design, it has been difficult to use such metrics to capture the fine-grained performance and energy impact that GC execution has on the memory system. We develop a novel low-overhead methodology for measuring the cost of GCs, by combining isolated thread monitoring using a combination of real hardware and calibrated cycle-accurate simulation, which allows us to perform fine-grained analysis of modern GC overheads. We use our methodology to make several observations about the overheads of six modern Java GCs on the memory system, including: (1) the GCs introduce a substantially higher overhead on L3 cache accesses compared to L1 cache accesses at all levels of GC pressure analyzed; (2) GC loads require more time on average to be serviced, a cost that increases with reduction in GC pressure; (3) GC accesses generally do not improve application cache hits, as the potential benefits of prefetching application data are counteracted by GC–application interference; and (4) modern highly-concurrent GCs account for most of the useless prefetching due to L2 hardware prefetching triggered by workload execution. Our work highlights the assumed memory system overheads of GC not captured by existing metrics, and aims to encourage future work in optimizing GCs for the memory system.</description>
+      <content:encoded><![CDATA[<p>Garbage collection is an essential part of modern managed languages, such as Java, that are used in billions of devices and in a large variety of settings. Multiple garbage collectors (GCs) have been developed over the last several decades, in an attempt to optimize across a complex design space that includes memory footprint for GC metadata, thread concurrency with the mutator (i.e., the application), performance, and the footprint of stale data. While aggregate runtime metrics have been used to guide modern GC design, it has been difficult to use such metrics to capture the fine-grained performance and energy impact that GC execution has on the memory system. We develop a novel low-overhead methodology for measuring the cost of GCs, by combining isolated thread monitoring using a combination of real hardware and calibrated cycle-accurate simulation, which allows us to perform fine-grained analysis of modern GC overheads. We use our methodology to make several observations about the overheads of six modern Java GCs on the memory system, including: (1) the GCs introduce a substantially higher overhead on L3 cache accesses compared to L1 cache accesses at all levels of GC pressure analyzed; (2) GC loads require more time on average to be serviced, a cost that increases with reduction in GC pressure; (3) GC accesses generally do not improve application cache hits, as the potential benefits of prefetching application data are counteracted by GC–application interference; and (4) modern highly-concurrent GCs account for most of the useless prefetching due to L2 hardware prefetching triggered by workload execution. Our work highlights the assumed memory system overheads of GC not captured by existing metrics, and aims to encourage future work in optimizing GCs for the memory system.</p>
+<p><strong>Authors:</strong> Sudhanshu Agarwal, Saugata Ghose<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
+<p><a href="https://doi.org/10.1145/3839473">DOI 10.1145/3839473</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3839473</prism:doi>
       <sec:venue>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</sec:venue>
       <sec:acronym>OOPSLA</sec:acronym>
       <sec:year>2026</sec:year>
@@ -365,6 +409,33 @@
 <p><strong>Authors:</strong> Ben Caldwell, William Spencer, Aleks Kissinger, Robert Rand<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
 <p><a href="https://doi.org/10.1145/3839532">DOI 10.1145/3839532</a></p>]]></content:encoded>
       <prism:doi>10.1145/3839532</prism:doi>
+      <sec:venue>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</sec:venue>
+      <sec:acronym>OOPSLA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>T-REX: Teaching Large Language Models to Reason with Verbalized Execution Semantics</title>
+      <link>https://doi.org/10.1145/3839452</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3839452</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-01</dc:date>
+      <dc:creator>Yan Wang</dc:creator>
+      <dc:creator>Ling Ding</dc:creator>
+      <dc:creator>Jiechen Sun</dc:creator>
+      <dc:creator>Tien N. Nguyen</dc:creator>
+      <dc:creator>Shaohua Wang</dc:creator>
+      <dc:creator>Aashish Yadavally</dc:creator>
+      <dc:creator>Xin Xia</dc:creator>
+      <dc:creator>Yanan Zheng</dc:creator>
+      <category>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</category>
+      <description>Large language models (LLMs) have shown strong performance in static code tasks like code search, summarization, and generation, but remain limited in dynamic code reasoning, which involves inferring how programs behave during execution without actually running them. This limitation stems from LLMs being trained on static code and lacking the necessary runtime context. In this paper, we present T-REX, a novel teacher-student framework for execution prediction that addresses these limitations by grounding LLM training in actual execution and corresponding execution semantics. T-REX uses a large teacher model (Expl ai n er) to generate fine-grained, stepwise natural language rationales explaining how program state transitions from one statement to another during actual execution. These rationales are used to train a smaller student model (R ea son er) to predict next program states, enabling accurate simulation of program behavior with lower computational cost. Our execution-grounded, rationale-driven training aligns with transition-aware execution semantics at the statement level, enhancing prediction accuracy. Our experiments show that T-REX enables R ea son er to outperform much larger GPT-4o and GPT-4o-mini models across multiple dimensions of runtime behavior prediction, while also aiding in static detection of runtime errors as well as in debugging. Finally, we discuss how T-REX can be generalized to static emulation of any dynamic analysis through such a teacher-student distillation, illustrating with the specific case of dynamic program slicing in Python.</description>
+      <content:encoded><![CDATA[<p>Large language models (LLMs) have shown strong performance in static code tasks like code search, summarization, and generation, but remain limited in dynamic code reasoning, which involves inferring how programs behave during execution without actually running them. This limitation stems from LLMs being trained on static code and lacking the necessary runtime context. In this paper, we present T-REX, a novel teacher-student framework for execution prediction that addresses these limitations by grounding LLM training in actual execution and corresponding execution semantics. T-REX uses a large teacher model (Expl ai n er) to generate fine-grained, stepwise natural language rationales explaining how program state transitions from one statement to another during actual execution. These rationales are used to train a smaller student model (R ea son er) to predict next program states, enabling accurate simulation of program behavior with lower computational cost. Our execution-grounded, rationale-driven training aligns with transition-aware execution semantics at the statement level, enhancing prediction accuracy. Our experiments show that T-REX enables R ea son er to outperform much larger GPT-4o and GPT-4o-mini models across multiple dimensions of runtime behavior prediction, while also aiding in static detection of runtime errors as well as in debugging. Finally, we discuss how T-REX can be generalized to static emulation of any dynamic analysis through such a teacher-student distillation, illustrating with the specific case of dynamic program slicing in Python.</p>
+<p><strong>Authors:</strong> Yan Wang, Ling Ding, Jiechen Sun, Tien N. Nguyen, Shaohua Wang, Aashish Yadavally, Xin Xia, Yanan Zheng<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
+<p><a href="https://doi.org/10.1145/3839452">DOI 10.1145/3839452</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3839452</prism:doi>
       <sec:venue>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</sec:venue>
       <sec:acronym>OOPSLA</sec:acronym>
       <sec:year>2026</sec:year>
@@ -601,6 +672,29 @@
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>SmartFuzz: Leveraging Large Language Models and Feature Composition to Generate High-Quality Seeds for Database Fuzzing</title>
+      <link>https://doi.org/10.1145/3839476</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3839476</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-01</dc:date>
+      <dc:creator>Li Lin</dc:creator>
+      <dc:creator>Jintai Hong</dc:creator>
+      <dc:creator>Yanlin Zhuang</dc:creator>
+      <dc:creator>Rongxin Wu</dc:creator>
+      <category>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</category>
+      <description>Mutation-based fuzzing is one of the most effective techniques for uncovering bugs in Database Management Systems (DBMSs). However, its effectiveness critically depends on the quality of the initial seed queries. High-quality seeds should be syntactically and semantically valid, incorporate diverse SQL features, and encode behaviors that drive execution into bug-prone states. In practice, existing DBMS fuzzers primarily rely on SQL queries extracted from unit tests or regression suites as initial seeds, which are often limited in diversity and scale, leaving many DBMS features and execution paths unexplored. To address this limitation, we propose SmartFuzz, an automated framework for synthesizing high-quality initial SQL seeds for mutation-based DBMS fuzzing using Large Language Models (LLMs). The key insight behind SmartFuzz is that two underutilized sources—official DBMS documentation and historical crash-triggering inputs—capture complementary knowledge about DBMS feature usage and bug-relevant behaviors. SmartFuzz extracts structured features from these sources and leverages LLMs to synthesize executable, feature-rich SQL seeds that are biased toward bug-prone execution states. We integrate SmartFuzz into existing mutation-based DBMS fuzzing pipelines and evaluate it on 4 widely used DBMSs. The results demonstrate that SmartFuzz significantly improves bug discovery and code coverage compared to state-of-the-art mutation-based fuzzers. In total, SmartFuzz detects 61 previously unknown bugs, of which 60 have been confirmed and fixed by developers.</description>
+      <content:encoded><![CDATA[<p>Mutation-based fuzzing is one of the most effective techniques for uncovering bugs in Database Management Systems (DBMSs). However, its effectiveness critically depends on the quality of the initial seed queries. High-quality seeds should be syntactically and semantically valid, incorporate diverse SQL features, and encode behaviors that drive execution into bug-prone states. In practice, existing DBMS fuzzers primarily rely on SQL queries extracted from unit tests or regression suites as initial seeds, which are often limited in diversity and scale, leaving many DBMS features and execution paths unexplored. To address this limitation, we propose SmartFuzz, an automated framework for synthesizing high-quality initial SQL seeds for mutation-based DBMS fuzzing using Large Language Models (LLMs). The key insight behind SmartFuzz is that two underutilized sources—official DBMS documentation and historical crash-triggering inputs—capture complementary knowledge about DBMS feature usage and bug-relevant behaviors. SmartFuzz extracts structured features from these sources and leverages LLMs to synthesize executable, feature-rich SQL seeds that are biased toward bug-prone execution states. We integrate SmartFuzz into existing mutation-based DBMS fuzzing pipelines and evaluate it on 4 widely used DBMSs. The results demonstrate that SmartFuzz significantly improves bug discovery and code coverage compared to state-of-the-art mutation-based fuzzers. In total, SmartFuzz detects 61 previously unknown bugs, of which 60 have been confirmed and fixed by developers.</p>
+<p><strong>Authors:</strong> Li Lin, Jintai Hong, Yanlin Zhuang, Rongxin Wu<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
+<p><a href="https://doi.org/10.1145/3839476">DOI 10.1145/3839476</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3839476</prism:doi>
+      <sec:venue>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</sec:venue>
+      <sec:acronym>OOPSLA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>Semi-declarative Language for Combinatorial Search</title>
       <link>https://doi.org/10.1145/3839531</link>
       <guid isPermaLink="true">https://doi.org/10.1145/3839531</guid>
@@ -778,6 +872,27 @@
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>Refined² Environment Classifiers</title>
+      <link>https://doi.org/10.1145/3839493</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3839493</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-01</dc:date>
+      <dc:creator>Yuito Murase</dc:creator>
+      <dc:creator>Atsushi Igarashi</dc:creator>
+      <category>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</category>
+      <description>MetaML-style multi-stage programming (MSP) supports quasi-quotation-based code generation, runtime execution of generated code, and cross-stage persistence (CSP). However, its interaction with computational effects is subtle: mutable state can cause scope extrusion, where generated code escapes the scope of variables on which it depends. This paper presents a type system for MetaML-style MSP with mutable state that statically rules out harmful scope extrusion while supporting multi-level code generation, runtime execution, and a variant of CSP. Our system builds on refined environment classifiers (RECs), a discipline that annotates code types with the variable scopes on which generated code depends. To scale RECs to the MetaML-style setting, we refine classifiers so that they track not only variable scopes, but also the scopes of classifiers themselves. Further, we integrated polymorphism over classifiers, enabling more general and reusable code generation patterns in a multi-level setting. For the resulting system, we define an operational semantics via a definitional interpreter and prove type soundness and safety of offline code generation, showing that generated code can be extracted as standalone well-typed programs. We provide working implementations and mechanized proofs in Rocq.</description>
+      <content:encoded><![CDATA[<p>MetaML-style multi-stage programming (MSP) supports quasi-quotation-based code generation, runtime execution of generated code, and cross-stage persistence (CSP). However, its interaction with computational effects is subtle: mutable state can cause scope extrusion, where generated code escapes the scope of variables on which it depends. This paper presents a type system for MetaML-style MSP with mutable state that statically rules out harmful scope extrusion while supporting multi-level code generation, runtime execution, and a variant of CSP. Our system builds on refined environment classifiers (RECs), a discipline that annotates code types with the variable scopes on which generated code depends. To scale RECs to the MetaML-style setting, we refine classifiers so that they track not only variable scopes, but also the scopes of classifiers themselves. Further, we integrated polymorphism over classifiers, enabling more general and reusable code generation patterns in a multi-level setting. For the resulting system, we define an operational semantics via a definitional interpreter and prove type soundness and safety of offline code generation, showing that generated code can be extracted as standalone well-typed programs. We provide working implementations and mechanized proofs in Rocq.</p>
+<p><strong>Authors:</strong> Yuito Murase, Atsushi Igarashi<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
+<p><a href="https://doi.org/10.1145/3839493">DOI 10.1145/3839493</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3839493</prism:doi>
+      <sec:venue>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</sec:venue>
+      <sec:acronym>OOPSLA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>Reducing Hallucinations in LLM-Generated Code via Semantic Triangulation</title>
       <link>https://doi.org/10.1145/3839525</link>
       <guid isPermaLink="true">https://doi.org/10.1145/3839525</guid>
@@ -868,6 +983,77 @@
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>Quantum Monte Carlo Estimation via Probabilistic Programming</title>
+      <link>https://doi.org/10.1145/3839463</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3839463</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-01</dc:date>
+      <dc:creator>Seungmin Jeon</dc:creator>
+      <dc:creator>Jaeho Choi</dc:creator>
+      <dc:creator>Jonguk Jeon</dc:creator>
+      <dc:creator>Kanguk Lee</dc:creator>
+      <dc:creator>Kyeongmin Cho</dc:creator>
+      <dc:creator>Sukyoung Ryu</dc:creator>
+      <dc:creator>Jeehoon Kang</dc:creator>
+      <category>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</category>
+      <description>Monte Carlo methods are fundamental to finance system verification, and scientific simulation, but converge slowly: achieving an additive error of ϵ requires 𝑂(1/ ϵ 2) samples. Quantum Amplitude Estimation (QAE) offers a quadratic speedup by encoding the target probabilistic model into a quantum circuit. However, constructing such a circuit demands low-level quantum expertise, and existing tools for this task all sacrifice at least one of generality, usability, or efficiency. To address these, we design Qppl ( Q uantum P robabilistic P rogramming L anguage) and its compiler that translates probabilistic programs into quantum circuits. The key insight is that the circuit construction amounts to specifying a probability distribution, precisely the task that probabilistic programming addresses. Qppl achieves generality by supporting joint distributions, conditional probability update, dynamic probabilities, and real-valued expectation in a single language; usability by offering a sequential, imperative syntax with named variables and direct arithmetic that hides all quantum details; and efficiency by modularly compiling each construct into reversible circuit primitives, achieving scalable circuit synthesis. We prove that the compilation is semantics-preserving. On benchmarks spanning finance and probabilistic model checking, Qppl is the only tool with full coverage, producing circuits with up to 8.8× fewer gates and 20× shallower depth than existing tools, at the cost of a moderate qubit overhead, a trade-off that favors fault-tolerant devices.</description>
+      <content:encoded><![CDATA[<p>Monte Carlo methods are fundamental to finance system verification, and scientific simulation, but converge slowly: achieving an additive error of ϵ requires 𝑂(1/ ϵ 2) samples. Quantum Amplitude Estimation (QAE) offers a quadratic speedup by encoding the target probabilistic model into a quantum circuit. However, constructing such a circuit demands low-level quantum expertise, and existing tools for this task all sacrifice at least one of generality, usability, or efficiency. To address these, we design Qppl ( Q uantum P robabilistic P rogramming L anguage) and its compiler that translates probabilistic programs into quantum circuits. The key insight is that the circuit construction amounts to specifying a probability distribution, precisely the task that probabilistic programming addresses. Qppl achieves generality by supporting joint distributions, conditional probability update, dynamic probabilities, and real-valued expectation in a single language; usability by offering a sequential, imperative syntax with named variables and direct arithmetic that hides all quantum details; and efficiency by modularly compiling each construct into reversible circuit primitives, achieving scalable circuit synthesis. We prove that the compilation is semantics-preserving. On benchmarks spanning finance and probabilistic model checking, Qppl is the only tool with full coverage, producing circuits with up to 8.8× fewer gates and 20× shallower depth than existing tools, at the cost of a moderate qubit overhead, a trade-off that favors fault-tolerant devices.</p>
+<p><strong>Authors:</strong> Seungmin Jeon, Jaeho Choi, Jonguk Jeon, Kanguk Lee, Kyeongmin Cho, Sukyoung Ryu, Jeehoon Kang<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
+<p><a href="https://doi.org/10.1145/3839463">DOI 10.1145/3839463</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3839463</prism:doi>
+      <sec:venue>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</sec:venue>
+      <sec:acronym>OOPSLA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Pyriscope: Precise and Low-Overhead Python Control Flow Tracing via Sparse Hardware-Based Events</title>
+      <link>https://doi.org/10.1145/3839479</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3839479</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-01</dc:date>
+      <dc:creator>Xinchen Yao</dc:creator>
+      <dc:creator>Wu Daiyou</dc:creator>
+      <dc:creator>Zhiqiang Zuo</dc:creator>
+      <category>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</category>
+      <description>Capturing the control-flow and/or coverage profiles of Python code becomes a pressing need for Python development community, which is commonly used in a wide spectrum of tasks including program testing/fuzzing, debugging, understanding, and optimizations. Existing tracing approaches either suffer from prohibitively high overhead or only collect approximate information, which cannot satisfy the practical requirements. In this paper, we propose to leverage modern hardware tracing modules to achieve precise and low-overhead control-flow tracing for Python programs. To this goal, we develop Pyriscope on top of CPython runtime by integrating the effective trace pruning and efficient analysis techniques. Evaluation results demonstrate the efficacy of our system. It incurs an average overhead of only 2.99% for rich-informative control-flow tracing, which is orders of magnitude smaller than that of the state of the arts.</description>
+      <content:encoded><![CDATA[<p>Capturing the control-flow and/or coverage profiles of Python code becomes a pressing need for Python development community, which is commonly used in a wide spectrum of tasks including program testing/fuzzing, debugging, understanding, and optimizations. Existing tracing approaches either suffer from prohibitively high overhead or only collect approximate information, which cannot satisfy the practical requirements. In this paper, we propose to leverage modern hardware tracing modules to achieve precise and low-overhead control-flow tracing for Python programs. To this goal, we develop Pyriscope on top of CPython runtime by integrating the effective trace pruning and efficient analysis techniques. Evaluation results demonstrate the efficacy of our system. It incurs an average overhead of only 2.99% for rich-informative control-flow tracing, which is orders of magnitude smaller than that of the state of the arts.</p>
+<p><strong>Authors:</strong> Xinchen Yao, Wu Daiyou, Zhiqiang Zuo<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
+<p><a href="https://doi.org/10.1145/3839479">DOI 10.1145/3839479</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3839479</prism:doi>
+      <sec:venue>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</sec:venue>
+      <sec:acronym>OOPSLA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Prosecutor: Bayesian Counterfactual Fault Localization</title>
+      <link>https://doi.org/10.1145/3839469</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3839469</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-01</dc:date>
+      <dc:creator>Sara Baradaran</dc:creator>
+      <dc:creator>Yifei Huang</dc:creator>
+      <dc:creator>Wei Le</dc:creator>
+      <dc:creator>Mukund Raghothaman</dc:creator>
+      <category>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</category>
+      <description>Bayesian reasoning has emerged as a promising approach to fault localization, where the introduction of errors and their subsequent propagation through faulty executions is treated as a stochastic process. One can then perform Bayesian inference on a probabilistic model encoding the program execution to associate individual statements and values with a posterior probability of being erroneous. In this paper, we propose a new graph representation that effectively models error propagation through failing program executions. This structure, which we call the Error Propagation Graph (EPG), extends prior probabilistic approaches by incorporating richer inter-procedural relationships and accounting for the influence of unexplored control-flow branches that may affect variable values. We also show how EPGs can be constructed efficiently and compactly, and how this structure enables the selection of a set of counterfactual experiments, each involving artificially flipping a suspicious branch predicate at runtime and observing its downstream effect on the test outcome. The results of these experiments provide additional evidence that can be incorporated into the EPG to confirm or refute the model’s initial suspiciousness estimates. We have implemented this technique in a tool named Prosecutor and evaluated it on 470 buggy versions of 13 projects from the Defects4J benchmark suite. Our experimental evaluation shows that Prosecutor places 40% of the true fault locations within its top-3 predictions. The technique also significantly outperforms a diverse set of baselines by identifying at least 10%, 11%, 15%, and 19% more buggy statements than each of the baselines in its top-1, top-3, top-5, and top-10 predictions, respectively.</description>
+      <content:encoded><![CDATA[<p>Bayesian reasoning has emerged as a promising approach to fault localization, where the introduction of errors and their subsequent propagation through faulty executions is treated as a stochastic process. One can then perform Bayesian inference on a probabilistic model encoding the program execution to associate individual statements and values with a posterior probability of being erroneous. In this paper, we propose a new graph representation that effectively models error propagation through failing program executions. This structure, which we call the Error Propagation Graph (EPG), extends prior probabilistic approaches by incorporating richer inter-procedural relationships and accounting for the influence of unexplored control-flow branches that may affect variable values. We also show how EPGs can be constructed efficiently and compactly, and how this structure enables the selection of a set of counterfactual experiments, each involving artificially flipping a suspicious branch predicate at runtime and observing its downstream effect on the test outcome. The results of these experiments provide additional evidence that can be incorporated into the EPG to confirm or refute the model’s initial suspiciousness estimates. We have implemented this technique in a tool named Prosecutor and evaluated it on 470 buggy versions of 13 projects from the Defects4J benchmark suite. Our experimental evaluation shows that Prosecutor places 40% of the true fault locations within its top-3 predictions. The technique also significantly outperforms a diverse set of baselines by identifying at least 10%, 11%, 15%, and 19% more buggy statements than each of the baselines in its top-1, top-3, top-5, and top-10 predictions, respectively.</p>
+<p><strong>Authors:</strong> Sara Baradaran, Yifei Huang, Wei Le, Mukund Raghothaman<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
+<p><a href="https://doi.org/10.1145/3839469">DOI 10.1145/3839469</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3839469</prism:doi>
+      <sec:venue>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</sec:venue>
+      <sec:acronym>OOPSLA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>Programming with Composable Recursive Patterns and Transformations</title>
       <link>https://doi.org/10.1145/3839500</link>
       <guid isPermaLink="true">https://doi.org/10.1145/3839500</guid>
@@ -904,6 +1090,29 @@
 <p><strong>Authors:</strong> Markus Böck, Jürgen Cito<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
 <p><a href="https://doi.org/10.1145/3839533">DOI 10.1145/3839533</a></p>]]></content:encoded>
       <prism:doi>10.1145/3839533</prism:doi>
+      <sec:venue>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</sec:venue>
+      <sec:acronym>OOPSLA</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Probabilistic Floating-Point Round-Off Analysis via Concentration Inequalities</title>
+      <link>https://doi.org/10.1145/3839447</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3839447</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-01</dc:date>
+      <dc:creator>Yichen Tao</dc:creator>
+      <dc:creator>Hongfei Fu</dc:creator>
+      <dc:creator>Jiawei Chen</dc:creator>
+      <dc:creator>Jean-Baptiste Jeannin</dc:creator>
+      <category>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</category>
+      <description>Floating-point round-off errors are ubiquitous in numerically intensive programs arising in fields such as scientific computing and optimization. As floating-point errors potentially lead to unexpected and catastrophic program failures, one must derive guaranteed round-off thresholds to ensure the correctness of these programs. However, deterministic round-off thresholds tend to be too conservative to be usable in practice, since they often involve large round-off errors that occur with small probability. Probabilistic thresholds relax deterministic ones by specifying that the probability of the round-off error exceeding a threshold is below a given confidence. In this work, we propose a novel approach to probabilistic round-off analysis, by applying concentration inequalities over the Taylor expansion from FPTaylor (TOPLAS 2018). A major obstacle in applying concentration inequalities is that the Taylor expansion involves absolute value operators that make the calculation of the expected values of the first order partial differential terms difficult. Our first step to overcome this obstacle is a sound over-approximation that removes the absolute value operators in polynomial expressions. Then, we show how to handle fractional expressions by a transformation into polynomial case. Finally, we show how to improve our approach with range partitioning. Our approach is scalable since the key computational part is the calculation of expected values of polynomial expressions with independent variables, for which the linear and independence properties of expectation boost the computation. Experimental results show that our approach is orders of magnitude more time efficient, while producing thresholds with comparable precision against the state of the art.</description>
+      <content:encoded><![CDATA[<p>Floating-point round-off errors are ubiquitous in numerically intensive programs arising in fields such as scientific computing and optimization. As floating-point errors potentially lead to unexpected and catastrophic program failures, one must derive guaranteed round-off thresholds to ensure the correctness of these programs. However, deterministic round-off thresholds tend to be too conservative to be usable in practice, since they often involve large round-off errors that occur with small probability. Probabilistic thresholds relax deterministic ones by specifying that the probability of the round-off error exceeding a threshold is below a given confidence. In this work, we propose a novel approach to probabilistic round-off analysis, by applying concentration inequalities over the Taylor expansion from FPTaylor (TOPLAS 2018). A major obstacle in applying concentration inequalities is that the Taylor expansion involves absolute value operators that make the calculation of the expected values of the first order partial differential terms difficult. Our first step to overcome this obstacle is a sound over-approximation that removes the absolute value operators in polynomial expressions. Then, we show how to handle fractional expressions by a transformation into polynomial case. Finally, we show how to improve our approach with range partitioning. Our approach is scalable since the key computational part is the calculation of expected values of polynomial expressions with independent variables, for which the linear and independence properties of expectation boost the computation. Experimental results show that our approach is orders of magnitude more time efficient, while producing thresholds with comparable precision against the state of the art.</p>
+<p><strong>Authors:</strong> Yichen Tao, Hongfei Fu, Jiawei Chen, Jean-Baptiste Jeannin<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
+<p><a href="https://doi.org/10.1145/3839447">DOI 10.1145/3839447</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3839447</prism:doi>
       <sec:venue>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</sec:venue>
       <sec:acronym>OOPSLA</sec:acronym>
       <sec:year>2026</sec:year>
@@ -1155,227 +1364,6 @@
 <p><strong>Authors:</strong> Mickaël Laurent, Kim Nguyễn<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
 <p><a href="https://doi.org/10.1145/3839466">DOI 10.1145/3839466</a></p>]]></content:encoded>
       <prism:doi>10.1145/3839466</prism:doi>
-      <sec:venue>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</sec:venue>
-      <sec:acronym>OOPSLA</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Heap Abstraction via Early-Confluent Object Merging for Pointer Analysis</title>
-      <link>https://doi.org/10.1145/3839485</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3839485</guid>
-      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-10-01</dc:date>
-      <dc:creator>Jinpeng Wang</dc:creator>
-      <dc:creator>Yufei Liang</dc:creator>
-      <dc:creator>Zhongsheng Zhan</dc:creator>
-      <dc:creator>Tian Tan</dc:creator>
-      <dc:creator>Yue Li</dc:creator>
-      <category>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</category>
-      <description>Heap abstraction critically affects both the efficiency and precision of pointer analysis for Java programs. By merging heap objects allocated at different program points, heap abstractions can significantly improve analysis efficiency, but often at the cost of precision. Mahjong, a state-of-the-art heap abstraction based on object merging, demonstrates that object merging can substantially improve the efficiency of pointer analysis while preserving precision for type-dependent clients; however, this client-specific guarantee limits its general applicability. In this work, we investigate how to improve the efficiency of pointer analysis through object merging, while preserving precision in a manner independent of any particular client. Our key insight is that, from the perspective of pointer analysis, many heap objects exhibit early flow confluence: they are allocated at different program points and then quickly propagate to the same pointers (variables or fields), after which they continue to flow together through the program. Merging such early-confluent objects has negligible impact on overall analysis precision. In contrast, merging objects that do not flow to the same pointers, or that converge only much later, can introduce substantial precision loss. Guided by this insight, we propose Valve, a new heap abstraction approach that efficiently identifies and merges early-confluent objects. Valve encodes the flow information needed for early-confluence detection as nondeterministic finite automata (NFAs) and approximates mergeability checking via an NFA-equivalence test, enabling efficient object merging while retaining high precision. We evaluate Valve on the largest benchmarks used in recent literature as well as modern large-scale Java applications, by integrating it with multiple stateof-the-art pointer-analysis techniques and directly comparing it with Mahjong. The results show that Valve achieves substantially higher precision than Mahjong for non-type-dependent clients, while maintaining comparable precision for type-dependent clients. At the same time, Valve delivers comparable or often better analysis efficiency across all evaluated cases. Overall, Valve, as a heap abstraction approach, significantly improves the efficiency of pointer analysis across several state-of-the-art techniques while maintaining high precision (99.61% on average).</description>
-      <content:encoded><![CDATA[<p>Heap abstraction critically affects both the efficiency and precision of pointer analysis for Java programs. By merging heap objects allocated at different program points, heap abstractions can significantly improve analysis efficiency, but often at the cost of precision. Mahjong, a state-of-the-art heap abstraction based on object merging, demonstrates that object merging can substantially improve the efficiency of pointer analysis while preserving precision for type-dependent clients; however, this client-specific guarantee limits its general applicability. In this work, we investigate how to improve the efficiency of pointer analysis through object merging, while preserving precision in a manner independent of any particular client. Our key insight is that, from the perspective of pointer analysis, many heap objects exhibit early flow confluence: they are allocated at different program points and then quickly propagate to the same pointers (variables or fields), after which they continue to flow together through the program. Merging such early-confluent objects has negligible impact on overall analysis precision. In contrast, merging objects that do not flow to the same pointers, or that converge only much later, can introduce substantial precision loss. Guided by this insight, we propose Valve, a new heap abstraction approach that efficiently identifies and merges early-confluent objects. Valve encodes the flow information needed for early-confluence detection as nondeterministic finite automata (NFAs) and approximates mergeability checking via an NFA-equivalence test, enabling efficient object merging while retaining high precision. We evaluate Valve on the largest benchmarks used in recent literature as well as modern large-scale Java applications, by integrating it with multiple stateof-the-art pointer-analysis techniques and directly comparing it with Mahjong. The results show that Valve achieves substantially higher precision than Mahjong for non-type-dependent clients, while maintaining comparable precision for type-dependent clients. At the same time, Valve delivers comparable or often better analysis efficiency across all evaluated cases. Overall, Valve, as a heap abstraction approach, significantly improves the efficiency of pointer analysis across several state-of-the-art techniques while maintaining high precision (99.61% on average).</p>
-<p><strong>Authors:</strong> Jinpeng Wang, Yufei Liang, Zhongsheng Zhan, Tian Tan, Yue Li<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
-<p><a href="https://doi.org/10.1145/3839485">DOI 10.1145/3839485</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3839485</prism:doi>
-      <sec:venue>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</sec:venue>
-      <sec:acronym>OOPSLA</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Granthi: Higher-Order Quantum Programming via Unitary Wiring</title>
-      <link>https://doi.org/10.1145/3839496</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3839496</guid>
-      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-10-01</dc:date>
-      <dc:creator>Samson Abramsky</dc:creator>
-      <dc:creator>Radha Jagadeesan</dc:creator>
-      <category>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</category>
-      <description>Many mainstream quantum programming languages confine higher-order structure to a classical host while restricting the quantum layer to first-order operations on qubits. This paper presents Granthi, a purely unitary higher-order quantum programming language built on three design commitments: quantum programs are first-class values that may be passed, returned, and coherently composed; additive structure is tag-preserving routing rather than observational branching, so control may remain in superposition; and programmer-facing finite label types with staged reversible-operation bindings provide domain-level control spaces without exposing tag management. These bindings are eliminated by elaboration before Source typing. Granthi deterministically normalizes each Source program to a canonical wiring form. Every well-typed Source program-including a term of function type—has a unitary boundary interpretation. Under backend correctness (BC), the reference compiler produces a unitary circuit realizing that interpretation. Granthi's currently supported executable fragment is implemented end-to-end: an OCaml DSL elaborates surface programs through a higher-order Core IR to executable quantum circuits via pytket. The language directly supports the pure-unitary quantum switch for explicitly supplied operations; closed instances compile to static circuits. It also supports interference on control-flow history and structured finite control, all within the purely unitary fragment.</description>
-      <content:encoded><![CDATA[<p>Many mainstream quantum programming languages confine higher-order structure to a classical host while restricting the quantum layer to first-order operations on qubits. This paper presents Granthi, a purely unitary higher-order quantum programming language built on three design commitments: quantum programs are first-class values that may be passed, returned, and coherently composed; additive structure is tag-preserving routing rather than observational branching, so control may remain in superposition; and programmer-facing finite label types with staged reversible-operation bindings provide domain-level control spaces without exposing tag management. These bindings are eliminated by elaboration before Source typing. Granthi deterministically normalizes each Source program to a canonical wiring form. Every well-typed Source program-including a term of function type—has a unitary boundary interpretation. Under backend correctness (BC), the reference compiler produces a unitary circuit realizing that interpretation. Granthi's currently supported executable fragment is implemented end-to-end: an OCaml DSL elaborates surface programs through a higher-order Core IR to executable quantum circuits via pytket. The language directly supports the pure-unitary quantum switch for explicitly supplied operations; closed instances compile to static circuits. It also supports interference on control-flow history and structured finite control, all within the purely unitary fragment.</p>
-<p><strong>Authors:</strong> Samson Abramsky, Radha Jagadeesan<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
-<p><a href="https://doi.org/10.1145/3839496">DOI 10.1145/3839496</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3839496</prism:doi>
-      <sec:venue>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</sec:venue>
-      <sec:acronym>OOPSLA</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>From Similarity Ranking to Definitive Verdict: LLM-Enhanced Source-to-Binary Function Localization</title>
-      <link>https://doi.org/10.1145/3839539</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3839539</guid>
-      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-10-01</dc:date>
-      <dc:creator>Jingyi Shi</dc:creator>
-      <dc:creator>Chengyue Liu</dc:creator>
-      <dc:creator>Zhengzi Xu</dc:creator>
-      <dc:creator>Yang Xiao</dc:creator>
-      <dc:creator>Xingchu Chen</dc:creator>
-      <dc:creator>Yeting Li</dc:creator>
-      <dc:creator>Wei Huo</dc:creator>
-      <dc:creator>Yang Liu</dc:creator>
-      <category>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</category>
-      <description>Locating a known source function in a stripped binary is a prerequisite for many security and software engineering tasks, including Software Composition Analysis (SCA) false-positive elimination, patch presence verification, malware analysis, code plagiarism detection, and license compliance auditing. We formalize this need as source-to-binary function localization: given the source code of a target function and its encompassing source package, determine whether the function is present in a stripped binary and, if so, report its address. Two fundamental challenges arise: cross-modal alignment, as source code and stripped binary reside in vastly different representation spaces; and similar function disambiguation, as compilation erases the symbolic features that distinguish functionally similar functions. We present XLoc, a recall-then-verify framework built on two insights. First, cross-modal alignment does not require costly and error-prone compilation; it only demands token-level alignment, a process that can be reliably approximated. Second, the information needed to disambiguate similar functions is already available on the source side and can be extracted ahead of time to guide verification. Building on these insights, XLoc implements a multi-stage recall module in which an LLM transforms source code into pseudo-decompiled representations aligned with binary decompilation output, bridging the cross-modal gap. For verification, XLoc identifies potentially confusing similar functions, extracts differential summaries, and uses them to guide the verification process toward the specific distinguishing evidence for each candidate, producing definitive accept/reject verdicts rather than similarity rankings. We evaluate XLoc on two complementary datasets spanning 196 CVEs, 480 vulnerable functions, and 756 binaries. XLoc achieves up to 84.4% localization accuracy (4.2× over the best baseline) and HM = 87.1% for positive/negative discrimination (vs. 35.1% for the best baseline). These results demonstrate that XLoc can locate target functions with high accuracy, reliably discriminate between positive and negative cases, and produce definitive verdicts.</description>
-      <content:encoded><![CDATA[<p>Locating a known source function in a stripped binary is a prerequisite for many security and software engineering tasks, including Software Composition Analysis (SCA) false-positive elimination, patch presence verification, malware analysis, code plagiarism detection, and license compliance auditing. We formalize this need as source-to-binary function localization: given the source code of a target function and its encompassing source package, determine whether the function is present in a stripped binary and, if so, report its address. Two fundamental challenges arise: cross-modal alignment, as source code and stripped binary reside in vastly different representation spaces; and similar function disambiguation, as compilation erases the symbolic features that distinguish functionally similar functions. We present XLoc, a recall-then-verify framework built on two insights. First, cross-modal alignment does not require costly and error-prone compilation; it only demands token-level alignment, a process that can be reliably approximated. Second, the information needed to disambiguate similar functions is already available on the source side and can be extracted ahead of time to guide verification. Building on these insights, XLoc implements a multi-stage recall module in which an LLM transforms source code into pseudo-decompiled representations aligned with binary decompilation output, bridging the cross-modal gap. For verification, XLoc identifies potentially confusing similar functions, extracts differential summaries, and uses them to guide the verification process toward the specific distinguishing evidence for each candidate, producing definitive accept/reject verdicts rather than similarity rankings. We evaluate XLoc on two complementary datasets spanning 196 CVEs, 480 vulnerable functions, and 756 binaries. XLoc achieves up to 84.4% localization accuracy (4.2× over the best baseline) and HM = 87.1% for positive/negative discrimination (vs. 35.1% for the best baseline). These results demonstrate that XLoc can locate target functions with high accuracy, reliably discriminate between positive and negative cases, and produce definitive verdicts.</p>
-<p><strong>Authors:</strong> Jingyi Shi, Chengyue Liu, Zhengzi Xu, Yang Xiao, Xingchu Chen, Yeting Li, Wei Huo, Yang Liu<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
-<p><a href="https://doi.org/10.1145/3839539">DOI 10.1145/3839539</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3839539</prism:doi>
-      <sec:venue>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</sec:venue>
-      <sec:acronym>OOPSLA</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Formalizing the Linux eBPF Core ISA: A Mechanized Operational Semantics and Its Real-World Applications</title>
-      <link>https://doi.org/10.1145/3839449</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3839449</guid>
-      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-10-01</dc:date>
-      <dc:creator>Shenghao Yuan</dc:creator>
-      <dc:creator>Yazhou Tang</dc:creator>
-      <dc:creator>Tianci Cao</dc:creator>
-      <dc:creator>Frédéric Besson</dc:creator>
-      <dc:creator>Jean-Pierre Talpin</dc:creator>
-      <dc:creator>Mingshuai Chen</dc:creator>
-      <category>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</category>
-      <description>This paper presents a mechanized formal semantics for the Linux eBPF instruction set architecture (ISA). We develop a small-step semantics in Rocq that faithfully formalizes all 153 sequential in-kernel instructions of the eBPF ISA. The semantics is fully executable and has been validated against the official Linux eBPF test suite. This extensive testing revealed inconsistencies in our original formalization. Using this semantics, we have designed, implemented, and verified the soundness of the bit-level abstract domain employed by the Linux eBPF verifier. Our semantics also complements the existing Linux eBPF documentation by providing a rigorous formal specification. During the formalization process, we have discovered previously unknown bugs in the Linux eBPF implementation, and developed new verifier optimizations; the corresponding kernel patches have been upstreamed.</description>
-      <content:encoded><![CDATA[<p>This paper presents a mechanized formal semantics for the Linux eBPF instruction set architecture (ISA). We develop a small-step semantics in Rocq that faithfully formalizes all 153 sequential in-kernel instructions of the eBPF ISA. The semantics is fully executable and has been validated against the official Linux eBPF test suite. This extensive testing revealed inconsistencies in our original formalization. Using this semantics, we have designed, implemented, and verified the soundness of the bit-level abstract domain employed by the Linux eBPF verifier. Our semantics also complements the existing Linux eBPF documentation by providing a rigorous formal specification. During the formalization process, we have discovered previously unknown bugs in the Linux eBPF implementation, and developed new verifier optimizations; the corresponding kernel patches have been upstreamed.</p>
-<p><strong>Authors:</strong> Shenghao Yuan, Yazhou Tang, Tianci Cao, Frédéric Besson, Jean-Pierre Talpin, Mingshuai Chen<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
-<p><a href="https://doi.org/10.1145/3839449">DOI 10.1145/3839449</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3839449</prism:doi>
-      <sec:venue>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</sec:venue>
-      <sec:acronym>OOPSLA</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>First-Class Refinement Types for Scala</title>
-      <link>https://doi.org/10.1145/3839541</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3839541</guid>
-      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-10-01</dc:date>
-      <dc:creator>Matt Bovel</dc:creator>
-      <dc:creator>Viktor Kunčak</dc:creator>
-      <dc:creator>Martin Odersky</dc:creator>
-      <category>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</category>
-      <description>Refinement types-types qualified with logical predicates-have proven effective for lightweight verification in languages like Liquid Haskell, F*, and Dafny. However, in these systems refinements are either written in a separate specification language or treated as second-class annotations, disconnected from the host language's type system. This disconnect creates usability barriers: programmers must maintain two mental models, and refinements cannot interact with features like type inference, subtyping, or overloading. We present the design of first-class refinement types for Scala 3, where refinements are ordinary types that participate in subtyping, inference, and pattern matching alongside existing language features. We prove type soundness of a core, pure calculus mechanized in Rocq, combining dependent function types, bounded polymorphism, positive equi-recursive types, union and intersection types, and refinement types, using a fuel-bounded definitional interpreter and semantic typing. A distinctive design choice is our partial-correctness semantics: predicates are arbitrary terms that may diverge, and type soundness requires no termination assumptions. Finally, we implement our design as a prototype extension of the Scala 3 compiler with a lightweight e-graph-based solver for predicate entailment.</description>
-      <content:encoded><![CDATA[<p>Refinement types-types qualified with logical predicates-have proven effective for lightweight verification in languages like Liquid Haskell, F*, and Dafny. However, in these systems refinements are either written in a separate specification language or treated as second-class annotations, disconnected from the host language's type system. This disconnect creates usability barriers: programmers must maintain two mental models, and refinements cannot interact with features like type inference, subtyping, or overloading. We present the design of first-class refinement types for Scala 3, where refinements are ordinary types that participate in subtyping, inference, and pattern matching alongside existing language features. We prove type soundness of a core, pure calculus mechanized in Rocq, combining dependent function types, bounded polymorphism, positive equi-recursive types, union and intersection types, and refinement types, using a fuel-bounded definitional interpreter and semantic typing. A distinctive design choice is our partial-correctness semantics: predicates are arbitrary terms that may diverge, and type soundness requires no termination assumptions. Finally, we implement our design as a prototype extension of the Scala 3 compiler with a lightweight e-graph-based solver for predicate entailment.</p>
-<p><strong>Authors:</strong> Matt Bovel, Viktor Kunčak, Martin Odersky<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
-<p><a href="https://doi.org/10.1145/3839541">DOI 10.1145/3839541</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3839541</prism:doi>
-      <sec:venue>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</sec:venue>
-      <sec:acronym>OOPSLA</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Experimental Evaluation Methodology for the Era of No Steady Performance</title>
-      <link>https://doi.org/10.1145/3839448</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3839448</guid>
-      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-10-01</dc:date>
-      <dc:creator>Jaromír Antoch</dc:creator>
-      <dc:creator>Walter Binder</dc:creator>
-      <dc:creator>Lubomír Bulej</dc:creator>
-      <dc:creator>François Farquet</dc:creator>
-      <dc:creator>Vojtěch Horký</dc:creator>
-      <dc:creator>Aleksandar Prokopec</dc:creator>
-      <dc:creator>Andrea Rosà</dc:creator>
-      <dc:creator>Petr Tůma</dc:creator>
-      <category>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</category>
-      <description>Recent studies of virtual machine warm up have pointed out that even small deterministic microbenchmarks executed in tightly controlled circumstances often do not reach a steady state of peak performance. This impacts performance evaluation methodologies that focus on performance after warm up, because the lack of a steady state may violate common assumptions made when computing metrics such as the average performance or the confidence interval for that average. Our work examines the reported lack of steady state in the context of comparatively larger virtual machine workloads. We document and analyze similar lack of steady state and argue that it should be considered an inherent property of these workloads rather than a fault. We introduce an updated performance evaluation methodology for workloads whose execution exhibits segments of steady state performance separated by sudden performance changes. Using the Renaissance benchmark suite for the Java Virtual Machine, we show that the methodology can produce confidence intervals that miss the true performance over 20 % less often than the existing methodologies.</description>
-      <content:encoded><![CDATA[<p>Recent studies of virtual machine warm up have pointed out that even small deterministic microbenchmarks executed in tightly controlled circumstances often do not reach a steady state of peak performance. This impacts performance evaluation methodologies that focus on performance after warm up, because the lack of a steady state may violate common assumptions made when computing metrics such as the average performance or the confidence interval for that average. Our work examines the reported lack of steady state in the context of comparatively larger virtual machine workloads. We document and analyze similar lack of steady state and argue that it should be considered an inherent property of these workloads rather than a fault. We introduce an updated performance evaluation methodology for workloads whose execution exhibits segments of steady state performance separated by sudden performance changes. Using the Renaissance benchmark suite for the Java Virtual Machine, we show that the methodology can produce confidence intervals that miss the true performance over 20 % less often than the existing methodologies.</p>
-<p><strong>Authors:</strong> Jaromír Antoch, Walter Binder, Lubomír Bulej, François Farquet, Vojtěch Horký, Aleksandar Prokopec, Andrea Rosà, Petr Tůma<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
-<p><a href="https://doi.org/10.1145/3839448">DOI 10.1145/3839448</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3839448</prism:doi>
-      <sec:venue>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</sec:venue>
-      <sec:acronym>OOPSLA</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Equivalence Checking of ML GPU Kernels</title>
-      <link>https://doi.org/10.1145/3839470</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3839470</guid>
-      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-10-01</dc:date>
-      <dc:creator>Benjamin Driscoll</dc:creator>
-      <dc:creator>Kshitij Dubey</dc:creator>
-      <dc:creator>Anjiang Wei</dc:creator>
-      <dc:creator>Neeraj Kayal</dc:creator>
-      <dc:creator>Rahul Sharma</dc:creator>
-      <dc:creator>Alex Aiken</dc:creator>
-      <category>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</category>
-      <description>With the rapid progress of deep learning and large language models (LLMs), companies spend enormous sums executing GPU kernels. These kernels have become prime targets for aggressive optimization. Recent efforts increasingly leverage LLMs to generate GPU kernels, but make no formal guarantees about the generated kernels. We present the first equivalence checker for GPU kernels and use it to formally verify the correctness of machine learning (ML) kernels optimized by hand, by LLM, and by compiler. We show that our equivalence checker is sound and, for a well-defined class of GPU kernels which includes many programs of interest, complete. Our implementation, Volta, can verify ML computations such as convolutions, matrix multiplications, and various attention mechanisms.</description>
-      <content:encoded><![CDATA[<p>With the rapid progress of deep learning and large language models (LLMs), companies spend enormous sums executing GPU kernels. These kernels have become prime targets for aggressive optimization. Recent efforts increasingly leverage LLMs to generate GPU kernels, but make no formal guarantees about the generated kernels. We present the first equivalence checker for GPU kernels and use it to formally verify the correctness of machine learning (ML) kernels optimized by hand, by LLM, and by compiler. We show that our equivalence checker is sound and, for a well-defined class of GPU kernels which includes many programs of interest, complete. Our implementation, Volta, can verify ML computations such as convolutions, matrix multiplications, and various attention mechanisms.</p>
-<p><strong>Authors:</strong> Benjamin Driscoll, Kshitij Dubey, Anjiang Wei, Neeraj Kayal, Rahul Sharma, Alex Aiken<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
-<p><a href="https://doi.org/10.1145/3839470">DOI 10.1145/3839470</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3839470</prism:doi>
-      <sec:venue>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</sec:venue>
-      <sec:acronym>OOPSLA</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Efficient Extraction for Effectful E-graphs</title>
-      <link>https://doi.org/10.1145/3839530</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3839530</guid>
-      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-10-01</dc:date>
-      <dc:creator>Oliver Flatt</dc:creator>
-      <dc:creator>Anjali Pal</dc:creator>
-      <dc:creator>Yihong Zhang</dc:creator>
-      <dc:creator>Ryan Tjoa</dc:creator>
-      <dc:creator>Kirsten Graham</dc:creator>
-      <dc:creator>Alex Fischman</dc:creator>
-      <dc:creator>Chandrakana Nandi</dc:creator>
-      <dc:creator>Eli Rosenthal</dc:creator>
-      <dc:creator>Zachary Tatlock</dc:creator>
-      <dc:creator>Haobin Ni</dc:creator>
-      <category>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</category>
-      <description>E-graphs have enabled recent advances in program optimization, synthesis, and verification, yet remain difficult to apply to effectful programs whose memory and I/O operations must respect execution order. Existing effect-aware extraction algorithms rely on integer linear programming (ILP) and dominate total runtime. We introduce statewalk DP, a new extraction algorithm that enforces effect ordering efficiently without external solvers. We prove that finding any effect-safe extraction is NP-complete, but show that statewalk DP is tractable in statewalk width, a parameter that measures the complexity of dataflow interactions among effects. In practice, statewalk width generally remains small, enabling statewalk DP to achieve order-of-magnitude speedups over ILP extraction while producing programs comparable to LLVM across our benchmarks. We implement the algorithm in eggcc, a prototype e-graph-based compiler for imperative Bril programs, and demonstrate that effect-aware extraction is no longer a bottleneck.</description>
-      <content:encoded><![CDATA[<p>E-graphs have enabled recent advances in program optimization, synthesis, and verification, yet remain difficult to apply to effectful programs whose memory and I/O operations must respect execution order. Existing effect-aware extraction algorithms rely on integer linear programming (ILP) and dominate total runtime. We introduce statewalk DP, a new extraction algorithm that enforces effect ordering efficiently without external solvers. We prove that finding any effect-safe extraction is NP-complete, but show that statewalk DP is tractable in statewalk width, a parameter that measures the complexity of dataflow interactions among effects. In practice, statewalk width generally remains small, enabling statewalk DP to achieve order-of-magnitude speedups over ILP extraction while producing programs comparable to LLVM across our benchmarks. We implement the algorithm in eggcc, a prototype e-graph-based compiler for imperative Bril programs, and demonstrate that effect-aware extraction is no longer a bottleneck.</p>
-<p><strong>Authors:</strong> Oliver Flatt, Anjali Pal, Yihong Zhang, Ryan Tjoa, Kirsten Graham, Alex Fischman, Chandrakana Nandi, Eli Rosenthal, Zachary Tatlock, Haobin Ni<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
-<p><a href="https://doi.org/10.1145/3839530">DOI 10.1145/3839530</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3839530</prism:doi>
-      <sec:venue>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</sec:venue>
-      <sec:acronym>OOPSLA</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>Association for Computing Machinery (ACM)</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Editorial Message</title>
-      <link>https://doi.org/10.1145/3839445</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3839445</guid>
-      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-10-01</dc:date>
-      <dc:creator>Anders Møller</dc:creator>
-      <dc:creator>Işıl Dillig</dc:creator>
-      <category>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</category>
-      <description>The Proceedings of the ACM series presents high-quality research across diverse areas of computer science, as represented by the ACM Special Interest Groups (SIGs). The Proceedings of the ACM on Programming Languages (PACMPL) focuses on research on all aspects of programming languages, from design to implementation and from mathematical formalisms to empirical studies. The journal operates in close collaboration with the Special Interest Group on Programming Languages (SIGPLAN) and is committed to making high-quality peer-reviewed scientific research in programming languages free of restrictions on both access and use. This issue of PACMPL publishes 93 articles selected for OOPSLA2 2026, plus two articles from the first round. These articles represent a broad cross-section of current programming-languages research, spanning language design, verification, program analysis, compilers, systems, security, software engineering, AI for programming, and human-centered aspects of PL. Collectively, these papers reflect both the technical depth and the intellectual breadth of the community.</description>
-      <content:encoded><![CDATA[<p>The Proceedings of the ACM series presents high-quality research across diverse areas of computer science, as represented by the ACM Special Interest Groups (SIGs). The Proceedings of the ACM on Programming Languages (PACMPL) focuses on research on all aspects of programming languages, from design to implementation and from mathematical formalisms to empirical studies. The journal operates in close collaboration with the Special Interest Group on Programming Languages (SIGPLAN) and is committed to making high-quality peer-reviewed scientific research in programming languages free of restrictions on both access and use. This issue of PACMPL publishes 93 articles selected for OOPSLA2 2026, plus two articles from the first round. These articles represent a broad cross-section of current programming-languages research, spanning language design, verification, program analysis, compilers, systems, security, software engineering, AI for programming, and human-centered aspects of PL. Collectively, these papers reflect both the technical depth and the intellectual breadth of the community.</p>
-<p><strong>Authors:</strong> Anders Møller, Işıl Dillig<br/><strong>Venue:</strong> ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA), 2026, Conference paper<br/><strong>Publisher:</strong> Association for Computing Machinery (ACM)</p>
-<p><a href="https://doi.org/10.1145/3839445">DOI 10.1145/3839445</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3839445</prism:doi>
       <sec:venue>ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications</sec:venue>
       <sec:acronym>OOPSLA</sec:acronym>
       <sec:year>2026</sec:year>

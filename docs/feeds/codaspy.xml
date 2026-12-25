@@ -2,13 +2,13 @@
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>ACM Conference on Data and Application Security and Privacy (CODASPY) — Research Papers</title>
-    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <link>https://poniso90-source.github.io/security-papers-rss/</link>
     <description>Individual research papers from ACM Conference on Data and Application Security and Privacy (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:44:32 +0000</lastBuildDate>
     <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
     <ttl>60</ttl>
-    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/codaspy.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://poniso90-source.github.io/security-papers-rss/feeds/codaspy.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>VSMEx: A Collection Tool and a Dataset of Malicious VS Code Extensions: Data/Toolset Paper</title>
       <link>https://doi.org/10.1145/3800506.3803487</link>
@@ -994,6 +994,29 @@ ACM Conference on Data and Application Security and Privacy — 2024 — Confere
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>TIPCE: A Longitudinal Threat Intelligence Platform Comprehensiveness Analysis</title>
+      <link>https://doi.org/10.1145/3626232.3653278</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3626232.3653278</guid>
+      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
+      <dc:date>2024-06-19</dc:date>
+      <dc:creator>Kiavash Satvat</dc:creator>
+      <dc:creator>Rigel Gjomemo</dc:creator>
+      <dc:creator>V.N. Venkatakrishnan</dc:creator>
+      <category>ACM Conference on Data and Application Security and Privacy</category>
+      <description>Authors: Kiavash Satvat, Rigel Gjomemo, V.N. Venkatakrishnan
+ACM Conference on Data and Application Security and Privacy — 2024 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kiavash Satvat, Rigel Gjomemo, V.N. Venkatakrishnan<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3626232.3653278">DOI 10.1145/3626232.3653278</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3626232.3653278</prism:doi>
+      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
+      <sec:acronym>CODASPY</sec:acronym>
+      <sec:year>2024</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>The Ephemeral Threat: Assessing the Security of Algorithmic Trading Systems powered by Deep Learning</title>
       <link>https://doi.org/10.1145/3714393.3726490</link>
       <guid isPermaLink="true">https://doi.org/10.1145/3714393.3726490</guid>
@@ -1382,29 +1405,6 @@ ACM Conference on Data and Application Security and Privacy — 2024 — Confere
       <content:encoded><![CDATA[<p><strong>Authors:</strong> Ana-Maria Cretu, Miruna Rusu, Yves-Alexandre de Montjoye<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
 <p><a href="https://doi.org/10.1145/3626232.3653272">DOI 10.1145/3626232.3653272</a></p>]]></content:encoded>
       <prism:doi>10.1145/3626232.3653272</prism:doi>
-      <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
-      <sec:acronym>CODASPY</sec:acronym>
-      <sec:year>2024</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Protecting DeFi Platforms against Non-Price Flash Loan Attacks</title>
-      <link>https://doi.org/10.1145/3714393.3726503</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3714393.3726503</guid>
-      <pubDate>Wed, 19 Jun 2024 12:00:00 +0000</pubDate>
-      <dc:date>2024-06-19</dc:date>
-      <dc:creator>Abdulrahman Alhaidari</dc:creator>
-      <dc:creator>Balaji Palanisamy</dc:creator>
-      <dc:creator>Prashant Krishnamurthy</dc:creator>
-      <category>ACM Conference on Data and Application Security and Privacy</category>
-      <description>Authors: Abdulrahman Alhaidari, Balaji Palanisamy, Prashant Krishnamurthy
-ACM Conference on Data and Application Security and Privacy — 2024 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Abdulrahman Alhaidari, Balaji Palanisamy, Prashant Krishnamurthy<br/><strong>Venue:</strong> ACM Conference on Data and Application Security and Privacy (CODASPY), 2024, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3714393.3726503">DOI 10.1145/3714393.3726503</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3714393.3726503</prism:doi>
       <sec:venue>ACM Conference on Data and Application Security and Privacy</sec:venue>
       <sec:acronym>CODASPY</sec:acronym>
       <sec:year>2024</sec:year>

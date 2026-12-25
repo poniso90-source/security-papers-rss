@@ -2,13 +2,13 @@
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Workshop on Cyber Security Experimentation and Test (CSET) — Research Papers</title>
-    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <link>https://poniso90-source.github.io/security-papers-rss/</link>
     <description>Individual research papers from Workshop on Cyber Security Experimentation and Test (a security/systems/software research workshop), aggregated by the Security Research Papers aggregator.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:44:32 +0000</lastBuildDate>
     <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
     <ttl>60</ttl>
-    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/cset.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://poniso90-source.github.io/security-papers-rss/feeds/cset.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Towards a High Fidelity Training Environment for Autonomous Cyber Defense Agents</title>
       <link>https://doi.org/10.1145/3675741.3675752</link>
@@ -518,6 +518,33 @@ Workshop on Cyber Security Experimentation and Test — 2023 — Workshop paper 
       <sec:year>2023</sec:year>
       <sec:type>Workshop paper</sec:type>
       <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Verification of Cyber Emulation Experiments Through Virtual Machine and Host Metrics.</title>
+      <link>https://doi.org/10.2172/2004219</link>
+      <guid isPermaLink="true">https://doi.org/10.2172/2004219</guid>
+      <pubDate>Fri, 01 Jul 2022 12:00:00 +0000</pubDate>
+      <dc:date>2022-07-01</dc:date>
+      <dc:creator>Jamie Thorpe</dc:creator>
+      <dc:creator>Laura Swiler</dc:creator>
+      <dc:creator>Seth Hanson</dc:creator>
+      <dc:creator>Gerardo Cruz</dc:creator>
+      <dc:creator>Thomas Tarman</dc:creator>
+      <dc:creator>Trevor Rollins</dc:creator>
+      <dc:creator>Bert Debusschere</dc:creator>
+      <category>Workshop on Cyber Security Experimentation and Test</category>
+      <description>Authors: Jamie Thorpe, Laura Swiler, Seth Hanson, Gerardo Cruz, Thomas Tarman, Trevor Rollins, Bert Debusschere
+Workshop on Cyber Security Experimentation and Test — 2022 — Workshop paper — US DOE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jamie Thorpe, Laura Swiler, Seth Hanson, Gerardo Cruz, Thomas Tarman, Trevor Rollins, Bert Debusschere<br/><strong>Venue:</strong> Workshop on Cyber Security Experimentation and Test (CSET), 2022, Workshop paper<br/><strong>Publisher:</strong> US DOE</p>
+<p><a href="https://doi.org/10.2172/2004219">DOI 10.2172/2004219</a></p>]]></content:encoded>
+      <prism:doi>10.2172/2004219</prism:doi>
+      <sec:venue>Workshop on Cyber Security Experimentation and Test</sec:venue>
+      <sec:acronym>CSET</sec:acronym>
+      <sec:year>2022</sec:year>
+      <sec:type>Workshop paper</sec:type>
+      <sec:publisher>US DOE</sec:publisher>
       <sec:source>crossref</sec:source>
     </item>
     <item>

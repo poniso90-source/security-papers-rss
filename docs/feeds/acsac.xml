@@ -2,13 +2,13 @@
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Annual Computer Security Applications Conference (ACSAC) — Research Papers</title>
-    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <link>https://poniso90-source.github.io/security-papers-rss/</link>
     <description>Individual research papers from Annual Computer Security Applications Conference (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:44:32 +0000</lastBuildDate>
     <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
     <ttl>60</ttl>
-    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/acsac.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://poniso90-source.github.io/security-papers-rss/feeds/acsac.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>ZK-Disclosure: Privacy-Preserving Information Disclosure for Digital Evidence with C2PA and zk-SNARKs</title>
       <link>https://doi.org/10.1109/acsacw69556.2025.00040</link>
@@ -963,6 +963,30 @@
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>Securebert 2.0: Advanced Language Model for Cybersecurity Intelligence</title>
+      <link>https://doi.org/10.1109/acsacw69556.2025.00071</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/acsacw69556.2025.00071</guid>
+      <pubDate>Mon, 08 Dec 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-12-08</dc:date>
+      <dc:creator>Ehsan Aghaei</dc:creator>
+      <dc:creator>Sarthak Jain</dc:creator>
+      <dc:creator>Prashanth Arun</dc:creator>
+      <dc:creator>Arjun Sambamoorthy</dc:creator>
+      <category>Annual Computer Security Applications Conference</category>
+      <description>Authors: Ehsan Aghaei, Sarthak Jain, Prashanth Arun, Arjun Sambamoorthy
+Annual Computer Security Applications Conference — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ehsan Aghaei, Sarthak Jain, Prashanth Arun, Arjun Sambamoorthy<br/><strong>Venue:</strong> Annual Computer Security Applications Conference (ACSAC), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/acsacw69556.2025.00071">DOI 10.1109/acsacw69556.2025.00071</a></p>]]></content:encoded>
+      <prism:doi>10.1109/acsacw69556.2025.00071</prism:doi>
+      <sec:venue>Annual Computer Security Applications Conference</sec:venue>
+      <sec:acronym>ACSAC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>Secure and Privacy-Preserving Secondary Data Use: A Framework for Cross-Domain Computation in the Encrypted Domain</title>
       <link>https://doi.org/10.1109/acsacw69556.2025.00027</link>
       <guid isPermaLink="true">https://doi.org/10.1109/acsacw69556.2025.00027</guid>
@@ -1303,6 +1327,31 @@
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>R+R: From Claims to Crashes: A Systematic Re-evaluation of Graph-Based Network Intrusion Detection Systems</title>
+      <link>https://doi.org/10.1109/acsac67867.2025.00050</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/acsac67867.2025.00050</guid>
+      <pubDate>Mon, 08 Dec 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-12-08</dc:date>
+      <dc:creator>Chenglong Wang</dc:creator>
+      <dc:creator>Pujia Zheng</dc:creator>
+      <dc:creator>Jiaping Gui</dc:creator>
+      <dc:creator>Cunqing Hua</dc:creator>
+      <dc:creator>Wajih Ul Hassan</dc:creator>
+      <category>Annual Computer Security Applications Conference</category>
+      <description>Authors: Chenglong Wang, Pujia Zheng, Jiaping Gui, Cunqing Hua, Wajih Ul Hassan
+Annual Computer Security Applications Conference — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Chenglong Wang, Pujia Zheng, Jiaping Gui, Cunqing Hua, Wajih Ul Hassan<br/><strong>Venue:</strong> Annual Computer Security Applications Conference (ACSAC), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/acsac67867.2025.00050">DOI 10.1109/acsac67867.2025.00050</a></p>]]></content:encoded>
+      <prism:doi>10.1109/acsac67867.2025.00050</prism:doi>
+      <sec:venue>Annual Computer Security Applications Conference</sec:venue>
+      <sec:acronym>ACSAC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>R+R: Anonymous Authentication and Key Agreement, Revisited</title>
       <link>https://doi.org/10.1109/acsac67867.2025.00039</link>
       <guid isPermaLink="true">https://doi.org/10.1109/acsac67867.2025.00039</guid>
@@ -1411,6 +1460,30 @@
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>Prompting the Priorities: Evaluating LLMs for Organization-Specific Vulnerability Prioritization</title>
+      <link>https://doi.org/10.1109/acsacw69556.2025.00044</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/acsacw69556.2025.00044</guid>
+      <pubDate>Mon, 08 Dec 2025 12:00:00 +0000</pubDate>
+      <dc:date>2025-12-08</dc:date>
+      <dc:creator>Osama Al Haddad</dc:creator>
+      <dc:creator>Muhammad Ikram</dc:creator>
+      <dc:creator>Muhammad Ejaz Ahmed</dc:creator>
+      <dc:creator>Young Lee</dc:creator>
+      <category>Annual Computer Security Applications Conference</category>
+      <description>Authors: Osama Al Haddad, Muhammad Ikram, Muhammad Ejaz Ahmed, Young Lee
+Annual Computer Security Applications Conference — 2025 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Osama Al Haddad, Muhammad Ikram, Muhammad Ejaz Ahmed, Young Lee<br/><strong>Venue:</strong> Annual Computer Security Applications Conference (ACSAC), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/acsacw69556.2025.00044">DOI 10.1109/acsacw69556.2025.00044</a></p>]]></content:encoded>
+      <prism:doi>10.1109/acsacw69556.2025.00044</prism:doi>
+      <sec:venue>Annual Computer Security Applications Conference</sec:venue>
+      <sec:acronym>ACSAC</sec:acronym>
+      <sec:year>2025</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>Program Committee: ACSAC 2025</title>
       <link>https://doi.org/10.1109/acsac67867.2025.00009</link>
       <guid isPermaLink="true">https://doi.org/10.1109/acsac67867.2025.00009</guid>
@@ -1469,87 +1542,6 @@
 <p><strong>Authors:</strong> Hui Zhuang, Yan Long, Duyeong Kim, Jennifer R. Amos, Heejo Lee, Kevin Fu<br/><strong>Venue:</strong> Annual Computer Security Applications Conference (ACSAC), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE<br/><strong>Keywords:</strong> Information and Cyber Security, Software Engineering Research, Safety Systems Engineering in Autonomy</p>
 <p><a href="https://doi.org/10.1109/acsacw69556.2025.00029">DOI 10.1109/acsacw69556.2025.00029</a></p>]]></content:encoded>
       <prism:doi>10.1109/acsacw69556.2025.00029</prism:doi>
-      <sec:venue>Annual Computer Security Applications Conference</sec:venue>
-      <sec:acronym>ACSAC</sec:acronym>
-      <sec:year>2025</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>IEEE</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>PrivPicket: Privacy Preserving Serverless Workflows via Optimized Dummy Node Insertion</title>
-      <link>https://doi.org/10.1109/acsacw69556.2025.00045</link>
-      <guid isPermaLink="true">https://doi.org/10.1109/acsacw69556.2025.00045</guid>
-      <pubDate>Mon, 08 Dec 2025 12:00:00 +0000</pubDate>
-      <dc:date>2025-12-08</dc:date>
-      <dc:creator>Surabhi Garg</dc:creator>
-      <dc:creator>Ratul Kishore Saha</dc:creator>
-      <dc:creator>Manju Ramesh</dc:creator>
-      <dc:creator>Rajan M A</dc:creator>
-      <dc:creator>Dheeraj Chahal</dc:creator>
-      <category>Annual Computer Security Applications Conference</category>
-      <category domain="keywords">Cloud Data Security Solutions</category>
-      <category domain="keywords">Security and Verification in Computing</category>
-      <category domain="keywords">Privacy-Preserving Technologies in Data</category>
-      <description>Serverless computing enables rapid application development and cost-efficient scalability, making it increasingly popular across domains such as Cyber Threat Intelligence (CTI) and the Internet of Things (IoT). However, the operational logs produced by serverless workflows can inadvertently reveal sensitive workflow structures, execution patterns, or device roles—posing significant privacy risks by insider adversaries. A promising mitigation strategy is to insert dummy nodes that obfuscate genuine function activities. We propose PrivPicket, a privacy-preserving optimization framework that determines the optimal number of dummy nodes to insert per serverless function. PrivPicket formulates dummy node insertion as a constrained multi-objective optimization problem, balancing three key factors: (i) privacy guarantees, (ii) execution cost, and (iii) end-to-end latency, under configurable resource budgets. It provides formal privacy guarantees using Shannon entropy and adversarial inference risk bounds. We evaluate PrivPicket on Amazon Web Services (AWS) across four serverless applications. Results show that PrivPicket achieves Privacy Satisfaction Ratio PSR &gt; 1, indicating satisfied privacy guarantees, while maintaining manageable overheads— approximately 2–3× increase in latency and cost compared to the baseline. PrivPicket thus enables tunable, formally grounded privacy protection for security-critical cloud-native environments.</description>
-      <content:encoded><![CDATA[<p>Serverless computing enables rapid application development and cost-efficient scalability, making it increasingly popular across domains such as Cyber Threat Intelligence (CTI) and the Internet of Things (IoT). However, the operational logs produced by serverless workflows can inadvertently reveal sensitive workflow structures, execution patterns, or device roles—posing significant privacy risks by insider adversaries. A promising mitigation strategy is to insert dummy nodes that obfuscate genuine function activities. We propose PrivPicket, a privacy-preserving optimization framework that determines the optimal number of dummy nodes to insert per serverless function. PrivPicket formulates dummy node insertion as a constrained multi-objective optimization problem, balancing three key factors: (i) privacy guarantees, (ii) execution cost, and (iii) end-to-end latency, under configurable resource budgets. It provides formal privacy guarantees using Shannon entropy and adversarial inference risk bounds. We evaluate PrivPicket on Amazon Web Services (AWS) across four serverless applications. Results show that PrivPicket achieves Privacy Satisfaction Ratio PSR &gt; 1, indicating satisfied privacy guarantees, while maintaining manageable overheads— approximately 2–3× increase in latency and cost compared to the baseline. PrivPicket thus enables tunable, formally grounded privacy protection for security-critical cloud-native environments.</p>
-<p><strong>Authors:</strong> Surabhi Garg, Ratul Kishore Saha, Manju Ramesh, Rajan M A, Dheeraj Chahal<br/><strong>Venue:</strong> Annual Computer Security Applications Conference (ACSAC), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE<br/><strong>Keywords:</strong> Cloud Data Security Solutions, Security and Verification in Computing, Privacy-Preserving Technologies in Data</p>
-<p><a href="https://doi.org/10.1109/acsacw69556.2025.00045">DOI 10.1109/acsacw69556.2025.00045</a></p>]]></content:encoded>
-      <prism:doi>10.1109/acsacw69556.2025.00045</prism:doi>
-      <sec:venue>Annual Computer Security Applications Conference</sec:venue>
-      <sec:acronym>ACSAC</sec:acronym>
-      <sec:year>2025</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>IEEE</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>PP3D: An In-Browser Vision-Based Defense Against Web Behavior Manipulation Attacks</title>
-      <link>https://doi.org/10.1109/acsac67867.2025.00064</link>
-      <guid isPermaLink="true">https://doi.org/10.1109/acsac67867.2025.00064</guid>
-      <pubDate>Mon, 08 Dec 2025 12:00:00 +0000</pubDate>
-      <dc:date>2025-12-08</dc:date>
-      <dc:creator>Spencer King</dc:creator>
-      <dc:creator>Irfan Ozen</dc:creator>
-      <dc:creator>Karthika Subramani</dc:creator>
-      <dc:creator>Saranyan Senthivel</dc:creator>
-      <dc:creator>Phani Vadrevu</dc:creator>
-      <dc:creator>Roberto Perdisci</dc:creator>
-      <category>Annual Computer Security Applications Conference</category>
-      <category domain="keywords">Spam and Phishing Detection</category>
-      <category domain="keywords">User Authentication and Security Systems</category>
-      <category domain="keywords">Adversarial Robustness in Machine Learning</category>
-      <description>Web-based behavior-manipulation attacks (BMAs)—such as scareware, fake software downloads, tech support scams, etc.—are a class of social engineering (SE) attacks that exploit human decision-making vulnerabilities. These attacks remain under-studied compared to other attacks such as information harvesting attacks (e.g., phishing) or malware infections. Prior technical work has primarily focused on measuring BMAs, offering little in the way of generic defenses. To address this gap, we introduce Pixel Patrol 3D (PP3D), the first end-to-end browser framework for discovering, detecting, and defending against behavior-manipulating SE attacks in real time. PP3D consists of a visual detection model implemented within a browser extension, which deploys the model client-side to protect users across desktop and mobile devices while preserving privacy. Our evaluation shows that PP3D can achieve above 99% detection rate at 1% false positives, while maintaining good latency and overhead performance across devices. Even when faced with new BMA samples collected months after training the detection model, our defense system can still achieve above 97% detection rate at 1% false positives. These results demonstrate that our framework offers a practical, effective, and generalizable defense against a broad and evolving class of web behavior-manipulation attacks.</description>
-      <content:encoded><![CDATA[<p>Web-based behavior-manipulation attacks (BMAs)—such as scareware, fake software downloads, tech support scams, etc.—are a class of social engineering (SE) attacks that exploit human decision-making vulnerabilities. These attacks remain under-studied compared to other attacks such as information harvesting attacks (e.g., phishing) or malware infections. Prior technical work has primarily focused on measuring BMAs, offering little in the way of generic defenses. To address this gap, we introduce Pixel Patrol 3D (PP3D), the first end-to-end browser framework for discovering, detecting, and defending against behavior-manipulating SE attacks in real time. PP3D consists of a visual detection model implemented within a browser extension, which deploys the model client-side to protect users across desktop and mobile devices while preserving privacy. Our evaluation shows that PP3D can achieve above 99% detection rate at 1% false positives, while maintaining good latency and overhead performance across devices. Even when faced with new BMA samples collected months after training the detection model, our defense system can still achieve above 97% detection rate at 1% false positives. These results demonstrate that our framework offers a practical, effective, and generalizable defense against a broad and evolving class of web behavior-manipulation attacks.</p>
-<p><strong>Authors:</strong> Spencer King, Irfan Ozen, Karthika Subramani, Saranyan Senthivel, Phani Vadrevu, Roberto Perdisci<br/><strong>Venue:</strong> Annual Computer Security Applications Conference (ACSAC), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE<br/><strong>Keywords:</strong> Spam and Phishing Detection, User Authentication and Security Systems, Adversarial Robustness in Machine Learning</p>
-<p><a href="https://doi.org/10.1109/acsac67867.2025.00064">DOI 10.1109/acsac67867.2025.00064</a></p>]]></content:encoded>
-      <prism:doi>10.1109/acsac67867.2025.00064</prism:doi>
-      <sec:venue>Annual Computer Security Applications Conference</sec:venue>
-      <sec:acronym>ACSAC</sec:acronym>
-      <sec:year>2025</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>IEEE</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Position Paper: Hospital-at-Home is not Telehealth</title>
-      <link>https://doi.org/10.1109/acsacw69556.2025.00020</link>
-      <guid isPermaLink="true">https://doi.org/10.1109/acsacw69556.2025.00020</guid>
-      <pubDate>Mon, 08 Dec 2025 12:00:00 +0000</pubDate>
-      <dc:date>2025-12-08</dc:date>
-      <dc:creator>Bruce Leff</dc:creator>
-      <dc:creator>David M. Levine</dc:creator>
-      <dc:creator>C. Scott Kruse</dc:creator>
-      <dc:creator>William Yurcik</dc:creator>
-      <category>Annual Computer Security Applications Conference</category>
-      <category domain="keywords">Telemedicine and Telehealth Implementation</category>
-      <category domain="keywords">Geriatric Care and Nursing Homes</category>
-      <category domain="keywords">Technology Use by Older Adults</category>
-      <description>Over the last several decades, innovative models of healthcare delivered to patients outside traditional brick-and-mortal facilities such as hospitals and outpatient clinics have emerged. These innovative care models and approaches have spawned a bevy of new names, terms, and labels and have engendered confusion in some corners about what these models are and are not. In this brief position paper, we tackle a small piece of this morass with the hope of clarifying and contrasting the terms "Hospital at Home" and "Telehealth".</description>
-      <content:encoded><![CDATA[<p>Over the last several decades, innovative models of healthcare delivered to patients outside traditional brick-and-mortal facilities such as hospitals and outpatient clinics have emerged. These innovative care models and approaches have spawned a bevy of new names, terms, and labels and have engendered confusion in some corners about what these models are and are not. In this brief position paper, we tackle a small piece of this morass with the hope of clarifying and contrasting the terms "Hospital at Home" and "Telehealth".</p>
-<p><strong>Authors:</strong> Bruce Leff, David M. Levine, C. Scott Kruse, William Yurcik<br/><strong>Venue:</strong> Annual Computer Security Applications Conference (ACSAC), 2025, Conference paper<br/><strong>Publisher:</strong> IEEE<br/><strong>Keywords:</strong> Telemedicine and Telehealth Implementation, Geriatric Care and Nursing Homes, Technology Use by Older Adults</p>
-<p><a href="https://doi.org/10.1109/acsacw69556.2025.00020">DOI 10.1109/acsacw69556.2025.00020</a></p>]]></content:encoded>
-      <prism:doi>10.1109/acsacw69556.2025.00020</prism:doi>
       <sec:venue>Annual Computer Security Applications Conference</sec:venue>
       <sec:acronym>ACSAC</sec:acronym>
       <sec:year>2025</sec:year>

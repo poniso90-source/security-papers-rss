@@ -2,13 +2,13 @@
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>European Symposium on Research in Computer Security (ESORICS) — Research Papers</title>
-    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <link>https://poniso90-source.github.io/security-papers-rss/</link>
     <description>Individual research papers from European Symposium on Research in Computer Security (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:44:32 +0000</lastBuildDate>
     <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
     <ttl>60</ttl>
-    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/esorics.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://poniso90-source.github.io/security-papers-rss/feeds/esorics.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Correction to: eMPAC: Unlocking Full Potential of Pointer Authentication in Microcontrollers with Fat Pointers</title>
       <link>https://doi.org/10.1007/978-3-032-38692-2_36</link>
@@ -232,6 +232,30 @@ European Symposium on Research in Computer Security — 2026 — Conference pape
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>PubSubChk: Verifiable Message Delivery for Publish-Subscribe Systems</title>
+      <link>https://doi.org/10.1007/978-3-032-38708-0_26</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-38708-0_26</guid>
+      <pubDate>Fri, 09 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-09</dc:date>
+      <dc:creator>Davide Andreotti</dc:creator>
+      <dc:creator>Alexandre da Silva Veith</dc:creator>
+      <dc:creator>Bart Theeten</dc:creator>
+      <dc:creator>Lode Hoste</dc:creator>
+      <category>European Symposium on Research in Computer Security</category>
+      <description>Authors: Davide Andreotti, Alexandre da Silva Veith, Bart Theeten, Lode Hoste
+European Symposium on Research in Computer Security — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Davide Andreotti, Alexandre da Silva Veith, Bart Theeten, Lode Hoste<br/><strong>Venue:</strong> European Symposium on Research in Computer Security (ESORICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-38708-0_26">DOI 10.1007/978-3-032-38708-0_26</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-38708-0_26</prism:doi>
+      <sec:venue>European Symposium on Research in Computer Security</sec:venue>
+      <sec:acronym>ESORICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>Privacy-Preserving Outsourced Witness Updates for Append-Only RSA Accumulators</title>
       <link>https://doi.org/10.1007/978-3-032-38708-0_19</link>
       <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-38708-0_19</guid>
@@ -293,6 +317,30 @@ European Symposium on Research in Computer Security — 2026 — Conference pape
       <content:encoded><![CDATA[<p><strong>Authors:</strong> Tobias Rothmann<br/><strong>Venue:</strong> European Symposium on Research in Computer Security (ESORICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
 <p><a href="https://doi.org/10.1007/978-3-032-38708-0_9">DOI 10.1007/978-3-032-38708-0_9</a></p>]]></content:encoded>
       <prism:doi>10.1007/978-3-032-38708-0_9</prism:doi>
+      <sec:venue>European Symposium on Research in Computer Security</sec:venue>
+      <sec:acronym>ESORICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>OmniSphinx: Active Mix Networks</title>
+      <link>https://doi.org/10.1007/978-3-032-38708-0_31</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-38708-0_31</guid>
+      <pubDate>Fri, 09 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-09</dc:date>
+      <dc:creator>Daniel Schadt</dc:creator>
+      <dc:creator>Christoph Coijanovic</dc:creator>
+      <dc:creator>Shabi Shabani</dc:creator>
+      <dc:creator>Thorsten Strufe</dc:creator>
+      <category>European Symposium on Research in Computer Security</category>
+      <description>Authors: Daniel Schadt, Christoph Coijanovic, Shabi Shabani, Thorsten Strufe
+European Symposium on Research in Computer Security — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Daniel Schadt, Christoph Coijanovic, Shabi Shabani, Thorsten Strufe<br/><strong>Venue:</strong> European Symposium on Research in Computer Security (ESORICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-38708-0_31">DOI 10.1007/978-3-032-38708-0_31</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-38708-0_31</prism:doi>
       <sec:venue>European Symposium on Research in Computer Security</sec:venue>
       <sec:acronym>ESORICS</sec:acronym>
       <sec:year>2026</sec:year>
@@ -630,6 +678,31 @@ European Symposium on Research in Computer Security — 2026 — Conference pape
       <content:encoded><![CDATA[<p><strong>Authors:</strong> Zesheng Li, Yuejia Cheng, Zixing Wang, Yihang Du, Xinxuan Zhang, Yi Deng<br/><strong>Venue:</strong> European Symposium on Research in Computer Security (ESORICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
 <p><a href="https://doi.org/10.1007/978-3-032-38708-0_4">DOI 10.1007/978-3-032-38708-0_4</a></p>]]></content:encoded>
       <prism:doi>10.1007/978-3-032-38708-0_4</prism:doi>
+      <sec:venue>European Symposium on Research in Computer Security</sec:venue>
+      <sec:acronym>ESORICS</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>Springer Nature Switzerland</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Differentially Private Intermediate Result Resizing for Scalable Secure Multi-party Analytics</title>
+      <link>https://doi.org/10.1007/978-3-032-38708-0_18</link>
+      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-38708-0_18</guid>
+      <pubDate>Fri, 09 Oct 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-10-09</dc:date>
+      <dc:creator>Long Gu</dc:creator>
+      <dc:creator>Gowri R. Chandran</dc:creator>
+      <dc:creator>Shaza Zeitouni</dc:creator>
+      <dc:creator>Thomas Schneider</dc:creator>
+      <dc:creator>Zsolt István</dc:creator>
+      <category>European Symposium on Research in Computer Security</category>
+      <description>Authors: Long Gu, Gowri R. Chandran, Shaza Zeitouni, Thomas Schneider, Zsolt István
+European Symposium on Research in Computer Security — 2026 — Conference paper — Springer Nature Switzerland
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Long Gu, Gowri R. Chandran, Shaza Zeitouni, Thomas Schneider, Zsolt István<br/><strong>Venue:</strong> European Symposium on Research in Computer Security (ESORICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
+<p><a href="https://doi.org/10.1007/978-3-032-38708-0_18">DOI 10.1007/978-3-032-38708-0_18</a></p>]]></content:encoded>
+      <prism:doi>10.1007/978-3-032-38708-0_18</prism:doi>
       <sec:venue>European Symposium on Research in Computer Security</sec:venue>
       <sec:acronym>ESORICS</sec:acronym>
       <sec:year>2026</sec:year>
@@ -1396,86 +1469,6 @@ European Symposium on Research in Computer Security — 2026 — Conference pape
       <content:encoded><![CDATA[<p><strong>Authors:</strong> Guillaume Didier, Augustin Lucas, Jasper Quirk, Thomas Rokicki<br/><strong>Venue:</strong> European Symposium on Research in Computer Security (ESORICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
 <p><a href="https://doi.org/10.1007/978-3-032-38692-2_22">DOI 10.1007/978-3-032-38692-2_22</a></p>]]></content:encoded>
       <prism:doi>10.1007/978-3-032-38692-2_22</prism:doi>
-      <sec:venue>European Symposium on Research in Computer Security</sec:venue>
-      <sec:acronym>ESORICS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>Springer Nature Switzerland</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>CARD: Category-Aware Risk Detection for Vision-Language Models via Depth-Localized Hidden-State Probing</title>
-      <link>https://doi.org/10.1007/978-3-032-38692-2_18</link>
-      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-38692-2_18</guid>
-      <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-10-08</dc:date>
-      <dc:creator>Boling Li</dc:creator>
-      <dc:creator>Jiancheng Wang</dc:creator>
-      <dc:creator>Chisheng Zhang</dc:creator>
-      <dc:creator>Tianju Liu</dc:creator>
-      <dc:creator>Haichang Gao</dc:creator>
-      <category>European Symposium on Research in Computer Security</category>
-      <description>Authors: Boling Li, Jiancheng Wang, Chisheng Zhang, Tianju Liu, Haichang Gao
-European Symposium on Research in Computer Security — 2026 — Conference paper — Springer Nature Switzerland
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Boling Li, Jiancheng Wang, Chisheng Zhang, Tianju Liu, Haichang Gao<br/><strong>Venue:</strong> European Symposium on Research in Computer Security (ESORICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
-<p><a href="https://doi.org/10.1007/978-3-032-38692-2_18">DOI 10.1007/978-3-032-38692-2_18</a></p>]]></content:encoded>
-      <prism:doi>10.1007/978-3-032-38692-2_18</prism:doi>
-      <sec:venue>European Symposium on Research in Computer Security</sec:venue>
-      <sec:acronym>ESORICS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>Springer Nature Switzerland</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>CAPE: Cross-Block Deep Learning Framework for Non-profiled Side-Channel Analysis</title>
-      <link>https://doi.org/10.1007/978-3-032-38692-2_33</link>
-      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-38692-2_33</guid>
-      <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-10-08</dc:date>
-      <dc:creator>Yuxuan Wang</dc:creator>
-      <dc:creator>Jintong Yu</dc:creator>
-      <dc:creator>Pei Cao</dc:creator>
-      <dc:creator>Yubo Zhao</dc:creator>
-      <dc:creator>Yihan Nie</dc:creator>
-      <dc:creator>Yipeng Shi</dc:creator>
-      <dc:creator>Zhedong Wang</dc:creator>
-      <dc:creator>Chi Zhang</dc:creator>
-      <dc:creator>Dawu Gu</dc:creator>
-      <category>European Symposium on Research in Computer Security</category>
-      <description>Authors: Yuxuan Wang, Jintong Yu, Pei Cao, Yubo Zhao, Yihan Nie, Yipeng Shi, Zhedong Wang, Chi Zhang, Dawu Gu
-European Symposium on Research in Computer Security — 2026 — Conference paper — Springer Nature Switzerland
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yuxuan Wang, Jintong Yu, Pei Cao, Yubo Zhao, Yihan Nie, Yipeng Shi, Zhedong Wang, Chi Zhang, Dawu Gu<br/><strong>Venue:</strong> European Symposium on Research in Computer Security (ESORICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
-<p><a href="https://doi.org/10.1007/978-3-032-38692-2_33">DOI 10.1007/978-3-032-38692-2_33</a></p>]]></content:encoded>
-      <prism:doi>10.1007/978-3-032-38692-2_33</prism:doi>
-      <sec:venue>European Symposium on Research in Computer Security</sec:venue>
-      <sec:acronym>ESORICS</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>Springer Nature Switzerland</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>BRAID: Uncovering Malware Family Relationships in Data-Scarce Settings</title>
-      <link>https://doi.org/10.1007/978-3-032-38692-2_21</link>
-      <guid isPermaLink="true">https://doi.org/10.1007/978-3-032-38692-2_21</guid>
-      <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-10-08</dc:date>
-      <dc:creator>Kevin Valakuzhy</dc:creator>
-      <dc:creator>Miuyin Yong Wong</dc:creator>
-      <dc:creator>Omar Alrawi</dc:creator>
-      <dc:creator>Angelos D. Keromytis</dc:creator>
-      <dc:creator>Manos Antonakakis</dc:creator>
-      <dc:creator>Fabian Monrose</dc:creator>
-      <category>European Symposium on Research in Computer Security</category>
-      <description>Authors: Kevin Valakuzhy, Miuyin Yong Wong, Omar Alrawi, Angelos D. Keromytis, Manos Antonakakis, Fabian Monrose
-European Symposium on Research in Computer Security — 2026 — Conference paper — Springer Nature Switzerland
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Kevin Valakuzhy, Miuyin Yong Wong, Omar Alrawi, Angelos D. Keromytis, Manos Antonakakis, Fabian Monrose<br/><strong>Venue:</strong> European Symposium on Research in Computer Security (ESORICS), 2026, Conference paper<br/><strong>Publisher:</strong> Springer Nature Switzerland</p>
-<p><a href="https://doi.org/10.1007/978-3-032-38692-2_21">DOI 10.1007/978-3-032-38692-2_21</a></p>]]></content:encoded>
-      <prism:doi>10.1007/978-3-032-38692-2_21</prism:doi>
       <sec:venue>European Symposium on Research in Computer Security</sec:venue>
       <sec:acronym>ESORICS</sec:acronym>
       <sec:year>2026</sec:year>

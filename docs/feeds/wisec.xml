@@ -2,13 +2,13 @@
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>ACM Conference on Security and Privacy in Wireless and Mobile Networks (WiSec) — Research Papers</title>
-    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <link>https://poniso90-source.github.io/security-papers-rss/</link>
     <description>Individual research papers from ACM Conference on Security and Privacy in Wireless and Mobile Networks (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:05:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:44:32 +0000</lastBuildDate>
     <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
     <ttl>60</ttl>
-    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/wisec.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://poniso90-source.github.io/security-papers-rss/feeds/wisec.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>V-PASS: Sybil-Resistant Pseudonym Self-Provisioning for V2X</title>
       <link>https://doi.org/10.1145/3765613.3811692</link>
@@ -368,6 +368,53 @@ ACM Conference on Security and Privacy in Wireless and Mobile Networks — 2026 
       <content:encoded><![CDATA[<p><strong>Authors:</strong> Rathan Appana, Mathy Vanhoef<br/><strong>Venue:</strong> ACM Conference on Security and Privacy in Wireless and Mobile Networks (WiSec), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
 <p><a href="https://doi.org/10.1145/3765613.3811682">DOI 10.1145/3765613.3811682</a></p>]]></content:encoded>
       <prism:doi>10.1145/3765613.3811682</prism:doi>
+      <sec:venue>ACM Conference on Security and Privacy in Wireless and Mobile Networks</sec:venue>
+      <sec:acronym>WiSec</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>RAN-GUARD: A Hybrid Multi-Model Approach for Early Detection of IP-based DDoS Attacks in O-RAN</title>
+      <link>https://doi.org/10.1145/3765613.3811681</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3765613.3811681</guid>
+      <pubDate>Mon, 29 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-29</dc:date>
+      <dc:creator>Yousef Khalil</dc:creator>
+      <dc:creator>Hyame Assem Alameddine</dc:creator>
+      <dc:creator>Chadi Assi</dc:creator>
+      <category>ACM Conference on Security and Privacy in Wireless and Mobile Networks</category>
+      <description>Authors: Yousef Khalil, Hyame Assem Alameddine, Chadi Assi
+ACM Conference on Security and Privacy in Wireless and Mobile Networks — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Yousef Khalil, Hyame Assem Alameddine, Chadi Assi<br/><strong>Venue:</strong> ACM Conference on Security and Privacy in Wireless and Mobile Networks (WiSec), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3765613.3811681">DOI 10.1145/3765613.3811681</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3765613.3811681</prism:doi>
+      <sec:venue>ACM Conference on Security and Privacy in Wireless and Mobile Networks</sec:venue>
+      <sec:acronym>WiSec</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>PrivacyAssist: A User-Centric Agent Framework for Detecting Privacy Inconsistencies in Android Apps</title>
+      <link>https://doi.org/10.1145/3765613.3811680</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3765613.3811680</guid>
+      <pubDate>Mon, 29 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-29</dc:date>
+      <dc:creator>Tran Thanh Lam Nguyen</dc:creator>
+      <dc:creator>Edoardo Di Tullio</dc:creator>
+      <dc:creator>Barbara Carminati</dc:creator>
+      <dc:creator>Elena Ferrari</dc:creator>
+      <category>ACM Conference on Security and Privacy in Wireless and Mobile Networks</category>
+      <description>Authors: Tran Thanh Lam Nguyen, Edoardo Di Tullio, Barbara Carminati, Elena Ferrari
+ACM Conference on Security and Privacy in Wireless and Mobile Networks — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Tran Thanh Lam Nguyen, Edoardo Di Tullio, Barbara Carminati, Elena Ferrari<br/><strong>Venue:</strong> ACM Conference on Security and Privacy in Wireless and Mobile Networks (WiSec), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3765613.3811680">DOI 10.1145/3765613.3811680</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3765613.3811680</prism:doi>
       <sec:venue>ACM Conference on Security and Privacy in Wireless and Mobile Networks</sec:venue>
       <sec:acronym>WiSec</sec:acronym>
       <sec:year>2026</sec:year>
@@ -843,6 +890,31 @@ ACM Conference on Security and Privacy in Wireless and Mobile Networks — 2026 
       <content:encoded><![CDATA[<p><strong>Authors:</strong> Collin MacDonald, Stephen Herwig<br/><strong>Venue:</strong> ACM Conference on Security and Privacy in Wireless and Mobile Networks (WiSec), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
 <p><a href="https://doi.org/10.1145/3765613.3811674">DOI 10.1145/3765613.3811674</a></p>]]></content:encoded>
       <prism:doi>10.1145/3765613.3811674</prism:doi>
+      <sec:venue>ACM Conference on Security and Privacy in Wireless and Mobile Networks</sec:venue>
+      <sec:acronym>WiSec</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>ACM</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>A Deep Dive into Wormhole Attacks in Underwater Acoustic Communication: From Theory to Practice</title>
+      <link>https://doi.org/10.1145/3765613.3811672</link>
+      <guid isPermaLink="true">https://doi.org/10.1145/3765613.3811672</guid>
+      <pubDate>Mon, 29 Jun 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-06-29</dc:date>
+      <dc:creator>Luisa Lux</dc:creator>
+      <dc:creator>Jan Bauer</dc:creator>
+      <dc:creator>Eric Wagner</dc:creator>
+      <dc:creator>Konrad Wolsing</dc:creator>
+      <dc:creator>Ulrike Meyer</dc:creator>
+      <category>ACM Conference on Security and Privacy in Wireless and Mobile Networks</category>
+      <description>Authors: Luisa Lux, Jan Bauer, Eric Wagner, Konrad Wolsing, Ulrike Meyer
+ACM Conference on Security and Privacy in Wireless and Mobile Networks — 2026 — Conference paper — ACM
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Luisa Lux, Jan Bauer, Eric Wagner, Konrad Wolsing, Ulrike Meyer<br/><strong>Venue:</strong> ACM Conference on Security and Privacy in Wireless and Mobile Networks (WiSec), 2026, Conference paper<br/><strong>Publisher:</strong> ACM</p>
+<p><a href="https://doi.org/10.1145/3765613.3811672">DOI 10.1145/3765613.3811672</a></p>]]></content:encoded>
+      <prism:doi>10.1145/3765613.3811672</prism:doi>
       <sec:venue>ACM Conference on Security and Privacy in Wireless and Mobile Networks</sec:venue>
       <sec:acronym>WiSec</sec:acronym>
       <sec:year>2026</sec:year>
@@ -1360,79 +1432,6 @@ ACM Conference on Security and Privacy in Wireless and Mobile Networks — 2025 
       <content:encoded><![CDATA[<p><strong>Authors:</strong> Wenjie Liu, Panos Papadimitratos<br/><strong>Venue:</strong> ACM Conference on Security and Privacy in Wireless and Mobile Networks (WiSec), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
 <p><a href="https://doi.org/10.1145/3734477.3734707">DOI 10.1145/3734477.3734707</a></p>]]></content:encoded>
       <prism:doi>10.1145/3734477.3734707</prism:doi>
-      <sec:venue>ACM Conference on Security and Privacy in Wireless and Mobile Networks</sec:venue>
-      <sec:acronym>WiSec</sec:acronym>
-      <sec:year>2025</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Fragile Frames: Wi-Fi's Fraught Fight Against FragAttacks</title>
-      <link>https://doi.org/10.1145/3734477.3734717</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3734477.3734717</guid>
-      <pubDate>Mon, 30 Jun 2025 12:00:00 +0000</pubDate>
-      <dc:date>2025-06-30</dc:date>
-      <dc:creator>Siebe Devroe</dc:creator>
-      <dc:creator>Héloïse Gollier</dc:creator>
-      <dc:creator>Mathy Vanhoef</dc:creator>
-      <category>ACM Conference on Security and Privacy in Wireless and Mobile Networks</category>
-      <description>Authors: Siebe Devroe, Héloïse Gollier, Mathy Vanhoef
-ACM Conference on Security and Privacy in Wireless and Mobile Networks — 2025 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Siebe Devroe, Héloïse Gollier, Mathy Vanhoef<br/><strong>Venue:</strong> ACM Conference on Security and Privacy in Wireless and Mobile Networks (WiSec), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3734477.3734717">DOI 10.1145/3734477.3734717</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3734477.3734717</prism:doi>
-      <sec:venue>ACM Conference on Security and Privacy in Wireless and Mobile Networks</sec:venue>
-      <sec:acronym>WiSec</sec:acronym>
-      <sec:year>2025</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>FlashCatch: Minimizing Disruption in IMSI Catcher Operations</title>
-      <link>https://doi.org/10.1145/3734477.3734705</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3734477.3734705</guid>
-      <pubDate>Mon, 30 Jun 2025 12:00:00 +0000</pubDate>
-      <dc:date>2025-06-30</dc:date>
-      <dc:creator>Andrea Paci</dc:creator>
-      <dc:creator>Gabriele Bologna</dc:creator>
-      <dc:creator>Ivan Palamà</dc:creator>
-      <dc:creator>Giuseppe Bianchi</dc:creator>
-      <category>ACM Conference on Security and Privacy in Wireless and Mobile Networks</category>
-      <description>Authors: Andrea Paci, Gabriele Bologna, Ivan Palamà, Giuseppe Bianchi
-ACM Conference on Security and Privacy in Wireless and Mobile Networks — 2025 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Andrea Paci, Gabriele Bologna, Ivan Palamà, Giuseppe Bianchi<br/><strong>Venue:</strong> ACM Conference on Security and Privacy in Wireless and Mobile Networks (WiSec), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3734477.3734705">DOI 10.1145/3734477.3734705</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3734477.3734705</prism:doi>
-      <sec:venue>ACM Conference on Security and Privacy in Wireless and Mobile Networks</sec:venue>
-      <sec:acronym>WiSec</sec:acronym>
-      <sec:year>2025</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>ACM</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>FirmState: Bringing Cellular Protocol States to Shannon Baseband Emulation</title>
-      <link>https://doi.org/10.1145/3734477.3734726</link>
-      <guid isPermaLink="true">https://doi.org/10.1145/3734477.3734726</guid>
-      <pubDate>Mon, 30 Jun 2025 12:00:00 +0000</pubDate>
-      <dc:date>2025-06-30</dc:date>
-      <dc:creator>Suhwan Jeong</dc:creator>
-      <dc:creator>Beomseok Oh</dc:creator>
-      <dc:creator>Kwangmin Kim</dc:creator>
-      <dc:creator>Insu Yun</dc:creator>
-      <dc:creator>Yongdae Kim</dc:creator>
-      <dc:creator>CheolJun Park</dc:creator>
-      <category>ACM Conference on Security and Privacy in Wireless and Mobile Networks</category>
-      <description>Authors: Suhwan Jeong, Beomseok Oh, Kwangmin Kim, Insu Yun, Yongdae Kim, CheolJun Park
-ACM Conference on Security and Privacy in Wireless and Mobile Networks — 2025 — Conference paper — ACM
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Suhwan Jeong, Beomseok Oh, Kwangmin Kim, Insu Yun, Yongdae Kim, CheolJun Park<br/><strong>Venue:</strong> ACM Conference on Security and Privacy in Wireless and Mobile Networks (WiSec), 2025, Conference paper<br/><strong>Publisher:</strong> ACM</p>
-<p><a href="https://doi.org/10.1145/3734477.3734726">DOI 10.1145/3734477.3734726</a></p>]]></content:encoded>
-      <prism:doi>10.1145/3734477.3734726</prism:doi>
       <sec:venue>ACM Conference on Security and Privacy in Wireless and Mobile Networks</sec:venue>
       <sec:acronym>WiSec</sec:acronym>
       <sec:year>2025</sec:year>

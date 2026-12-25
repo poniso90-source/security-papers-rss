@@ -2,13 +2,13 @@
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:sec="https://sec-papers-rss.github.io/ns/1.0/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>IEEE Symposium on Security and Privacy (IEEE S&amp;P) — Research Papers</title>
-    <link>https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/</link>
+    <link>https://poniso90-source.github.io/security-papers-rss/</link>
     <description>Individual research papers from IEEE Symposium on Security and Privacy (a security/systems/software research conference), aggregated by the Security Research Papers aggregator.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:05:37 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:44:32 +0000</lastBuildDate>
     <generator>secrss 1.0.0 (https://github.com/security-papers-rss/security-papers-rss)</generator>
     <ttl>60</ttl>
-    <atom:link href="https://YOUR-GITHUB-USERNAME.github.io/security-papers-rss/feeds/sp.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://poniso90-source.github.io/security-papers-rss/feeds/sp.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>TEASan: Sanitizing Transient Execution Without Simulation</title>
       <link>https://download.vusec.net/papers/teasan_ssp27.pdf</link>
@@ -140,6 +140,35 @@ IEEE Symposium on Security and Privacy — 2026 — Conference paper — IEEE
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>Who Taught the Lie? Responsibility Attribution for Poisoned Knowledge in Retrieval-Augmented Generation</title>
+      <link>https://doi.org/10.1109/sp63933.2026.00053</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sp63933.2026.00053</guid>
+      <pubDate>Mon, 18 May 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-05-18</dc:date>
+      <dc:creator>Baolei Zhang</dc:creator>
+      <dc:creator>Haoran Xin</dc:creator>
+      <dc:creator>Yuxi Chen</dc:creator>
+      <dc:creator>Zhuqing Liu</dc:creator>
+      <dc:creator>Biao Yi</dc:creator>
+      <dc:creator>Tong Li</dc:creator>
+      <dc:creator>Lihai Nie</dc:creator>
+      <dc:creator>Zheli Liu</dc:creator>
+      <dc:creator>Minghong Fang</dc:creator>
+      <category>IEEE Symposium on Security and Privacy</category>
+      <description>Authors: Baolei Zhang, Haoran Xin, Yuxi Chen, Zhuqing Liu, Biao Yi, Tong Li, Lihai Nie, Zheli Liu, Minghong Fang
+IEEE Symposium on Security and Privacy — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Baolei Zhang, Haoran Xin, Yuxi Chen, Zhuqing Liu, Biao Yi, Tong Li, Lihai Nie, Zheli Liu, Minghong Fang<br/><strong>Venue:</strong> IEEE Symposium on Security and Privacy (IEEE S&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sp63933.2026.00053">DOI 10.1109/sp63933.2026.00053</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sp63933.2026.00053</prism:doi>
+      <sec:venue>IEEE Symposium on Security and Privacy</sec:venue>
+      <sec:acronym>IEEE S&amp;P</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>When VR Meets BCI: (Un)Observable Brainwave-Aware Privacy Reconstruction in the Metaverse via Unrestricted Inbuilt Motion Sensors</title>
       <link>https://doi.org/10.1109/sp63933.2026.00117</link>
       <guid isPermaLink="true">https://doi.org/10.1109/sp63933.2026.00117</guid>
@@ -165,6 +194,30 @@ IEEE Symposium on Security and Privacy — 2026 — Conference paper — IEEE
       <sec:type>Conference paper</sec:type>
       <sec:publisher>IEEE</sec:publisher>
       <sec:pdf>https://arxiv.org/pdf/2606.10502</sec:pdf>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>When Designers Meet GenAI: Understanding the Role of Prompt-to-Design Generators in Privacy Dark Patterns</title>
+      <link>https://doi.org/10.1109/sp63933.2026.00131</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sp63933.2026.00131</guid>
+      <pubDate>Mon, 18 May 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-05-18</dc:date>
+      <dc:creator>Jingzhou Ye</dc:creator>
+      <dc:creator>Zhaojie Hu</dc:creator>
+      <dc:creator>Yao Li</dc:creator>
+      <dc:creator>Xueqiang Wang</dc:creator>
+      <category>IEEE Symposium on Security and Privacy</category>
+      <description>Authors: Jingzhou Ye, Zhaojie Hu, Yao Li, Xueqiang Wang
+IEEE Symposium on Security and Privacy — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Jingzhou Ye, Zhaojie Hu, Yao Li, Xueqiang Wang<br/><strong>Venue:</strong> IEEE Symposium on Security and Privacy (IEEE S&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sp63933.2026.00131">DOI 10.1109/sp63933.2026.00131</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sp63933.2026.00131</prism:doi>
+      <sec:venue>IEEE Symposium on Security and Privacy</sec:venue>
+      <sec:acronym>IEEE S&amp;P</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
       <sec:source>crossref</sec:source>
     </item>
     <item>
@@ -194,6 +247,34 @@ IEEE Symposium on Security and Privacy — 2026 — Conference paper — IEEE
       <sec:type>Conference paper</sec:type>
       <sec:publisher>IEEE</sec:publisher>
       <sec:pdf>https://arxiv.org/pdf/2511.05797</sec:pdf>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Weighted Batched Threshold Encryption With Applications to Mempool Privacy</title>
+      <link>https://doi.org/10.1109/sp63933.2026.00175</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sp63933.2026.00175</guid>
+      <pubDate>Mon, 18 May 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-05-18</dc:date>
+      <dc:creator>Amit Agarwal</dc:creator>
+      <dc:creator>Kushal Babel</dc:creator>
+      <dc:creator>Sourav Das</dc:creator>
+      <dc:creator>Babak Poorebrahim Gilakaye</dc:creator>
+      <dc:creator>Arup Mondal</dc:creator>
+      <dc:creator>Benny Pinkas</dc:creator>
+      <dc:creator>Peter Rindal</dc:creator>
+      <dc:creator>Aayush Yadav</dc:creator>
+      <category>IEEE Symposium on Security and Privacy</category>
+      <description>Authors: Amit Agarwal, Kushal Babel, Sourav Das, Babak Poorebrahim Gilakaye, Arup Mondal, Benny Pinkas, Peter Rindal, Aayush Yadav
+IEEE Symposium on Security and Privacy — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Amit Agarwal, Kushal Babel, Sourav Das, Babak Poorebrahim Gilakaye, Arup Mondal, Benny Pinkas, Peter Rindal, Aayush Yadav<br/><strong>Venue:</strong> IEEE Symposium on Security and Privacy (IEEE S&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sp63933.2026.00175">DOI 10.1109/sp63933.2026.00175</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sp63933.2026.00175</prism:doi>
+      <sec:venue>IEEE Symposium on Security and Privacy</sec:venue>
+      <sec:acronym>IEEE S&amp;P</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
       <sec:source>crossref</sec:source>
     </item>
     <item>
@@ -317,6 +398,29 @@ IEEE Symposium on Security and Privacy — 2026 — Conference paper — IEEE
 <p><strong>Authors:</strong> Chenyang Liu, Xukun Wang, Zhifang Zhang<br/><strong>Venue:</strong> IEEE Symposium on Security and Privacy (IEEE S&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE<br/><strong>Keywords:</strong> Cryptography and Data Security, Cloud Data Security Solutions, Internet Traffic Analysis and Secure E-voting</p>
 <p><a href="https://doi.org/10.1109/sp63933.2026.00086">DOI 10.1109/sp63933.2026.00086</a></p>]]></content:encoded>
       <prism:doi>10.1109/sp63933.2026.00086</prism:doi>
+      <sec:venue>IEEE Symposium on Security and Privacy</sec:venue>
+      <sec:acronym>IEEE S&amp;P</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>Verifiable PIR with Small Client Storage</title>
+      <link>https://doi.org/10.1109/sp63933.2026.00024</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sp63933.2026.00024</guid>
+      <pubDate>Mon, 18 May 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-05-18</dc:date>
+      <dc:creator>Mayank Rathee</dc:creator>
+      <dc:creator>Keewoo Lee</dc:creator>
+      <dc:creator>Raluca Ada Popa</dc:creator>
+      <category>IEEE Symposium on Security and Privacy</category>
+      <description>Authors: Mayank Rathee, Keewoo Lee, Raluca Ada Popa
+IEEE Symposium on Security and Privacy — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Mayank Rathee, Keewoo Lee, Raluca Ada Popa<br/><strong>Venue:</strong> IEEE Symposium on Security and Privacy (IEEE S&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sp63933.2026.00024">DOI 10.1109/sp63933.2026.00024</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sp63933.2026.00024</prism:doi>
       <sec:venue>IEEE Symposium on Security and Privacy</sec:venue>
       <sec:acronym>IEEE S&amp;P</sec:acronym>
       <sec:year>2026</sec:year>
@@ -669,6 +773,52 @@ IEEE Symposium on Security and Privacy — 2026 — Conference paper — IEEE
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>The Threat Landscape of IP Leasing in the RPKI Era</title>
+      <link>https://doi.org/10.1109/sp63933.2026.00012</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sp63933.2026.00012</guid>
+      <pubDate>Mon, 18 May 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-05-18</dc:date>
+      <dc:creator>Weitong Li</dc:creator>
+      <dc:creator>Yongzhe Xu</dc:creator>
+      <dc:creator>Taejoong Chung</dc:creator>
+      <category>IEEE Symposium on Security and Privacy</category>
+      <description>Authors: Weitong Li, Yongzhe Xu, Taejoong Chung
+IEEE Symposium on Security and Privacy — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Weitong Li, Yongzhe Xu, Taejoong Chung<br/><strong>Venue:</strong> IEEE Symposium on Security and Privacy (IEEE S&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sp63933.2026.00012">DOI 10.1109/sp63933.2026.00012</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sp63933.2026.00012</prism:doi>
+      <sec:venue>IEEE Symposium on Security and Privacy</sec:venue>
+      <sec:acronym>IEEE S&amp;P</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>The Pipes Model for Latency and Throughput Analysis</title>
+      <link>https://doi.org/10.1109/sp63933.2026.00255</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sp63933.2026.00255</guid>
+      <pubDate>Mon, 18 May 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-05-18</dc:date>
+      <dc:creator>Andrew Lewis-Pye</dc:creator>
+      <dc:creator>Kartik Nayak</dc:creator>
+      <dc:creator>Nibesh Shrestha</dc:creator>
+      <category>IEEE Symposium on Security and Privacy</category>
+      <description>Authors: Andrew Lewis-Pye, Kartik Nayak, Nibesh Shrestha
+IEEE Symposium on Security and Privacy — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Andrew Lewis-Pye, Kartik Nayak, Nibesh Shrestha<br/><strong>Venue:</strong> IEEE Symposium on Security and Privacy (IEEE S&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sp63933.2026.00255">DOI 10.1109/sp63933.2026.00255</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sp63933.2026.00255</prism:doi>
+      <sec:venue>IEEE Symposium on Security and Privacy</sec:venue>
+      <sec:acronym>IEEE S&amp;P</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>The Person Behind the Sound: Demystifying Audio Private Attribute Profiling Via Multimodal Large Language Models</title>
       <link>https://doi.org/10.1109/sp63933.2026.00150</link>
       <guid isPermaLink="true">https://doi.org/10.1109/sp63933.2026.00150</guid>
@@ -941,6 +1091,35 @@ IEEE Symposium on Security and Privacy — 2026 — Conference paper — IEEE
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>StepStone: LLM-Based GPU Kernel Driver Fuzzing via User-Space Libraries</title>
+      <link>https://doi.org/10.1109/sp63933.2026.00124</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sp63933.2026.00124</guid>
+      <pubDate>Mon, 18 May 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-05-18</dc:date>
+      <dc:creator>Xiaochen Zou</dc:creator>
+      <dc:creator>Juefei Pu</dc:creator>
+      <dc:creator>Arrdya Srivastav</dc:creator>
+      <dc:creator>Jonathan Cox</dc:creator>
+      <dc:creator>Zhengchuan Liang</dc:creator>
+      <dc:creator>Yuan Tan</dc:creator>
+      <dc:creator>Xingyu Li</dc:creator>
+      <dc:creator>Yilin Zhu</dc:creator>
+      <dc:creator>Zhiyun Qian</dc:creator>
+      <category>IEEE Symposium on Security and Privacy</category>
+      <description>Authors: Xiaochen Zou, Juefei Pu, Arrdya Srivastav, Jonathan Cox, Zhengchuan Liang, Yuan Tan, Xingyu Li, Yilin Zhu, Zhiyun Qian
+IEEE Symposium on Security and Privacy — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Xiaochen Zou, Juefei Pu, Arrdya Srivastav, Jonathan Cox, Zhengchuan Liang, Yuan Tan, Xingyu Li, Yilin Zhu, Zhiyun Qian<br/><strong>Venue:</strong> IEEE Symposium on Security and Privacy (IEEE S&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sp63933.2026.00124">DOI 10.1109/sp63933.2026.00124</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sp63933.2026.00124</prism:doi>
+      <sec:venue>IEEE Symposium on Security and Privacy</sec:venue>
+      <sec:acronym>IEEE S&amp;P</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>State of Browser Process-Isolation: The Same-Site Weakness</title>
       <link>https://doi.org/10.1109/sp63933.2026.00096</link>
       <guid isPermaLink="true">https://doi.org/10.1109/sp63933.2026.00096</guid>
@@ -1045,6 +1224,30 @@ IEEE Symposium on Security and Privacy — 2026 — Conference paper — IEEE
       <sec:source>crossref</sec:source>
     </item>
     <item>
+      <title>Sort, Sweep, Mirror: Batch Private Interval Lookup with Logarithmic Cost</title>
+      <link>https://doi.org/10.1109/sp63933.2026.00113</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sp63933.2026.00113</guid>
+      <pubDate>Mon, 18 May 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-05-18</dc:date>
+      <dc:creator>Andes Y. L. Kei</dc:creator>
+      <dc:creator>Lucien K. L. Ng</dc:creator>
+      <dc:creator>Jack P. K. Ma</dc:creator>
+      <dc:creator>Sherman S. M. Chow</dc:creator>
+      <category>IEEE Symposium on Security and Privacy</category>
+      <description>Authors: Andes Y. L. Kei, Lucien K. L. Ng, Jack P. K. Ma, Sherman S. M. Chow
+IEEE Symposium on Security and Privacy — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Andes Y. L. Kei, Lucien K. L. Ng, Jack P. K. Ma, Sherman S. M. Chow<br/><strong>Venue:</strong> IEEE Symposium on Security and Privacy (IEEE S&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sp63933.2026.00113">DOI 10.1109/sp63933.2026.00113</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sp63933.2026.00113</prism:doi>
+      <sec:venue>IEEE Symposium on Security and Privacy</sec:venue>
+      <sec:acronym>IEEE S&amp;P</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
       <title>SoK: Systematizing a Decade of Architectural Rowhammer Defenses Through the Lens of Streaming Algorithms</title>
       <link>https://doi.org/10.1109/sp63933.2026.00114</link>
       <guid isPermaLink="true">https://doi.org/10.1109/sp63933.2026.00114</guid>
@@ -1063,6 +1266,38 @@ IEEE Symposium on Security and Privacy — 2026 — Conference paper — IEEE
       <content:encoded><![CDATA[<p><strong>Authors:</strong> Michael Jaemin Kim, Seungmin Baek, Jumin Kim, Hwayong Nam, Nam Sung Kim, Jung Ho Ahn<br/><strong>Venue:</strong> IEEE Symposium on Security and Privacy (IEEE S&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
 <p><a href="https://doi.org/10.1109/sp63933.2026.00114">DOI 10.1109/sp63933.2026.00114</a></p>]]></content:encoded>
       <prism:doi>10.1109/sp63933.2026.00114</prism:doi>
+      <sec:venue>IEEE Symposium on Security and Privacy</sec:venue>
+      <sec:acronym>IEEE S&amp;P</sec:acronym>
+      <sec:year>2026</sec:year>
+      <sec:type>Conference paper</sec:type>
+      <sec:publisher>IEEE</sec:publisher>
+      <sec:source>crossref</sec:source>
+    </item>
+    <item>
+      <title>SoK: Robustness in Large Language Models against Jailbreak Attacks</title>
+      <link>https://doi.org/10.1109/sp63933.2026.00107</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sp63933.2026.00107</guid>
+      <pubDate>Mon, 18 May 2026 12:00:00 +0000</pubDate>
+      <dc:date>2026-05-18</dc:date>
+      <dc:creator>Feiyue Xu</dc:creator>
+      <dc:creator>Hongsheng Hu</dc:creator>
+      <dc:creator>Chaoxiang He</dc:creator>
+      <dc:creator>Sheng Hang</dc:creator>
+      <dc:creator>Hanqing Hu</dc:creator>
+      <dc:creator>Xiuming Liu</dc:creator>
+      <dc:creator>Yubo Zhao</dc:creator>
+      <dc:creator>Zhengyan Zhou</dc:creator>
+      <dc:creator>Bin Benjamin Zhu</dc:creator>
+      <dc:creator>Shi-Feng Sun</dc:creator>
+      <dc:creator>Dawu Gu</dc:creator>
+      <dc:creator>Shuo Wang</dc:creator>
+      <category>IEEE Symposium on Security and Privacy</category>
+      <description>Authors: Feiyue Xu, Hongsheng Hu, Chaoxiang He, Sheng Hang, Hanqing Hu, Xiuming Liu, Yubo Zhao, Zhengyan Zhou, Bin Benjamin Zhu, Shi-Feng Sun, Dawu Gu, Shuo Wang
+IEEE Symposium on Security and Privacy — 2026 — Conference paper — IEEE
+(Abstract not available from the discovery source.)</description>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Feiyue Xu, Hongsheng Hu, Chaoxiang He, Sheng Hang, Hanqing Hu, Xiuming Liu, Yubo Zhao, Zhengyan Zhou, Bin Benjamin Zhu, Shi-Feng Sun, Dawu Gu, Shuo Wang<br/><strong>Venue:</strong> IEEE Symposium on Security and Privacy (IEEE S&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sp63933.2026.00107">DOI 10.1109/sp63933.2026.00107</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sp63933.2026.00107</prism:doi>
       <sec:venue>IEEE Symposium on Security and Privacy</sec:venue>
       <sec:acronym>IEEE S&amp;P</sec:acronym>
       <sec:year>2026</sec:year>
@@ -1331,263 +1566,27 @@ IEEE Symposium on Security and Privacy — 2026 — Conference paper — IEEE
       <sec:source>crossref</sec:source>
     </item>
     <item>
-      <title>SeqAss: Using SeqUential Associative Caches to Mitigate Conflict-Based Cache Attacks with Reduced Cache Misses and Performance Overhead</title>
-      <link>https://doi.org/10.1109/sp63933.2026.00073</link>
-      <guid isPermaLink="true">https://doi.org/10.1109/sp63933.2026.00073</guid>
+      <title>Setting the Course, but Forgetting to Steer: Analyzing Compliance with GDPR's Right of Access to Data by Instagram, TikTok, and Youtube</title>
+      <link>https://doi.org/10.1109/sp63933.2026.00051</link>
+      <guid isPermaLink="true">https://doi.org/10.1109/sp63933.2026.00051</guid>
       <pubDate>Mon, 18 May 2026 12:00:00 +0000</pubDate>
       <dc:date>2026-05-18</dc:date>
-      <dc:creator>Wei Song</dc:creator>
-      <dc:creator>Zhidong Wang</dc:creator>
-      <dc:creator>Jinchi Han</dc:creator>
-      <dc:creator>Da Xie</dc:creator>
-      <dc:creator>Hao Ma</dc:creator>
-      <dc:creator>Peng Liu</dc:creator>
+      <dc:creator>Sai Keerthana Karnam</dc:creator>
+      <dc:creator>Abhisek Dash</dc:creator>
+      <dc:creator>Antariksh Das</dc:creator>
+      <dc:creator>Sepehr Mousavi</dc:creator>
+      <dc:creator>Stefan Bechtold</dc:creator>
+      <dc:creator>Krishna P. Gummadi</dc:creator>
+      <dc:creator>Animesh Mukherjee</dc:creator>
+      <dc:creator>Ingmar Weber</dc:creator>
+      <dc:creator>Savvas Zannettou</dc:creator>
       <category>IEEE Symposium on Security and Privacy</category>
-      <description>Authors: Wei Song, Zhidong Wang, Jinchi Han, Da Xie, Hao Ma, Peng Liu
+      <description>Authors: Sai Keerthana Karnam, Abhisek Dash, Antariksh Das, Sepehr Mousavi, Stefan Bechtold, Krishna P. Gummadi, Animesh Mukherjee, Ingmar Weber, Savvas Zannettou
 IEEE Symposium on Security and Privacy — 2026 — Conference paper — IEEE
 (Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Wei Song, Zhidong Wang, Jinchi Han, Da Xie, Hao Ma, Peng Liu<br/><strong>Venue:</strong> IEEE Symposium on Security and Privacy (IEEE S&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
-<p><a href="https://doi.org/10.1109/sp63933.2026.00073">DOI 10.1109/sp63933.2026.00073</a></p>]]></content:encoded>
-      <prism:doi>10.1109/sp63933.2026.00073</prism:doi>
-      <sec:venue>IEEE Symposium on Security and Privacy</sec:venue>
-      <sec:acronym>IEEE S&amp;P</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>IEEE</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Secure Lookup Tables: Faster, Leaner, and More General</title>
-      <link>https://doi.org/10.1109/sp63933.2026.00209</link>
-      <guid isPermaLink="true">https://doi.org/10.1109/sp63933.2026.00209</guid>
-      <pubDate>Mon, 18 May 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-05-18</dc:date>
-      <dc:creator>Chongrong Li</dc:creator>
-      <dc:creator>Pengfei Zhu</dc:creator>
-      <dc:creator>Yun Li</dc:creator>
-      <dc:creator>Zhanpeng Guo</dc:creator>
-      <dc:creator>Jingyu Li</dc:creator>
-      <dc:creator>Yuncong Hu</dc:creator>
-      <dc:creator>Zhicong Huang</dc:creator>
-      <dc:creator>Cheng Hong</dc:creator>
-      <category>IEEE Symposium on Security and Privacy</category>
-      <category domain="keywords">Cryptography and Data Security</category>
-      <category domain="keywords">Coding theory and cryptography</category>
-      <category domain="keywords">Cryptographic Implementations and Security</category>
-      <description>Secure lookup table (LUT) protocols allow retrieving values from a table at secret indices, and have become a promising approach for the secure evaluation of non-linear functions. Most existing LUT protocols target the two-party setting, where the best protocols achieve a communication cost of $O(N)$ for a table of size $N$. MAESTRO (Morita et al., USENIX Security 2025) represents the state-of-the-art LUT protocol for AES in the three-party honest-majority setting, with a communication cost of $O\left(N^{1 / 2}\right)$; malicious security is achieved with distributed zero-knowledge proofs. However, it only supports single-input tables over characteristic-2 fields $\mathbb{F}_{2^{k}}$ and lacks support for multi-input tables over rings $\mathbb{Z}_{2^{k}}$, which are more widely used in modern computation. Moreover, the $O\left(N^{1 / 2}\right)$ cost remains expensive for large-scale applications; their efficient distributed zero-knowledge proofs are specialized for AES and cannot be easily applied to $\mathbb{Z}_{2^{k}}$. In this work, we present MARLUT, a new generalized and optimized LUT construction supporting multi-input tables over both rings $\mathbb{Z}_{2^{k}}$ and fields $\mathbb{F}_{2^{k}}$ with malicious security. We achieve this by (1) extending the semi-honest LUT protocol from MAESTRO, utilizing high-dimensional tensors to reduce its communication cost to $O\left(N^{1 / 3}\right)$, and (2) designing a new distributed zero-knowledge proof for inner-product relations over $\mathbb{Z}_{2^{k}}$. Our distributed zero-knowledge proof is more efficient than the state-of-the-art work (Li et al., CCS 2024) and may be of independent interest. Experiments show that on a table of size 216, our semi-honest LUT protocol reduces the offline computational and communication cost by a factor of 5.95 and 3.23, respectively. Our distributed zero-knowledge proofs show up to $7.07 \times$ and $4.97 \times$ speedups over the state-of-the-art protocol on ring $\mathbb{Z}_{2^{8}}$ and $\mathbb{Z}_{2^{16}}$, respectively.</description>
-      <content:encoded><![CDATA[<p>Secure lookup table (LUT) protocols allow retrieving values from a table at secret indices, and have become a promising approach for the secure evaluation of non-linear functions. Most existing LUT protocols target the two-party setting, where the best protocols achieve a communication cost of $O(N)$ for a table of size $N$. MAESTRO (Morita et al., USENIX Security 2025) represents the state-of-the-art LUT protocol for AES in the three-party honest-majority setting, with a communication cost of $O\left(N^{1 / 2}\right)$; malicious security is achieved with distributed zero-knowledge proofs. However, it only supports single-input tables over characteristic-2 fields $\mathbb{F}_{2^{k}}$ and lacks support for multi-input tables over rings $\mathbb{Z}_{2^{k}}$, which are more widely used in modern computation. Moreover, the $O\left(N^{1 / 2}\right)$ cost remains expensive for large-scale applications; their efficient distributed zero-knowledge proofs are specialized for AES and cannot be easily applied to $\mathbb{Z}_{2^{k}}$. In this work, we present MARLUT, a new generalized and optimized LUT construction supporting multi-input tables over both rings $\mathbb{Z}_{2^{k}}$ and fields $\mathbb{F}_{2^{k}}$ with malicious security. We achieve this by (1) extending the semi-honest LUT protocol from MAESTRO, utilizing high-dimensional tensors to reduce its communication cost to $O\left(N^{1 / 3}\right)$, and (2) designing a new distributed zero-knowledge proof for inner-product relations over $\mathbb{Z}_{2^{k}}$. Our distributed zero-knowledge proof is more efficient than the state-of-the-art work (Li et al., CCS 2024) and may be of independent interest. Experiments show that on a table of size 216, our semi-honest LUT protocol reduces the offline computational and communication cost by a factor of 5.95 and 3.23, respectively. Our distributed zero-knowledge proofs show up to $7.07 \times$ and $4.97 \times$ speedups over the state-of-the-art protocol on ring $\mathbb{Z}_{2^{8}}$ and $\mathbb{Z}_{2^{16}}$, respectively.</p>
-<p><strong>Authors:</strong> Chongrong Li, Pengfei Zhu, Yun Li, Zhanpeng Guo, Jingyu Li, Yuncong Hu, Zhicong Huang, Cheng Hong<br/><strong>Venue:</strong> IEEE Symposium on Security and Privacy (IEEE S&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE<br/><strong>Keywords:</strong> Cryptography and Data Security, Coding theory and cryptography, Cryptographic Implementations and Security</p>
-<p><a href="https://doi.org/10.1109/sp63933.2026.00209">DOI 10.1109/sp63933.2026.00209</a></p>]]></content:encoded>
-      <prism:doi>10.1109/sp63933.2026.00209</prism:doi>
-      <sec:venue>IEEE Symposium on Security and Privacy</sec:venue>
-      <sec:acronym>IEEE S&amp;P</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>IEEE</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Secret State Leakage Attacks and Their Impacts on EMV Contactless Payment Apps</title>
-      <link>https://doi.org/10.1109/sp63933.2026.00125</link>
-      <guid isPermaLink="true">https://doi.org/10.1109/sp63933.2026.00125</guid>
-      <pubDate>Mon, 18 May 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-05-18</dc:date>
-      <dc:creator>Jesse Chen</dc:creator>
-      <dc:creator>Rubin Yuchan Yang</dc:creator>
-      <dc:creator>Ahmad Musa</dc:creator>
-      <dc:creator>Syed Rafiul Hussain</dc:creator>
-      <dc:creator>Omar Chowdhury</dc:creator>
-      <dc:creator>Sazzadur Rahaman</dc:creator>
-      <category>IEEE Symposium on Security and Privacy</category>
-      <category domain="keywords">Advanced Authentication Protocols Security</category>
-      <category domain="keywords">Security and Verification in Computing</category>
-      <category domain="keywords">Cryptographic Implementations and Security</category>
-      <description>This paper analyzes the security of EMV contactless mobile payment (ECM) apps, virtualization of physical EMV chip cards, in a less explored but relevant threat model. In this threat model, a local adversary such as the legitimate ECM app user (possibly, with root privileges) launches attacks to expose the EMV protocol's internal secret states from the app. Such secret leakage combined with the attacker's capability to modify the ECM app behavior can be exploitable for potentially self-serving purposes (e.g., double-spending). To formally study such secret state leakage attacks (SecStLeak) and their impacts, we pose the minimal satisfying cut-set identification problem for the EMV contactless protocol design where the goal is identifying the minimal number of the protocol's secret state fields whose leakage can entail different attacks. We solve this problem by proposing a meta-level protocol analysis approach. Our analysis identified 4 minimal sets of secret state fields that ECM app developers must protect to prevent such attacks. We analyzed 136 Android ECM apps and identified all secret fields for 2 of the 4 minimal sets across 24 apps. In addition, one can leak a third minimal set in 3 of the 24 apps. The potential impact is significant, with these 24 apps having 82 M downloads, 6 coming from developing countries, and 3 operating in a country without support for Google Wallet. To establish our findings' real-world applicability, we demonstrate a core guarantee-violating end-to-end attack on a real ECM app in an isolated test environment. This successful exploitation motivated us to study how developers in the real world protect the secret state fields belonging to the 4 minimal sets to thwart SecStLeak attacks. We observe that a majority of these apps, contrary to EMV standard's recommendation, rely on circumventable, sub-optimal software-only defenses.</description>
-      <content:encoded><![CDATA[<p>This paper analyzes the security of EMV contactless mobile payment (ECM) apps, virtualization of physical EMV chip cards, in a less explored but relevant threat model. In this threat model, a local adversary such as the legitimate ECM app user (possibly, with root privileges) launches attacks to expose the EMV protocol's internal secret states from the app. Such secret leakage combined with the attacker's capability to modify the ECM app behavior can be exploitable for potentially self-serving purposes (e.g., double-spending). To formally study such secret state leakage attacks (SecStLeak) and their impacts, we pose the minimal satisfying cut-set identification problem for the EMV contactless protocol design where the goal is identifying the minimal number of the protocol's secret state fields whose leakage can entail different attacks. We solve this problem by proposing a meta-level protocol analysis approach. Our analysis identified 4 minimal sets of secret state fields that ECM app developers must protect to prevent such attacks. We analyzed 136 Android ECM apps and identified all secret fields for 2 of the 4 minimal sets across 24 apps. In addition, one can leak a third minimal set in 3 of the 24 apps. The potential impact is significant, with these 24 apps having 82 M downloads, 6 coming from developing countries, and 3 operating in a country without support for Google Wallet. To establish our findings' real-world applicability, we demonstrate a core guarantee-violating end-to-end attack on a real ECM app in an isolated test environment. This successful exploitation motivated us to study how developers in the real world protect the secret state fields belonging to the 4 minimal sets to thwart SecStLeak attacks. We observe that a majority of these apps, contrary to EMV standard's recommendation, rely on circumventable, sub-optimal software-only defenses.</p>
-<p><strong>Authors:</strong> Jesse Chen, Rubin Yuchan Yang, Ahmad Musa, Syed Rafiul Hussain, Omar Chowdhury, Sazzadur Rahaman<br/><strong>Venue:</strong> IEEE Symposium on Security and Privacy (IEEE S&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE<br/><strong>Keywords:</strong> Advanced Authentication Protocols Security, Security and Verification in Computing, Cryptographic Implementations and Security</p>
-<p><a href="https://doi.org/10.1109/sp63933.2026.00125">DOI 10.1109/sp63933.2026.00125</a></p>]]></content:encoded>
-      <prism:doi>10.1109/sp63933.2026.00125</prism:doi>
-      <sec:venue>IEEE Symposium on Security and Privacy</sec:venue>
-      <sec:acronym>IEEE S&amp;P</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>IEEE</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Sealing the Window: Efficient Tamper Protection for Provenance Logs*</title>
-      <link>https://doi.org/10.1109/sp63933.2026.00092</link>
-      <guid isPermaLink="true">https://doi.org/10.1109/sp63933.2026.00092</guid>
-      <pubDate>Mon, 18 May 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-05-18</dc:date>
-      <dc:creator>Sagar Mishra</dc:creator>
-      <dc:creator>R. Sekar</dc:creator>
-      <category>IEEE Symposium on Security and Privacy</category>
-      <category domain="keywords">Security and Verification in Computing</category>
-      <category domain="keywords">Digital and Cyber Forensics</category>
-      <category domain="keywords">Cryptography and Data Security</category>
-      <description>Today's advanced cyber attacks routinely circumvent existing protection measures. Analysts must rely on after-the-fact detection, based on provenance logs, to understand and recover from these intrusions. Since attackers prize the ability to stay hidden, they take every measure to remove all signs of attacks from these logs. In this research, we begin with a study of previous work on protecting provenance logs from such tampering. Through a motivating experimental study, we show that audit logging systems deployed today are highly susceptible to tampering. Moreover, existing tamper detection measures either require specialized hardware and custom OS modifications, or they incur excessive performance costs. To overcome these challenges, we first analyze previous research to identify their key bottlenecks. We then present new techniques and algorithms that avoid these bottlenecks, while also providing several additional benefits. Our techniques have been implemented into a system WinSeal that achieves well over a $10 \times$ reduction in overhead as compared to previous tamper detection techniques. On the protection front as well, WinSeal improves a key metric, namely, tamper window duration, by an order of magnitude as compared to previous techniques compatible with stock hardware and software. Our software is being open-sourced along with this paper.</description>
-      <content:encoded><![CDATA[<p>Today's advanced cyber attacks routinely circumvent existing protection measures. Analysts must rely on after-the-fact detection, based on provenance logs, to understand and recover from these intrusions. Since attackers prize the ability to stay hidden, they take every measure to remove all signs of attacks from these logs. In this research, we begin with a study of previous work on protecting provenance logs from such tampering. Through a motivating experimental study, we show that audit logging systems deployed today are highly susceptible to tampering. Moreover, existing tamper detection measures either require specialized hardware and custom OS modifications, or they incur excessive performance costs. To overcome these challenges, we first analyze previous research to identify their key bottlenecks. We then present new techniques and algorithms that avoid these bottlenecks, while also providing several additional benefits. Our techniques have been implemented into a system WinSeal that achieves well over a $10 \times$ reduction in overhead as compared to previous tamper detection techniques. On the protection front as well, WinSeal improves a key metric, namely, tamper window duration, by an order of magnitude as compared to previous techniques compatible with stock hardware and software. Our software is being open-sourced along with this paper.</p>
-<p><strong>Authors:</strong> Sagar Mishra, R. Sekar<br/><strong>Venue:</strong> IEEE Symposium on Security and Privacy (IEEE S&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE<br/><strong>Keywords:</strong> Security and Verification in Computing, Digital and Cyber Forensics, Cryptography and Data Security</p>
-<p><a href="https://doi.org/10.1109/sp63933.2026.00092">DOI 10.1109/sp63933.2026.00092</a></p>]]></content:encoded>
-      <prism:doi>10.1109/sp63933.2026.00092</prism:doi>
-      <sec:venue>IEEE Symposium on Security and Privacy</sec:venue>
-      <sec:acronym>IEEE S&amp;P</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>IEEE</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Scalable Registration-Based Encryption from Lattices</title>
-      <link>https://doi.org/10.1109/sp63933.2026.00199</link>
-      <guid isPermaLink="true">https://doi.org/10.1109/sp63933.2026.00199</guid>
-      <pubDate>Mon, 18 May 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-05-18</dc:date>
-      <dc:creator>Michael Klooß</dc:creator>
-      <dc:creator>Russell W. F. Lai</dc:creator>
-      <dc:creator>Jan Niklas Siemer</dc:creator>
-      <dc:creator>Monisha Swarnakar</dc:creator>
-      <category>IEEE Symposium on Security and Privacy</category>
-      <category domain="keywords">Cryptography and Data Security</category>
-      <category domain="keywords">Quantum Information and Cryptography</category>
-      <category domain="keywords">Internet Traffic Analysis and Secure E-voting</category>
-      <description>Registration-Based Encryption (RBE) is a public-key encryption mechanism which allows a user to register their identity (e.g. email address) and self-generated public key with a key curator (e.g. an organisation). The key curator aggregates these keys into a compact digest. Using only this digest and the recipient's identity, anyone can encrypt messages to any registered user. As the key curator is not entrusted with any secrets, RBE presents a solution to the key escrow problem, which impedes the adoption of Identity-Based Encryption. This makes RBE an attractive solution for secure communication with and among members of an organisation while preserving user privacy. Despite recent advances [Döttling-Kolonelos-Lai-Lin-Malavolta-Rahimi, EUROCRYPT'23; Fiore-Kolonelos-dePerthuis, ASIACRYPT'23], practical constructions of RBE are still limited to a small number of registered users (e.g. 1024), lack post-quantum security, or have ciphertext sizes scaling in the order of GB. The predominant way towards constructing practical RBE is a generic transformation from Laconic Encryption (LE). In this work, we identify an efficiency bottleneck in this transformation and present a new primitive called Batched Laconic Encryption (BLE) which admits a more succinct transformation to RBE. Our resulting RBE scheme is the first post-quantum construction that simultaneously supports a large number of registered users and asymptotically outperforms all comparable RBE schemes. Concretely, for at most 230 registered users at 128-bit security, our scheme achieves a ciphertext size of 7 MB, improving on previously reported results by three orders of magnitude. We confirm our results through an open-source prototype implementation demonstrating that all algorithms execute within a few milliseconds. The post-quantum security of our construction is based on the standard Learning with Errors assumption, and our analysis enables several tweaks to significantly reduce ciphertext sizes in practical deployments.</description>
-      <content:encoded><![CDATA[<p>Registration-Based Encryption (RBE) is a public-key encryption mechanism which allows a user to register their identity (e.g. email address) and self-generated public key with a key curator (e.g. an organisation). The key curator aggregates these keys into a compact digest. Using only this digest and the recipient's identity, anyone can encrypt messages to any registered user. As the key curator is not entrusted with any secrets, RBE presents a solution to the key escrow problem, which impedes the adoption of Identity-Based Encryption. This makes RBE an attractive solution for secure communication with and among members of an organisation while preserving user privacy. Despite recent advances [Döttling-Kolonelos-Lai-Lin-Malavolta-Rahimi, EUROCRYPT'23; Fiore-Kolonelos-dePerthuis, ASIACRYPT'23], practical constructions of RBE are still limited to a small number of registered users (e.g. 1024), lack post-quantum security, or have ciphertext sizes scaling in the order of GB. The predominant way towards constructing practical RBE is a generic transformation from Laconic Encryption (LE). In this work, we identify an efficiency bottleneck in this transformation and present a new primitive called Batched Laconic Encryption (BLE) which admits a more succinct transformation to RBE. Our resulting RBE scheme is the first post-quantum construction that simultaneously supports a large number of registered users and asymptotically outperforms all comparable RBE schemes. Concretely, for at most 230 registered users at 128-bit security, our scheme achieves a ciphertext size of 7 MB, improving on previously reported results by three orders of magnitude. We confirm our results through an open-source prototype implementation demonstrating that all algorithms execute within a few milliseconds. The post-quantum security of our construction is based on the standard Learning with Errors assumption, and our analysis enables several tweaks to significantly reduce ciphertext sizes in practical deployments.</p>
-<p><strong>Authors:</strong> Michael Klooß, Russell W. F. Lai, Jan Niklas Siemer, Monisha Swarnakar<br/><strong>Venue:</strong> IEEE Symposium on Security and Privacy (IEEE S&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE<br/><strong>Keywords:</strong> Cryptography and Data Security, Quantum Information and Cryptography, Internet Traffic Analysis and Secure E-voting</p>
-<p><a href="https://doi.org/10.1109/sp63933.2026.00199">DOI 10.1109/sp63933.2026.00199</a></p>]]></content:encoded>
-      <prism:doi>10.1109/sp63933.2026.00199</prism:doi>
-      <sec:venue>IEEE Symposium on Security and Privacy</sec:venue>
-      <sec:acronym>IEEE S&amp;P</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>IEEE</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>SaTor: Exploring Satellite Routing in Tor to Reduce Latency</title>
-      <link>https://doi.org/10.1109/sp63933.2026.00068</link>
-      <guid isPermaLink="true">https://doi.org/10.1109/sp63933.2026.00068</guid>
-      <pubDate>Mon, 18 May 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-05-18</dc:date>
-      <dc:creator>Haozhi Li</dc:creator>
-      <dc:creator>Tariq Elahi</dc:creator>
-      <category>IEEE Symposium on Security and Privacy</category>
-      <category domain="keywords">Internet Traffic Analysis and Secure E-voting</category>
-      <category domain="keywords">Network Traffic and Congestion Control</category>
-      <category domain="keywords">Peer-to-Peer Network Technologies</category>
-      <description>High latency is a critical limitation within the Tor network that has a negative impact on web application responsiveness. A key factor exacerbating Tor latency is the creation of lengthy circuits that span across geographically distant regions, causing significant transmission delays. A common solution involves modifying Tor's circuit-building process to reduce the likelihood of selecting lengthy circuits. However, this strategy compromises Tor's routing randomness, increasing the risk of deanonymization. Reducing Tor's latency while minimizing security degradation presents a challenge. This paper proposes and investigates SaTor, a satelliteassisted routing scheme to reduce Tor latency. By equipping Tor relays with satellite network access, SaTor could accelerate slow circuits via satellite transmission, without biasing the existing path selection process. Our performance evaluation, using a simulator we developed along with real-world measurements, shows that over the long term, SaTor provides an expected speed-up of 21.8 ms for over 40 % of circuits, with only 100 top relays equipped with satellite service. Our research uncovers a viable way to overcome Tor's latency bottleneck, serving as a practical reference for its future enhancement.</description>
-      <content:encoded><![CDATA[<p>High latency is a critical limitation within the Tor network that has a negative impact on web application responsiveness. A key factor exacerbating Tor latency is the creation of lengthy circuits that span across geographically distant regions, causing significant transmission delays. A common solution involves modifying Tor's circuit-building process to reduce the likelihood of selecting lengthy circuits. However, this strategy compromises Tor's routing randomness, increasing the risk of deanonymization. Reducing Tor's latency while minimizing security degradation presents a challenge. This paper proposes and investigates SaTor, a satelliteassisted routing scheme to reduce Tor latency. By equipping Tor relays with satellite network access, SaTor could accelerate slow circuits via satellite transmission, without biasing the existing path selection process. Our performance evaluation, using a simulator we developed along with real-world measurements, shows that over the long term, SaTor provides an expected speed-up of 21.8 ms for over 40 % of circuits, with only 100 top relays equipped with satellite service. Our research uncovers a viable way to overcome Tor's latency bottleneck, serving as a practical reference for its future enhancement.</p>
-<p><strong>Authors:</strong> Haozhi Li, Tariq Elahi<br/><strong>Venue:</strong> IEEE Symposium on Security and Privacy (IEEE S&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE<br/><strong>Keywords:</strong> Internet Traffic Analysis and Secure E-voting, Network Traffic and Congestion Control, Peer-to-Peer Network Technologies</p>
-<p><a href="https://doi.org/10.1109/sp63933.2026.00068">DOI 10.1109/sp63933.2026.00068</a> &#183; <a href="https://arxiv.org/pdf/2406.15055">PDF</a></p>]]></content:encoded>
-      <prism:doi>10.1109/sp63933.2026.00068</prism:doi>
-      <sec:venue>IEEE Symposium on Security and Privacy</sec:venue>
-      <sec:acronym>IEEE S&amp;P</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>IEEE</sec:publisher>
-      <sec:pdf>https://arxiv.org/pdf/2406.15055</sec:pdf>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>SatBleed: Security of Commoditized Communication Modules in Satellites</title>
-      <link>https://doi.org/10.1109/sp63933.2026.00213</link>
-      <guid isPermaLink="true">https://doi.org/10.1109/sp63933.2026.00213</guid>
-      <pubDate>Mon, 18 May 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-05-18</dc:date>
-      <dc:creator>Ulysse Planta</dc:creator>
-      <dc:creator>Julian Rederlechner</dc:creator>
-      <dc:creator>Martin Strohmeier</dc:creator>
-      <dc:creator>Mathias Fischer</dc:creator>
-      <dc:creator>Ali Abbasi</dc:creator>
-      <category>IEEE Symposium on Security and Privacy</category>
-      <description>Authors: Ulysse Planta, Julian Rederlechner, Martin Strohmeier, Mathias Fischer, Ali Abbasi
-IEEE Symposium on Security and Privacy — 2026 — Conference paper — IEEE
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Ulysse Planta, Julian Rederlechner, Martin Strohmeier, Mathias Fischer, Ali Abbasi<br/><strong>Venue:</strong> IEEE Symposium on Security and Privacy (IEEE S&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
-<p><a href="https://doi.org/10.1109/sp63933.2026.00213">DOI 10.1109/sp63933.2026.00213</a></p>]]></content:encoded>
-      <prism:doi>10.1109/sp63933.2026.00213</prism:doi>
-      <sec:venue>IEEE Symposium on Security and Privacy</sec:venue>
-      <sec:acronym>IEEE S&amp;P</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>IEEE</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Robot: Robust Threshold BBS+ in Two Rounds</title>
-      <link>https://doi.org/10.1109/sp63933.2026.00238</link>
-      <guid isPermaLink="true">https://doi.org/10.1109/sp63933.2026.00238</guid>
-      <pubDate>Mon, 18 May 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-05-18</dc:date>
-      <dc:creator>Guofeng Tang</dc:creator>
-      <dc:creator>Tian Qiu</dc:creator>
-      <dc:creator>Bowen Jiang</dc:creator>
-      <dc:creator>Haiyang Xue</dc:creator>
-      <dc:creator>Guomin Yang</dc:creator>
-      <dc:creator>Man Ho Au</dc:creator>
-      <dc:creator>Robert H. Deng</dc:creator>
-      <dc:creator>Kwok-Yan Lam</dc:creator>
-      <category>IEEE Symposium on Security and Privacy</category>
-      <description>Authors: Guofeng Tang, Tian Qiu, Bowen Jiang, Haiyang Xue, Guomin Yang, Man Ho Au, Robert H. Deng, Kwok-Yan Lam
-IEEE Symposium on Security and Privacy — 2026 — Conference paper — IEEE
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Guofeng Tang, Tian Qiu, Bowen Jiang, Haiyang Xue, Guomin Yang, Man Ho Au, Robert H. Deng, Kwok-Yan Lam<br/><strong>Venue:</strong> IEEE Symposium on Security and Privacy (IEEE S&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
-<p><a href="https://doi.org/10.1109/sp63933.2026.00238">DOI 10.1109/sp63933.2026.00238</a></p>]]></content:encoded>
-      <prism:doi>10.1109/sp63933.2026.00238</prism:doi>
-      <sec:venue>IEEE Symposium on Security and Privacy</sec:venue>
-      <sec:acronym>IEEE S&amp;P</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>IEEE</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>RIS-CLA: Reviving CSI-Based Continuous Location Authentication With Reconfigurable Intelligent Surfaces</title>
-      <link>https://doi.org/10.1109/sp63933.2026.00031</link>
-      <guid isPermaLink="true">https://doi.org/10.1109/sp63933.2026.00031</guid>
-      <pubDate>Mon, 18 May 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-05-18</dc:date>
-      <dc:creator>Yan Zhang</dc:creator>
-      <dc:creator>Jiawei Li</dc:creator>
-      <dc:creator>Yizhou Wang</dc:creator>
-      <dc:creator>Dianqi Han</dc:creator>
-      <dc:creator>Yanchao Zhang</dc:creator>
-      <dc:creator>Aditya Shekhawat</dc:creator>
-      <dc:creator>Georgios Trichopoulos</dc:creator>
-      <category>IEEE Symposium on Security and Privacy</category>
-      <category domain="keywords">Wireless Communication Security Techniques</category>
-      <category domain="keywords">Reconfigurable Intelligent Surfaces and NOMA</category>
-      <category domain="keywords">Advanced Authentication Protocols Security</category>
-      <description>Continuous Location Authentication (CLA) enables seamless verification of the physical locations of networked devices. While wireless Channel State Information (CSI)based CLA schemes are attractive due to their passive and infrastructure-compatible design, recent studies have exposed critical vulnerabilities to CSI-guessing attacks, limiting their applicability in high-security environments. We propose RISCLA, a novel system that leverages Reconfigurable Intelligent Surfaces (RISs) to enable secure and autonomous CSI-based CLA. By dynamically reconfiguring the wireless propagation environment through RIS control codewords, RIS-CLA induces unpredictable, device-specific CSI variations that adversaries cannot easily guess or replicate. The system addresses three key challenges-codeword ambiguity, robustness to channel dynamics, and multi-device scalability-through a suite of techniques including codeword optimization, contrastive-learning-based classification, explainable-AI-guided model finetuning, and a joint multi-device authentication framework. Extensive prototype-based experiments demonstrate that RISCLA effectively mitigates CSI-guessing attacks and achieves robust CLA performance under diverse conditions.</description>
-      <content:encoded><![CDATA[<p>Continuous Location Authentication (CLA) enables seamless verification of the physical locations of networked devices. While wireless Channel State Information (CSI)based CLA schemes are attractive due to their passive and infrastructure-compatible design, recent studies have exposed critical vulnerabilities to CSI-guessing attacks, limiting their applicability in high-security environments. We propose RISCLA, a novel system that leverages Reconfigurable Intelligent Surfaces (RISs) to enable secure and autonomous CSI-based CLA. By dynamically reconfiguring the wireless propagation environment through RIS control codewords, RIS-CLA induces unpredictable, device-specific CSI variations that adversaries cannot easily guess or replicate. The system addresses three key challenges-codeword ambiguity, robustness to channel dynamics, and multi-device scalability-through a suite of techniques including codeword optimization, contrastive-learning-based classification, explainable-AI-guided model finetuning, and a joint multi-device authentication framework. Extensive prototype-based experiments demonstrate that RISCLA effectively mitigates CSI-guessing attacks and achieves robust CLA performance under diverse conditions.</p>
-<p><strong>Authors:</strong> Yan Zhang, Jiawei Li, Yizhou Wang, Dianqi Han, Yanchao Zhang, Aditya Shekhawat, Georgios Trichopoulos<br/><strong>Venue:</strong> IEEE Symposium on Security and Privacy (IEEE S&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE<br/><strong>Keywords:</strong> Wireless Communication Security Techniques, Reconfigurable Intelligent Surfaces and NOMA, Advanced Authentication Protocols Security</p>
-<p><a href="https://doi.org/10.1109/sp63933.2026.00031">DOI 10.1109/sp63933.2026.00031</a></p>]]></content:encoded>
-      <prism:doi>10.1109/sp63933.2026.00031</prism:doi>
-      <sec:venue>IEEE Symposium on Security and Privacy</sec:venue>
-      <sec:acronym>IEEE S&amp;P</sec:acronym>
-      <sec:year>2026</sec:year>
-      <sec:type>Conference paper</sec:type>
-      <sec:publisher>IEEE</sec:publisher>
-      <sec:source>crossref</sec:source>
-    </item>
-    <item>
-      <title>Revisiting PQ Wireguard: A Comprehensive Security Analysis with a New Design Using Reinforced KEMs</title>
-      <link>https://doi.org/10.1109/sp63933.2026.00057</link>
-      <guid isPermaLink="true">https://doi.org/10.1109/sp63933.2026.00057</guid>
-      <pubDate>Mon, 18 May 2026 12:00:00 +0000</pubDate>
-      <dc:date>2026-05-18</dc:date>
-      <dc:creator>Keitaro Hashimoto</dc:creator>
-      <dc:creator>Shuichi Katsumata</dc:creator>
-      <dc:creator>Guilhem Niot</dc:creator>
-      <dc:creator>Thom Wiggers</dc:creator>
-      <category>IEEE Symposium on Security and Privacy</category>
-      <description>Authors: Keitaro Hashimoto, Shuichi Katsumata, Guilhem Niot, Thom Wiggers
-IEEE Symposium on Security and Privacy — 2026 — Conference paper — IEEE
-(Abstract not available from the discovery source.)</description>
-      <content:encoded><![CDATA[<p><strong>Authors:</strong> Keitaro Hashimoto, Shuichi Katsumata, Guilhem Niot, Thom Wiggers<br/><strong>Venue:</strong> IEEE Symposium on Security and Privacy (IEEE S&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
-<p><a href="https://doi.org/10.1109/sp63933.2026.00057">DOI 10.1109/sp63933.2026.00057</a></p>]]></content:encoded>
-      <prism:doi>10.1109/sp63933.2026.00057</prism:doi>
+      <content:encoded><![CDATA[<p><strong>Authors:</strong> Sai Keerthana Karnam, Abhisek Dash, Antariksh Das, Sepehr Mousavi, Stefan Bechtold, Krishna P. Gummadi, Animesh Mukherjee, Ingmar Weber, Savvas Zannettou<br/><strong>Venue:</strong> IEEE Symposium on Security and Privacy (IEEE S&amp;P), 2026, Conference paper<br/><strong>Publisher:</strong> IEEE</p>
+<p><a href="https://doi.org/10.1109/sp63933.2026.00051">DOI 10.1109/sp63933.2026.00051</a></p>]]></content:encoded>
+      <prism:doi>10.1109/sp63933.2026.00051</prism:doi>
       <sec:venue>IEEE Symposium on Security and Privacy</sec:venue>
       <sec:acronym>IEEE S&amp;P</sec:acronym>
       <sec:year>2026</sec:year>
